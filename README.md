@@ -1,0 +1,179 @@
+# Literature Agent
+
+An AI research assistant that turns a topic, question, or abstract into a **directed knowledge graph of papers,** showing what's foundational, what builds on what, and where to start reading.
+
+Ask for a topic in chat; the agent searches arXiv, Semantic Scholar, and the web,
+scores and summarises what it finds, builds citation/similarity/topic edges, picks
+a starting paper, and renders the result as an interactive graph. Follow-up
+messages expand, refocus, or rebuild the graph, and every change is saved as a new
+version.
+
+## Stack
+
+
+| Layer    | Choice                                                                                     |
+| -------- | ------------------------------------------------------------------------------------------ |
+| Agent    | LangGraph — `claude-opus-5` plans and writes, `claude-haiku-4-5` does the high-volume work |
+| Backend  | FastAPI + Motor (MongoDB), SSE for live progress                                           |
+| Frontend | React + Vite + TypeScript, `react-force-graph-2d` / `-3d`, Zustand                         |
+| Sources  | arXiv, Semantic Scholar, Anthropic server-side web search                                  |
+
+
+## Architecture
+
+```mermaid
+flowchart TB
+    ui["React + Vite + TypeScript<br/>chat, filters, versions — Zustand store"]
+    render["ForceGraph2D / ForceGraph3D<br/>d3-force · d3-force-3d · three.js"]
+
+    sse["FastAPI — SSE run endpoint<br/>sse-starlette"]
+    rest["FastAPI — REST<br/>chats, graphs, settings"]
+
+    lg["LangGraph agent<br/>intent → queries → search → dedup →<br/>rank → enrich → edges → root → assemble"]
+
+    opus["claude-opus-5<br/>intent, root choice, reply"]
+    haiku["claude-haiku-4-5<br/>queries, ranking, enrichment"]
+    arxiv["arXiv API<br/>primary discovery"]
+    s2["Semantic Scholar<br/>metadata + reference lists"]
+
+    mongo[("MongoDB via Motor<br/>chats · graph_versions")]
+
+    ui -- "user message" --> sse
+    sse == "progress, token,<br/>graph_ready, done" ==> ui
+    ui -- "GET graph / versions" --> rest
+
+    sse --> lg
+    lg -.-> opus
+    lg -.-> haiku
+    lg -- "search" --> arxiv
+    lg -- "resolve + citations" --> s2
+    arxiv -. "titles to enrich" .-> s2
+
+    lg -- "save new version" --> mongo
+    rest <--> mongo
+    ui -- "GraphVersion JSON" --> render
+```
+
+A run is one HTTP request: the browser POSTs a message and holds an SSE stream
+open while the agent works, so stage updates and reply tokens arrive on the same
+connection that started it. Graph data itself never travels over SSE — the stream
+sends `graph_ready` with a version number and the browser fetches that version
+over REST.
+
+## Quick start
+
+```bash
+# 1. Config
+cp .env.example .env          # add ANTHROPIC_API_KEY (required for the agent)
+
+# 2. Database
+docker compose up -d
+
+# 3. Backend
+cd backend
+python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
+.venv/bin/uvicorn app.main:app --reload --port 8000
+
+# 4. Frontend (new terminal)
+cd frontend && npm install && npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173), enter any name, and ask for a topic.
+
+**Want to see the UI before setting up an API key?** Seed a real graph built from
+live Semantic Scholar data:
+
+```bash
+backend/.venv/bin/python scripts/seed_demo_graph.py --username demo
+```
+
+Then sign in as `demo`.
+
+## Configuration
+
+All settings are env-overridable (`.env`), and model/limit settings are also
+editable at runtime via `GET`/`PUT /api/settings`.
+
+
+| Variable                             | Default                     | Notes                                                                               |
+| ------------------------------------ | --------------------------- | ----------------------------------------------------------------------------------- |
+| `ANTHROPIC_API_KEY`                  | —                           | **Required** for agent runs                                                         |
+| `S2_API_KEY`                         | —                           | Optional. Without it, Semantic Scholar's `/paper/search` is unavailable (see below) |
+| `MONGODB_URI`                        | `mongodb://localhost:27017` |                                                                                     |
+| `PLANNER_MODEL`                      | `claude-opus-5`             | Intent, root choice, replies                                                        |
+| `WORKER_MODEL`                       | `claude-haiku-4-5`          | Query generation, ranking, enrichment, similarity                                   |
+| `MAX_NODES_BROAD` / `MAX_NODES_DEEP` | `50` / `25`                 | Graph size cap per mode                                                             |
+
+
+### A note on Semantic Scholar
+
+Its `/paper/search` endpoint returns 429 persistently on the shared
+unauthenticated pool, so **arXiv is the primary discovery source**. Semantic
+Scholar is still essential — its `/paper/search/match` and `/paper/batch`
+endpoints *do* work without a key, and supply citation counts, venues, and the
+reference lists that citation edges are built from. Adding a free `S2_API_KEY`
+enables S2 search as an extra discovery source and speeds everything up.
+
+## How the agent works
+
+```
+analyze_intent ─┬─ chat_only ────────────────────────────► respond
+                └─► generate_queries ► search_papers ► dedup_merge
+                    ► rank_filter ► enrich_papers ► build_edges
+                    ► select_root ► assemble_graph ► respond
+```
+
+- **analyze_intent** (opus) decides `build` / `expand` / `partial_update` /
+`rebuild` / `chat_only`, and whether this is a broad survey or a deep dive.
+- **rank_filter** (haiku, 15 papers per call) scores relevance and cuts to the
+node cap — everything downstream only sees survivors, which is what keeps cost
+and latency in check.
+- **enrich_papers** runs haiku summarisation and Semantic Scholar metadata
+lookups concurrently.
+- **build_edges** derives citation edges from real reference lists (`B → A` when
+A cites B, so foundations point toward newer work), adds topic edges for strong
+keyword overlap, spends LLM judgement only on ambiguous pairs, then breaks any
+cycles so the layout has a valid DAG.
+- **assemble_graph** computes each node's depth as the longest path from the
+root, which is what places foundational work at the top.
+
+Progress is streamed over SSE and shown both as a step list in the transcript and
+as a live status line in the chat bar.
+
+## Testing
+
+```bash
+cd backend && .venv/bin/python -m pytest tests/ -q   # 14 tests, needs MongoDB
+python scripts/smoke_test.py                          # end-to-end, needs an API key
+python scripts/smoke_test.py --skip-agent             # everything except agent runs
+```
+
+`tests/` covers dedup, citation direction, cycle breaking, depth layering, root
+selection, the full pipeline against MongoDB with stubbed models, and the SSE
+wire format the frontend parses.
+
+## API
+
+
+| Method      | Path                                 | Purpose                              |
+| ----------- | ------------------------------------ | ------------------------------------ |
+| `POST`      | `/api/users/login`                   | Username-only login                  |
+| `GET`       | `/api/users/{username}/chats`        | List chats                           |
+| `POST`      | `/api/chats`                         | Create chat                          |
+| `GET`       | `/api/chats/{id}`                    | Chat with messages                   |
+| `DELETE`    | `/api/chats/{id}`                    | Delete chat + all its graph versions |
+| `POST`      | `/api/chats/{id}/messages`           | **Agent run** (`text/event-stream`)  |
+| `GET`       | `/api/chats/{id}/graph`              | Latest graph                         |
+| `GET`       | `/api/chats/{id}/graph/versions`     | Version list                         |
+| `GET`       | `/api/chats/{id}/graph/versions/{v}` | A specific version                   |
+| `GET`/`PUT` | `/api/settings`                      | Model and limit configuration        |
+
+
+SSE events: `progress`, `token`, `graph_ready`, `done`, `error`.
+
+## Not built yet
+
+Phase 1 is the working core. Still to come: file uploads as agent context
+(.txt/.pdf/images), Zotero/BibTeX export, Notion & Slack sharing, per-paper notes
+and highlights, Neo4j + GraphRAG backing for the graph, and a settings panel for
+model choice and planning mode.
