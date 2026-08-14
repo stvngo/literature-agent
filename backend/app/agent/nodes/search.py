@@ -15,13 +15,16 @@ import asyncio
 import logging
 import re
 
+from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_core.runnables import RunnableConfig
 
+from app.agent.llm import worker_llm
 from app.agent.progress import get_reporter, get_settings_override
 from app.agent.state import AgentState
 from app.clients import arxiv_client, semantic_scholar as s2
 from app.config import get_settings
 from app.models.schemas import RawPaper
+from pydantic import BaseModel, Field
 
 logger = logging.getLogger(__name__)
 
@@ -97,6 +100,61 @@ async def _resolve_titles(titles: list[str]) -> list[RawPaper]:
     return papers
 
 
+class AttachedPaper(BaseModel):
+    """Whether an attachment is itself a paper, and what it is called."""
+
+    is_paper: bool = Field(description="True only if this is an academic paper")
+    title: str | None = Field(default=None, description="Exact paper title if present")
+
+
+async def _seed_from_attachments(state: AgentState, overrides: dict) -> list[RawPaper]:
+    """Resolve attached papers so they can be pinned into the graph.
+
+    A paper the user supplied has to appear in the result — otherwise the
+    relevance cut can quietly drop the very thing they asked us to build around.
+    """
+    if not state.attachments:
+        return []
+
+    llm = worker_llm(overrides).with_structured_output(AttachedPaper)
+    titles: list[str] = []
+    for attachment in state.attachments:
+        text = (attachment.get("text") or "").strip()
+        if len(text) < 200:
+            continue
+        try:
+            found: AttachedPaper = await llm.ainvoke(
+                [
+                    SystemMessage(
+                        "Decide whether this document is an academic paper. If it is, "
+                        "return its exact title. If it is notes, an abstract fragment, "
+                        "or anything else, set is_paper to false."
+                    ),
+                    HumanMessage(text[:2500]),
+                ]
+            )
+            if found.is_paper and found.title:
+                titles.append(found.title.strip())
+        except Exception as exc:
+            logger.warning("could not identify attachment as a paper: %s", exc)
+
+    if not titles:
+        return []
+
+    resolved = await asyncio.gather(
+        *(s2.match_title(t) for t in titles), return_exceptions=True
+    )
+    seeds: list[RawPaper] = []
+    for title, item in zip(titles, resolved):
+        if isinstance(item, RawPaper):
+            seeds.append(item)
+        else:
+            # Unresolvable, but the user still handed us this paper — keep it as
+            # a title-only node rather than dropping it.
+            seeds.append(RawPaper(source="web", title=title))
+    return seeds
+
+
 async def search_papers(state: AgentState, config: RunnableConfig) -> dict:
     reporter = get_reporter(config)
     settings = get_settings()
@@ -123,7 +181,9 @@ async def search_papers(state: AgentState, config: RunnableConfig) -> dict:
         )
     )
 
+    seed_task = asyncio.ensure_future(_seed_from_attachments(state, overrides))
     results = await asyncio.gather(*tasks, return_exceptions=True)
+    seeds = await seed_task
 
     papers: list[RawPaper] = []
     web_titles: list[str] = []
@@ -144,7 +204,19 @@ async def search_papers(state: AgentState, config: RunnableConfig) -> dict:
         )
         papers.extend(await _resolve_titles(web_titles))
 
+    if seeds:
+        await reporter.stage(
+            "seeded",
+            f"Pinned {len(seeds)} paper(s) you attached",
+            count=len(seeds),
+        )
+        papers = seeds + papers
+
     await reporter.stage(
         "papers_found", f"Found {len(papers)} candidate papers", count=len(papers)
     )
-    return {"raw_papers": papers}
+    return {
+        "raw_papers": papers,
+        "seed_papers": seeds,
+        "pinned_ids": [p.node_id for p in seeds],
+    }

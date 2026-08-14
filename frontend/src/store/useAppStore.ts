@@ -1,8 +1,10 @@
 import { create } from 'zustand'
 import { api } from '../api/client'
 import { streamAgentRun, type ProgressPayload } from '../api/agentStream'
-import type { Chat, ChatMessage, ChatSummary } from '../types/chat'
-import type { Characterization, EdgeType, GraphVersion, GraphVersionMeta } from '../types/graph'
+import { streamScan } from '../api/reportStream'
+import type { AttachmentMeta, Chat, ChatMessage, ChatSummary } from '../types/chat'
+import type { Characterization, EdgeType, GraphVersion, GraphVersionMeta, PaperNode } from '../types/graph'
+import type { PaperReport } from '../types/report'
 
 const USERNAME_KEY = 'literature-agent:username'
 
@@ -43,6 +45,13 @@ const IDLE: Streaming = {
   partialReply: '',
 }
 
+interface Scanning {
+  paperId: string
+  label: string
+  /** The report as it streams in, so the overlay can be read while it writes. */
+  partial: string
+}
+
 export type Dimension = '2d' | '3d'
 
 const DIMENSION_KEY = 'literature-agent:dimension'
@@ -54,12 +63,20 @@ interface AppState {
   activeChatId: string | null
   messages: ChatMessage[]
   graph: GraphVersion | null
+  attachments: AttachmentMeta[]
+  uploading: string[]
   versions: GraphVersionMeta[]
   viewingVersion: number | null
   streaming: Streaming
   error: string | null
   selectedNodeId: string | null
   filters: Filters
+  /** Keyed on paper id, not on a graph node: nodes are re-created by every
+   *  expand or rebuild, and a scan done in one chat is valid in all of them.
+   *  `null` means "checked, none exists" — undefined means "not checked". */
+  reports: Record<string, PaperReport | null>
+  scanning: Scanning | null
+  openReportId: string | null
 
   login: (username: string) => Promise<void>
   logout: () => void
@@ -68,6 +85,9 @@ interface AppState {
   openChat: (chatId: string) => Promise<void>
   removeChat: (chatId: string) => Promise<void>
   sendMessage: (content: string) => Promise<void>
+  attachFiles: (files: File[]) => Promise<void>
+  attachPastedText: (text: string) => Promise<void>
+  removeAttachment: (id: string) => Promise<void>
   loadVersion: (version: number) => Promise<void>
   setDimension: (dimension: Dimension) => void
   selectNode: (nodeId: string | null) => void
@@ -75,6 +95,10 @@ interface AppState {
   toggleCharacterization: (value: Characterization) => void
   setKeyword: (keyword: string) => void
   resetFilters: () => void
+  loadReport: (paperId: string) => Promise<void>
+  scanPaper: (node: PaperNode, force?: boolean) => Promise<void>
+  openReport: (paperId: string) => void
+  closeReport: () => void
   dismissError: () => void
 }
 
@@ -85,6 +109,8 @@ export const useAppStore = create<AppState>((set, get) => ({
   activeChatId: null,
   messages: [],
   graph: null,
+  attachments: [],
+  uploading: [],
   versions: [],
   viewingVersion: null,
   streaming: IDLE,
@@ -95,6 +121,9 @@ export const useAppStore = create<AppState>((set, get) => ({
     characterizations: new Set(ALL_CHARACTERIZATIONS),
     keyword: '',
   },
+  reports: {},
+  scanning: null,
+  openReportId: null,
 
   login: async (username) => {
     await api.login(username)
@@ -111,6 +140,7 @@ export const useAppStore = create<AppState>((set, get) => ({
       activeChatId: null,
       messages: [],
       graph: null,
+      attachments: [],
       versions: [],
     })
   },
@@ -129,6 +159,7 @@ export const useAppStore = create<AppState>((set, get) => ({
       activeChatId: chat.id,
       messages: [],
       graph: null,
+      attachments: [],
       versions: [],
       viewingVersion: null,
       selectedNodeId: null,
@@ -146,7 +177,7 @@ export const useAppStore = create<AppState>((set, get) => ({
       streaming: IDLE,
     })
     const chat: Chat = await api.getChat(chatId)
-    set({ messages: chat.messages })
+    set({ messages: chat.messages, attachments: chat.attachments ?? [] })
     try {
       const [graph, versions] = await Promise.all([
         api.getGraph(chatId),
@@ -167,6 +198,7 @@ export const useAppStore = create<AppState>((set, get) => ({
         activeChatId: null,
         messages: [],
         graph: null,
+        attachments: [],
         versions: [],
         viewingVersion: null,
       })
@@ -190,6 +222,7 @@ export const useAppStore = create<AppState>((set, get) => ({
       created_at: new Date().toISOString(),
       graph_version: null,
       stages: [],
+      attachments: get().attachments,
     }
     set((state) => ({
       messages: [...state.messages, optimistic],
@@ -248,6 +281,47 @@ export const useAppStore = create<AppState>((set, get) => ({
     })
   },
 
+  attachFiles: async (files) => {
+    if (!files.length) return
+    let chatId = get().activeChatId
+    if (!chatId) {
+      const { username } = get()
+      if (!username) return
+      const chat = await api.createChat(username)
+      chatId = chat.id
+      set({ activeChatId: chatId, messages: [] })
+      await get().refreshChats()
+    }
+
+    for (const file of files) {
+      set((state) => ({ uploading: [...state.uploading, file.name] }))
+      try {
+        const attachment = await api.uploadAttachment(chatId, file)
+        set((state) => ({ attachments: [...state.attachments, attachment] }))
+        // Extraction problems are reported per file rather than thrown, so the
+        // rest of a multi-file drop still lands.
+        if (attachment.warning) set({ error: `${file.name}: ${attachment.warning}` })
+      } catch (err) {
+        set({ error: err instanceof Error ? err.message : `Could not attach ${file.name}` })
+      } finally {
+        set((state) => ({ uploading: state.uploading.filter((n) => n !== file.name) }))
+      }
+    }
+  },
+
+  attachPastedText: async (text) => {
+    const stamp = new Date().toISOString().slice(11, 19).replace(/:/g, '')
+    const file = new File([text], `pasted-text-${stamp}.txt`, { type: 'text/plain' })
+    await get().attachFiles([file])
+  },
+
+  removeAttachment: async (id) => {
+    const { activeChatId } = get()
+    if (!activeChatId) return
+    await api.deleteAttachment(activeChatId, id)
+    set((state) => ({ attachments: state.attachments.filter((a) => a.id !== id) }))
+  },
+
   loadVersion: async (version) => {
     const { activeChatId } = get()
     if (!activeChatId) return
@@ -260,7 +334,12 @@ export const useAppStore = create<AppState>((set, get) => ({
     set({ dimension })
   },
 
-  selectNode: (nodeId) => set({ selectedNodeId: nodeId }),
+  selectNode: (nodeId) => {
+    set({ selectedNodeId: nodeId })
+    // Look up any existing report so the panel can offer "Read report" rather
+    // than a scan the user has already paid for.
+    if (nodeId && get().reports[nodeId] === undefined) void get().loadReport(nodeId)
+  },
 
   toggleEdgeType: (type) =>
     set((state) => {
@@ -287,6 +366,66 @@ export const useAppStore = create<AppState>((set, get) => ({
         keyword: '',
       },
     }),
+
+  loadReport: async (paperId) => {
+    try {
+      const report = await api.getReport(paperId)
+      set((state) => ({ reports: { ...state.reports, [paperId]: report } }))
+    } catch {
+      // 404 is the normal answer for a paper nobody has scanned.
+      set((state) => ({ reports: { ...state.reports, [paperId]: null } }))
+    }
+  },
+
+  scanPaper: async (node, force = false) => {
+    if (get().scanning) return
+    set({
+      scanning: { paperId: node.id, label: 'Starting the scan…', partial: '' },
+      openReportId: node.id,
+      error: null,
+    })
+
+    await streamScan(
+      node.id,
+      {
+        title: node.title,
+        pdf_url: node.pdf_url,
+        arxiv_id: node.id.startsWith('arxiv:') ? node.id.slice(6) : null,
+        authors: node.authors,
+        year: node.year,
+        venue: node.venue,
+        citation_count: node.citation_count,
+        abstract: node.abstract,
+        force,
+      },
+      {
+        onProgress: (payload) =>
+          set((state) =>
+            state.scanning
+              ? { scanning: { ...state.scanning, label: payload.label } }
+              : {},
+          ),
+
+        onToken: (text) =>
+          set((state) =>
+            state.scanning
+              ? { scanning: { ...state.scanning, partial: state.scanning.partial + text } }
+              : {},
+          ),
+
+        onReportReady: (paperId) => void get().loadReport(paperId),
+
+        onDone: () => set({ scanning: null }),
+
+        onError: (message) => set({ error: message, scanning: null }),
+      },
+    )
+    set({ scanning: null })
+  },
+
+  openReport: (paperId) => set({ openReportId: paperId }),
+
+  closeReport: () => set({ openReportId: null }),
 
   dismissError: () => set({ error: null }),
 }))

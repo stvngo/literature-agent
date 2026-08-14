@@ -7,6 +7,7 @@ from langchain_core.runnables import RunnableConfig
 from pydantic import BaseModel, Field
 
 from app.agent.llm import planner_llm
+from app.agent.context import attachment_context
 from app.agent.progress import get_reporter, get_settings_override
 from app.agent.state import AgentState
 from app.models.schemas import Action, Mode
@@ -28,6 +29,9 @@ mode:
 - "broad_survey": the user has an open question or wants to understand a field.
 - "deep_dive": the user has a specific idea, method, abstract, or narrow problem.
 
+If the user attached files, the topic should describe what that material is about — they
+have handed you the subject matter, so use it rather than the wording of a short message.
+
 topic: a concise, search-friendly description of the research area to map (a phrase, not a sentence).
 focus_hint: for expand/partial_update, what specifically to focus the new search on. Otherwise null."""
 
@@ -48,6 +52,10 @@ async def analyze_intent(state: AgentState, config: RunnableConfig) -> dict:
         recent = state.chat_history[-6:]
         history = "\n".join(f"{m['role']}: {m['content'][:400]}" for m in recent)
         context.append(f"\nRecent conversation:\n{history}")
+    attachments = attachment_context(state)
+    if attachments:
+        context.append(f"\n{attachments}")
+
     if state.existing_graph_summary:
         context.append(f"\nExisting graph:\n{state.existing_graph_summary}")
     else:

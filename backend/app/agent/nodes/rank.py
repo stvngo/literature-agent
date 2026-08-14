@@ -15,7 +15,7 @@ from app.agent.llm import worker_llm
 from app.agent.progress import get_reporter, get_settings_override
 from app.agent.state import AgentState
 from app.config import get_settings
-from app.models.schemas import RawPaper
+from app.models.schemas import RawPaper, normalize_title
 
 logger = logging.getLogger(__name__)
 
@@ -105,13 +105,27 @@ async def rank_filter(state: AgentState, config: RunnableConfig) -> dict:
         (papers[i], scores.get(i, PaperScore(index=i, relevance=0.5)))
         for i in range(len(papers))
     ]
+    # Papers the user attached are pinned: they must survive the cut regardless
+    # of score. Match on normalised title as well as id, because dedup can merge
+    # a seed with a search hit and change its id in the process.
+    pinned_ids = set(state.pinned_ids)
+    pinned_titles = {normalize_title(p.title) for p in state.seed_papers if p.title}
+
+    def is_pinned(paper: RawPaper) -> bool:
+        return paper.node_id in pinned_ids or normalize_title(paper.title) in pinned_titles
+
+    pinned = [
+        (paper, PaperScore(index=-1, relevance=1.0, reason="You attached this paper."))
+        for paper, _ in scored
+        if is_pinned(paper)
+    ]
     keep = [
         (paper, score)
         for paper, score in scored
-        if score.relevance >= settings.relevance_floor
+        if score.relevance >= settings.relevance_floor and not is_pinned(paper)
     ]
     keep.sort(key=lambda pair: pair[1].relevance, reverse=True)
-    keep = keep[:cap]
+    keep = pinned + keep[: max(0, cap - len(pinned))]
 
     # Fall back to the best-scoring papers if the floor filtered everything out.
     if not keep and scored:

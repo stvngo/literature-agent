@@ -1,5 +1,6 @@
-import type { AppSettings, Chat, ChatSummary } from '../types/chat'
+import type { AppSettings, AttachmentMeta, Chat, ChatSummary } from '../types/chat'
 import type { GraphVersion, GraphVersionMeta } from '../types/graph'
+import type { PaperReport } from '../types/report'
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch(path, {
@@ -42,6 +43,40 @@ export const api = {
 
   listGraphVersions: (chatId: string) =>
     request<GraphVersionMeta[]>(`/api/chats/${chatId}/graph/versions`),
+
+  uploadAttachment: async (chatId: string, file: File) => {
+    const body = new FormData()
+    body.append('file', file)
+    // No Content-Type header: the browser must set the multipart boundary.
+    const response = await fetch(`/api/chats/${chatId}/attachments`, { method: 'POST', body })
+    if (!response.ok) {
+      let detail = await response.text()
+      try {
+        detail = JSON.parse(detail).detail ?? detail
+      } catch {
+        /* plain-text error */
+      }
+      throw new Error(detail)
+    }
+    return (await response.json()) as AttachmentMeta
+  },
+
+  listAttachments: (chatId: string) =>
+    request<AttachmentMeta[]>(`/api/chats/${chatId}/attachments`),
+
+  deleteAttachment: (chatId: string, attachmentId: string) =>
+    request<{ deleted: boolean }>(`/api/chats/${chatId}/attachments/${attachmentId}`, {
+      method: 'DELETE',
+    }),
+
+  // Paper ids contain colons and, for DOIs, slashes, so they must be encoded.
+  getReport: (paperId: string) =>
+    request<PaperReport>(`/api/papers/${encodeURIComponent(paperId)}/report`),
+
+  deleteReport: (paperId: string) =>
+    request<{ deleted: boolean }>(`/api/papers/${encodeURIComponent(paperId)}/report`, {
+      method: 'DELETE',
+    }),
 
   getSettings: () => request<AppSettings>('/api/settings'),
 

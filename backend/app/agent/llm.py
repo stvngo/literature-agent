@@ -31,3 +31,12 @@ def worker_llm(settings: dict[str, Any] | None = None, max_tokens: int = 2048) -
     """Cheap, fast model for high-volume subtasks (queries, ranking, enrichment)."""
     model = (settings or {}).get("worker_model") or get_settings().worker_model
     return ChatAnthropic(model=model, max_tokens=max_tokens, api_key=_api_key())
+
+
+def report_llm(max_tokens: int = 16000) -> ChatAnthropic:
+    """Deep-scan model. Separate from the planner setting because a report is a
+    long, image-heavy call whose cost profile has nothing to do with the ~3 small
+    planner calls in a graph build."""
+    return ChatAnthropic(
+        model=get_settings().report_model, max_tokens=max_tokens, api_key=_api_key()
+    )

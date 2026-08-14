@@ -10,6 +10,7 @@ import uuid
 from motor.motor_asyncio import AsyncIOMotorDatabase
 
 from app.models.schemas import (
+    Attachment,
     Chat,
     ChatMessage,
     ChatSummary,
@@ -144,3 +145,35 @@ async def list_graph_versions(
         "version", 1
     )
     return [GraphVersionMeta(**doc) async for doc in cursor]
+
+
+async def add_attachment(
+    db: AsyncIOMotorDatabase, chat_id: str, attachment: Attachment
+) -> None:
+    await db.chats.update_one(
+        {"_id": chat_id},
+        {
+            "$push": {"attachments": attachment.model_dump()},
+            "$set": {"updated_at": utcnow()},
+        },
+    )
+
+
+async def list_attachments(db: AsyncIOMotorDatabase, chat_id: str) -> list[Attachment]:
+    doc = await db.chats.find_one({"_id": chat_id}, {"attachments": 1})
+    if not doc:
+        return []
+    return [Attachment(**a) for a in doc.get("attachments", [])]
+
+
+async def delete_attachment(
+    db: AsyncIOMotorDatabase, chat_id: str, attachment_id: str
+) -> bool:
+    result = await db.chats.update_one(
+        {"_id": chat_id},
+        {
+            "$pull": {"attachments": {"id": attachment_id}},
+            "$set": {"updated_at": utcnow()},
+        },
+    )
+    return result.modified_count > 0

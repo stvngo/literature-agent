@@ -1,4 +1,5 @@
 import { EDGE_LABELS, NODE_COLORS, NODE_LABELS } from '../../palette'
+import { useAppStore } from '../../store/useAppStore'
 import type { GraphEdge, PaperNode } from '../../types/graph'
 
 interface Props {
@@ -57,6 +58,7 @@ export function PaperPanel({ node, isRoot, rootReason, neighbours, allNodes, onC
       )}
 
       <div className="actions">
+        <ScanAction node={node} />
         {node.url && (
           <a className="button" href={node.url} target="_blank" rel="noreferrer">
             Open paper ↗
@@ -104,5 +106,67 @@ export function PaperPanel({ node, isRoot, rootReason, neighbours, allNodes, onC
         </>
       )}
     </div>
+  )
+}
+
+/**
+ * The deep-scan control, as a small state machine:
+ *
+ *   no report        → "Deep scan"
+ *   scanning         → progress label, disabled
+ *   ready            → "Read report" (+ a quiet re-scan)
+ *   error / no PDF   → the reason, and a retry
+ *
+ * A scan costs a real model call, so the button never silently re-runs one: a
+ * cached report is opened, and re-scanning is a separate, explicit click.
+ */
+function ScanAction({ node }: { node: PaperNode }) {
+  const reports = useAppStore((s) => s.reports)
+  const scanning = useAppStore((s) => s.scanning)
+  const scanPaper = useAppStore((s) => s.scanPaper)
+  const openReport = useAppStore((s) => s.openReport)
+
+  const report = reports[node.id]
+  const active = scanning?.paperId === node.id
+
+  if (active) {
+    return (
+      <button className="button" disabled>
+        <span className="spinner" /> {scanning?.label ?? 'Scanning…'}
+      </button>
+    )
+  }
+
+  if (report?.status === 'ready') {
+    return (
+      <>
+        <button className="button primary" onClick={() => openReport(node.id)}>
+          Read report
+        </button>
+        <button
+          className="ghost"
+          title="Discard this report and scan the paper again"
+          disabled={!!scanning}
+          onClick={() => void scanPaper(node, true)}
+        >
+          Re-scan
+        </button>
+      </>
+    )
+  }
+
+  return (
+    <button
+      className="button primary"
+      disabled={!!scanning}
+      title={
+        node.pdf_url
+          ? 'Read the PDF and write a condensed report with its figures'
+          : 'No open-access PDF on file — the scan will try arXiv, then ask you to upload it'
+      }
+      onClick={() => void scanPaper(node)}
+    >
+      {report?.status === 'error' ? 'Try scan again' : 'Deep scan'}
+    </button>
   )
 }

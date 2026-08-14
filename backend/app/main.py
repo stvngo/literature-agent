@@ -6,7 +6,15 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import get_settings
 from app.db import close_client, get_client, init_indexes
-from app.routers import agent, chats, graphs, settings as settings_router, users
+from app.routers import (
+    agent,
+    attachments,
+    chats,
+    graphs,
+    reports,
+    settings as settings_router,
+    users,
+)
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -36,6 +44,8 @@ app.include_router(users.router)
 app.include_router(chats.router)
 app.include_router(graphs.router)
 app.include_router(agent.router)
+app.include_router(attachments.router)
+app.include_router(reports.router)
 app.include_router(settings_router.router)
 
 

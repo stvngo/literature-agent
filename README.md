@@ -17,6 +17,7 @@ version.
 | Backend  | FastAPI + Motor (MongoDB), SSE for live progress                                           |
 | Frontend | React + Vite + TypeScript, `react-force-graph-2d` / `-3d`, Zustand                         |
 | Sources  | arXiv, Semantic Scholar, Anthropic server-side web search                                  |
+| Storage  | MongoDB for text; a blob store (filesystem, or Cloudflare R2 over the S3 API) for PDFs and figure crops |
 
 
 ## Architecture
@@ -36,7 +37,11 @@ flowchart TB
     arxiv["arXiv API<br/>primary discovery"]
     s2["Semantic Scholar<br/>metadata + reference lists"]
 
-    mongo[("MongoDB via Motor<br/>chats · graph_versions")]
+    scan["Deep-scan agent (LangGraph)<br/>ensure_pdf → text → figures → report"]
+    figs["figures.py<br/>pypdfium2 · pypdf · Pillow"]
+    blobs[("Blob store<br/>filesystem · Cloudflare R2")]
+
+    mongo[("MongoDB via Motor<br/>chats · graph_versions · paper_reports")]
 
     ui -- "user message" --> sse
     sse == "progress, token,<br/>graph_ready, done" ==> ui
@@ -52,6 +57,15 @@ flowchart TB
     lg -- "save new version" --> mongo
     rest <--> mongo
     ui -- "GraphVersion JSON" --> render
+
+    ui -- "click node → deep scan" --> scan
+    scan == "progress, token,<br/>report_ready, done" ==> ui
+    scan -- "cache + fetch PDF" --> blobs
+    scan --> figs
+    figs -- "figure PNGs" --> blobs
+    scan -.-> opus
+    scan -- "save report" --> mongo
+    blobs -- "figure URLs" --> ui
 ```
 
 A run is one HTTP request: the browser POSTs a message and holds an SSE stream
@@ -103,6 +117,8 @@ editable at runtime via `GET`/`PUT /api/settings`.
 | `PLANNER_MODEL`                      | `claude-opus-5`             | Intent, root choice, replies                                                        |
 | `WORKER_MODEL`                       | `claude-haiku-4-5`          | Query generation, ranking, enrichment, similarity                                   |
 | `MAX_NODES_BROAD` / `MAX_NODES_DEEP` | `50` / `25`                 | Graph size cap per mode                                                             |
+| `REPORT_MODEL`                       | `claude-opus-5`             | Deep-scan reports                                                                   |
+| `BLOB_BACKEND`                       | `local`                     | `local` (under `BLOB_DIR`) or `r2` (needs the `R2_*` settings)                      |
 
 
 ### A note on Semantic Scholar
@@ -140,17 +156,67 @@ root, which is what places foundational work at the top.
 Progress is streamed over SSE and shown both as a step list in the transcript and
 as a live status line in the chat bar.
 
+## Attachments
+
+Attach a paper, your notes, or a figure and the agent grounds the search in it —
+paste anything longer than ~1,500 characters and it becomes a `.txt` attachment
+rather than filling the composer.
+
+Every file is converted to text **once, at upload**, so the agent pipeline only
+ever sees text and a re-run costs nothing extra. PDFs go through pypdf first;
+when that yields little or garbled text — scans, two-column layouts, heavy maths
+— the PDF is re-read visually by Claude, which also handles figures. Images are
+described the same way. The chip on each attachment says which route was taken.
+
+A paper you attach is **pinned**: it is resolved against Semantic Scholar and
+bypasses the relevance cut, so the thing you asked the agent to build around
+cannot be dropped by scoring.
+
+## Deep scan
+
+The graph answers *what should I read*. Clicking a node and hitting **Deep scan**
+answers *what does this paper actually say*: a second agent fetches the PDF,
+crops its figures, and writes a 2–3 page condensation with those figures placed
+inline — problem, method, results, limitations.
+
+Figures are located **geometrically, with no model call**: the page's vector
+drawing objects are clustered and each cluster is named from the nearest
+caption. The obvious rule — a figure is the whitespace above its caption — does
+not work, because a plot's axis labels and legend are text runs, so there is no
+gap. Requiring a caption is also what stops footnote rules from being cropped as
+figures.
+
+The report is keyed on the **paper**, not the graph node, so a scan runs once and
+is then free in every chat containing that paper — and survives every expand or
+rebuild. PDFs and crops go to a blob store (`BLOB_BACKEND=local` by default,
+`r2` for Cloudflare R2); only the storage key is kept in Mongo. Cached PDFs are
+read server-side and are never addressable from the browser.
+
+```bash
+python scripts/scan_preview.py paper.pdf              # full scan, no HTTP (~$0.14)
+python scripts/scan_preview.py paper.pdf --no-model   # figures + text only, free
+```
+
 ## Testing
 
 ```bash
-cd backend && .venv/bin/python -m pytest tests/ -q   # 14 tests, needs MongoDB
+cd backend && .venv/bin/python -m pytest tests/ -q   # 28 tests, needs MongoDB
 python scripts/smoke_test.py                          # end-to-end, needs an API key
 python scripts/smoke_test.py --skip-agent             # everything except agent runs
+
+# attachments only (drop the -k to include the API tests, which need MongoDB)
+cd backend && .venv/bin/python -m pytest tests/test_attachments.py -q -k "not endpoints and not upload"
+
+# see exactly what the extractor produced for a file
+python scripts/extract_preview.py paper.pdf
+python scripts/extract_preview.py paper.pdf --raw-pypdf      # why pypdf's output was rejected
+python scripts/extract_preview.py paper.pdf --force-vision   # skip pypdf and read it visually
 ```
 
 `tests/` covers dedup, citation direction, cycle breaking, depth layering, root
-selection, the full pipeline against MongoDB with stubbed models, and the SSE
-wire format the frontend parses.
+selection, attachment extraction including the PDF fallback, the pin-attached-papers
+rule, the full pipeline against MongoDB with stubbed models, and the SSE wire
+format the frontend parses.
 
 ## API
 
@@ -166,14 +232,20 @@ wire format the frontend parses.
 | `GET`       | `/api/chats/{id}/graph`              | Latest graph                         |
 | `GET`       | `/api/chats/{id}/graph/versions`     | Version list                         |
 | `GET`       | `/api/chats/{id}/graph/versions/{v}` | A specific version                   |
+| `POST`      | `/api/papers/{id}/scan`              | **Deep scan** (`text/event-stream`)  |
+| `GET`       | `/api/papers/{id}/report`            | Cached report                        |
+| `DELETE`    | `/api/papers/{id}/report`            | Drop it, allowing a re-scan          |
+| `GET`       | `/api/blobs/{key}`                   | A figure PNG (local backend)         |
+| `POST`      | `/api/chats/{id}/attachments`        | Upload a file (extracted on arrival) |
+| `GET`       | `/api/chats/{id}/attachments`        | List attachments                     |
+| `DELETE`    | `/api/chats/{id}/attachments/{aid}`  | Remove an attachment                 |
 | `GET`/`PUT` | `/api/settings`                      | Model and limit configuration        |
 
 
-SSE events: `progress`, `token`, `graph_ready`, `done`, `error`.
+SSE events: `progress`, `token`, `graph_ready`, `report_ready`, `done`, `error`.
 
 ## Not built yet
 
-Phase 1 is the working core. Still to come: file uploads as agent context
-(.txt/.pdf/images), Zotero/BibTeX export, Notion & Slack sharing, per-paper notes
-and highlights, Neo4j + GraphRAG backing for the graph, and a settings panel for
-model choice and planning mode.
+Still to come: Zotero/BibTeX export, Notion & Slack sharing, per-paper notes
+and highlights, the R2 blob backend in production, Neo4j + GraphRAG backing for
+the graph, and a settings panel for model choice and planning mode.

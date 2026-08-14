@@ -17,6 +17,7 @@ EdgeType = Literal["citation", "similarity", "topic", "temporal"]
 ChangeType = Literal["initial", "expand", "partial_update", "rebuild"]
 Mode = Literal["broad_survey", "deep_dive"]
 Action = Literal["build", "expand", "partial_update", "rebuild", "chat_only"]
+ReportStatus = Literal["pending", "running", "ready", "error"]
 
 
 def utcnow() -> datetime:
@@ -129,6 +130,39 @@ class GraphVersionMeta(BaseModel):
     stats: GraphStats
 
 
+class Attachment(BaseModel):
+    """A file the user attached, already converted to text at upload time."""
+
+    id: str
+    filename: str
+    kind: Literal["text", "pdf", "image"] = "text"
+    method: str = "direct"  # direct | pypdf | claude-pdf | claude-vision
+    chars: int = 0
+    pages: int | None = None
+    truncated: bool = False
+    warning: str | None = None
+    created_at: datetime = Field(default_factory=utcnow)
+    text: str = ""
+
+
+class AttachmentMeta(BaseModel):
+    """What the API returns — the extracted text stays server-side."""
+
+    id: str
+    filename: str
+    kind: str
+    method: str
+    chars: int
+    pages: int | None = None
+    truncated: bool = False
+    warning: str | None = None
+    created_at: datetime
+
+    @classmethod
+    def of(cls, attachment: "Attachment") -> "AttachmentMeta":
+        return cls(**attachment.model_dump(exclude={"text"}))
+
+
 class ChatMessage(BaseModel):
     id: str
     role: Literal["user", "assistant"]
@@ -136,6 +170,7 @@ class ChatMessage(BaseModel):
     created_at: datetime = Field(default_factory=utcnow)
     graph_version: int | None = None
     stages: list[str] = Field(default_factory=list)
+    attachments: list[AttachmentMeta] = Field(default_factory=list)
 
 
 class Chat(BaseModel):
@@ -146,6 +181,7 @@ class Chat(BaseModel):
     updated_at: datetime = Field(default_factory=utcnow)
     latest_version: int | None = None
     messages: list[ChatMessage] = Field(default_factory=list)
+    attachments: list[Attachment] = Field(default_factory=list)
 
 
 class ChatSummary(BaseModel):
@@ -159,6 +195,43 @@ class ChatSummary(BaseModel):
 class User(BaseModel):
     username: str
     created_at: datetime = Field(default_factory=utcnow)
+
+
+# ---- deep-scan reports ----
+
+
+class ReportFigure(BaseModel):
+    """A figure cropped out of the paper's PDF.
+
+    Only `key` is persisted. `url` is filled in per-request by the router,
+    because an R2 presigned URL expires and must never be baked into a document.
+    """
+
+    label: str
+    key: str
+    page: int
+    width: int
+    height: int
+    caption: str = ""
+    url: str | None = None
+
+
+class PaperReport(BaseModel):
+    """A condensation of one paper. Keyed on the paper, not on a graph node —
+    nodes are embedded in each GraphVersion, so an expand or rebuild would
+    discard every report. Keying on the paper also makes a scan done in one chat
+    free in every other chat containing the same paper."""
+
+    paper_id: str
+    title: str = ""
+    status: ReportStatus = "pending"
+    markdown: str = ""
+    figures: list[ReportFigure] = Field(default_factory=list)
+    model: str = ""
+    source: str = ""  # pdf_url | arxiv | attachment | cache
+    text_method: str = ""  # pypdf | claude-pdf
+    created_at: datetime = Field(default_factory=utcnow)
+    error: str | None = None
 
 
 # ---- request bodies ----
@@ -182,3 +255,19 @@ class SettingsPayload(BaseModel):
     worker_model: str
     max_nodes_broad: int
     max_nodes_deep: int
+
+
+class ScanRequest(BaseModel):
+    """What the clicked node already knows, so the scan skips a graph lookup."""
+
+    title: str = ""
+    pdf_url: str | None = None
+    arxiv_id: str | None = None
+    authors: list[str] = Field(default_factory=list)
+    year: int | None = None
+    venue: str | None = None
+    citation_count: int | None = None
+    abstract: str | None = None
+    attachment_chat_id: str | None = None
+    attachment_id: str | None = None
+    force: bool = False

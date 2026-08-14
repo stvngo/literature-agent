@@ -19,7 +19,13 @@ from app.agent.progress import ProgressReporter
 from app.agent.state import AgentState
 from app.db import get_db
 from app.models.events import SSEMessage
-from app.models.schemas import ChatMessage, GraphVersion, SendMessageRequest, utcnow
+from app.models.schemas import (
+    AttachmentMeta,
+    ChatMessage,
+    GraphVersion,
+    SendMessageRequest,
+    utcnow,
+)
 from app.routers.settings import load_settings
 from app.services import graph_store
 
@@ -69,7 +75,11 @@ async def send_message(
     settings_payload = await load_settings(db)
 
     user_message = ChatMessage(
-        id=str(uuid.uuid4()), role="user", content=body.content, created_at=utcnow()
+        id=str(uuid.uuid4()),
+        role="user",
+        content=body.content,
+        created_at=utcnow(),
+        attachments=[AttachmentMeta.of(a) for a in chat.attachments],
     )
     await graph_store.append_message(db, chat_id, user_message)
 
@@ -78,6 +88,10 @@ async def send_message(
         user_message=body.content,
         chat_history=[
             {"role": m.role, "content": m.content} for m in chat.messages[-10:]
+        ],
+        attachments=[
+            {"filename": a.filename, "kind": a.kind, "text": a.text}
+            for a in chat.attachments
         ],
         existing_graph_summary=_graph_summary(latest),
         existing_version=latest.version if latest else None,

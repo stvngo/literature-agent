@@ -28,6 +28,10 @@ class GraphReadyEvent(BaseModel):
     version: int
 
 
+class ReportReadyEvent(BaseModel):
+    paper_id: str
+
+
 class DoneEvent(BaseModel):
     message_id: str
 
@@ -36,7 +40,9 @@ class ErrorEvent(BaseModel):
     message: str
 
 
-EventName = Literal["progress", "token", "graph_ready", "done", "error"]
+EventName = Literal[
+    "progress", "token", "graph_ready", "report_ready", "done", "error"
+]
 
 
 class SSEMessage(BaseModel):

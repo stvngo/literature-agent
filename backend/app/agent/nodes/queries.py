@@ -7,6 +7,7 @@ from langchain_core.runnables import RunnableConfig
 from pydantic import BaseModel, Field
 
 from app.agent.llm import worker_llm
+from app.agent.context import attachment_context
 from app.agent.progress import get_reporter, get_settings_override
 from app.agent.state import AgentState, SearchQuery
 
@@ -37,6 +38,10 @@ async def generate_queries(state: AgentState, config: RunnableConfig) -> dict:
         f"Mode: {state.mode}",
         f"User message: {state.user_message}",
     ]
+    attachments = attachment_context(state)
+    if attachments:
+        prompt.append(f"\n{attachments}")
+
     if state.focus_hint:
         prompt.append(f"Focus specifically on: {state.focus_hint}")
     if state.existing_nodes:

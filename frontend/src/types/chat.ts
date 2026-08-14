@@ -1,3 +1,15 @@
+export interface AttachmentMeta {
+  id: string
+  filename: string
+  kind: 'text' | 'pdf' | 'image'
+  method: string
+  chars: number
+  pages: number | null
+  truncated: boolean
+  warning: string | null
+  created_at: string
+}
+
 export interface ChatMessage {
   id: string
   role: 'user' | 'assistant'
@@ -5,6 +17,7 @@ export interface ChatMessage {
   created_at: string
   graph_version: number | null
   stages: string[]
+  attachments: AttachmentMeta[]
 }
 
 export interface Chat {
@@ -15,6 +28,7 @@ export interface Chat {
   updated_at: string
   latest_version: number | null
   messages: ChatMessage[]
+  attachments: AttachmentMeta[]
 }
 
 export interface ChatSummary {
