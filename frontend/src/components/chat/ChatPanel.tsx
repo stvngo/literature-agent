@@ -1,5 +1,18 @@
-import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react'
+import {
+  useEffect,
+  useRef,
+  useState,
+  type ClipboardEvent,
+  type DragEvent,
+  type FormEvent,
+  type KeyboardEvent,
+} from 'react'
 import { useAppStore } from '../../store/useAppStore'
+import { AttachmentChips } from './AttachmentChips'
+
+// Roughly where a paste stops being something you'd want to read back in a
+// two-line textarea. Matches the behaviour of pasting into claude.ai.
+const PASTE_TO_FILE_CHARS = 1500
 
 const EXAMPLES = [
   'Chain-of-thought reasoning in LLMs',
@@ -8,9 +21,23 @@ const EXAMPLES = [
 ]
 
 export function ChatPanel() {
-  const { messages, streaming, error, dismissError, sendMessage, graph } = useAppStore()
+  const {
+    messages,
+    streaming,
+    error,
+    dismissError,
+    sendMessage,
+    graph,
+    attachments,
+    uploading,
+    attachFiles,
+    attachPastedText,
+    removeAttachment,
+  } = useAppStore()
   const [draft, setDraft] = useState('')
+  const [dragging, setDragging] = useState(false)
   const scrollRef = useRef<HTMLDivElement>(null)
+  const fileInputRef = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: 'smooth' })
@@ -22,6 +49,28 @@ export function ChatPanel() {
     if (!content || streaming.active) return
     setDraft('')
     await sendMessage(content)
+  }
+
+  const onPaste = (event: ClipboardEvent<HTMLTextAreaElement>) => {
+    const files = Array.from(event.clipboardData.files)
+    if (files.length) {
+      event.preventDefault()
+      void attachFiles(files)
+      return
+    }
+    const text = event.clipboardData.getData('text')
+    if (text.length > PASTE_TO_FILE_CHARS) {
+      // Long pastes become an attachment instead of burying the instruction.
+      event.preventDefault()
+      void attachPastedText(text)
+    }
+  }
+
+  const onDrop = (event: DragEvent<HTMLDivElement>) => {
+    event.preventDefault()
+    setDragging(false)
+    const files = Array.from(event.dataTransfer.files)
+    if (files.length) void attachFiles(files)
   }
 
   const onKeyDown = (event: KeyboardEvent<HTMLTextAreaElement>) => {
@@ -58,6 +107,9 @@ export function ChatPanel() {
                 {message.role === 'assistant' && message.stages.length > 0 && (
                   <StageList stages={message.stages} collapsed />
                 )}
+                {message.attachments?.length > 0 && (
+                  <AttachmentChips attachments={message.attachments} />
+                )}
                 <div className="bubble">{message.content}</div>
                 {message.graph_version && (
                   <div style={{ fontSize: 11, color: 'var(--text-subtle)' }}>
@@ -88,7 +140,21 @@ export function ChatPanel() {
         </div>
       )}
 
-      <div className="composer">
+      <div
+        className={`composer${dragging ? ' dragging' : ''}`}
+        onDragOver={(event) => {
+          event.preventDefault()
+          setDragging(true)
+        }}
+        onDragLeave={() => setDragging(false)}
+        onDrop={onDrop}
+      >
+        <AttachmentChips
+          attachments={attachments}
+          uploading={uploading}
+          onRemove={(id) => void removeAttachment(id)}
+        />
+
         {streaming.active && (
           <div className="status-line">
             <span className="spinner" />
@@ -99,6 +165,26 @@ export function ChatPanel() {
           </div>
         )}
         <form onSubmit={submit}>
+          <input
+            ref={fileInputRef}
+            type="file"
+            multiple
+            hidden
+            accept=".pdf,.txt,.md,.csv,.json,.bib,.tex,.png,.jpg,.jpeg,.webp,.gif"
+            onChange={(event) => {
+              void attachFiles(Array.from(event.target.files ?? []))
+              event.target.value = ''
+            }}
+          />
+          <button
+            type="button"
+            title="Attach a paper, notes or a figure"
+            aria-label="Attach files"
+            onClick={() => fileInputRef.current?.click()}
+            disabled={streaming.active}
+          >
+            +
+          </button>
           <textarea
             rows={2}
             value={draft}
@@ -107,6 +193,7 @@ export function ChatPanel() {
             }
             onChange={(e) => setDraft(e.target.value)}
             onKeyDown={onKeyDown}
+            onPaste={onPaste}
             disabled={streaming.active}
           />
           <button className="primary" type="submit" disabled={streaming.active || !draft.trim()}>

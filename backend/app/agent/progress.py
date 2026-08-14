@@ -53,6 +53,11 @@ class ProgressReporter:
             )
         )
 
+    async def report_ready(self, paper_id: str) -> None:
+        await self.queue.put(
+            SSEMessage(event="report_ready", data={"paper_id": paper_id})
+        )
+
     async def error(self, message: str) -> None:
         await self.queue.put(SSEMessage(event="error", data={"message": message}))
 
@@ -70,6 +75,9 @@ class NullReporter(ProgressReporter):
         return None
 
     async def graph_ready(self, chat_id: str, version: int) -> None:
+        return None
+
+    async def report_ready(self, paper_id: str) -> None:
         return None
 
     async def error(self, message: str) -> None:

@@ -29,6 +29,11 @@ python scripts/seed_demo_graph.py --username demo   # real graph from live Seman
 
 **Use `npm run build`, not `npx tsc --noEmit`, as the typecheck of record.** `tsc -b` (project references) catches errors that `--noEmit` misses.
 
+`config.py` reads `.env` from both the working directory and its parent, so a
+single `.env` at the repo root serves the backend, the scripts, and the tests.
+`npm run lint` (oxlint) exits non-zero on warnings alone — see the deliberate
+`exhaustive-deps` deviation noted under Frontend graph views before "fixing" any.
+
 ## Architecture
 
 ### The agent pipeline
@@ -82,9 +87,93 @@ things *slower* — they trigger 429s and backoff.
   what puts foundational papers at the top — do not leave it to the force
   simulation.
 
+### Attachments
+
+`services/extract.py` converts an upload to text **once, at upload time** — the
+agent pipeline never sees a file, only text, so a bad file fails where the user
+can see it and a re-run costs nothing. PDFs try pypdf first and are quality-gated
+on characters-per-page plus a letters-ratio check; anything that fails is re-read
+by Claude as a `document` content block (scans, two-column layouts, maths).
+Images take the same one-shot vision route. `extract(..., force_vision=True)`
+skips the text layer entirely — for a PDF whose text *passes* the gate but is
+still wrong (mis-ordered columns, fonts that decode to plausible nonsense).
+
+Two things the transcription call needs and will fail without: a large
+`max_tokens` (a 10-page paper needs far more than a chat-sized default, and
+running out truncates the transcript mid-sentence), and **streaming** — the SDK
+refuses a non-streaming request whose `max_tokens` could exceed its 10-minute
+timeout. `truncated` is set from `stop_reason == "max_tokens"` as well as the
+storage cap, so a cut-off transcript never looks complete.
+
+Attachment text reaches only `analyze_intent` and `generate_queries`, through
+`agent/context.py`, under a per-file and total character budget — injecting it
+into the per-paper stages would multiply cost by the node count.
+
+Attached papers are **pinned**: `search.py` identifies them and resolves them via
+S2, and `rank_filter` keeps them regardless of score. Pinning matches on
+normalised title as well as node id, because dedup can merge a seed with a search
+hit and change its id.
+
+Limits worth knowing before changing them: 10 attachments per chat, 25MB per
+file, and 100 pages for the visual route (the ceiling for a 200K-context model).
+Extracted text is stored on the chat but **never returned by the API** —
+`AttachmentMeta.of()` strips it, and a test asserts that.
+
+### The deep-scan agent
+
+A **second, separate agent** (`backend/app/scan/`) writes a per-paper report,
+triggered from `PaperPanel`, not from chat:
+
+```
+ensure_pdf ─┬─(no PDF)──────────────────────────────► persist
+            └─► extract_text ─┬─(no text)──────────► persist
+                              └─► extract_figures ► compose_report ► persist
+```
+
+It is deliberately not a branch of `analyze_intent`: `routers/agent.py` allows
+one run per chat, so a scan would block graph building for minutes; a misroute
+is asymmetric (`chat_only` ~$0.01 vs a scan ~$0.14); and the artefacts have
+different scopes. Scans take a **per-paper** lock, so different papers scan in
+parallel.
+
+Reports are keyed on `paper_id`, **never on a graph node** — nodes are embedded
+in each `GraphVersion`, so an expand or rebuild would orphan every report. The
+same rule applies to tags and notes when they land.
+
+`services/figures.py` locates figures geometrically, with no model call. The
+intuitive rule — "a figure is the whitespace above its caption" — does not work,
+because a plot's axis labels and legend are text runs, so there is no gap; it
+finds only label-sparse diagrams. What works is clustering the page's *drawing*
+objects (`PATH`, `IMAGE`, `SHADING` and **`FORM`** — `\includegraphics` figures
+arrive as a single form) and labelling each cluster from the nearest caption.
+**A cluster with no caption within ~70pt is discarded**, which is what rejects
+footnote rules and inline maths that otherwise produce confident crops of body
+text.
+
+In `compose_report`, **every image block must be immediately preceded by a text
+block naming it** — content blocks are an ordered sequence with no filenames, so
+without this the model describes Figure 3 as Figure 1. The model emits
+`[[FIGURE:Figure 2]]` placeholders; `nodes/persist.py::reconcile` drops unknown
+ones and appends unreferenced figures, and the frontend substitutes URLs at
+render time so a signed URL's expiry never bakes into stored content.
+
+### Blob storage
+
+`services/blob_store.py` is one `Protocol` with two backends, chosen by
+`BLOB_BACKEND`: `local` (filesystem, no credentials, so a clean clone runs) and
+`r2` (Cloudflare R2 over the S3 API via aioboto3). Only the **key** is stored in
+Mongo. R2 needs `region_name="auto"` exactly, and
+`request_checksum_calculation="when_required"` — recent botocore attaches CRC32
+checksums that R2 rejects with an opaque 400.
+
+**Cached PDFs are never given a URL.** `url_for` is only called for figures, and
+`/api/blobs/{key}` serves `.png` only: caching a publisher's PDF is a different
+thing from re-serving it.
+
 ### Persistence
 
-`users` and `chats` (messages embedded), plus a **separate `graph_versions`
+`users` and `chats` (messages embedded), a `paper_reports` collection keyed on
+`paper_id`, plus a **separate `graph_versions`
 collection** — a chat accumulating 10+ embedded ~1MB graphs would bloat every
 chat read. Each run appends a version with `parent_version` and `change_type`;
 deleting a chat cascades to its versions (`services/graph_store.py`).
@@ -131,6 +220,16 @@ Force tuning that is deliberate, not arbitrary:
   width is derived from a component's busiest depth level, not its node count.
 - Above `DENSE_THRESHOLD` nodes, only the ten most-cited papers stay labelled
   until the user zooms in.
+- The `data` memo in `useGraphScene` is keyed on `chat_id` + `version`, **not** on
+  `graph`, so the clone is stable across unrelated re-renders. oxlint flags this
+  as a missing dependency; adding `graph` re-clones on every identity change and
+  restarts the simulation. Leave it.
+
+A tab left open across a Vite dev-server restart cannot load the lazy 3D chunk it
+remembers — it fails with "Failed to fetch dynamically imported module" and the
+pane would otherwise go blank. `Graph3DBoundary` catches that (and a missing WebGL
+context) and offers a reload. A hard refresh is the fix; it does not affect builds,
+which serve content-hashed chunks.
 
 ### `claude-opus-5` constraints
 
@@ -153,6 +252,11 @@ stubbed models and stubbed paper sources, so it needs no API key.
 
 ## Not built yet
 
-File uploads as agent context, Zotero/BibTeX export, Notion & Slack sharing,
-per-paper notes, Neo4j/GraphRAG backing, and a settings UI (the `/api/settings`
-endpoint and its store already exist).
+Zotero/BibTeX export, Notion & Slack sharing, per-paper notes and tags,
+Neo4j/GraphRAG backing, and a settings UI (the `/api/settings` endpoint and its
+store already exist).
+
+If you build paper tags or a read/unread marker, **do not store them on the graph
+node.** Nodes are embedded in each `GraphVersion`, so every expand or rebuild
+would silently discard them. Key a separate collection on `(username, paper_id)`
+instead; tags then survive re-versioning and follow a paper across chats.

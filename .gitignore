@@ -9,3 +9,6 @@ node_modules/
 dist/
 .DS_Store
 *.egg-info/
+
+out*.txt
+data/

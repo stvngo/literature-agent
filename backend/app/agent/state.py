@@ -25,6 +25,13 @@ class AgentState(BaseModel):
     user_message: str
     chat_history: list[dict[str, str]] = Field(default_factory=list)
 
+    # Files the user attached to this chat, already extracted to text.
+    attachments: list[dict[str, Any]] = Field(default_factory=list)
+    # Papers identified from those attachments. These bypass the relevance cut —
+    # a paper the user supplied must appear in the graph.
+    seed_papers: list[RawPaper] = Field(default_factory=list)
+    pinned_ids: list[str] = Field(default_factory=list)
+
     # Context about the graph that already exists on this chat (if any).
     existing_graph_summary: str | None = None
     existing_version: int | None = None

@@ -27,6 +27,21 @@ class Settings(BaseSettings):
 
     frontend_origin: str = "http://localhost:5173"
 
+    # --- deep-scan reports ---
+    report_model: str = "claude-opus-5"
+
+    # Binary storage for cached PDFs and cropped figures. "local" needs no
+    # credentials so the app still runs from a clean clone; "r2" is the same
+    # S3 API pointed at Cloudflare.
+    blob_backend: str = "local"
+    blob_dir: str = "data/blobs"
+    r2_account_id: str = ""
+    r2_bucket: str = ""
+    r2_access_key_id: str = ""
+    r2_secret_access_key: str = ""
+    # Lifetime of a presigned figure URL, in seconds.
+    blob_url_ttl: int = 3600
+
 
 @lru_cache
 def get_settings() -> Settings:
