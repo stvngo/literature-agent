@@ -10,15 +10,14 @@ version.
 
 ## Stack
 
-
-| Layer    | Choice                                                                                     |
-| -------- | ------------------------------------------------------------------------------------------ |
-| Agent    | LangGraph — `claude-opus-5` plans and writes, `claude-haiku-4-5` does the high-volume work |
-| Backend  | FastAPI + Motor (MongoDB), SSE for live progress                                           |
-| Frontend | React + Vite + TypeScript, `react-force-graph-2d` / `-3d`, Zustand                         |
-| Sources  | arXiv, Semantic Scholar, Anthropic server-side web search                                  |
-| Storage  | MongoDB for text; a blob store (filesystem, or Cloudflare R2 over the S3 API) for PDFs and figure crops |
-
+| Layer | Stack | Notes |
+| --- | --- | --- |
+| **Agent** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) | `claude-opus-5` plans and writes; `claude-haiku-4-5` does the high-volume work |
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) | Motor for async Mongo, SSE for live progress |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![D3](https://img.shields.io/badge/D3-F9A03C?style=flat-square&logo=d3&logoColor=black) | `react-force-graph-2d` / `-3d`, Zustand store |
+| **Sources** | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) ![Semantic Scholar](https://img.shields.io/badge/Semantic%20Scholar-1857B6?style=flat-square&logo=semanticscholar&logoColor=white) | plus Anthropic's server-side web search |
+| **Storage** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white) | Mongo for text; a blob store for cached PDFs and figure crops |
+| **Dev** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) | MongoDB runs in Docker; 66 tests |
 
 ## Architecture
 
