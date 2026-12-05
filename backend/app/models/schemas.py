@@ -251,10 +251,25 @@ class SendMessageRequest(BaseModel):
 
 
 class SettingsPayload(BaseModel):
+    """Fully resolved settings: user overrides, then global, then env."""
+
     planner_model: str
     worker_model: str
     max_nodes_broad: int
     max_nodes_deep: int
+
+
+class SettingsUpdate(BaseModel):
+    """A PUT body. Only the fields given are overridden; the rest inherit.
+
+    A full `SettingsPayload` is also a valid update, so existing callers of
+    `PUT /api/settings` are unaffected.
+    """
+
+    planner_model: str | None = Field(default=None, min_length=1)
+    worker_model: str | None = Field(default=None, min_length=1)
+    max_nodes_broad: int | None = Field(default=None, ge=1)
+    max_nodes_deep: int | None = Field(default=None, ge=1)
 
 
 class ScanRequest(BaseModel):

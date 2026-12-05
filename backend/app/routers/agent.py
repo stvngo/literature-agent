@@ -1,16 +1,22 @@
-"""The agent run endpoint.
+"""The agent run endpoints.
 
-Returns an SSE stream so the UI can show what the agent is doing during a build
-that typically takes 60-90 seconds. A per-run queue is injected into the
-LangGraph config; the graph runs as a task while this generator drains the queue.
+A build takes 60-90 seconds, so the UI follows it over SSE. The run itself is a
+background task in the run registry (`services/runs.py`), not part of the
+request: `POST .../messages` starts it and streams its event log from the
+start, and a client that drops — a refresh, a flaky network — reattaches with
+`GET .../run/stream?after=<last id>` without the run ever noticing. The run
+task, not the stream, persists the assistant's reply, so the user's message is
+answered even if nobody is listening when it finishes.
+
+"One run per chat" is a Mongo lease (`services/locks.py`), so it holds across
+workers. The event log is per process: see the note in `services/runs.py`.
 """
 
 import asyncio
-import json
 import logging
 import uuid
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, Header, HTTPException, Query
 from motor.motor_asyncio import AsyncIOMotorDatabase
 from sse_starlette.sse import EventSourceResponse
 
@@ -18,28 +24,26 @@ from app.agent.build_graph import get_agent
 from app.agent.progress import ProgressReporter
 from app.agent.state import AgentState
 from app.db import get_db
-from app.models.events import SSEMessage
 from app.models.schemas import (
     AttachmentMeta,
     ChatMessage,
     GraphVersion,
     SendMessageRequest,
+    SettingsPayload,
     utcnow,
 )
 from app.routers.settings import load_settings
-from app.services import graph_store
+from app.services import graph_store, locks, runs
+from app.services.runs import Run, RunState, RunStatus
 
 logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/api/chats", tags=["agent"])
 
-_run_locks: dict[str, asyncio.Lock] = {}
 
-
-def _lock_for(chat_id: str) -> asyncio.Lock:
-    if chat_id not in _run_locks:
-        _run_locks[chat_id] = asyncio.Lock()
-    return _run_locks[chat_id]
+def _run_key(chat_id: str) -> str:
+    """Names both the lease in Mongo and the run in the registry."""
+    return f"chat:{chat_id}"
 
 
 def _graph_summary(graph: GraphVersion | None) -> str | None:
@@ -55,6 +59,83 @@ def _graph_summary(graph: GraphVersion | None) -> str | None:
     )
 
 
+async def _answer(
+    db: AsyncIOMotorDatabase,
+    chat_id: str,
+    run: Run,
+    content: str,
+    graph_version: int | None = None,
+) -> ChatMessage:
+    message = ChatMessage(
+        id=str(uuid.uuid4()),
+        role="assistant",
+        content=content,
+        created_at=utcnow(),
+        graph_version=graph_version,
+        stages=run.labels(),
+    )
+    await graph_store.append_message(db, chat_id, message)
+    return message
+
+
+def _failure_text(reason: str) -> str:
+    return (
+        f"Sorry — this run failed before it could finish ({reason}). "
+        "Your message is saved; send it again to retry."
+    )
+
+
+async def _execute(
+    run: Run,
+    db: AsyncIOMotorDatabase,
+    chat_id: str,
+    state: AgentState,
+    settings_payload: SettingsPayload,
+    lease: locks.Lease,
+) -> RunState:
+    """The run task. Persists the reply — or a failure notice — itself."""
+    lease.start_heartbeat()
+    try:
+        try:
+            result = await get_agent().ainvoke(
+                state,
+                config={
+                    "configurable": {
+                        "progress": ProgressReporter(run.sink),
+                        "settings": settings_payload.model_dump(),
+                    },
+                    "recursion_limit": 50,
+                },
+            )
+        except asyncio.CancelledError:
+            # Only server shutdown cancels a run; a client disconnect never
+            # does. Answer the user anyway so the message isn't left hanging.
+            await asyncio.shield(
+                _answer(db, chat_id, run, _failure_text("the server restarted"))
+            )
+            raise
+        except Exception as exc:
+            logger.exception("agent run failed for chat %s", chat_id)
+            failed = await _answer(db, chat_id, run, _failure_text(str(exc)))
+            terminal = ("error", {"message": str(exc), "message_id": failed.id})
+        else:
+            reply = await _answer(
+                db,
+                chat_id,
+                run,
+                result.get("assistant_reply") or "",
+                result.get("graph_version"),
+            )
+            terminal = ("done", {"message_id": reply.id})
+    finally:
+        # Released before the terminal event goes out, so a client that sends
+        # its next message the instant it sees `done` never gets a stale 409.
+        await lease.release()
+
+    run.publish(*terminal)
+    return "done" if terminal[0] == "done" else "error"
+
+
 @router.post("/{chat_id}/messages")
 async def send_message(
     chat_id: str,
@@ -65,14 +146,17 @@ async def send_message(
     if not chat:
         raise HTTPException(status_code=404, detail="Chat not found")
 
-    lock = _lock_for(chat_id)
-    if lock.locked():
+    # Taken before the user message is saved, so a 409 leaves no trace. If
+    # anything below fails before the run starts, the lease is never
+    # heartbeated and lapses on its own within one TTL.
+    lease = await locks.acquire(db, _run_key(chat_id))
+    if lease is None:
         raise HTTPException(
             status_code=409, detail="This chat already has a run in progress"
         )
 
     latest = await graph_store.get_latest_graph(db, chat_id)
-    settings_payload = await load_settings(db)
+    settings_payload = await load_settings(db, chat.username)
 
     user_message = ChatMessage(
         id=str(uuid.uuid4()),
@@ -99,81 +183,54 @@ async def send_message(
         existing_edges=latest.edges if latest else [],
     )
 
-    async def event_stream():
-        queue: asyncio.Queue = asyncio.Queue()
-        reporter = ProgressReporter(queue)
-        stages: list[str] = []
+    run = runs.start(
+        _run_key(chat_id),
+        lambda run: _execute(run, db, chat_id, state, settings_payload, lease),
+    )
+    return EventSourceResponse(
+        runs.sse_frames(run), ping=15, headers={"X-Run-Id": run.id}
+    )
 
-        async with lock:
-            task = asyncio.create_task(
-                get_agent().ainvoke(
-                    state,
-                    config={
-                        "configurable": {
-                            "progress": reporter,
-                            "settings": settings_payload.model_dump(),
-                        },
-                        "recursion_limit": 50,
-                    },
-                )
-            )
 
-            try:
-                while True:
-                    drain = asyncio.create_task(queue.get())
-                    done, _ = await asyncio.wait(
-                        {drain, task}, return_when=asyncio.FIRST_COMPLETED
-                    )
+@router.get("/{chat_id}/run", response_model=RunStatus | None)
+async def run_status(
+    chat_id: str, db: AsyncIOMotorDatabase = Depends(get_db)
+) -> RunStatus | None:
+    """The chat's active or most recent run, or null if there is none.
 
-                    if drain in done:
-                        message: SSEMessage = drain.result()
-                        if message.event == "progress" and message.data.get("label"):
-                            stages.append(str(message.data["label"]))
-                        yield {
-                            "event": message.event,
-                            "data": json.dumps(message.data),
-                        }
-                        continue
+    "Most recent" lasts `run_retention_seconds` after the run ends; after that
+    the persisted messages are the record and this returns null.
+    """
+    if not await graph_store.get_chat(db, chat_id):
+        raise HTTPException(status_code=404, detail="Chat not found")
+    run = runs.get(_run_key(chat_id))
+    if run:
+        return RunStatus.of(run)
+    if await locks.is_held(db, _run_key(chat_id)):
+        return RunStatus(
+            run_id=None, state="running", last_event_id=0, attachable=False
+        )
+    return None
 
-                    drain.cancel()
-                    # The graph finished; flush anything still queued.
-                    while not queue.empty():
-                        message = queue.get_nowait()
-                        if message.event == "progress" and message.data.get("label"):
-                            stages.append(str(message.data["label"]))
-                        yield {
-                            "event": message.event,
-                            "data": json.dumps(message.data),
-                        }
-                    break
 
-                result = await task
-            except asyncio.CancelledError:  # client disconnected
-                task.cancel()
-                raise
-            except Exception as exc:
-                logger.exception("agent run failed")
-                task.cancel()
-                yield {
-                    "event": "error",
-                    "data": json.dumps({"message": str(exc)}),
-                }
-                return
+@router.get("/{chat_id}/run/stream")
+async def follow_run(
+    chat_id: str,
+    after: int = Query(0, ge=0),
+    run_id: str | None = Query(None),
+    last_event_id: str | None = Header(None),
+) -> EventSourceResponse:
+    """Replay the run's events after `after`, then follow it live to the end.
 
-            reply = result.get("assistant_reply") or ""
-            assistant_message = ChatMessage(
-                id=str(uuid.uuid4()),
-                role="assistant",
-                content=reply,
-                created_at=utcnow(),
-                graph_version=result.get("graph_version"),
-                stages=stages,
-            )
-            await graph_store.append_message(db, chat_id, assistant_message)
-
-            yield {
-                "event": "done",
-                "data": json.dumps({"message_id": assistant_message.id}),
-            }
-
-    return EventSourceResponse(event_stream(), ping=15)
+    `Last-Event-ID` (what `EventSource` sends when it reconnects) takes
+    precedence over `after`. Pass `run_id` to get a 404 rather than another
+    run's events if the run you were following is gone.
+    """
+    run = runs.get(_run_key(chat_id))
+    if not run or (run_id and run.id != run_id):
+        raise HTTPException(status_code=404, detail="No run to follow")
+    if last_event_id and last_event_id.strip().isdigit():
+        after = int(last_event_id)
+    return EventSourceResponse(
+        runs.sse_frames(run, after), ping=15, headers={"X-Run-Id": run.id}
+    )

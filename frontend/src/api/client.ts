@@ -14,6 +14,10 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   return response.json() as Promise<T>
 }
 
+function settingsPath(username?: string): string {
+  return username ? `/api/users/${encodeURIComponent(username)}/settings` : '/api/settings'
+}
+
 export const api = {
   login: (username: string) =>
     request<{ username: string }>('/api/users/login', {
@@ -78,11 +82,18 @@ export const api = {
       method: 'DELETE',
     }),
 
-  getSettings: () => request<AppSettings>('/api/settings'),
+  // Settings resolve per user: the user's overrides, then the global ones, then
+  // env defaults. Without a username these address the global layer.
+  getSettings: (username?: string) => request<AppSettings>(settingsPath(username)),
 
-  saveSettings: (settings: AppSettings) =>
-    request<AppSettings>('/api/settings', {
+  /** Override only the fields given; the rest keep inheriting. */
+  saveSettings: (settings: Partial<AppSettings>, username?: string) =>
+    request<AppSettings>(settingsPath(username), {
       method: 'PUT',
       body: JSON.stringify(settings),
     }),
+
+  /** Drop a user's overrides so they inherit the global settings again. */
+  resetSettings: (username: string) =>
+    request<AppSettings>(settingsPath(username), { method: 'DELETE' }),
 }

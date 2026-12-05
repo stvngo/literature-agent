@@ -1,12 +1,20 @@
-import { create } from 'zustand'
+import { create, type StoreApi } from 'zustand'
 import { api } from '../api/client'
-import { streamAgentRun, type ProgressPayload } from '../api/agentStream'
+import {
+  attachAgentRun,
+  getRunStatus,
+  streamAgentRun,
+  type ProgressPayload,
+  type StreamHandlers,
+} from '../api/agentStream'
 import { streamScan } from '../api/reportStream'
 import type { AttachmentMeta, Chat, ChatMessage, ChatSummary } from '../types/chat'
 import type { Characterization, EdgeType, GraphVersion, GraphVersionMeta, PaperNode } from '../types/graph'
 import type { PaperReport } from '../types/report'
 
 const USERNAME_KEY = 'literature-agent:username'
+/** Remembered so a reload reopens the chat — and reattaches to its run. */
+const ACTIVE_CHAT_KEY = 'literature-agent:active-chat'
 
 export interface Filters {
   edgeTypes: Set<EdgeType>
@@ -102,6 +110,132 @@ interface AppState {
   dismissError: () => void
 }
 
+type SetState = StoreApi<AppState>['setState']
+type GetState = StoreApi<AppState>['getState']
+
+function rememberChat(chatId: string | null) {
+  if (chatId) localStorage.setItem(ACTIVE_CHAT_KEY, chatId)
+  else localStorage.removeItem(ACTIVE_CHAT_KEY)
+}
+
+/** The one stream currently driving the streaming UI. Switching chats stops
+ *  following it; the run itself carries on server-side. */
+let follower: AbortController | null = null
+
+function stopFollowing() {
+  follower?.abort()
+  follower = null
+}
+
+/**
+ * Drive the streaming UI from a run's events, whether the run was just started
+ * (`sendMessage`) or is being reattached to (`openChat`). The run persists its
+ * own reply, so every ending — done, failed, or lost — just reloads the chat.
+ */
+async function followRun(
+  chatId: string,
+  set: SetState,
+  get: GetState,
+  open: (handlers: StreamHandlers, signal: AbortSignal) => Promise<void>,
+) {
+  stopFollowing()
+  const controller = new AbortController()
+  follower = controller
+  const current = () => !controller.signal.aborted && get().activeChatId === chatId
+  let readyVersion: number | null = null
+
+  const finish = async () => {
+    if (!current()) return
+    set({ streaming: IDLE })
+    try {
+      const chat = await api.getChat(chatId)
+      if (get().activeChatId !== chatId) return
+      set({ messages: chat.messages })
+      if (readyVersion !== null) {
+        const [graph, versions] = await Promise.all([
+          api.getGraph(chatId),
+          api.listGraphVersions(chatId),
+        ])
+        set({ graph, versions, viewingVersion: graph.version })
+      }
+      await get().refreshChats()
+    } catch {
+      // Server unreachable, or no graph after all (a lost run that never got
+      // that far). The next openChat shows whatever was saved.
+    }
+  }
+
+  await open(
+    {
+      onProgress: (payload: ProgressPayload) => {
+        if (!current()) return
+        set((state) => ({
+          streaming: {
+            ...state.streaming,
+            active: true,
+            stage: payload.stage,
+            label: payload.label,
+            done: payload.done,
+            total: payload.total,
+            stages: [...state.streaming.stages, payload.label],
+          },
+        }))
+      },
+
+      onToken: (text) => {
+        if (!current()) return
+        set((state) => ({
+          streaming: {
+            ...state.streaming,
+            partialReply: state.streaming.partialReply + text,
+          },
+        }))
+      },
+
+      onGraphReady: ({ version }) => {
+        readyVersion = version
+        if (!current()) return
+        set((state) => ({
+          streaming: { ...state.streaming, label: 'Graph ready — rendering…' },
+        }))
+      },
+
+      onDone: () => void finish(),
+
+      onError: (message) => {
+        if (!current()) return
+        set({ error: message })
+        // A failed run saves a reply saying so; reloading the chat shows it.
+        void finish()
+      },
+
+      onReconnecting: () => {
+        if (!current()) return
+        set((state) => ({ streaming: { ...state.streaming, label: 'Reconnecting…' } }))
+      },
+
+      onLost: () => {
+        // We can't know whether a graph landed, so look.
+        readyVersion = readyVersion ?? 0
+        void finish()
+      },
+    },
+    controller.signal,
+  )
+  if (follower === controller) follower = null
+}
+
+/** If the chat has a run in progress, pick it up from the start of its log. */
+async function resumeRun(chatId: string, set: SetState, get: GetState) {
+  const status = await getRunStatus(chatId).catch(() => null)
+  if (!status || status.state !== 'running' || !status.attachable) return
+  if (get().activeChatId !== chatId) return
+  set({ streaming: { ...IDLE, active: true, label: 'Reconnecting…' } })
+  await followRun(chatId, set, get, (handlers, signal) =>
+    attachAgentRun(chatId, 0, status.run_id, handlers, signal),
+  )
+}
+
 export const useAppStore = create<AppState>((set, get) => ({
   username: localStorage.getItem(USERNAME_KEY),
   dimension: (localStorage.getItem(DIMENSION_KEY) as Dimension) || '2d',
@@ -133,6 +267,8 @@ export const useAppStore = create<AppState>((set, get) => ({
   },
 
   logout: () => {
+    stopFollowing()
+    rememberChat(null)
     localStorage.removeItem(USERNAME_KEY)
     set({
       username: null,
@@ -155,8 +291,11 @@ export const useAppStore = create<AppState>((set, get) => ({
     const { username } = get()
     if (!username) return
     const chat = await api.createChat(username)
+    stopFollowing()
+    rememberChat(chat.id)
     set({
       activeChatId: chat.id,
+      streaming: IDLE,
       messages: [],
       graph: null,
       attachments: [],
@@ -168,6 +307,8 @@ export const useAppStore = create<AppState>((set, get) => ({
   },
 
   openChat: async (chatId) => {
+    stopFollowing()
+    rememberChat(chatId)
     set({
       activeChatId: chatId,
       graph: null,
@@ -187,6 +328,9 @@ export const useAppStore = create<AppState>((set, get) => ({
     } catch {
       // No graph on this chat yet — the chat-first view stays.
     }
+    // A run may be going on without us: started before a reload, or in a
+    // chat we navigated away from. Pick its progress back up.
+    await resumeRun(chatId, set, get)
   },
 
   removeChat: async (chatId) => {
@@ -194,6 +338,8 @@ export const useAppStore = create<AppState>((set, get) => ({
     const wasActive = get().activeChatId === chatId
     await get().refreshChats()
     if (wasActive) {
+      stopFollowing()
+      rememberChat(null)
       set({
         activeChatId: null,
         messages: [],
@@ -212,6 +358,7 @@ export const useAppStore = create<AppState>((set, get) => ({
       if (!username) return
       const chat = await api.createChat(username)
       chatId = chat.id
+      rememberChat(chatId)
       set({ activeChatId: chatId, messages: [] })
     }
 
@@ -230,55 +377,10 @@ export const useAppStore = create<AppState>((set, get) => ({
       error: null,
     }))
 
-    let readyVersion: number | null = null
-
-    await streamAgentRun(chatId, content, {
-      onProgress: (payload: ProgressPayload) =>
-        set((state) => ({
-          streaming: {
-            ...state.streaming,
-            active: true,
-            stage: payload.stage,
-            label: payload.label,
-            done: payload.done,
-            total: payload.total,
-            stages: [...state.streaming.stages, payload.label],
-          },
-        })),
-
-      onToken: (text) =>
-        set((state) => ({
-          streaming: {
-            ...state.streaming,
-            partialReply: state.streaming.partialReply + text,
-          },
-        })),
-
-      onGraphReady: ({ version }) => {
-        readyVersion = version
-        set((state) => ({
-          streaming: { ...state.streaming, label: 'Graph ready — rendering…' },
-        }))
-      },
-
-      onDone: async () => {
-        set({ streaming: IDLE })
-        if (chatId) {
-          const chat = await api.getChat(chatId)
-          set({ messages: chat.messages })
-          if (readyVersion !== null) {
-            const [graph, versions] = await Promise.all([
-              api.getGraph(chatId),
-              api.listGraphVersions(chatId),
-            ])
-            set({ graph, versions, viewingVersion: graph.version })
-          }
-          await get().refreshChats()
-        }
-      },
-
-      onError: (message) => set({ error: message, streaming: IDLE }),
-    })
+    const target = chatId
+    await followRun(target, set, get, (handlers, signal) =>
+      streamAgentRun(target, content, handlers, signal),
+    )
   },
 
   attachFiles: async (files) => {
@@ -289,6 +391,7 @@ export const useAppStore = create<AppState>((set, get) => ({
       if (!username) return
       const chat = await api.createChat(username)
       chatId = chat.id
+      rememberChat(chatId)
       set({ activeChatId: chatId, messages: [] })
       await get().refreshChats()
     }
@@ -429,5 +532,19 @@ export const useAppStore = create<AppState>((set, get) => ({
 
   dismissError: () => set({ error: null }),
 }))
+
+// Reopen the chat that was open before a reload. `openChat` reattaches to its
+// run if one is still going, so a refresh mid-build resumes the progress UI.
+const restoredChatId = localStorage.getItem(ACTIVE_CHAT_KEY)
+if (useAppStore.getState().username && restoredChatId) {
+  useAppStore
+    .getState()
+    .openChat(restoredChatId)
+    .catch(() => {
+      // Deleted elsewhere, or the server is down: start from the empty state.
+      rememberChat(null)
+      useAppStore.setState({ activeChatId: null, messages: [] })
+    })
+}
 
 export { ALL_CHARACTERIZATIONS, ALL_EDGE_TYPES }

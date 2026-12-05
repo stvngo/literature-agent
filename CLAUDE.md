@@ -133,8 +133,10 @@ ensure_pdf ─┬─(no PDF)─────────────────�
 It is deliberately not a branch of `analyze_intent`: `routers/agent.py` allows
 one run per chat, so a scan would block graph building for minutes; a misroute
 is asymmetric (`chat_only` ~$0.01 vs a scan ~$0.14); and the artefacts have
-different scopes. Scans take a **per-paper** lock, so different papers scan in
-parallel.
+different scopes. Scans take a **per-paper** lease (see Streaming), so
+different papers scan in parallel. A scan runs in the same run registry, so it
+finishes and saves its report even if its SSE client goes away; there is no
+scan reattach endpoint yet — a reload sees the report's `running` status instead.
 
 Reports are keyed on `paper_id`, **never on a graph node** — nodes are embedded
 in each `GraphVersion`, so an expand or rebuild would orphan every report. The
@@ -180,10 +182,35 @@ deleting a chat cascades to its versions (`services/graph_store.py`).
 
 ### Streaming
 
-`POST /api/chats/{id}/messages` returns SSE. A per-run `asyncio.Queue` is injected
-via LangGraph's `config.configurable`; `routers/agent.py` drains it while
-`ainvoke` runs. Events: `progress`, `token`, `graph_ready`, `done`, `error`.
-One run per chat is enforced by an in-memory lock (409 otherwise).
+A run is a **background task owned by the run registry** (`services/runs.py`),
+not by the HTTP request. `POST /api/chats/{id}/messages` starts it and streams its
+event log; a client disconnect ends only that stream, never the run. The run
+task itself persists the assistant reply — or, on failure, a reply saying it
+failed — so a user message is never left unanswered. Events: `progress`, `token`,
+`graph_ready`, `done`, `error`, each with an incrementing `id:` (from 1).
+`ProgressReporter` publishes into the log through `RunSink`, a queue-shaped
+adapter injected via LangGraph's `config.configurable`.
+
+- `GET /api/chats/{id}/run` → the active or most recent run
+  (`run_id`, `state`, `last_event_id`, `attachable`), or `null`.
+- `GET /api/chats/{id}/run/stream?after=n[&run_id=…]` replays events after `n`
+  (`Last-Event-ID` wins if sent), then follows live to the end. 404 if there is no
+  such run in this process.
+- Finished runs stay in memory for `run_retention_seconds` (default 300), then
+  are evicted; after that the persisted messages are the record.
+
+The frontend tracks the last id, reattaches with `after=<last>` on a dropped
+stream, and on opening a chat (including after a reload, which reopens the last
+chat) checks `/run` and replays a running run from 0 so stages and tokens rebuild.
+
+One run per chat — and one deep scan per paper — is a **Mongo lease**
+(`services/locks.py`, collection `locks`, 409 otherwise): acquired atomically by
+insert or by taking over an expired lease, heartbeat-renewed every TTL/3 while
+the run lives, released before the terminal event is published. So the rule
+holds across workers. **The event log does not**: it is in-process, so reattach
+needs the same worker — sticky routing, or a shared broker (e.g. Redis streams)
+in place of the in-memory list, before running multiple workers. `GET /run`
+reports `attachable: false` when only another worker's lease is visible.
 
 **sse-starlette emits CRLF (`\r\n\r\n`).** Any SSE parser must normalise line
 endings before splitting on blank lines — splitting on `\n\n` silently matches
@@ -247,14 +274,21 @@ FastAPI's `TestClient` must be **synchronous** and do DB work on their own loop
 (`test_sse_endpoint.py::run_db`), since `TestClient` runs the app on a separate
 loop.
 
+`TestClient` buffers a streamed response and only reports a disconnect once it
+is complete, so it cannot test a client leaving mid-run. `test_runs.py` calls
+the ASGI app directly with its own `receive` for that (async, on the test loop).
+
 `test_pipeline_integration.py` runs the whole graph against real MongoDB with
 stubbed models and stubbed paper sources, so it needs no API key.
 
 ## Not built yet
 
 Zotero/BibTeX export, Notion & Slack sharing, per-paper notes and tags,
-Neo4j/GraphRAG backing, and a settings UI (the `/api/settings` endpoint and its
-store already exist).
+Neo4j/GraphRAG backing, and a settings UI. The settings API exists and is per
+user: `GET/PUT/DELETE /api/users/{username}/settings` resolve user overrides,
+then global ones (`/api/settings`), then env defaults, field by field; a run
+uses the chat owner's settings. Authentication: login is username-only, so
+anyone can act as anyone — real auth is needed before any shared deployment.
 
 If you build paper tags or a read/unread marker, **do not store them on the graph
 node.** Nodes are embedded in each `GraphVersion`, so every expand or rebuild

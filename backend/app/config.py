@@ -27,6 +27,14 @@ class Settings(BaseSettings):
 
     frontend_origin: str = "http://localhost:5173"
 
+    # --- background runs and lease locks ---
+    # A run's Mongo lease lasts this long without a heartbeat; it is renewed
+    # every third of it while the run is alive, so a crashed worker frees its
+    # chat (or paper) within one TTL.
+    lock_ttl_seconds: int = 30
+    # How long a finished run's event log stays in memory for reattaching.
+    run_retention_seconds: int = 300
+
     # --- deep-scan reports ---
     report_model: str = "claude-opus-5"
 
