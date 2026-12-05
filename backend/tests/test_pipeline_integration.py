@@ -141,25 +141,54 @@ def _scores(messages):
 ENRICHED_TITLES: list[str] = []
 
 
+def _enrich_fields(title):
+    kind = "foundational" if "Chain-of-Thought" in title else "recent_advance"
+    # The snowballed scaling paper is older than the root; with the shared
+    # keywords it would get a topic edge *into* the root. "LLMs" and "llm" are
+    # the same keyword spelled two ways, for the vocabulary pass to merge.
+    if "Few-Shot" in title:
+        keywords = ["scaling", "few-shot", "pretraining"]
+    elif "Tree" in title:
+        keywords = ["reasoning", "prompting", "LLMs"]
+    else:
+        keywords = ["reasoning", "prompting", "llm"]
+    return dict(summary=f"A paper about {title}.", keywords=keywords, characterization=kind)
+
+
 def _enrichment(messages):
+    """Per-paper fallback; the batch path normally handles every paper."""
     title = next(
         (l.split("Paper title:")[1].strip() for l in messages[-1].content.split("\n") if "Paper title:" in l),
         "",
     )
     ENRICHED_TITLES.append(title)
-    kind = "foundational" if "Chain-of-Thought" in title else "recent_advance"
-    # The snowballed scaling paper is older than the root; with the shared
-    # keywords it would get a topic edge *into* the root.
-    keywords = (
-        ["scaling", "few-shot", "pretraining"]
-        if "Few-Shot" in title
-        else ["reasoning", "prompting", "llm"]
-    )
-    return enrich_node.Enrichment(
-        summary=f"A paper about {title}.",
-        keywords=keywords,
-        characterization=kind,
-    )
+    return enrich_node.Enrichment(**_enrich_fields(title))
+
+
+def _enrichment_batch(messages):
+    papers = []
+    index = None
+    for line in messages[-1].content.split("\n"):
+        if line.startswith("[") and line.endswith("]"):
+            index = int(line[1:-1])
+        elif line.startswith("Paper title:") and index is not None:
+            title = line.split("Paper title:")[1].strip()
+            ENRICHED_TITLES.append(title)
+            papers.append(enrich_node.PaperEnrichment(index=index, **_enrich_fields(title)))
+    return enrich_node.EnrichmentBatch(papers=papers)
+
+
+VOCAB_CALLS: list[str] = []
+
+
+def _vocabulary(messages):
+    text = messages[-1].content
+    VOCAB_CALLS.append(text)
+    mappings = []
+    for line in text.split("\n"):
+        if line.startswith("[") and "] llms (" in line:
+            mappings.append(enrich_node.KeywordMapping(index=int(line.split("]")[0][1:]), canonical="LLM"))
+    return enrich_node.KeywordVocabulary(mappings=mappings)
 
 
 def _pairs(messages):
@@ -181,6 +210,8 @@ FACTORIES = {
     "QueryPlan": _queries,
     "ScoreBatch": _scores,
     "Enrichment": _enrichment,
+    "EnrichmentBatch": _enrichment_batch,
+    "KeywordVocabulary": _vocabulary,
     "PairBatch": _pairs,
     "RootChoice": _root,
 }
@@ -232,6 +263,7 @@ async def stub_everything(monkeypatch):
     monkeypatch.setattr(build_graph_module, "search_papers", seeded_search)
     build_graph_module.get_agent.cache_clear()
     ENRICHED_TITLES.clear()
+    VOCAB_CALLS.clear()
     await _clear_cache()
     yield
     await _clear_cache()
@@ -286,6 +318,11 @@ async def test_full_pipeline_builds_and_persists_a_graph(stub_everything):
         assert root.depth == 0
         assert any(n.depth > 0 for n in graph.nodes)
         assert all(n.summary and n.keywords for n in graph.nodes)
+        # Enrichment was batched: every paper went through the batch path once.
+        assert sorted(ENRICHED_TITLES) == sorted(n.title for n in graph.nodes)
+        # One vocabulary call put "LLMs" and "llm" on the same keyword.
+        assert len(VOCAB_CALLS) == 1
+        assert tot.keywords == ["reasoning", "prompting", "llm"]
 
         # Metadata survives enrichment.
         assert root.citation_count == 20000

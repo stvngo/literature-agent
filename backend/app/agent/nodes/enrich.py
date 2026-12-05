@@ -1,9 +1,19 @@
 """Enrich surviving papers into graph nodes.
 
 Worker-model calls produce a one-sentence summary, keywords and a
-characterization for each paper that survived the ranking cut. There is no
-network lookup here any more: S2 ids, citation counts and references were
-resolved for the whole candidate pool by resolve_metadata.
+characterization for each paper that survived the ranking cut, ENRICH_BATCH
+papers per call with the same index-based structured output rank_filter uses.
+A paper a batch omits — or every paper of a batch that fails — is retried on
+its own, so one bad response never costs a paper its summary.
+
+Keywords are then put on a shared vocabulary: one more worker call maps the
+distinct keywords of the whole graph to canonical forms, so "llm" and "large
+language models" become one keyword. Per-paper keywords are generated with no
+shared vocabulary, and without this the keyword overlap that temporal edges
+and the UI filters rely on mostly fails to match.
+
+There is no network lookup here any more: S2 ids, citation counts and
+references were resolved for the whole candidate pool by resolve_metadata.
 
 On expand / partial_update the previous graph's papers are merged back in,
 matched on any identity (S2 id, arXiv id, DOI, normalised title) and always
@@ -41,26 +51,206 @@ Return:
   * benchmark - a dataset, evaluation or measurement contribution"""
 
 
+BATCH_SYSTEM = (
+    SYSTEM.replace(
+        "You summarize a research paper", "You summarize research papers"
+    ).replace("Return:", "For EACH paper return:\n- index: the number shown before the paper")
+    + "\n\nReturn one entry per paper shown. Judge every paper on its own."
+)
+
+VOCAB_SYSTEM = """You normalise the keyword vocabulary of a literature-review graph.
+
+Different papers were tagged independently, so the same concept appears under
+different spellings. Map each keyword to a canonical form so that keywords
+meaning the same thing become identical:
+- synonyms and near-duplicates ("llm", "large language models", "large language model")
+- plurals ("graph neural networks" -> "graph neural network")
+- acronym / expansion pairs: use the acronym when it is the field's standard
+  name (llm, gnn, rag, vae, bert), otherwise the expansion
+- spelling and hyphenation variants ("self supervised" / "self-supervised")
+
+Within a group, prefer the form used most often (counts are shown). Do NOT
+merge keywords that are merely related ("transformer" and "attention" stay
+separate), and do not make a keyword broader than it was.
+
+Canonical forms must be lowercase and short (at most 4 words).
+
+Return mappings only for keywords whose canonical form differs from the
+keyword itself, each as:
+- index: the number shown before the keyword
+- canonical: its canonical form"""
+
+ENRICH_BATCH = 10
+# Longest keyword the canonicaliser may produce; anything longer is ignored.
+MAX_KEYWORD_WORDS = 4
+MAX_KEYWORD_CHARS = 40
+
+
 class Enrichment(BaseModel):
     summary: str = Field(description="One sentence, max 30 words")
     keywords: list[str] = Field(description="3-6 lowercase technical keywords")
     characterization: Characterization
 
 
+class PaperEnrichment(Enrichment):
+    index: int
+
+
+class EnrichmentBatch(BaseModel):
+    papers: list[PaperEnrichment]
+
+
+class KeywordMapping(BaseModel):
+    index: int
+    canonical: str
+
+
+class KeywordVocabulary(BaseModel):
+    mappings: list[KeywordMapping]
+
+
+def _paper_block(paper: RawPaper) -> str:
+    abstract = (paper.abstract or "")[:1500]
+    return (
+        f"Paper title: {paper.title}\n"
+        f"Year: {paper.year or 'unknown'}\n"
+        f"Abstract: {abstract or '(no abstract available - infer from the title)'}"
+    )
+
+
 async def _enrich_one(llm, topic: str, paper: RawPaper, semaphore: asyncio.Semaphore) -> Enrichment | None:
     async with semaphore:
-        abstract = (paper.abstract or "")[:1500]
-        prompt = (
-            f"Research topic: {topic}\n\n"
-            f"Paper title: {paper.title}\n"
-            f"Year: {paper.year or 'unknown'}\n"
-            f"Abstract: {abstract or '(no abstract available - infer from the title)'}"
-        )
+        prompt = f"Research topic: {topic}\n\n{_paper_block(paper)}"
         try:
             return await llm.ainvoke([SystemMessage(SYSTEM), HumanMessage(prompt)])
         except Exception as exc:
             logger.warning("enrichment failed for %r: %s", paper.title[:60], exc)
             return None
+
+
+async def _enrich_batch(
+    batch_llm,
+    single_llm,
+    topic: str,
+    batch: list[tuple[int, RawPaper]],
+    semaphore: asyncio.Semaphore,
+) -> dict[int, Enrichment | None]:
+    """Enrich up to ENRICH_BATCH papers in one call, keyed by global index.
+
+    Papers the response omits (or a whole failed batch) are retried one at a
+    time. The semaphore is released before those retries, which take it again
+    themselves.
+    """
+    rendered = "\n\n".join(f"[{i}]\n{_paper_block(p)}" for i, p in batch)
+    wanted = {i for i, _ in batch}
+    found: dict[int, Enrichment | None] = {}
+    async with semaphore:
+        try:
+            result: EnrichmentBatch = await batch_llm.ainvoke(
+                [
+                    SystemMessage(BATCH_SYSTEM),
+                    HumanMessage(f"Research topic: {topic}\n\nPapers:\n\n{rendered}"),
+                ]
+            )
+            for entry in result.papers:
+                if entry.index in wanted and entry.summary.strip() and entry.keywords:
+                    found.setdefault(
+                        entry.index,
+                        Enrichment(
+                            summary=entry.summary,
+                            keywords=entry.keywords,
+                            characterization=entry.characterization,
+                        ),
+                    )
+        except Exception as exc:
+            logger.warning("enrichment batch of %s failed: %s", len(batch), exc)
+
+    missing = [(i, p) for i, p in batch if i not in found]
+    if missing:
+        logger.info("enrichment batch omitted %s of %s papers; retrying singly", len(missing), len(batch))
+        retried = await asyncio.gather(
+            *(_enrich_one(single_llm, topic, p, semaphore) for _, p in missing)
+        )
+        found.update({i: e for (i, _), e in zip(missing, retried)})
+    return found
+
+
+async def enrich_all(
+    papers: list[RawPaper], topic: str, overrides: dict, concurrency: int
+) -> list[Enrichment | None]:
+    """One Enrichment (or None) per paper, in order."""
+    if not papers:
+        return []
+    batch_llm = worker_llm(overrides, max_tokens=4096).with_structured_output(EnrichmentBatch)
+    single_llm = worker_llm(overrides).with_structured_output(Enrichment)
+    semaphore = asyncio.Semaphore(concurrency)
+    indexed = list(enumerate(papers))
+    batches = [indexed[i : i + ENRICH_BATCH] for i in range(0, len(indexed), ENRICH_BATCH)]
+    results = await asyncio.gather(
+        *(_enrich_batch(batch_llm, single_llm, topic, b, semaphore) for b in batches)
+    )
+    merged: dict[int, Enrichment | None] = {}
+    for found in results:
+        merged.update(found)
+    return [merged.get(i) for i in range(len(papers))]
+
+
+def _clean_keyword(keyword: str) -> str:
+    return " ".join(keyword.lower().strip().strip(".,;:").split())
+
+
+def _usable(keyword: str) -> bool:
+    return (
+        0 < len(keyword) <= MAX_KEYWORD_CHARS
+        and len(keyword.split()) <= MAX_KEYWORD_WORDS
+    )
+
+
+async def canonical_keywords(nodes: list[PaperNode], overrides: dict) -> dict[str, str]:
+    """keyword -> canonical form, for keywords that change. {} on any failure."""
+    counts: dict[str, int] = {}
+    for node in nodes:
+        for keyword in node.keywords:
+            counts[keyword] = counts.get(keyword, 0) + 1
+    vocabulary = sorted(counts)
+    if len(vocabulary) < 2:
+        return {}
+    rendered = "\n".join(f"[{i}] {k} (x{counts[k]})" for i, k in enumerate(vocabulary))
+    llm = worker_llm(overrides, max_tokens=4096).with_structured_output(KeywordVocabulary)
+    try:
+        result: KeywordVocabulary = await llm.ainvoke(
+            [SystemMessage(VOCAB_SYSTEM), HumanMessage(f"Keywords:\n{rendered}")]
+        )
+    except Exception as exc:
+        logger.warning("keyword canonicalisation failed; keeping raw keywords: %s", exc)
+        return {}
+
+    mapping: dict[str, str] = {}
+    for entry in result.mappings:
+        if not 0 <= entry.index < len(vocabulary):
+            continue
+        canonical = _clean_keyword(entry.canonical)
+        keyword = vocabulary[entry.index]
+        if canonical != keyword and _usable(canonical):
+            mapping[keyword] = canonical
+    return mapping
+
+
+def apply_vocabulary(nodes: list[PaperNode], mapping: dict[str, str]) -> list[PaperNode]:
+    """Rewrite each node's keywords through `mapping`, de-duplicating in order."""
+    if not mapping:
+        return nodes
+    out: list[PaperNode] = []
+    for node in nodes:
+        rewritten: list[str] = []
+        for keyword in node.keywords:
+            canonical = mapping.get(keyword, keyword)
+            if canonical not in rewritten:
+                rewritten.append(canonical)
+        if rewritten != node.keywords:
+            node = node.model_copy(update={"keywords": rewritten[:6]})
+        out.append(node)
+    return out
 
 
 def _fallback_keywords(title: str) -> list[str]:
@@ -85,7 +275,7 @@ def _to_node(paper: RawPaper, enrichment: Enrichment | None, score: dict) -> Pap
         abstract=paper.abstract,
         summary=(enrichment.summary if enrichment else paper.title),
         keywords=(
-            [k.lower() for k in enrichment.keywords][:6]
+            list(dict.fromkeys(k for k in map(_clean_keyword, enrichment.keywords) if k))[:6]
             if enrichment
             else _fallback_keywords(paper.title)
         ),
@@ -121,10 +311,8 @@ async def enrich_papers(state: AgentState, config: RunnableConfig) -> dict:
             done=0,
             total=len(papers),
         )
-        llm = worker_llm(overrides).with_structured_output(Enrichment)
-        semaphore = asyncio.Semaphore(settings.enrich_concurrency)
-        enrichments = await asyncio.gather(
-            *(_enrich_one(llm, state.topic or "", p, semaphore) for p in papers)
+        enrichments = await enrich_all(
+            papers, state.topic or "", overrides, settings.enrich_concurrency
         )
         nodes = [
             _to_node(paper, enrichment, state.scores.get(paper.node_id, {}))
@@ -135,6 +323,17 @@ async def enrich_papers(state: AgentState, config: RunnableConfig) -> dict:
     embeddings, references = _prune_vectors(state, merged, renamed)
 
     if papers:
+        # Over the merged set, so an expand's new keywords land on the forms
+        # the existing graph already uses.
+        before = len({k for n in merged for k in n.keywords})
+        mapping = await canonical_keywords(merged, overrides)
+        merged = apply_vocabulary(merged, mapping)
+        logger.info(
+            "keyword vocabulary: %s distinct keywords -> %s (%s remapped)",
+            before,
+            len({k for n in merged for k in n.keywords}),
+            len(mapping),
+        )
         await reporter.stage(
             "enriched",
             f"Summarized {len(nodes)} papers",
