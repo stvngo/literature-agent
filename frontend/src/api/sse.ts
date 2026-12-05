@@ -9,9 +9,12 @@
  * chance to get that wrong.
  *
  * sse-starlette also emits `: ping` comment lines to keep long runs alive.
+ *
+ * Run streams number their events (`id:`); the id is passed through so a
+ * caller can resume after a dropped connection from the last event it saw.
  */
 
-export type SSEHandler = (event: string, payload: unknown) => void
+export type SSEHandler = (event: string, payload: unknown, id?: string) => void
 
 export async function readEventStream(
   response: Response,
@@ -30,17 +33,19 @@ export async function readEventStream(
 
   const dispatch = (rawEvent: string) => {
     let name = 'message'
+    let id: string | undefined
     const dataLines: string[] = []
 
     for (const line of rawEvent.split('\n')) {
       if (!line || line.startsWith(':')) continue // comment / heartbeat
       if (line.startsWith('event:')) name = line.slice(6).trim()
       else if (line.startsWith('data:')) dataLines.push(line.slice(5).trim())
+      else if (line.startsWith('id:')) id = line.slice(3).trim()
     }
     if (!dataLines.length) return
 
     try {
-      onEvent(name, JSON.parse(dataLines.join('\n')))
+      onEvent(name, JSON.parse(dataLines.join('\n')), id)
     } catch {
       /* a frame we can't parse is a frame we ignore */
     }
