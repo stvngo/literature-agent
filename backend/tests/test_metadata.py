@@ -123,6 +123,19 @@ async def test_fetch_batch_chunks_and_halves_on_oversize(monkeypatch):
     assert max(sizes) == 4 and sizes.count(2) == 3
 
 
+async def test_fetch_batch_does_not_split_when_no_id_resolves(monkeypatch):
+    calls = []
+
+    async def fake_request(client, method, path, **kwargs):
+        calls.append(kwargs["json"]["ids"])
+        bad = response(400, {"error": "No valid paper ids given"})
+        raise httpx.HTTPStatusError("400", request=bad.request, response=bad)
+
+    monkeypatch.setattr(s2, "_request", fake_request)
+    assert await s2.fetch_batch(["DOI:10.1/a", "DOI:10.1/b", "DOI:10.1/c"]) == [None] * 3
+    assert len(calls) == 1
+
+
 async def test_fetch_batch_degrades_to_none_on_failure(monkeypatch):
     async def fake_request(client, method, path, **kwargs):
         raise s2.RetryableStatus("429")

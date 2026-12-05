@@ -226,8 +226,12 @@ async def _batch_chunk(
             client, "POST", "/paper/batch", params={"fields": fields}, json={"ids": ids}
         )
     except httpx.HTTPStatusError as exc:
-        # A 400 on a multi-id chunk is almost always the 10MB response cap
-        # (papers with very long reference lists). Halve and try again.
+        # S2 answers 400 "No valid paper ids given" when *none* of the ids
+        # resolve (e.g. a chunk of OpenAlex DOIs S2 has never seen): that is
+        # simply "all missing". Any other 400 on a multi-id chunk is taken to
+        # be the 10MB response cap, so the chunk is halved and retried.
+        if exc.response.status_code == 400 and "no valid paper ids" in exc.response.text.lower():
+            return [None] * len(ids)
         if exc.response.status_code == 400 and len(ids) > 1:
             mid = len(ids) // 2
             left = await _batch_chunk(client, ids[:mid], fields)
