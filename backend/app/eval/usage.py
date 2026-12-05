@@ -124,7 +124,10 @@ class UsageTracker(AsyncCallbackHandler):
     async def on_llm_error(self, error: BaseException, *, run_id: UUID, **kwargs: Any) -> None:
         model = self._model_for_run.pop(run_id, "unknown")
         # A failed call may still have been billed for its input; we can't see it.
-        self.by_model.setdefault(model, ModelUsage()).calls_without_usage += 1
+        entry = self.by_model.setdefault(model, ModelUsage())
+        entry.calls += 1
+        entry.calls_without_usage += 1
+        entry.sources.add("langchain")
 
     # -- raw SDK --
 

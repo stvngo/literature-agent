@@ -5,6 +5,8 @@ import { GraphFilters } from './GraphFilters'
 import { Graph3DBoundary, webglAvailable } from './Graph3DBoundary'
 import { PaperPanel } from './PaperPanel'
 import { VersionSelector } from './VersionSelector'
+import { QualityButton, QualityPanel } from '../eval/QualityPanel'
+import { useEvalUi } from '../eval/useEvalUi'
 
 // three.js is heavy; users who stay in 2D never download it.
 const Graph3DView = lazy(() =>
@@ -18,6 +20,7 @@ export function GraphPane() {
   const selectedNodeId = useAppStore((s) => s.selectedNodeId)
   const selectNode = useAppStore((s) => s.selectNode)
   const hasWebgl = useMemo(webglAvailable, [])
+  const qualityOpen = useEvalUi((s) => s.qualityOpen)
 
   // three.js only loads once 3D is opened for the first time; after that the
   // scene stays mounted so switching back is instant and keeps the camera.
@@ -50,8 +53,11 @@ export function GraphPane() {
             </button>
           </div>
           <VersionSelector />
+          <QualityButton />
         </div>
       </div>
+
+      {qualityOpen && <QualityPanel />}
 
       {/*
         Both scenes stay mounted once opened, hidden with CSS rather than

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useAppStore } from '../../store/useAppStore'
+import { EvalNavButton } from '../eval/EvalNavButton'
 
 export function ChatList() {
   const { username, chats, activeChatId, refreshChats, newChat, openChat, removeChat, logout } =
@@ -17,6 +18,7 @@ export function ChatList() {
         <button style={{ width: '100%' }} onClick={() => void newChat()}>
           + New chat
         </button>
+        <EvalNavButton />
       </header>
 
       <ul>
