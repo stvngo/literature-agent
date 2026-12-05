@@ -1,11 +1,13 @@
 """Assemble and persist the graph version.
 
 `depth` is computed here rather than left to the force simulation: it is the
-longest path from the root over the DAG, which is what places foundational work
-at the top and narrow recent work deeper down.
+longest path to each paper from the papers with no in-graph predecessor, which
+is what places foundational work at the top and narrow recent work deeper down.
+The root is highlighted wherever it lands; it is not forced to the top.
 """
 
 import logging
+from collections import deque
 
 from langchain_core.runnables import RunnableConfig
 
@@ -26,45 +28,67 @@ CHANGE_TYPE: dict[str, ChangeType] = {
 
 
 def compute_depths(
-    nodes: list[PaperNode], edges: list[GraphEdge], root_id: str | None
+    nodes: list[PaperNode], edges: list[GraphEdge], root_id: str | None = None
 ) -> None:
-    """Longest-path layering from the root; mutates node.depth in place."""
+    """Longest-path layering from the sources; mutates node.depth in place.
+
+    A node's depth is the length of the longest path reaching it from any node
+    with no in-graph predecessor, so on a DAG every edge points strictly
+    downwards (depth[source] < depth[target]). The root is deliberately *not*
+    forced to depth 0: foundational work that precedes it stays above it, and
+    the frontend highlights the root wherever it falls. `root_id` is accepted
+    for caller compatibility and does not affect the layering.
+    """
     if not nodes:
         return
 
+    ids = {n.id for n in nodes}
     outgoing: dict[str, list[str]] = {}
     indegree: dict[str, int] = {n.id: 0 for n in nodes}
-    ids = {n.id for n in nodes}
+    seen: set[tuple[str, str]] = set()
     for edge in edges:
-        if edge.source in ids and edge.target in ids:
-            outgoing.setdefault(edge.source, []).append(edge.target)
-            indegree[edge.target] = indegree.get(edge.target, 0) + 1
+        pair = (edge.source, edge.target)
+        if (
+            edge.source == edge.target
+            or edge.source not in ids
+            or edge.target not in ids
+            or pair in seen
+        ):
+            continue
+        seen.add(pair)
+        outgoing.setdefault(edge.source, []).append(edge.target)
+        indegree[edge.target] += 1
 
     depth = {n.id: 0 for n in nodes}
-    # Kahn's algorithm; the graph is already acyclic after break_cycles().
-    queue = [n.id for n in nodes if indegree.get(n.id, 0) == 0]
-    if root_id and root_id in ids:
-        queue = [root_id] + [q for q in queue if q != root_id]
-
-    processed = 0
+    # Kahn's algorithm: a node is dequeued only once every predecessor has been,
+    # so its depth is final by the time it relaxes its children.
+    queue = deque(n.id for n in nodes if indegree[n.id] == 0)
+    processed: set[str] = set()
     while queue:
-        current = queue.pop(0)
-        processed += 1
+        current = queue.popleft()
+        processed.add(current)
         for target in outgoing.get(current, []):
             depth[target] = max(depth[target], depth[current] + 1)
             indegree[target] -= 1
             if indegree[target] == 0:
                 queue.append(target)
 
-    if processed < len(nodes):
-        # Defensive: any residual cycle falls back to publication order.
+    if len(processed) < len(nodes):
+        # Defensive: break_cycles() should leave a DAG. If a cycle survives, the
+        # nodes on or behind it fall back to publication order, never placed
+        # above what their already-placed predecessors imply.
+        logger.warning(
+            "compute_depths: %d nodes on or behind a cycle",
+            len(nodes) - len(processed),
+        )
         years = sorted({n.year or 9999 for n in nodes})
         rank = {year: i for i, year in enumerate(years)}
         for node in nodes:
-            depth.setdefault(node.id, rank.get(node.year or 9999, 0))
+            if node.id not in processed:
+                depth[node.id] = max(depth[node.id], rank[node.year or 9999])
 
     for node in nodes:
-        node.depth = depth.get(node.id, 0)
+        node.depth = depth[node.id]
 
 
 async def assemble_graph(state: AgentState, config: RunnableConfig) -> dict:

@@ -10,6 +10,8 @@ presigned URL would expire inside the document, so `url` is stripped on write
 and refilled on read.
 """
 
+from collections.abc import Iterable
+
 from motor.motor_asyncio import AsyncIOMotorDatabase
 
 from app.models.schemas import PaperReport, ReportFigure, utcnow
@@ -29,6 +31,25 @@ async def get_report(db: AsyncIOMotorDatabase, paper_id: str) -> PaperReport | N
         return None
     doc.pop("_id", None)
     return PaperReport(**doc)
+
+
+async def get_ready_reports(
+    db: AsyncIOMotorDatabase, paper_ids: Iterable[str]
+) -> dict[str, PaperReport]:
+    """Finished reports for any of `paper_ids`, keyed by paper id, in one query.
+
+    Read-only; running, errored and pending reports are skipped. Figures come
+    back without URLs — callers that render them must go through `with_urls`.
+    """
+    ids = list(dict.fromkeys(paper_ids))
+    if not ids:
+        return {}
+    reports: dict[str, PaperReport] = {}
+    async for doc in db.paper_reports.find({"_id": {"$in": ids}, "status": "ready"}):
+        doc.pop("_id", None)
+        report = PaperReport(**doc)
+        reports[report.paper_id] = report
+    return reports
 
 
 async def save_report(db: AsyncIOMotorDatabase, report: PaperReport) -> PaperReport:

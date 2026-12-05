@@ -37,6 +37,10 @@ class AgentState(BaseModel):
     existing_version: int | None = None
     existing_nodes: list[PaperNode] = Field(default_factory=list)
     existing_edges: list[GraphEdge] = Field(default_factory=list)
+    # The existing graph's starting paper, so a chat_only answer ("which should
+    # I read first?") knows it without re-running root selection.
+    existing_root_id: str | None = None
+    existing_root_reason: str = ""
 
     # Decisions from analyze_intent
     action: Action | None = None

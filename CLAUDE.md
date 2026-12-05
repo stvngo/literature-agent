@@ -83,9 +83,17 @@ things *slower* — they trigger 429s and backoff.
   3+ shared keywords becomes a topic edge outright, exactly 2 becomes a
   similarity candidate.
 - `break_cycles` guarantees a DAG; the renderers' hierarchical mode requires it.
-- `assemble_graph` computes `depth` as the longest path from the root. This is
-  what puts foundational papers at the top — do not leave it to the force
-  simulation.
+  It never drops a citation edge for pointing from a later year to an earlier
+  one (preprint vs. venue dates make that common); cycles are broken by
+  admitting edges citation-first, then by weight, skipping any that would
+  close a cycle. Temporal fallback edges need at least one shared keyword —
+  a paper with none stays isolated.
+- `assemble_graph` computes `depth` as the longest path to each paper from the
+  *sources* (papers with no in-graph predecessor), so every edge points strictly
+  downwards. This is what puts foundational papers at the top — do not leave it
+  to the force simulation. The root is **not** forced to depth 0: work that
+  precedes it stays above it, and the frontend highlights `root_id` wherever it
+  lands.
 
 ### Attachments
 
@@ -139,6 +147,14 @@ parallel.
 Reports are keyed on `paper_id`, **never on a graph node** — nodes are embedded
 in each `GraphVersion`, so an expand or rebuild would orphan every report. The
 same rule applies to tags and notes when they land.
+
+`chat_only` answers read finished reports for papers in the graph
+(`report_store.get_ready_reports`, one query). `respond.py` orders them by
+papers the user's message names (fuzzy title match), then the root, and caps
+excerpts at ~4k characters each and ~12k in total — the reply runs on the
+planner model, so this budget is cost, not just context. The same prompt also
+carries the existing root and its reason, the last six messages, and a capped
+edge digest (citations first).
 
 `services/figures.py` locates figures geometrically, with no model call. The
 intuitive rule — "a figure is the whitespace above its caption" — does not work,
