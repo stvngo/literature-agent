@@ -148,6 +148,14 @@ Reports are keyed on `paper_id`, **never on a graph node** — nodes are embedde
 in each `GraphVersion`, so an expand or rebuild would orphan every report. The
 same rule applies to tags and notes when they land.
 
+`chat_only` answers read finished reports for papers in the graph
+(`report_store.get_ready_reports`, one query). `respond.py` orders them by
+papers the user's message names (fuzzy title match), then the root, and caps
+excerpts at ~4k characters each and ~12k in total — the reply runs on the
+planner model, so this budget is cost, not just context. The same prompt also
+carries the existing root and its reason, the last six messages, and a capped
+edge digest (citations first).
+
 `services/figures.py` locates figures geometrically, with no model call. The
 intuitive rule — "a figure is the whitespace above its caption" — does not work,
 because a plot's axis labels and legend are text runs, so there is no gap; it

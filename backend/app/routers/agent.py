@@ -97,6 +97,8 @@ async def send_message(
         existing_version=latest.version if latest else None,
         existing_nodes=latest.nodes if latest else [],
         existing_edges=latest.edges if latest else [],
+        existing_root_id=latest.root_id if latest else None,
+        existing_root_reason=latest.root_reason if latest else "",
     )
 
     async def event_stream():
