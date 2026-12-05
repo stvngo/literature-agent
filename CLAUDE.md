@@ -83,9 +83,12 @@ things *slower* — they trigger 429s and backoff.
   3+ shared keywords becomes a topic edge outright, exactly 2 becomes a
   similarity candidate.
 - `break_cycles` guarantees a DAG; the renderers' hierarchical mode requires it.
-- `assemble_graph` computes `depth` as the longest path from the root. This is
-  what puts foundational papers at the top — do not leave it to the force
-  simulation.
+- `assemble_graph` computes `depth` as the longest path to each paper from the
+  *sources* (papers with no in-graph predecessor), so every edge points strictly
+  downwards. This is what puts foundational papers at the top — do not leave it
+  to the force simulation. The root is **not** forced to depth 0: work that
+  precedes it stays above it, and the frontend highlights `root_id` wherever it
+  lands.
 
 ### Attachments
 
