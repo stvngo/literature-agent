@@ -6,7 +6,8 @@ const GROUPS: { id: string; title: string; blurb: string }[] = [
     title: 'Against a benchmark',
     blurb:
       'Each benchmark topic is built from one well-known survey’s reference list in Semantic ' +
-      'Scholar. Its canonical set is the survey’s 30 most-cited references. This is a proxy: ' +
+      'Scholar. Its canonical set is the 30 references the topic’s own literature cites most, ' +
+      'damped so papers famous across all of ML don’t crowd out the topic’s landmarks. This is a proxy: ' +
       'one survey’s view, biased towards work published before the survey.',
   },
   {

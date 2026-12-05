@@ -4,7 +4,13 @@ from types import SimpleNamespace
 
 import pytest
 
-from app.eval.benchmark import Benchmark, compute_benchmark, list_benchmarks
+from app.eval.benchmark import (
+    Benchmark,
+    centrality_score,
+    compute_benchmark,
+    list_benchmarks,
+    select_canonical,
+)
 from app.eval.definitions import METRICS, METRICS_BY_ID
 from app.eval.ids import PaperIndex, key_from_node, key_from_record, s2_lookup_id
 from app.eval.intrinsic import compute_intrinsic
@@ -249,6 +255,42 @@ def test_benchmark_metrics():
     assert [p["id"] for p in result["precision"]["uncited_papers"]] == ["s2:x1"]
 
 
+def test_weighted_recall_uses_topic_centrality_when_present():
+    bench = make_bench()
+    for record, in_set in zip(bench.canonical, (10, 30, 60)):
+        record.in_set_citations = in_set
+    g = graph([node("s2:c3", year=2017)], [], root_id=None)
+    m = compute_benchmark(g, bench)["metrics"]
+    assert m["canonical_recall"] == 33.3
+    # weights are in-set citations, not global citations: 60 / (10 + 30 + 60)
+    assert m["citation_weighted_recall"] == 60.0
+
+
+def _ref(s2_id: str, citations: int) -> dict:
+    return {"s2_id": s2_id, "title": f"Reference {s2_id} title words", "year": 2020, "citations": citations}
+
+
+def test_select_canonical_prefers_topic_landmarks_over_famous_papers():
+    # A famous general paper (cited by many refs but by everyone else too) vs
+    # topic landmarks cited by slightly fewer refs but far less famous overall.
+    references = [_ref("famous", 200_000), _ref("landmark", 8_000), _ref("method", 2_000)]
+    references += [_ref(f"filler{i}", 50) for i in range(97)]
+    in_set = {"famous": 54, "landmark": 50, "method": 35}
+    in_set.update({f"filler{i}": 1 for i in range(97)})
+    canonical = select_canonical(references, in_set, size=3)
+    # famous: 54 / 200001^0.25 ≈ 2.5; landmark: 50 / 8001^0.25 ≈ 5.3; method ≈ 5.2
+    assert [c["s2_id"] for c in canonical] == ["landmark", "method", "famous"]
+    assert canonical[0]["in_set_citations"] == 50
+
+
+def test_select_canonical_applies_minimum_in_set_count():
+    # 2% of 300 refs = 6: an obscure paper with 4 in-set citations is excluded
+    # however rarely it is cited overall.
+    references = [_ref("obscure", 10), _ref("solid", 3_000)] + [_ref(f"f{i}", 5) for i in range(298)]
+    in_set = {"obscure": 4, "solid": 6}
+    assert [c["s2_id"] for c in select_canonical(references, in_set, size=5)] == ["solid"]
+
+
 def test_benchmark_uses_resolved_s2_ids():
     g = graph([node("arxiv:5555.5555", "A Title That Matches Nothing", year=2015)], [], root_id=None)
     result = compute_benchmark(g, make_bench(), resolved_s2={"arxiv:5555.5555": "c3"})
@@ -276,5 +318,8 @@ def test_committed_benchmarks_are_well_formed(bench: Benchmark):
     assert len(bench.canonical) == 30
     ref_ids = set(bench.reference_ids)
     assert all(c.s2_id in ref_ids for c in bench.canonical)
-    cites = [c.citations or 0 for c in bench.canonical]
-    assert cites == sorted(cites, reverse=True)
+    # Canonical papers are ordered by topic centrality (see select_canonical).
+    assert bench.canonical_method
+    assert all(c.in_set_citations is not None for c in bench.canonical)
+    scores = [centrality_score(c.in_set_citations, c.citations) for c in bench.canonical]
+    assert scores == sorted(scores, reverse=True)

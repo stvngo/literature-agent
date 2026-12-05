@@ -314,7 +314,8 @@
    "doi": "10.48550/arXiv.2011.08843",
    "title": "Design Space for Graph Neural Networks",
    "year": 2020,
-   "citations": 418
+   "citations": 418,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a7dbaa06dc6948847b44fde69cc1f53b00bea328",
@@ -322,7 +323,8 @@
    "doi": "10.48550/arXiv.2008.12646",
    "title": "Graph Embedding for Combinatorial Optimization: A Survey",
    "year": 2020,
-   "citations": 5
+   "citations": 5,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f0bfcda65e04d481767dba40eade6c7001ee908d",
@@ -330,7 +332,8 @@
    "doi": "10.48550/arXiv.2008.08617",
    "title": "Modeling Complex Spatial Patterns with Temporal Features via Heterogenous Graph Embedding Networks",
    "year": 2020,
-   "citations": 7
+   "citations": 7,
+   "in_set_citations": 0
   },
   {
    "s2_id": "7d4dcee4628745f79f5e352859172817fece3e83",
@@ -338,7 +341,8 @@
    "doi": "10.1145/3394486.3403140",
    "title": "Adaptive Graph Encoder for Attributed Graph Embedding",
    "year": 2020,
-   "citations": 318
+   "citations": 318,
+   "in_set_citations": 0
   },
   {
    "s2_id": "df02209677b32692b90e4831d4e5c1c14c13cff8",
@@ -346,7 +350,8 @@
    "doi": "10.1145/3394486.3403296",
    "title": "Scaling Graph Neural Networks with Approximate PageRank",
    "year": 2020,
-   "citations": 462
+   "citations": 462,
+   "in_set_citations": 0
   },
   {
    "s2_id": "240f61bbf4cafebb305660c05cc11eb317506d3d",
@@ -354,7 +359,8 @@
    "doi": "10.24963/ijcai.2020/619",
    "title": "F-HMTC: Detecting Financial Events for Investment Decisions Based on Neural Hierarchical Multi-Label Text Classification",
    "year": 2020,
-   "citations": 164
+   "citations": 164,
+   "in_set_citations": 0
   },
   {
    "s2_id": "04faf433934486c41d082e8d75ccfe5dc2f69fef",
@@ -362,7 +368,8 @@
    "doi": "10.1145/3394486.3403237",
    "title": "GPT-GNN: Generative Pre-Training of Graph Neural Networks",
    "year": 2020,
-   "citations": 723
+   "citations": 723,
+   "in_set_citations": 0
   },
   {
    "s2_id": "91fb815361fdbf80ff15ce4d783a41846bd99232",
@@ -370,7 +377,8 @@
    "doi": "10.1145/3394486.3403168",
    "title": "GCC: Graph Contrastive Coding for Graph Neural Network Pre-Training",
    "year": 2020,
-   "citations": 1200
+   "citations": 1200,
+   "in_set_citations": 0
   },
   {
    "s2_id": "26e7c671b37a65f6680815ad4c1e093a2e5a253c",
@@ -378,7 +386,8 @@
    "doi": "10.48550/arXiv.2006.13463",
    "title": "Graph Policy Network for Transferable Active Learning on Graphs",
    "year": 2020,
-   "citations": 88
+   "citations": 88,
+   "in_set_citations": 0
   },
   {
    "s2_id": "1f3c381eedfe8914b81e93070bfdb00cf86ac943",
@@ -386,7 +395,8 @@
    "doi": "10.48550/arXiv.2006.05582",
    "title": "Contrastive Multi-View Representation Learning on Graphs",
    "year": 2020,
-   "citations": 1849
+   "citations": 1849,
+   "in_set_citations": 0
   },
   {
    "s2_id": "b149ae80c1b354ebe5c90d252af7aa0ec7cf27b6",
@@ -394,7 +404,8 @@
    "doi": "10.48550/arXiv.2006.03548",
    "title": "Graphon Neural Networks and the Transferability of Graph Neural Networks",
    "year": 2020,
-   "citations": 199
+   "citations": 199,
+   "in_set_citations": 0
   },
   {
    "s2_id": "83e89d56d0d0e1dfd8b52213e6cc2e191aaaf34b",
@@ -402,7 +413,8 @@
    "doi": "10.48550/arXiv.2005.03675",
    "title": "Machine Learning on Graphs: A Model and Comprehensive Taxonomy",
    "year": 2020,
-   "citations": 358
+   "citations": 358,
+   "in_set_citations": 2
   },
   {
    "s2_id": "91b770234ed2ccc3cd25e2bf78c0948c0f2f98d6",
@@ -410,7 +422,8 @@
    "doi": "10.48550/arXiv.2005.02392",
    "title": "Deep Lagrangian Constraint-based Propagation in Graph Neural Networks",
    "year": 2020,
-   "citations": 1
+   "citations": 1,
+   "in_set_citations": 0
   },
   {
    "s2_id": "597bd2e45427563cdf025e53a3239006aa364cfc",
@@ -418,7 +431,8 @@
    "doi": "10.48550/arXiv.2005.00687",
    "title": "Open Graph Benchmark: Datasets for Machine Learning on Graphs",
    "year": 2020,
-   "citations": 4226
+   "citations": 4226,
+   "in_set_citations": 3
   },
   {
    "s2_id": "de7ac74b8388d7b5893478b479633af4ed4f97f8",
@@ -426,7 +440,8 @@
    "doi": "10.48550/arXiv.2004.11198",
    "title": "SIGN: Scalable Inception Graph Neural Networks",
    "year": 2020,
-   "citations": 632
+   "citations": 632,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e58f17860450b51b3d74ef4e24545c2d9b81cda5",
@@ -434,7 +449,8 @@
    "doi": "10.1609/AAAI.V34I01.5455",
    "title": "Graph Convolutional Networks with Markov Random Field Reasoning for Social Spammer Detection",
    "year": 2020,
-   "citations": 203
+   "citations": 203,
+   "in_set_citations": 0
   },
   {
    "s2_id": "3cf68c49d5745cdcbdefe6f637be0c407cbad019",
@@ -442,7 +458,8 @@
    "doi": "10.48550/arXiv.2004.00216",
    "title": "Heterogeneous Network Representation Learning: Survey, Benchmark, Evaluation, and Beyond",
    "year": 2020,
-   "citations": 60
+   "citations": 60,
+   "in_set_citations": 0
   },
   {
    "s2_id": "2decfdfa62ef86013219ee281c75f38158e8cf73",
@@ -450,7 +467,8 @@
    "doi": "10.48550/arXiv.2003.05730",
    "title": "A Survey of Adversarial Learning on Graphs",
    "year": 2020,
-   "citations": 98
+   "citations": 98,
+   "in_set_citations": 0
   },
   {
    "s2_id": "0ca7d8c3250d43d14fdde46bf6fc299654d861ef",
@@ -458,7 +476,8 @@
    "doi": "10.1145/3366423.3380027",
    "title": "Heterogeneous Graph Transformer",
    "year": 2020,
-   "citations": 2060
+   "citations": 2060,
+   "in_set_citations": 3
   },
   {
    "s2_id": "c397fdc468eb878db233dc80bf65a35a5b87a80e",
@@ -466,7 +485,8 @@
    "doi": "10.48550/arXiv.2002.06755",
    "title": "Unifying Graph Convolutional Neural Networks and Label Propagation",
    "year": 2020,
-   "citations": 201
+   "citations": 201,
+   "in_set_citations": 0
   },
   {
    "s2_id": "3a5af4545ee3ac3f413841c10c7605a1cefeb9e5",
@@ -474,7 +494,8 @@
    "doi": "10.48550/arXiv.2002.06157",
    "title": "Generalization and Representational Limits of Graph Neural Networks",
    "year": 2020,
-   "citations": 386
+   "citations": 386,
+   "in_set_citations": 1
   },
   {
    "s2_id": "c7fd29fdd2e0b50a571db4f607eab138e9ecb644",
@@ -482,7 +503,8 @@
    "doi": "10.1145/3366423.3380297",
    "title": "MAGNN: Metapath Aggregated Graph Neural Network for Heterogeneous Graph Embedding",
    "year": 2020,
-   "citations": 1331
+   "citations": 1331,
+   "in_set_citations": 1
   },
   {
    "s2_id": "036d743c7ca1e513adf0a91594fc8111e03dc30c",
@@ -490,7 +512,8 @@
    "doi": "10.48550/arXiv.2001.09382",
    "title": "GraphAF: a Flow-based Autoregressive Model for Molecular Graph Generation",
    "year": 2020,
-   "citations": 601
+   "citations": 601,
+   "in_set_citations": 0
   },
   {
    "s2_id": "78542c2be9bb853a4e04642f2d315cfb0c6d94b3",
@@ -498,7 +521,8 @@
    "doi": "10.48550/arXiv.2001.05140",
    "title": "Graph-Bert: Only Attention is Needed for Learning Graph Representations",
    "year": 2020,
-   "citations": 413
+   "citations": 413,
+   "in_set_citations": 0
   },
   {
    "s2_id": "3db5fcb595492dcd64663c00d56f004dfafa689c",
@@ -506,7 +530,8 @@
    "doi": "10.48550/arXiv.1912.09893",
    "title": "A Fair Comparison of Graph Neural Networks for Graph Classification",
    "year": 2019,
-   "citations": 569
+   "citations": 569,
+   "in_set_citations": 3
   },
   {
    "s2_id": "9dccd22276aaad5b6ec24e68bb7d29d954226a54",
@@ -514,7 +539,8 @@
    "doi": "10.48550/arXiv.1911.07323",
    "title": "Layer-Dependent Importance Sampling for Training Deep and Large Graph Convolutional Networks",
    "year": 2019,
-   "citations": 359
+   "citations": 359,
+   "in_set_citations": 3
   },
   {
    "s2_id": "fc41d75288a81dd7e30087480f51821fc6572d95",
@@ -522,7 +548,8 @@
    "doi": "10.48550/arXiv.1911.08415",
    "title": "GMAN: A Graph Multi-Attention Network for Traffic Prediction",
    "year": 2019,
-   "citations": 2248
+   "citations": 2248,
+   "in_set_citations": 0
   },
   {
    "s2_id": "d474bf3cac3f3824778dbc494bd2e89f6f8e57dc",
@@ -530,7 +557,8 @@
    "doi": "10.1186/s40649-019-0069-y",
    "title": "Graph convolutional networks: a comprehensive review",
    "year": 2019,
-   "citations": 1941
+   "citations": 1941,
+   "in_set_citations": 0
   },
   {
    "s2_id": "aa63ac11aa9dcaa9edd4c88db18bec87e0834328",
@@ -538,7 +566,8 @@
    "doi": "10.48550/arXiv.1911.06455",
    "title": "Graph Transformer Networks",
    "year": 2019,
-   "citations": 1534
+   "citations": 1534,
+   "in_set_citations": 2
   },
   {
    "s2_id": "74871ba4d804cc61a69d02555592569321640978",
@@ -546,7 +575,8 @@
    "doi": "10.1145/3357384.3358156",
    "title": "Using External Knowledge for Financial Event Prediction Based on Graph Neural Networks",
    "year": 2019,
-   "citations": 52
+   "citations": 52,
+   "in_set_citations": 0
   },
   {
    "s2_id": "9eda533cf0badf8dbed5c8240bb828b622328183",
@@ -554,7 +584,8 @@
    "doi": "10.18653/v1/2020.acl-main.655",
    "title": "Fine-grained Fact Verification with Kernel Graph Attention Network",
    "year": 2019,
-   "citations": 278
+   "citations": 278,
+   "in_set_citations": 1
   },
   {
    "s2_id": "28a49bea48fdd9e95d921ec2c25c7b17e196e2a5",
@@ -562,7 +593,8 @@
    "doi": "10.48550/arXiv.1909.10660",
    "title": "Exploring Graph Neural Networks for Stock Market Predictions with Rolling Window Analysis",
    "year": 2019,
-   "citations": 106
+   "citations": 106,
+   "in_set_citations": 0
   },
   {
    "s2_id": "834fb308ca1a0177d303691d6003e3b0fded021e",
@@ -570,7 +602,8 @@
    "doi": "10.48550/arXiv.1909.03745",
    "title": "Reasoning Over Semantic-Level Graph for Fact Checking",
    "year": 2019,
-   "citations": 196
+   "citations": 196,
+   "in_set_citations": 1
   },
   {
    "s2_id": "94194703e83b5447f519fd8bcbb903916e05aaf9",
@@ -578,7 +611,8 @@
    "doi": "10.48550/arXiv.1909.03211",
    "title": "Measuring and Relieving the Over-smoothing Problem for Graph Neural Networks from the Topological View",
    "year": 2019,
-   "citations": 1538
+   "citations": 1538,
+   "in_set_citations": 0
   },
   {
    "s2_id": "fd075bcdf2d7e13d23f7c249a8eded343d5bbe3b",
@@ -586,7 +620,8 @@
    "doi": "10.48550/arXiv.1909.01315",
    "title": "Deep Graph Library: Towards Efficient and Scalable Deep Learning on Graphs",
    "year": 2019,
-   "citations": 914
+   "citations": 914,
+   "in_set_citations": 6
   },
   {
    "s2_id": "4640af8e4b167fff1bf5c861df8268538570e792",
@@ -594,7 +629,8 @@
    "doi": "10.48550/arXiv.1909.13189",
    "title": "Learning Sparse Nonparametric DAGs",
    "year": 2019,
-   "citations": 374
+   "citations": 374,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c2c27c1001b7cb320bf80ef3c71c4cf87b852334",
@@ -602,7 +638,8 @@
    "doi": "10.1145/3394486.3403132",
    "title": "Neural Dynamics on Complex Networks",
    "year": 2019,
-   "citations": 104
+   "citations": 104,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a4dee3178e89f8ad5cdbc0e41c2c5e35a7ae3220",
@@ -610,7 +647,8 @@
    "doi": "10.48550/arXiv.1908.07999",
    "title": "HATS: A Hierarchical Graph Attention Network for Stock Movement Prediction",
    "year": 2019,
-   "citations": 181
+   "citations": 181,
+   "in_set_citations": 2
   },
   {
    "s2_id": "5f95f0834932d7046d061b854a3114cd3255200f",
@@ -618,7 +656,8 @@
    "doi": "10.1109/ICCV.2019.00662",
    "title": "Symmetric Graph Convolutional Autoencoder for Unsupervised Graph Representation Learning",
    "year": 2019,
-   "citations": 293
+   "citations": 293,
+   "in_set_citations": 2
   },
   {
    "s2_id": "2fb59ebe271d6b007bb0429c1701fd1004782d1b",
@@ -626,7 +665,8 @@
    "doi": "10.48550/arXiv.1908.01000",
    "title": "InfoGraph: Unsupervised and Semi-supervised Graph-Level Representation Learning via Mutual Information Maximization",
    "year": 2019,
-   "citations": 1082
+   "citations": 1082,
+   "in_set_citations": 3
   },
   {
    "s2_id": "c22ecb56b1b3d54acb8793df1ae6a526cf621449",
@@ -634,7 +674,8 @@
    "doi": "10.48550/arXiv.1907.12972",
    "title": "Transferability of Spectral Graph Convolutional Neural Networks",
    "year": 2019,
-   "citations": 168
+   "citations": 168,
+   "in_set_citations": 2
   },
   {
    "s2_id": "64e87487a87532778352a358209935fef48300d7",
@@ -642,7 +683,8 @@
    "doi": "10.1145/3292500.3330785",
    "title": "OAG: Toward Linking Large-scale Heterogeneous Entity Graphs",
    "year": 2019,
-   "citations": 141
+   "citations": 141,
+   "in_set_citations": 3
   },
   {
    "s2_id": "e3d662bbd0e5539fe22a85f3518f960595b9914e",
@@ -650,7 +692,8 @@
    "doi": "10.1145/3292500.3330961",
    "title": "Heterogeneous Graph Neural Network",
    "year": 2019,
-   "citations": 1772
+   "citations": 1772,
+   "in_set_citations": 3
   },
   {
    "s2_id": "f5252075bb34666863cd01cc82c2d941d4ffe6c6",
@@ -658,7 +701,8 @@
    "doi": "10.1145/3292500.3330851",
    "title": "Robust Graph Convolutional Networks Against Adversarial Attacks",
    "year": 2019,
-   "citations": 603
+   "citations": 603,
+   "in_set_citations": 2
   },
   {
    "s2_id": "c3715947bbbf648dcf29a1aa4b35cfb68044f919",
@@ -666,7 +710,8 @@
    "doi": "10.18653/v1/P19-1085",
    "title": "GEAR: Graph-based Evidence Aggregating and Reasoning for Fact Verification",
    "year": 2019,
-   "citations": 254
+   "citations": 254,
+   "in_set_citations": 2
   },
   {
    "s2_id": "36cf500079b82e3adf4a3afe3356c1c03426bdcd",
@@ -674,7 +719,8 @@
    "doi": "10.1609/AAAI.V33I01.3301922",
    "title": "Attention Based Spatial-Temporal Graph Convolutional Networks for Traffic Flow Forecasting",
    "year": 2019,
-   "citations": 3637
+   "citations": 3637,
+   "in_set_citations": 1
   },
   {
    "s2_id": "15748c0437c3be2e464dfb6aa42d2ff5dbd5d7f7",
@@ -682,7 +728,8 @@
    "doi": "10.48550/arXiv.1907.05008",
    "title": "Understanding the Representation Power of Graph Neural Networks in Learning Graph Topology",
    "year": 2019,
-   "citations": 159
+   "citations": 159,
+   "in_set_citations": 2
   },
   {
    "s2_id": "fc3e99ebc07b3014f6736a6a7b077edf2f1634c0",
@@ -690,7 +737,8 @@
    "doi": "10.48550/arXiv.1907.04931",
    "title": "GraphSAINT: Graph Sampling Based Inductive Learning Method",
    "year": 2019,
-   "citations": 1300
+   "citations": 1300,
+   "in_set_citations": 2
   },
   {
    "s2_id": "7f42da4abfadf9d5a464affe22d0bd4bf21c0edb",
@@ -698,7 +746,8 @@
    "doi": "10.48550/arXiv.1907.03199",
    "title": "What graph neural networks cannot learn: depth vs width",
    "year": 2019,
-   "citations": 358
+   "citations": 358,
+   "in_set_citations": 2
   },
   {
    "s2_id": "03097420a1c4b2500cec6f29740f9d3c2164168f",
@@ -706,7 +755,8 @@
    "doi": "10.48550/arXiv.1906.01629",
    "title": "Exact Combinatorial Optimization with Graph Convolutional Neural Networks",
    "year": 2019,
-   "citations": 743
+   "citations": 743,
+   "in_set_citations": 0
   },
   {
    "s2_id": "012e01b18192c2b825aa62daf93a9a2340db710a",
@@ -714,7 +764,8 @@
    "doi": "10.48550/arXiv.1906.01210",
    "title": "Attributed Graph Clustering via Adaptive Graph Convolution",
    "year": 2019,
-   "citations": 368
+   "citations": 368,
+   "in_set_citations": 1
   },
   {
    "s2_id": "789a7069d1a2d02d784e4821685b216cc63e6ec8",
@@ -722,7 +773,8 @@
    "doi": null,
    "title": "Strategies for Pre-training Graph Neural Networks",
    "year": 2019,
-   "citations": 2086
+   "citations": 2086,
+   "in_set_citations": 3
   },
   {
    "s2_id": "54e6a214c9dca4ba6bb8c5d52e5b219c5ea50e12",
@@ -730,7 +782,8 @@
    "doi": "10.48550/arXiv.1905.12560",
    "title": "On the equivalence between graph isomorphism testing and function approximation with GNNs",
    "year": 2019,
-   "citations": 322
+   "citations": 322,
+   "in_set_citations": 3
   },
   {
    "s2_id": "4ce9c20642dce5eb7930966053a1e3da4ef617f2",
@@ -738,7 +791,8 @@
    "doi": null,
    "title": "Graph Neural Networks Exponentially Lose Expressive Power for Node Classification",
    "year": 2019,
-   "citations": 1035
+   "citations": 1035,
+   "in_set_citations": 0
   },
   {
    "s2_id": "44842bba66366522de782f537d9bc61d8868bf08",
@@ -746,7 +800,8 @@
    "doi": "10.48550/arXiv.1905.09550",
    "title": "Revisiting Graph Neural Networks: All We Have is Low-Pass Filters",
    "year": 2019,
-   "citations": 554
+   "citations": 554,
+   "in_set_citations": 3
   },
   {
    "s2_id": "6d54a70d06fcd2cc34f3d99163c5fc7194106027",
@@ -754,7 +809,8 @@
    "doi": "10.24963/ijcai.2019/551",
    "title": "MR-GNN: Multi-Resolution and Dual Graph Neural Network for Predicting Structured Entity Interactions",
    "year": 2019,
-   "citations": 138
+   "citations": 138,
+   "in_set_citations": 0
   },
   {
    "s2_id": "05c4eb154ad9512a69569c18d68bc4428ee8bb83",
@@ -762,7 +818,8 @@
    "doi": "10.1145/3292500.3330925",
    "title": "Cluster-GCN: An Efficient Algorithm for Training Deep and Large Graph Convolutional Networks",
    "year": 2019,
-   "citations": 1679
+   "citations": 1679,
+   "in_set_citations": 7
   },
   {
    "s2_id": "df2ce576eca0b3db177c83bc6cf0f9fe2c7714f0",
@@ -770,7 +827,8 @@
    "doi": "10.18653/v1/P19-1617",
    "title": "Dynamically Fused Graph Network for Multi-hop Reasoning",
    "year": 2019,
-   "citations": 220
+   "citations": 220,
+   "in_set_citations": 0
   },
   {
    "s2_id": "5728919676a85553b3c3063626c220fe7a5634e4",
@@ -778,7 +836,8 @@
    "doi": "10.18653/v1/P19-1259",
    "title": "Cognitive Graph for Multi-Hop Reading Comprehension at Scale",
    "year": 2019,
-   "citations": 254
+   "citations": 254,
+   "in_set_citations": 1
   },
   {
    "s2_id": "d52961a91f03061c6732a69e292bd1e403e7f8b8",
@@ -786,7 +845,8 @@
    "doi": "10.48550/arXiv.1905.04943",
    "title": "Universal Invariant and Equivariant Graph Neural Networks",
    "year": 2019,
-   "citations": 343
+   "citations": 343,
+   "in_set_citations": 4
   },
   {
    "s2_id": "f1964cc1b343f907462cd7fbfaf88c2679d61f59",
@@ -794,7 +854,8 @@
    "doi": "10.48550/arXiv.1905.05178",
    "title": "Graph U-Nets",
    "year": 2019,
-   "citations": 1411
+   "citations": 1411,
+   "in_set_citations": 2
   },
   {
    "s2_id": "eb70684b4878c2669e43609a01e66fd731948d4e",
@@ -802,7 +863,8 @@
    "doi": "10.1145/3292500.3330956",
    "title": "Stability and Generalization of Graph Convolutional Neural Networks",
    "year": 2019,
-   "citations": 192
+   "citations": 192,
+   "in_set_citations": 4
   },
   {
    "s2_id": "c7fdb033ff15771e9bcea4336135eec171a595f3",
@@ -810,7 +872,8 @@
    "doi": "10.48550/arXiv.1905.10261",
    "title": "Approximation Ratios of Graph Neural Networks for Combinatorial Problems",
    "year": 2019,
-   "citations": 158
+   "citations": 158,
+   "in_set_citations": 3
   },
   {
    "s2_id": "3b7d05fc6e1e0a622f9a8772f4557a166f811698",
@@ -818,7 +881,8 @@
    "doi": "10.18653/v1/P19-1260",
    "title": "Multi-hop Reading Comprehension across Multiple Documents by Reasoning over Heterogeneous Graphs",
    "year": 2019,
-   "citations": 170
+   "citations": 170,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8fb202cdcfec3b0e7ba0e3f88949d6d923b48b2d",
@@ -826,7 +890,8 @@
    "doi": "10.48550/arXiv.1905.13686",
    "title": "Explainability Techniques for Graph Convolutional Networks",
    "year": 2019,
-   "citations": 343
+   "citations": 343,
+   "in_set_citations": 0
   },
   {
    "s2_id": "01cf1d83b7a4983001a50ec274043f53783ee94e",
@@ -834,7 +899,8 @@
    "doi": null,
    "title": "Understanding Attention and Generalization in Graph Neural Networks",
    "year": 2019,
-   "citations": 415
+   "citations": 415,
+   "in_set_citations": 1
   },
   {
    "s2_id": "a48bf0c4239c7db0d36bed98cd4f062f521fe01f",
@@ -842,7 +908,8 @@
    "doi": "10.18653/v1/P19-1304",
    "title": "Cross-lingual Knowledge Graph Alignment via Graph Matching Neural Network",
    "year": 2019,
-   "citations": 277
+   "citations": 277,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ca2e484103e2a9a2dae2fd7dd0519a9324ae876d",
@@ -850,7 +917,8 @@
    "doi": "10.48550/arXiv.1905.13177",
    "title": "Graph Normalizing Flows",
    "year": 2019,
-   "citations": 201
+   "citations": 201,
+   "in_set_citations": 1
   },
   {
    "s2_id": "8ccbd4898fd7cecac6823e7caa15c74fca670fbe",
@@ -858,7 +926,8 @@
    "doi": "10.1145/3292500.3330982",
    "title": "Graph Convolutional Networks with EigenPooling",
    "year": 2019,
-   "citations": 372
+   "citations": 372,
+   "in_set_citations": 0
   },
   {
    "s2_id": "b85c74900ff716119f51852146de7a3d7d43230e",
@@ -866,7 +935,8 @@
    "doi": "10.48550/arXiv.1904.12787",
    "title": "Graph Matching Networks for Learning the Similarity of Graph Structured Objects",
    "year": 2019,
-   "citations": 742
+   "citations": 742,
+   "in_set_citations": 2
   },
   {
    "s2_id": "ee8b1603c79a4f9c3bdc0d6633b595aa93ff3a0f",
@@ -874,7 +944,8 @@
    "doi": "10.48550/arXiv.1904.08082",
    "title": "Self-Attention Graph Pooling",
    "year": 2019,
-   "citations": 1420
+   "citations": 1420,
+   "in_set_citations": 4
   },
   {
    "s2_id": "9f91568d8ec72c417d9146a551b61e69ccf1f848",
@@ -882,7 +953,8 @@
    "doi": "10.48550/arXiv.1904.07785",
    "title": "Graph Wavelet Neural Network",
    "year": 2019,
-   "citations": 411
+   "citations": 411,
+   "in_set_citations": 3
   },
   {
    "s2_id": "4e7dd1e79f0f13650b2612325e6ba8d206dc04fb",
@@ -890,7 +962,8 @@
    "doi": "10.1109/ICCV.2019.00936",
    "title": "DeepGCNs: Can GCNs Go As Deep As CNNs?",
    "year": 2019,
-   "citations": 1699
+   "citations": 1699,
+   "in_set_citations": 4
   },
   {
    "s2_id": "03ed44b85886a7a95d1533fb1d1a142e60ae292c",
@@ -898,7 +971,8 @@
    "doi": "10.1145/3308558.3313442",
    "title": "Dual Graph Attention Networks for Deep Latent Representation of Multifaceted Social Effects in Recommender Systems",
    "year": 2019,
-   "citations": 367
+   "citations": 367,
+   "in_set_citations": 0
   },
   {
    "s2_id": "00b7efbf14a54cced4b9f19e663b70ffbd01324b",
@@ -906,7 +980,8 @@
    "doi": "10.1145/3308558.3313562",
    "title": "Heterogeneous Graph Attention Network",
    "year": 2019,
-   "citations": 3661
+   "citations": 3661,
+   "in_set_citations": 7
   },
   {
    "s2_id": "a9095b37c70554b7db13005241c146f5adde4c69",
@@ -914,7 +989,8 @@
    "doi": "10.48550/arXiv.1903.02428",
    "title": "Fast Graph Representation Learning with PyTorch Geometric",
    "year": 2019,
-   "citations": 6109
+   "citations": 6109,
+   "in_set_citations": 12
   },
   {
    "s2_id": "798fb46c42578b1fce470161f86e07a7d1d389d7",
@@ -922,7 +998,8 @@
    "doi": "10.1145/3308558.3313508",
    "title": "GraphVite: A High-Performance CPU-GPU Hybrid System for Node Embedding",
    "year": 2019,
-   "citations": 131
+   "citations": 131,
+   "in_set_citations": 1
   },
   {
    "s2_id": "362e416c5f55b056a6c5930d55d8e3588efce9b9",
@@ -930,7 +1007,8 @@
    "doi": "10.48550/arXiv.1902.10191",
    "title": "EvolveGCN: Evolving Graph Convolutional Networks for Dynamic Graphs",
    "year": 2019,
-   "citations": 1794
+   "citations": 1794,
+   "in_set_citations": 1
   },
   {
    "s2_id": "70f7cd54b5918aed60c3d8c3a8e4aa7e8d634c41",
@@ -938,7 +1016,8 @@
    "doi": "10.14778/3352063.3352127",
    "title": "AliGraph: A Comprehensive Graph Neural Network Platform",
    "year": 2019,
-   "citations": 482
+   "citations": 482,
+   "in_set_citations": 1
   },
   {
    "s2_id": "7e71eedb078181873a56f2adcfef9dddaeb95602",
@@ -946,7 +1025,8 @@
    "doi": "10.48550/arXiv.1902.07153",
    "title": "Simplifying Graph Convolutional Networks",
    "year": 2019,
-   "citations": 4283
+   "citations": 4283,
+   "in_set_citations": 9
   },
   {
    "s2_id": "398d6f4432e6aa7acf21c0bbaaebac48998faad3",
@@ -954,7 +1034,8 @@
    "doi": "10.1145/3308558.3313488",
    "title": "Graph Neural Networks for Social Recommendation",
    "year": 2019,
-   "citations": 2505
+   "citations": 2505,
+   "in_set_citations": 2
   },
   {
    "s2_id": "b7a6b7adafd01e939c9266083dfba9edea88846c",
@@ -962,7 +1043,8 @@
    "doi": "10.48550/arXiv.1901.09342",
    "title": "On the Universality of Invariant Networks",
    "year": 2019,
-   "citations": 283
+   "citations": 283,
+   "in_set_citations": 5
   },
   {
    "s2_id": "53bc1dd1dbfa61bcb5bba6fcaee3f2c2323a0f49",
@@ -970,7 +1052,8 @@
    "doi": "10.1145/3314148.3314357",
    "title": "Unveiling the potential of Graph Neural Networks for network modeling and optimization in SDN",
    "year": 2019,
-   "citations": 237
+   "citations": 237,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8532da1509610d5770c01f5180ba8788d21f4745",
@@ -978,7 +1061,8 @@
    "doi": "10.1145/3292500.3330958",
    "title": "Graph Transformation Policy Network for Chemical Reaction Prediction",
    "year": 2018,
-   "citations": 186
+   "citations": 186,
+   "in_set_citations": 1
   },
   {
    "s2_id": "30b38ca8151bbd5a5ff45bce94297d1248ff58b5",
@@ -986,7 +1070,8 @@
    "doi": "10.48550/arXiv.1812.04202",
    "title": "Deep Learning on Graphs: A Survey",
    "year": 2018,
-   "citations": 1680
+   "citations": 1680,
+   "in_set_citations": 4
   },
   {
    "s2_id": "80d65eda89a4e5472f95e5a304604c80866d8748",
@@ -994,7 +1079,8 @@
    "doi": "10.1016/j.neunet.2018.08.010",
    "title": "The Vapnik-Chervonenkis dimension of graph and recursive neural networks",
    "year": 2018,
-   "citations": 130
+   "citations": 130,
+   "in_set_citations": 3
   },
   {
    "s2_id": "c2d40522eaa5523d67a0de5e4098e7031fdccb3d",
@@ -1002,7 +1088,8 @@
    "doi": "10.48550/arXiv.1811.05868",
    "title": "Pitfalls of Graph Neural Network Evaluation",
    "year": 2018,
-   "citations": 2002
+   "citations": 2002,
+   "in_set_citations": 12
   },
   {
    "s2_id": "ad08da5951437c117551a63c2f8b943bee2029ce",
@@ -1010,7 +1097,8 @@
    "doi": null,
    "title": "Out of the Box: Reasoning with Graph Convolution Nets for Factual Visual Question Answering",
    "year": 2018,
-   "citations": 176
+   "citations": 176,
+   "in_set_citations": 2
   },
   {
    "s2_id": "36011ae319059d9da156aa42f3f03391992bdda8",
@@ -1018,7 +1106,8 @@
    "doi": "10.1088/1742-5468/ab3456",
    "title": "Mean-field theory of graph neural networks in graph partitioning",
    "year": 2018,
-   "citations": 62
+   "citations": 62,
+   "in_set_citations": 3
   },
   {
    "s2_id": "d77c0e84972c256a8922b952b04330e369f65f09",
@@ -1026,7 +1115,8 @@
    "doi": "10.48550/arXiv.1810.10659",
    "title": "Combinatorial Optimization with Graph Convolutional Networks and Guided Tree Search",
    "year": 2018,
-   "citations": 590
+   "citations": 590,
+   "in_set_citations": 5
   },
   {
    "s2_id": "7751291fa0760de5548b58689e69e20b5005ebbd",
@@ -1034,7 +1124,8 @@
    "doi": "10.1145/3269206.3269269",
    "title": "Incorporating Corporation Relationship via Graph Convolutional Neural Networks for Stock Price Prediction",
    "year": 2018,
-   "citations": 280
+   "citations": 280,
+   "in_set_citations": 1
   },
   {
    "s2_id": "6ea57a2aea08ce0628c93f77bdc24c2f3e9cc6da",
@@ -1042,7 +1133,8 @@
    "doi": "10.48550/arXiv.1810.02244",
    "title": "Weisfeiler and Leman Go Neural: Higher-order Graph Neural Networks",
    "year": 2018,
-   "citations": 2227
+   "citations": 2227,
+   "in_set_citations": 11
   },
   {
    "s2_id": "62ed9bf1d83c8db1f9cbf92ea2f57ea90ef683d9",
@@ -1050,7 +1142,8 @@
    "doi": "10.48550/arXiv.1810.00826",
    "title": "How Powerful are Graph Neural Networks?",
    "year": 2018,
-   "citations": 11073
+   "citations": 11073,
+   "in_set_citations": 32
   },
   {
    "s2_id": "6541afa4b4061a7d5c8387514bedea9dc249fd80",
@@ -1058,7 +1151,8 @@
    "doi": "10.48550/arXiv.1812.09902",
    "title": "Invariant and Equivariant Graph Networks",
    "year": 2018,
-   "citations": 676
+   "citations": 676,
+   "in_set_citations": 7
   },
   {
    "s2_id": "ac225094aab9e7b629bc5b3343e026dea0200c70",
@@ -1066,7 +1160,8 @@
    "doi": null,
    "title": "Predict then Propagate: Graph Neural Networks meet Personalized PageRank",
    "year": 2018,
-   "citations": 2288
+   "citations": 2288,
+   "in_set_citations": 8
   },
   {
    "s2_id": "967a21a111757d6af7f7a25ca7ea2bdf6d505098",
@@ -1074,7 +1169,8 @@
    "doi": "10.48550/arXiv.1809.10341",
    "title": "Deep Graph Infomax",
    "year": 2018,
-   "citations": 3259
+   "citations": 3259,
+   "in_set_citations": 14
   },
   {
    "s2_id": "4930de1aff4b1948157a15ac9cdb02364bee97bb",
@@ -1082,7 +1178,8 @@
    "doi": "10.18653/v1/D18-1244",
    "title": "Graph Convolution over Pruned Dependency Trees Improves Relation Extraction",
    "year": 2018,
-   "citations": 815
+   "citations": 815,
+   "in_set_citations": 6
   },
   {
    "s2_id": "510d98681e5e85fb1265513728f16e2543ae1b4b",
@@ -1090,7 +1187,8 @@
    "doi": "10.48550/arXiv.1809.09401",
    "title": "Hypergraph Neural Networks",
    "year": 2018,
-   "citations": 2441
+   "citations": 2441,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6f0637f44ac481905d732be7a2e15d8f699aeeb3",
@@ -1098,7 +1196,8 @@
    "doi": "10.18653/v1/D18-1156",
    "title": "Jointly Multiple Events Extraction via Attention-based Graph Information Aggregation",
    "year": 2018,
-   "citations": 376
+   "citations": 376,
+   "in_set_citations": 1
   },
   {
    "s2_id": "340e8aaf9b83a29072b9485e7f99d4a9e80a574b",
@@ -1106,7 +1205,8 @@
    "doi": "10.1007/978-3-319-99978-4_16",
    "title": "Inductive-Transductive Learning with Graph Neural Networks",
    "year": 2018,
-   "citations": 65
+   "citations": 65,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6017e81c5ede6c38b306a3df9738aeb04baa7619",
@@ -1114,7 +1214,8 @@
    "doi": "10.48550/arXiv.1809.05679",
    "title": "Graph Convolutional Networks for Text Classification",
    "year": 2018,
-   "citations": 2191
+   "citations": 2191,
+   "in_set_citations": 4
   },
   {
    "s2_id": "49916b6b10a81eb4316161f9b18005080311da10",
@@ -1122,7 +1223,8 @@
    "doi": "10.48550/arXiv.1809.04379",
    "title": "Bayesian Semi-supervised Learning with Graph Gaussian Processes",
    "year": 2018,
-   "citations": 94
+   "citations": 94,
+   "in_set_citations": 0
   },
   {
    "s2_id": "68030c396dc2c02ffe1232f4cb177b9da93662d1",
@@ -1130,7 +1232,8 @@
    "doi": "10.48550/arXiv.1809.02630",
    "title": "Constrained Generation of Semantically Valid Graphs via Regularizing Variational Autoencoders",
    "year": 2018,
-   "citations": 229
+   "citations": 229,
+   "in_set_citations": 2
   },
   {
    "s2_id": "50900bc8faf0e57b65c85dd3e9e95fe3f53623a3",
@@ -1138,7 +1241,8 @@
    "doi": "10.48550/arXiv.1809.02040",
    "title": "Exploring Graph-structured Passage Representation for Multi-hop Reading Comprehension with Graph Neural Networks",
    "year": 2018,
-   "citations": 114
+   "citations": 114,
+   "in_set_citations": 4
   },
   {
    "s2_id": "abfa95058fa50c55a0b923a6c35830f470c125ad",
@@ -1146,7 +1250,8 @@
    "doi": "10.48550/arXiv.1809.05343",
    "title": "Adaptive Sampling Towards Fast Graph Representation Learning",
    "year": 2018,
-   "citations": 558
+   "citations": 558,
+   "in_set_citations": 8
   },
   {
    "s2_id": "9755ffeea42c6100aff1050e5759d94ed42336b3",
@@ -1154,7 +1259,8 @@
    "doi": "10.18653/v1/N19-1240",
    "title": "Question Answering by Reasoning Across Documents with Graph Convolutional Networks",
    "year": 2018,
-   "citations": 244
+   "citations": 244,
+   "in_set_citations": 3
   },
   {
    "s2_id": "749c00144b6a005f0fbe3ee8cc07e0090a45f7b8",
@@ -1162,7 +1268,8 @@
    "doi": "10.18653/v1/D18-1246",
    "title": "N-ary Relation Extraction using Graph-State LSTM",
    "year": 2018,
-   "citations": 173
+   "citations": 173,
+   "in_set_citations": 2
   },
   {
    "s2_id": "4ce19e59b6c99b960df645d753fd29d2ccd9b7b4",
@@ -1170,7 +1277,8 @@
    "doi": "10.48550/arXiv.1808.07962",
    "title": "Learning Human-Object Interactions by Graph Parsing Neural Networks",
    "year": 2018,
-   "citations": 601
+   "citations": 601,
+   "in_set_citations": 4
   },
   {
    "s2_id": "9801763d1acb87fd7e421adaa7ff7a00527c8d6c",
@@ -1178,7 +1286,8 @@
    "doi": "10.1109/ICDM.2018.00113",
    "title": "Signed Graph Convolutional Networks",
    "year": 2018,
-   "citations": 354
+   "citations": 354,
+   "in_set_citations": 5
   },
   {
    "s2_id": "c8865b6184877fce2873a448d32c1bfd5ba685f2",
@@ -1186,7 +1295,8 @@
    "doi": "10.48550/arXiv.1808.06354",
    "title": "Signed Graph Convolutional Network",
    "year": 2018,
-   "citations": 52
+   "citations": 52,
+   "in_set_citations": 4
   },
   {
    "s2_id": "a79ee3eeb567a1758a081b6965013bca0de5acfc",
@@ -1194,7 +1304,8 @@
    "doi": "10.48550/arXiv.1808.06099",
    "title": "Multi-dimensional Graph Convolutional Networks",
    "year": 2018,
-   "citations": 125
+   "citations": 125,
+   "in_set_citations": 3
   },
   {
    "s2_id": "fe4f2e1d5fa6b634b039066307b756295dda580f",
@@ -1202,7 +1313,8 @@
    "doi": "10.1109/ICPR.2018.8545310",
    "title": "Learning Graph Distances with Message Passing Neural Networks",
    "year": 2018,
-   "citations": 41
+   "citations": 41,
+   "in_set_citations": 0
   },
   {
    "s2_id": "cc23c580b7d8063415fb6eb512053d1079b849de",
@@ -1210,7 +1322,8 @@
    "doi": "10.1145/3363574",
    "title": "Attention Models in Graphs",
    "year": 2018,
-   "citations": 173
+   "citations": 173,
+   "in_set_citations": 3
   },
   {
    "s2_id": "d5aefe86b1ba8c773a6bd0e84812ace161b8c0db",
@@ -1218,7 +1331,8 @@
    "doi": "10.1145/3219819.3219947",
    "title": "Large-Scale Learnable Graph Convolutional Networks",
    "year": 2018,
-   "citations": 671
+   "citations": 671,
+   "in_set_citations": 7
   },
   {
    "s2_id": "dbf125bfe07856a63d4aab612c0063fc8c7b6484",
@@ -1226,7 +1340,8 @@
    "doi": "10.1145/3219819.3220000",
    "title": "Learning Deep Network Representations with Adversarially Regularized Autoencoders",
    "year": 2018,
-   "citations": 192
+   "citations": 192,
+   "in_set_citations": 2
   },
   {
    "s2_id": "e9e0f9477f0bafb5016d7af525515724e71509a0",
@@ -1234,7 +1349,8 @@
    "doi": "10.1145/3219819.3220068",
    "title": "Deep Recursive Network Embedding with Regular Equivalence",
    "year": 2018,
-   "citations": 181
+   "citations": 181,
+   "in_set_citations": 2
   },
   {
    "s2_id": "0132b27e3681ce910ae74643e33a53b74bd5f5c7",
@@ -1242,7 +1358,8 @@
    "doi": null,
    "title": "Learning Steady-States of Iterative Algorithms over Graphs",
    "year": 2018,
-   "citations": 226
+   "citations": 226,
+   "in_set_citations": 6
   },
   {
    "s2_id": "c30862bbfcf7f37a7c2c8054a31d5044e2ba898a",
@@ -1250,7 +1367,8 @@
    "doi": "10.24963/ijcai.2018/142",
    "title": "Deep Reasoning with Knowledge Graph for Social Relationship Understanding",
    "year": 2018,
-   "citations": 202
+   "citations": 202,
+   "in_set_citations": 0
   },
   {
    "s2_id": "0ab4435cb34988c9a31aadf4546d1d475ba3c42e",
@@ -1258,7 +1376,8 @@
    "doi": "10.24963/ijcai.2018/296",
    "title": "Active Discriminative Network Representation Learning",
    "year": 2018,
-   "citations": 98
+   "citations": 98,
+   "in_set_citations": 1
   },
   {
    "s2_id": "f11198dc277af1c5547ab3ae8d562fc8c16a7c70",
@@ -1266,7 +1385,8 @@
    "doi": "10.18653/v1/P18-1026",
    "title": "Graph-to-Sequence Learning using Gated Graph Neural Networks",
    "year": 2018,
-   "citations": 353
+   "citations": 353,
+   "in_set_citations": 2
   },
   {
    "s2_id": "d18b48f77eb5c517a6d2c1fa434d2952a1b0a825",
@@ -1274,7 +1394,8 @@
    "doi": "10.48550/arXiv.1806.08804",
    "title": "Hierarchical Graph Representation Learning with Differentiable Pooling",
    "year": 2018,
-   "citations": 2687
+   "citations": 2687,
+   "in_set_citations": 28
   },
   {
    "s2_id": "5aea95e1ae78a66474051a330ded374e199b658c",
@@ -1282,7 +1403,8 @@
    "doi": "10.48550/arXiv.1806.03536",
    "title": "Representation Learning on Graphs with Jumping Knowledge Networks",
    "year": 2018,
-   "citations": 2641
+   "citations": 2641,
+   "in_set_citations": 22
   },
   {
    "s2_id": "d9f836a2062864e4808e12224e2286a353498202",
@@ -1290,7 +1412,8 @@
    "doi": "10.48550/arXiv.1806.02473",
    "title": "Graph Convolutional Policy Network for Goal-Directed Molecular Graph Generation",
    "year": 2018,
-   "citations": 1093
+   "citations": 1093,
+   "in_set_citations": 9
   },
   {
    "s2_id": "6c96c2d4a3fbd572fef2d59cb856521ee1746789",
@@ -1298,7 +1421,8 @@
    "doi": "10.1145/3219819.3219890",
    "title": "Graph Convolutional Neural Networks for Web-Scale Recommender Systems",
    "year": 2018,
-   "citations": 4415
+   "citations": 4415,
+   "in_set_citations": 27
   },
   {
    "s2_id": "7f77058976e2fe75e98280371962c43d98c98321",
@@ -1306,7 +1430,8 @@
    "doi": "10.48550/arXiv.1806.02371",
    "title": "Adversarial Attack on Graph Structured Data",
    "year": 2018,
-   "citations": 934
+   "citations": 934,
+   "in_set_citations": 3
   },
   {
    "s2_id": "3a58efcc4558727cc5c131c44923635da4524f33",
@@ -1314,7 +1439,8 @@
    "doi": "10.48550/arXiv.1806.01261",
    "title": "Relational inductive biases, deep learning, and graph networks",
    "year": 2018,
-   "citations": 3976
+   "citations": 3976,
+   "in_set_citations": 19
   },
   {
    "s2_id": "4a18affba68096f53a8a884e4a9ebd34e65d305f",
@@ -1322,7 +1448,8 @@
    "doi": "10.48550/arXiv.1806.01203",
    "title": "Relational inductive bias for physical construction in humans and machines",
    "year": 2018,
-   "citations": 125
+   "citations": 125,
+   "in_set_citations": 1
   },
   {
    "s2_id": "43879cf527f4918955fd55128baa6745174d8555",
@@ -1330,7 +1457,8 @@
    "doi": "10.48550/arXiv.1806.01242",
    "title": "Graph networks as learnable physics engines for inference and control",
    "year": 2018,
-   "citations": 714
+   "citations": 714,
+   "in_set_citations": 6
   },
   {
    "s2_id": "fd77bd8601a743a4705863010129345f1b15379f",
@@ -1338,7 +1466,8 @@
    "doi": "10.1109/DSW.2018.8439919",
    "title": "REVISED NOTE ON LEARNING QUADRATIC ASSIGNMENT WITH GRAPH NEURAL NETWORKS",
    "year": 2018,
-   "citations": 94
+   "citations": 94,
+   "in_set_citations": 1
   },
   {
    "s2_id": "6ac33d3dcecbed17580509a34bccdff2425f7ed8",
@@ -1346,7 +1475,8 @@
    "doi": "10.48550/arXiv.1806.07243",
    "title": "Learning Conditioned Graph Structures for Interpretable Visual Question Answering",
    "year": 2018,
-   "citations": 267
+   "citations": 267,
+   "in_set_citations": 0
   },
   {
    "s2_id": "def1049b5aae96c8e1eab0ca58d77ac9c2f0e3e9",
@@ -1354,7 +1484,8 @@
    "doi": "10.48550/arXiv.1805.11973",
    "title": "MolGAN: An implicit generative model for small molecular graphs",
    "year": 2018,
-   "citations": 1166
+   "citations": 1166,
+   "in_set_citations": 5
   },
   {
    "s2_id": "8f61c28cd63372e03e303714f3cb726ad79a6d62",
@@ -1362,7 +1493,8 @@
    "doi": "10.1109/CVPR.2019.01175",
    "title": "Rethinking Knowledge Graph Propagation for Zero-Shot Learning",
    "year": 2018,
-   "citations": 346
+   "citations": 346,
+   "in_set_citations": 2
   },
   {
    "s2_id": "6c44f8e62d824bcda4f291c679a5518bbd4225f6",
@@ -1370,7 +1502,8 @@
    "doi": "10.1145/3219819.3220078",
    "title": "Adversarial Attacks on Neural Networks for Graph Data",
    "year": 2018,
-   "citations": 1370
+   "citations": 1370,
+   "in_set_citations": 6
   },
   {
    "s2_id": "b4812702a7c1c47e2af34d8752b2103505089fc2",
@@ -1378,7 +1511,8 @@
    "doi": "10.18653/v1/P18-1150",
    "title": "A Graph-to-Sequence Model for AMR-to-Text Generation",
    "year": 2018,
-   "citations": 268
+   "citations": 268,
+   "in_set_citations": 4
   },
   {
    "s2_id": "3e79a574d776c46bbe6d34f41b1e83b5d0f698f2",
@@ -1386,7 +1520,8 @@
    "doi": "10.18653/v1/P18-1030",
    "title": "Sentence-State LSTM for Text Representation",
    "year": 2018,
-   "citations": 228
+   "citations": 228,
+   "in_set_citations": 4
   },
   {
    "s2_id": "d81fc968196e06ccafd7ea4c008b13e1cad1be64",
@@ -1394,7 +1529,8 @@
    "doi": "10.1609/aaai.v32i1.11782",
    "title": "An End-to-End Deep Learning Architecture for Graph Classification",
    "year": 2018,
-   "citations": 1776
+   "citations": 1776,
+   "in_set_citations": 17
   },
   {
    "s2_id": "af0cf9da53bf3e1e6d349faed14cb68ad71aa2a4",
@@ -1402,7 +1538,8 @@
    "doi": "10.1609/aaai.v32i1.12039",
    "title": "Graph Convolutional Networks With Argument-Aware Pooling for Event Detection",
    "year": 2018,
-   "citations": 391
+   "citations": 391,
+   "in_set_citations": 3
   },
   {
    "s2_id": "6411da05a0e6f3e38bcac0ce57c28038ff08081c",
@@ -1410,7 +1547,8 @@
    "doi": "10.18653/v1/N18-2078",
    "title": "Exploiting Semantics in Neural Machine Translation with Graph Convolutional Networks",
    "year": 2018,
-   "citations": 199
+   "citations": 199,
+   "in_set_citations": 3
   },
   {
    "s2_id": "4fbb6d1090bfdcf1535b4a4ba1f883f1e121704d",
@@ -1418,7 +1556,8 @@
    "doi": "10.18653/v1/P18-1187",
    "title": "Semi-supervised User Geolocation via Graph Convolutional Networks",
    "year": 2018,
-   "citations": 176
+   "citations": 176,
+   "in_set_citations": 3
   },
   {
    "s2_id": "a1a197449aeca81a39cb2213b41cef4831d6983e",
@@ -1426,7 +1565,8 @@
    "doi": "10.1145/3178876.3186005",
    "title": "Large-Scale Hierarchical Text Classification with Recursively Regularized Deep Graph-CNN",
    "year": 2018,
-   "citations": 444
+   "citations": 444,
+   "in_set_citations": 3
   },
   {
    "s2_id": "b075c4d8f0f5c89f4d48c42cd74dcff6c7fe6c50",
@@ -1434,7 +1574,8 @@
    "doi": "10.1145/3178876.3186106",
    "title": "Deep Collective Classification in Heterogeneous Information Networks",
    "year": 2018,
-   "citations": 131
+   "citations": 131,
+   "in_set_citations": 2
   },
   {
    "s2_id": "d0b66e82f9386c16c489fb5e4bb5fa01a2da754b",
@@ -1442,7 +1583,8 @@
    "doi": "10.1145/3178876.3186116",
    "title": "Dual Graph Convolutional Networks for Graph-Based Semi-Supervised Classification",
    "year": 2018,
-   "citations": 453
+   "citations": 453,
+   "in_set_citations": 4
   },
   {
    "s2_id": "57c36f13b188816051a27478e2f56bb284f4fb13",
@@ -1450,7 +1592,8 @@
    "doi": "10.48550/arXiv.1803.11189",
    "title": "Iterative Visual Reasoning Beyond Convolutions",
    "year": 2018,
-   "citations": 261
+   "citations": 261,
+   "in_set_citations": 2
   },
   {
    "s2_id": "eaf5b3a28606da5014d5c3d106b2fc4306933808",
@@ -1458,7 +1601,8 @@
    "doi": "10.48550/arXiv.1803.10459",
    "title": "Graphite: Iterative Generative Modeling of Graphs",
    "year": 2018,
-   "citations": 340
+   "citations": 340,
+   "in_set_citations": 3
   },
   {
    "s2_id": "2a84d8ab268b01d50a079fe1af27215cf6dbc910",
@@ -1466,7 +1610,8 @@
    "doi": "10.48550/arXiv.1803.08475",
    "title": "Attention Solves Your TSP",
    "year": 2018,
-   "citations": 58
+   "citations": 58,
+   "in_set_citations": 2
   },
   {
    "s2_id": "ff65e3bf34e892ef75d91c5e3d7294e0b64d867d",
@@ -1474,7 +1619,8 @@
    "doi": "10.48550/arXiv.1803.08035",
    "title": "Zero-Shot Recognition via Semantic Embeddings and Knowledge Graphs",
    "year": 2018,
-   "citations": 650
+   "citations": 650,
+   "in_set_citations": 3
   },
   {
    "s2_id": "c097be22f1e87a846385047346b73610d91fea4e",
@@ -1482,7 +1628,8 @@
    "doi": "10.48550/arXiv.1803.07294",
    "title": "GaAN: Gated Attention Networks for Learning on Large and Spatiotemporal Graphs",
    "year": 2018,
-   "citations": 653
+   "citations": 653,
+   "in_set_citations": 10
   },
   {
    "s2_id": "2fed2886d6de407ce4883294058726fa591d3153",
@@ -1490,7 +1637,8 @@
    "doi": "10.48550/arXiv.1803.07066",
    "title": "Learning Region Features for Object Detection",
    "year": 2018,
-   "citations": 82
+   "citations": 82,
+   "in_set_citations": 0
   },
   {
    "s2_id": "dcd5b17b26c028b574cfcadd0d4e47b8d169ce5c",
@@ -1498,7 +1646,8 @@
    "doi": "10.48550/arXiv.1803.00816",
    "title": "NetGAN: Generating Graphs via Random Walks",
    "year": 2018,
-   "citations": 440
+   "citations": 440,
+   "in_set_citations": 6
   },
   {
    "s2_id": "e1cef464322243feb12ac3f81873c912e071a1a6",
@@ -1506,7 +1655,8 @@
    "doi": null,
    "title": "GraphRNN: Generating Realistic Graphs with Deep Auto-regressive Models",
    "year": 2018,
-   "citations": 1103
+   "citations": 1103,
+   "in_set_citations": 9
   },
   {
    "s2_id": "83b44a37ddf121e660c873e207c2909b79f23469",
@@ -1514,7 +1664,8 @@
    "doi": "10.1109/TITS.2019.2950416",
    "title": "Traffic Graph Convolutional Recurrent Neural Network: A Deep Learning Framework for Network-Scale Traffic Learning and Forecasting",
    "year": 2018,
-   "citations": 942
+   "citations": 942,
+   "in_set_citations": 1
   },
   {
    "s2_id": "249408527106d7595d45dd761dd53c83e5a02613",
@@ -1522,7 +1673,8 @@
    "doi": null,
    "title": "NerveNet: Learning Structured Policy with Graph Neural Networks",
    "year": 2018,
-   "citations": 352
+   "citations": 352,
+   "in_set_citations": 5
   },
   {
    "s2_id": "fe257027193ea4a74fdab99d7509ce4002ad7de6",
@@ -1530,7 +1682,8 @@
    "doi": "10.48550/arXiv.1802.03685",
    "title": "Learning a SAT Solver from Single-Bit Supervision",
    "year": 2018,
-   "citations": 530
+   "citations": 530,
+   "in_set_citations": 4
   },
   {
    "s2_id": "046c4276b72e21731150c0655519ec717d8f5bad",
@@ -1538,7 +1691,8 @@
    "doi": "10.1093/bioinformatics/bty294",
    "title": "Modeling polypharmacy side effects with graph convolutional networks",
    "year": 2018,
-   "citations": 1536
+   "citations": 1536,
+   "in_set_citations": 10
   },
   {
    "s2_id": "e156edf6d11dc19580c2e70940645fb107893817",
@@ -1546,7 +1700,8 @@
    "doi": "10.48550/arXiv.1802.07007",
    "title": "High-Order Graph Convolutional Recurrent Neural Network: A Deep Learning Framework for Network-Scale Traffic Learning and Forecasting",
    "year": 2018,
-   "citations": 82
+   "citations": 82,
+   "in_set_citations": 2
   },
   {
    "s2_id": "2503dff90685857ce7295e37d0045e2eef41c8b8",
@@ -1554,7 +1709,8 @@
    "doi": "10.48550/arXiv.1801.10247",
    "title": "FastGCN: Fast Learning with Graph Convolutional Networks via Importance Sampling",
    "year": 2018,
-   "citations": 1816
+   "citations": 1816,
+   "in_set_citations": 24
   },
   {
    "s2_id": "e1799aaf23c12af6932dc0ef3dfb1638f01413d1",
@@ -1562,7 +1718,8 @@
    "doi": "10.1145/3326362",
    "title": "Dynamic Graph CNN for Learning on Point Clouds",
    "year": 2018,
-   "citations": 8361
+   "citations": 8361,
+   "in_set_citations": 7
   },
   {
    "s2_id": "efeaa6e3114d6d6ae5c3041b66ac9a9ae9bf52bf",
@@ -1570,7 +1727,8 @@
    "doi": "10.48550/arXiv.1801.07455",
    "title": "Spatial Temporal Graph Convolutional Networks for Skeleton-Based Action Recognition",
    "year": 2018,
-   "citations": 5902
+   "citations": 5902,
+   "in_set_citations": 3
   },
   {
    "s2_id": "36652428740cd30d245d55889f01a7fb04a91c93",
@@ -1578,7 +1736,8 @@
    "doi": "10.48550/arXiv.1801.07606",
    "title": "Deeper Insights into Graph Convolutional Networks for Semi-Supervised Learning",
    "year": 2018,
-   "citations": 3869
+   "citations": 3869,
+   "in_set_citations": 17
   },
   {
    "s2_id": "51a2bc2e8fb8ed47a085df33dd965e57335080a0",
@@ -1586,7 +1745,8 @@
    "doi": "10.48550/arXiv.1801.03226",
    "title": "Adaptive Graph Convolutional Neural Networks",
    "year": 2018,
-   "citations": 888
+   "citations": 888,
+   "in_set_citations": 4
   },
   {
    "s2_id": "62a90fbb0dc2f4c2cb777aa43dce2ae872fede2c",
@@ -1594,7 +1754,8 @@
    "doi": "10.1109/TBDATA.2018.2850013",
    "title": "Network Representation Learning: A Survey",
    "year": 2017,
-   "citations": 705
+   "citations": 705,
+   "in_set_citations": 3
   },
   {
    "s2_id": "6a0aaefce8a27a8727d896fa444ba27558b2d381",
@@ -1602,7 +1763,8 @@
    "doi": "10.48550/arXiv.1711.11575",
    "title": "Relation Networks for Object Detection",
    "year": 2017,
-   "citations": 1397
+   "citations": 1397,
+   "in_set_citations": 3
   },
   {
    "s2_id": "7a2e527b6d51071a54aac7a8bdb56ca735a1f78b",
@@ -1610,7 +1772,8 @@
    "doi": "10.48550/arXiv.1711.09869",
    "title": "Large-Scale Point Cloud Semantic Segmentation with Superpoint Graphs",
    "year": 2017,
-   "citations": 1542
+   "citations": 1542,
+   "in_set_citations": 1
   },
   {
    "s2_id": "ce840188f3395815201b7da49f9bb40d24fc046a",
@@ -1618,7 +1781,8 @@
    "doi": "10.48550/arXiv.1711.08752",
    "title": "A Survey on Network Embedding",
    "year": 2017,
-   "citations": 1203
+   "citations": 1203,
+   "in_set_citations": 10
   },
   {
    "s2_id": "8899094797e82c5c185a0893896320ef77f60e64",
@@ -1626,7 +1790,8 @@
    "doi": "10.48550/arXiv.1711.07971",
    "title": "Non-local Neural Networks",
    "year": 2017,
-   "citations": 10804
+   "citations": 10804,
+   "in_set_citations": 3
   },
   {
    "s2_id": "34273979fd2a62fd7b49ee6d14a925864ff94e74",
@@ -1634,7 +1799,8 @@
    "doi": null,
    "title": "Recurrent Relational Networks",
    "year": 2017,
-   "citations": 191
+   "citations": 191,
+   "in_set_citations": 1
   },
   {
    "s2_id": "17a8dd804ff254662cea2450c25dfa0bb7adceb2",
@@ -1642,7 +1808,8 @@
    "doi": "10.48550/arXiv.1711.06526",
    "title": "Multi-label Zero-Shot Learning with Structured Knowledge Graphs",
    "year": 2017,
-   "citations": 311
+   "citations": 311,
+   "in_set_citations": 0
   },
   {
    "s2_id": "9eb4fde851c69a35c2010ecae9d529ae4c495626",
@@ -1650,7 +1817,8 @@
    "doi": "10.48550/arXiv.1711.05859",
    "title": "Hybrid Approach of Relation Network and Localized Graph Convolutional Filtering for Breast Cancer Subtype Classification",
    "year": 2017,
-   "citations": 196
+   "citations": 196,
+   "in_set_citations": 1
   },
   {
    "s2_id": "c751ab01aedc2888a7fe6e8b4f77ab1afa94072f",
@@ -1658,7 +1826,8 @@
    "doi": null,
    "title": "Protein Interface Prediction using Graph Convolutional Networks",
    "year": 2017,
-   "citations": 892
+   "citations": 892,
+   "in_set_citations": 13
   },
   {
    "s2_id": "572a1f77306e160c3893299c18f3ed862fb5f6d9",
@@ -1666,7 +1835,8 @@
    "doi": "10.48550/arXiv.1711.04043",
    "title": "Few-Shot Learning with Graph Neural Networks",
    "year": 2017,
-   "citations": 1461
+   "citations": 1461,
+   "in_set_citations": 7
   },
   {
    "s2_id": "e6ea85add58fb25448042edb9af16f0d955c17da",
@@ -1674,7 +1844,8 @@
    "doi": "10.1145/3132847.3132967",
    "title": "MGAE: Marginalized Graph Autoencoder for Graph Clustering",
    "year": 2017,
-   "citations": 543
+   "citations": 543,
+   "in_set_citations": 6
   },
   {
    "s2_id": "5f1d429ba574581ac14effe3ebab654a57dc0e39",
@@ -1682,7 +1853,8 @@
    "doi": "10.48550/arXiv.1711.00740",
    "title": "Learning to Represent Programs with Graphs",
    "year": 2017,
-   "citations": 975
+   "citations": 975,
+   "in_set_citations": 4
   },
   {
    "s2_id": "33998aff64ce51df8dee45989cdca4b6b1329ec4",
@@ -1690,7 +1862,8 @@
    "doi": "10.48550/arXiv.1710.10903",
    "title": "Graph Attention Networks",
    "year": 2017,
-   "citations": 30524
+   "citations": 30525,
+   "in_set_citations": 74
   },
   {
    "s2_id": "a60c69c2fae27ebbb73c87f7f2a4765556bd7f9f",
@@ -1698,7 +1871,8 @@
    "doi": null,
    "title": "Stochastic Training of Graph Convolutional Networks with Variance Reduction",
    "year": 2017,
-   "citations": 583
+   "citations": 583,
+   "in_set_citations": 13
   },
   {
    "s2_id": "4ebf5a9c35f40d3343a2376d0b75d8d7a3126d8d",
@@ -1706,7 +1880,8 @@
    "doi": "10.1109/ICCV.2017.556",
    "title": "3D Graph Neural Networks for RGBD Semantic Segmentation",
    "year": 2017,
-   "citations": 480
+   "citations": 480,
+   "in_set_citations": 7
   },
   {
    "s2_id": "006906b6bbe5c1f378cde9fd86de1ce9e6b131da",
@@ -1714,7 +1889,8 @@
    "doi": "10.48550/arXiv.1709.07604",
    "title": "A Comprehensive Survey of Graph Embedding: Problems, Techniques, and Applications",
    "year": 2017,
-   "citations": 2007
+   "citations": 2007,
+   "in_set_citations": 13
   },
   {
    "s2_id": "ecf6c42d84351f34e1625a6a2e4cc6526da45c74",
@@ -1722,7 +1898,8 @@
    "doi": "10.48550/arXiv.1709.05584",
    "title": "Representation Learning on Graphs: Methods and Applications",
    "year": 2017,
-   "citations": 2219
+   "citations": 2219,
+   "in_set_citations": 28
   },
   {
    "s2_id": "72edcb3788f9c141a3ed28e6d36f75ca4977d27e",
@@ -1730,7 +1907,8 @@
    "doi": "10.24963/ijcai.2018/505",
    "title": "Spatio-temporal Graph Convolutional Neural Network: A Deep Learning Framework for Traffic Forecasting",
    "year": 2017,
-   "citations": 5903
+   "citations": 5903,
+   "in_set_citations": 7
   },
   {
    "s2_id": "b7c4570d7d97f327e7f82fe28100172ec5e94cac",
@@ -1738,7 +1916,8 @@
    "doi": "10.1093/bioinformatics/btx252",
    "title": "Predicting multicellular function through multi-layer tissue networks",
    "year": 2017,
-   "citations": 609
+   "citations": 609,
+   "in_set_citations": 13
   },
   {
    "s2_id": "9ba0186ed40656329c421f55ada7313293e13f17",
@@ -1746,7 +1925,8 @@
    "doi": null,
    "title": "Diffusion Convolutional Recurrent Neural Network: Data-Driven Traffic Forecasting",
    "year": 2017,
-   "citations": 4950
+   "citations": 4950,
+   "in_set_citations": 10
   },
   {
    "s2_id": "9697d32ed0a16da167f2bdba05ef96d0da066eb5",
@@ -1754,7 +1934,8 @@
    "doi": "10.48550/arXiv.1707.01476",
    "title": "Convolutional 2D Knowledge Graph Embeddings",
    "year": 2017,
-   "citations": 3337
+   "citations": 3337,
+   "in_set_citations": 2
   },
   {
    "s2_id": "5808f5285bc60a73bc240621ad0fce606867ebc1",
@@ -1762,7 +1943,8 @@
    "doi": "10.48550/arXiv.1706.06122",
    "title": "VAIN: Attentional Multi-agent Predictive Modeling",
    "year": 2017,
-   "citations": 265
+   "citations": 265,
+   "in_set_citations": 5
   },
   {
    "s2_id": "a625dee1fb23d1c842a961bc354c0aef3a20c132",
@@ -1770,7 +1952,8 @@
    "doi": "10.1527/tjsai.F-H72",
    "title": "Knowledge Transfer for Out-of-Knowledge-Base Entities : A Graph Neural Network Approach",
    "year": 2017,
-   "citations": 401
+   "citations": 401,
+   "in_set_citations": 2
   },
   {
    "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
@@ -1778,7 +1961,8 @@
    "doi": "10.48550/arXiv.1706.03762",
    "title": "Attention is All you Need",
    "year": 2017,
-   "citations": 207258
+   "citations": 207258,
+   "in_set_citations": 36
   },
   {
    "s2_id": "6b7d6e6416343b2a122f8416e69059ce919026ef",
@@ -1786,7 +1970,8 @@
    "doi": "10.48550/arXiv.1706.02216",
    "title": "Inductive Representation Learning on Large Graphs",
    "year": 2017,
-   "citations": 22609
+   "citations": 22609,
+   "in_set_citations": 80
   },
   {
    "s2_id": "414ab203d8fc3ecfbf40d004960d3a4774830b48",
@@ -1794,7 +1979,8 @@
    "doi": "10.48550/arXiv.1706.01433",
    "title": "Visual Interaction Networks: Learning a Physics Simulator from Video",
    "year": 2017,
-   "citations": 312
+   "citations": 312,
+   "in_set_citations": 4
   },
   {
    "s2_id": "007112213ece771be72cbecfd59f048209facabd",
@@ -1802,7 +1988,8 @@
    "doi": "10.48550/arXiv.1706.01427",
    "title": "A simple neural network module for relational reasoning",
    "year": 2017,
-   "citations": 1749
+   "citations": 1749,
+   "in_set_citations": 13
   },
   {
    "s2_id": "44220ec088d4fa1e368c7f50ebf2074b2e48efef",
@@ -1810,7 +1997,8 @@
    "doi": "10.48550/arXiv.1705.05085",
    "title": "Active Learning for Graph Embedding",
    "year": 2017,
-   "citations": 127
+   "citations": 127,
+   "in_set_citations": 1
   },
   {
    "s2_id": "374b4409f6a1d2d853af31e329f025da239d375f",
@@ -1818,7 +2006,8 @@
    "doi": "10.1016/j.knosys.2018.03.022",
    "title": "Graph Embedding Techniques, Applications, and Performance: A Survey",
    "year": 2017,
-   "citations": 1860
+   "citations": 1860,
+   "in_set_citations": 12
   },
   {
    "s2_id": "8e137af544ad94feabf7bc3cc43c9980c6ed3d92",
@@ -1826,7 +2015,8 @@
    "doi": "10.1016/j.patcog.2019.107000",
    "title": "Dynamic Graph Convolutional Networks",
    "year": 2017,
-   "citations": 492
+   "citations": 492,
+   "in_set_citations": 3
   },
   {
    "s2_id": "2784000e1a3554374662f4d18cb5ad52f59c8de6",
@@ -1834,7 +2024,8 @@
    "doi": "10.18653/v1/D17-1209",
    "title": "Graph Convolutional Encoders for Syntax-aware Neural Machine Translation",
    "year": 2017,
-   "citations": 526
+   "citations": 526,
+   "in_set_citations": 17
   },
   {
    "s2_id": "1a39bb2caa151d15efd6718f3a80d9f4bff95af2",
@@ -1842,7 +2033,8 @@
    "doi": "10.1109/CVPR.2017.11",
    "title": "Dynamic Edge-Conditioned Filters in Convolutional Neural Networks on Graphs",
    "year": 2017,
-   "citations": 1423
+   "citations": 1423,
+   "in_set_citations": 19
   },
   {
    "s2_id": "0a5c8afbd905e286bf7a3abb09b71cb765660d25",
@@ -1850,7 +2042,8 @@
    "doi": "10.1162/tacl_a_00009",
    "title": "Conversation Modeling on Reddit Using a Graph-Structured LSTM",
    "year": 2017,
-   "citations": 93
+   "citations": 93,
+   "in_set_citations": 0
   },
   {
    "s2_id": "54b8aadb7c2576665ce26caf59464b6449ac9ccf",
@@ -1858,7 +2051,8 @@
    "doi": "10.1162/tacl_a_00049",
    "title": "Cross-Sentence N-ary Relation Extraction with Graph LSTMs",
    "year": 2017,
-   "citations": 550
+   "citations": 550,
+   "in_set_citations": 5
   },
   {
    "s2_id": "1e819f533ef2bf5ca50a6b2008d96eaea2a2706e",
@@ -1866,7 +2060,8 @@
    "doi": "10.48550/arXiv.1704.01665",
    "title": "Learning Combinatorial Optimization Algorithms over Graphs",
    "year": 2017,
-   "citations": 1930
+   "citations": 1930,
+   "in_set_citations": 13
   },
   {
    "s2_id": "e24cdf73b3e7e590c2fe5ecac9ae8aa983801367",
@@ -1874,7 +2069,8 @@
    "doi": "10.48550/arXiv.1704.01212",
    "title": "Neural Message Passing for Quantum Chemistry",
    "year": 2017,
-   "citations": 10200
+   "citations": 10200,
+   "in_set_citations": 71
   },
   {
    "s2_id": "cd8a9914d50b0ac63315872530274d158d6aff09",
@@ -1882,7 +2078,8 @@
    "doi": "10.48550/arXiv.1703.06103",
    "title": "Modeling Relational Data with Graph Convolutional Networks",
    "year": 2017,
-   "citations": 6875
+   "citations": 6875,
+   "in_set_citations": 33
   },
   {
    "s2_id": "c3a3c163f25b9181f1fb7e71a32482a7393d2088",
@@ -1890,7 +2087,8 @@
    "doi": "10.18653/v1/D17-1159",
    "title": "Encoding Sentences with Graph Convolutional Networks for Semantic Role Labeling",
    "year": 2017,
-   "citations": 901
+   "citations": 901,
+   "in_set_citations": 17
   },
   {
    "s2_id": "de4edcddc028b0088f7ee44ae6e4be261f20b6f6",
@@ -1898,7 +2096,8 @@
    "doi": null,
    "title": "Deep Sets",
    "year": 2017,
-   "citations": 3663
+   "citations": 3663,
+   "in_set_citations": 9
   },
   {
    "s2_id": "8919982c5f0b03249b16df09e376b5075da30007",
@@ -1906,7 +2105,8 @@
    "doi": "10.48550/arXiv.1703.03386",
    "title": "Loyalty in Online Communities",
    "year": 2017,
-   "citations": 101
+   "citations": 101,
+   "in_set_citations": 0
   },
   {
    "s2_id": "40f2560357d19e3b862a685c05cd5b48f3cb3961",
@@ -1914,7 +2114,8 @@
    "doi": "10.1109/CVPR.2017.234",
    "title": "Interpretable Structure-Evolving LSTM",
    "year": 2017,
-   "citations": 101
+   "citations": 101,
+   "in_set_citations": 3
   },
   {
    "s2_id": "15f91ae7590b88c4a533daeefa4b6fa7c0c277e5",
@@ -1922,7 +2123,8 @@
    "doi": "10.48550/arXiv.1702.05068",
    "title": "Discovering objects and their relations from entangled scene representations",
    "year": 2017,
-   "citations": 80
+   "citations": 80,
+   "in_set_citations": 4
   },
   {
    "s2_id": "79baf8cf6be6510f69be8c515516136138678cf5",
@@ -1930,7 +2132,8 @@
    "doi": "10.48550/arXiv.1612.04844",
    "title": "The More You Know: Using Knowledge Graphs for Image Classification",
    "year": 2016,
-   "citations": 423
+   "citations": 423,
+   "in_set_citations": 7
   },
   {
    "s2_id": "d997beefc0922d97202789d2ac307c55c2c52fba",
@@ -1938,7 +2141,8 @@
    "doi": "10.1109/CVPR.2017.16",
    "title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
    "year": 2016,
-   "citations": 19385
+   "citations": 19385,
+   "in_set_citations": 15
   },
   {
    "s2_id": "ae42c0cff384495683192b06bd985cdd7a54632a",
@@ -1946,7 +2150,8 @@
    "doi": "10.48550/arXiv.1612.00222",
    "title": "Interaction Networks for Learning about Objects, Relations and Physics",
    "year": 2016,
-   "citations": 1672
+   "citations": 1672,
+   "in_set_citations": 26
   },
   {
    "s2_id": "d7878c2044fb699e0ce0cad83e411824b1499dc8",
@@ -1954,7 +2159,8 @@
    "doi": "10.48550/arXiv.1611.09940",
    "title": "Neural Combinatorial Optimization with Reinforcement Learning",
    "year": 2016,
-   "citations": 2064
+   "citations": 2064,
+   "in_set_citations": 6
   },
   {
    "s2_id": "f09f7888aa5aeaf88a2a44aea768d9a8747e97d2",
@@ -1962,7 +2168,8 @@
    "doi": "10.1109/CVPR.2017.576",
    "title": "Geometric Deep Learning on Graphs and Manifolds Using Mixture Model CNNs",
    "year": 2016,
-   "citations": 2020
+   "citations": 2020,
+   "in_set_citations": 34
   },
   {
    "s2_id": "0e779fd59353a7f1f5b559b9d65fa4bfe367890c",
@@ -1970,7 +2177,8 @@
    "doi": "10.1109/MSP.2017.2693418",
    "title": "Geometric Deep Learning: Going beyond Euclidean data",
    "year": 2016,
-   "citations": 4121
+   "citations": 4121,
+   "in_set_citations": 39
   },
   {
    "s2_id": "54906484f42e871f7c47bbfe784a358b1448231f",
@@ -1978,7 +2186,8 @@
    "doi": "10.48550/arXiv.1611.07308",
    "title": "Variational Graph Auto-Encoders",
    "year": 2016,
-   "citations": 4727
+   "citations": 4727,
+   "in_set_citations": 28
   },
   {
    "s2_id": "f958d4921951e394057a1c4ec33bad9a34e5dad1",
@@ -1986,7 +2195,8 @@
    "doi": "10.18653/v1/P17-1012",
    "title": "A Convolutional Encoder Model for Neural Machine Translation",
    "year": 2016,
-   "citations": 470
+   "citations": 470,
+   "in_set_citations": 6
   },
   {
    "s2_id": "a1786540a4e15f0757e1b84a02f98ed436a969e0",
@@ -1994,7 +2204,8 @@
    "doi": "10.48550/arXiv.1612.00341",
    "title": "A Compositional Object-Based Approach to Learning Physical Dynamics",
    "year": 2016,
-   "citations": 485
+   "citations": 485,
+   "in_set_citations": 8
   },
   {
    "s2_id": "28f7cc049f3f4a4db81f0d0a608a4f57636cc35b",
@@ -2002,7 +2213,8 @@
    "doi": "10.1038/ncomms13890",
    "title": "Quantum-chemical insights from deep tensor neural networks",
    "year": 2016,
-   "citations": 1471
+   "citations": 1471,
+   "in_set_citations": 5
   },
   {
    "s2_id": "c7d007ba376faddf0046930ea7375ed59600cee9",
@@ -2010,7 +2222,8 @@
    "doi": "10.1109/CVPR.2017.344",
    "title": "Graph-Structured Representations for Visual Question Answering",
    "year": 2016,
-   "citations": 464
+   "citations": 464,
+   "in_set_citations": 3
   },
   {
    "s2_id": "97f7ef7a5332218e0e9ce75ad5cf77048466ca83",
@@ -2018,7 +2231,8 @@
    "doi": "10.1609/aaai.v31i1.10851",
    "title": "Column Networks for Collective Classification",
    "year": 2016,
-   "citations": 153
+   "citations": 153,
+   "in_set_citations": 11
   },
   {
    "s2_id": "36eff562f65125511b5dfab68ce7f7a943c27478",
@@ -2026,7 +2240,8 @@
    "doi": "10.48550/arXiv.1609.02907",
    "title": "Semi-Supervised Classification with Graph Convolutional Networks",
    "year": 2016,
-   "citations": 39358
+   "citations": 39358,
+   "in_set_citations": 135
   },
   {
    "s2_id": "5694e46284460a648fe29117cbc55f6c9be3fa3c",
@@ -2034,7 +2249,8 @@
    "doi": "10.48550/arXiv.1608.06993",
    "title": "Densely Connected Convolutional Networks",
    "year": 2016,
-   "citations": 46831
+   "citations": 46831,
+   "in_set_citations": 8
   },
   {
    "s2_id": "d0b7c8828f0fca4dd901674e8fb5bd464a187664",
@@ -2042,7 +2258,8 @@
    "doi": "10.1145/2939672.2939753",
    "title": "Structural Deep Network Embedding",
    "year": 2016,
-   "citations": 2869
+   "citations": 2869,
+   "in_set_citations": 26
   },
   {
    "s2_id": "7dba53e72c182e25e98e8f73a99d75ff69dda0c2",
@@ -2050,7 +2267,8 @@
    "doi": "10.48550/arXiv.1607.03474",
    "title": "Recurrent Highway Networks",
    "year": 2016,
-   "citations": 447
+   "citations": 447,
+   "in_set_citations": 0
   },
   {
    "s2_id": "36ee2c8bd605afd48035d15fdc6b8c8842363376",
@@ -2058,7 +2276,8 @@
    "doi": "10.1145/2939672.2939754",
    "title": "node2vec: Scalable Feature Learning for Networks",
    "year": 2016,
-   "citations": 13020
+   "citations": 13020,
+   "in_set_citations": 52
   },
   {
    "s2_id": "c41eb895616e453dcba1a70c9b942c5063cc656c",
@@ -2066,7 +2285,8 @@
    "doi": "10.48550/arXiv.1606.09375",
    "title": "Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering",
    "year": 2016,
-   "citations": 9066
+   "citations": 9066,
+   "in_set_citations": 94
   },
   {
    "s2_id": "50295c19e177480ba3599300de1ab837cc62b08c",
@@ -2074,7 +2294,8 @@
    "doi": "10.48550/arXiv.1605.07736",
    "title": "Learning Multiagent Communication with Backpropagation",
    "year": 2016,
-   "citations": 1523
+   "citations": 1523,
+   "in_set_citations": 8
   },
   {
    "s2_id": "ba8d37f2e98d70f917d0d3a49c387cef6867e65e",
@@ -2082,7 +2303,8 @@
    "doi": "10.48550/arXiv.1605.06437",
    "title": "Learning shape correspondence with anisotropic convolutional neural networks",
    "year": 2016,
-   "citations": 543
+   "citations": 543,
+   "in_set_citations": 7
   },
   {
    "s2_id": "7c6de5a9e02a779e24504619050c6118f4eac181",
@@ -2090,7 +2312,8 @@
    "doi": "10.48550/arXiv.1605.05273",
    "title": "Learning Convolutional Neural Networks for Graphs",
    "year": 2016,
-   "citations": 2328
+   "citations": 2328,
+   "in_set_citations": 46
   },
   {
    "s2_id": "3d846cb01f6a975554035d2210b578ca61344b22",
@@ -2098,7 +2321,8 @@
    "doi": "10.48550/arXiv.1603.08861",
    "title": "Revisiting Semi-Supervised Learning with Graph Embeddings",
    "year": 2016,
-   "citations": 2743
+   "citations": 2743,
+   "in_set_citations": 30
   },
   {
    "s2_id": "3cea26512e9fd8bcb4081af44286d395004a5433",
@@ -2106,7 +2330,8 @@
    "doi": "10.1007/978-3-319-46448-0_8",
    "title": "Semantic Object Parsing with Graph LSTM",
    "year": 2016,
-   "citations": 373
+   "citations": 373,
+   "in_set_citations": 8
   },
   {
    "s2_id": "322cf9bcde458a45eaeca989a1eec92f7c6db984",
@@ -2114,7 +2339,8 @@
    "doi": "10.48550/arXiv.1603.05629",
    "title": "Discriminative Embeddings of Latent Variable Models for Structured Data",
    "year": 2016,
-   "citations": 772
+   "citations": 772,
+   "in_set_citations": 20
   },
   {
    "s2_id": "77f0a39b8e02686fd85b01971f8feb7f60971f80",
@@ -2122,7 +2348,8 @@
    "doi": "10.48550/arXiv.1603.05027",
    "title": "Identity Mappings in Deep Residual Networks",
    "year": 2016,
-   "citations": 11782
+   "citations": 11782,
+   "in_set_citations": 3
   },
   {
    "s2_id": "561c3fa53d36405186da9cab02bd68635c3738aa",
@@ -2130,7 +2357,8 @@
    "doi": "10.1007/s10822-016-9938-8",
    "title": "Molecular graph convolutions: moving beyond fingerprints",
    "year": 2016,
-   "citations": 1687
+   "citations": 1687,
+   "in_set_citations": 21
   },
   {
    "s2_id": "1a37f07606d60df365d74752857e8ce909f700b3",
@@ -2138,7 +2366,8 @@
    "doi": "10.1609/aaai.v30i1.10179",
    "title": "Deep Neural Networks for Learning Graph Representations",
    "year": 2016,
-   "citations": 1054
+   "citations": 1054,
+   "in_set_citations": 13
   },
   {
    "s2_id": "13fe71da009484f240c46f14d9330e932f8de210",
@@ -2146,7 +2375,8 @@
    "doi": "10.18653/v1/D16-1053",
    "title": "Long Short-Term Memory-Networks for Machine Reading",
    "year": 2016,
-   "citations": 1207
+   "citations": 1207,
+   "in_set_citations": 3
   },
   {
    "s2_id": "3899f87a2031f3434f89beb68c11a1ca6428328a",
@@ -2154,7 +2384,8 @@
    "doi": "10.18653/v1/P16-1105",
    "title": "End-to-End Relation Extraction using LSTMs on Sequences and Tree Structures",
    "year": 2016,
-   "citations": 1294
+   "citations": 1294,
+   "in_set_citations": 4
   },
   {
    "s2_id": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
@@ -2162,7 +2393,8 @@
    "doi": "10.1109/cvpr.2016.90",
    "title": "Deep Residual Learning for Image Recognition",
    "year": 2015,
-   "citations": 250715
+   "citations": 250715,
+   "in_set_citations": 47
   },
   {
    "s2_id": "d01379ebb53c66a4ccf5f4959d904dcf9e161e41",
@@ -2170,7 +2402,8 @@
    "doi": "10.48550/arXiv.1511.06391",
    "title": "Order Matters: Sequence to sequence for sets",
    "year": 2015,
-   "citations": 1154
+   "citations": 1154,
+   "in_set_citations": 12
   },
   {
    "s2_id": "492f57ee9ceb61fb5a47ad7aebfec1121887a175",
@@ -2178,7 +2411,8 @@
    "doi": "10.48550/arXiv.1511.05493",
    "title": "Gated Graph Sequence Neural Networks",
    "year": 2015,
-   "citations": 3775
+   "citations": 3775,
+   "in_set_citations": 78
   },
   {
    "s2_id": "44e1ee7a63a01a76371d7070c132361a5ddd54a0",
@@ -2186,7 +2420,8 @@
    "doi": "10.1109/CVPR.2016.573",
    "title": "Structural-RNN: Deep Learning on Spatio-Temporal Graphs",
    "year": 2015,
-   "citations": 1217
+   "citations": 1217,
+   "in_set_citations": 8
   },
   {
    "s2_id": "18b47b83a373f33d6b902a3615f42c10f7600d72",
@@ -2194,7 +2429,8 @@
    "doi": null,
    "title": "Diffusion-Convolutional Neural Networks",
    "year": 2015,
-   "citations": 1404
+   "citations": 1404,
+   "in_set_citations": 23
   },
   {
    "s2_id": "5d1bfeed240709725c78bc72ea40e55410b373dc",
@@ -2202,7 +2438,8 @@
    "doi": "10.48550/arXiv.1509.09292",
    "title": "Convolutional Networks on Graphs for Learning Molecular Fingerprints",
    "year": 2015,
-   "citations": 3825
+   "citations": 3825,
+   "in_set_citations": 78
   },
   {
    "s2_id": "fce14c6aa64e888456256ac6796744683165a0ff",
@@ -2210,7 +2447,8 @@
    "doi": null,
    "title": "Network Representation Learning with Rich Text Information",
    "year": 2015,
-   "citations": 1148
+   "citations": 1148,
+   "in_set_citations": 9
   },
   {
    "s2_id": "e49ff72d420c8d72e62a9353e3abc053445e59bd",
@@ -2218,7 +2456,8 @@
    "doi": "10.48550/arXiv.1506.05163",
    "title": "Deep Convolutional Networks on Graph-Structured Data",
    "year": 2015,
-   "citations": 1694
+   "citations": 1694,
+   "in_set_citations": 46
   },
   {
    "s2_id": "9653d5c2c7844347343d073bbedd96e05d52f69b",
@@ -2226,7 +2465,8 @@
    "doi": "10.48550/arXiv.1506.03134",
    "title": "Pointer Networks",
    "year": 2015,
-   "citations": 3906
+   "citations": 3906,
+   "in_set_citations": 8
   },
   {
    "s2_id": "0834e74304b547c9354b6d7da6fa78ef47a48fa8",
@@ -2234,7 +2474,8 @@
    "doi": "10.1145/2736277.2741093",
    "title": "LINE: Large-scale Information Network Embedding",
    "year": 2015,
-   "citations": 5816
+   "citations": 5816,
+   "in_set_citations": 44
   },
   {
    "s2_id": "32de44f01a96d4473d21099d15e25bc2b9f08e2f",
@@ -2242,7 +2483,8 @@
    "doi": "10.3115/v1/P15-1150",
    "title": "Improved Semantic Representations From Tree-Structured Long Short-Term Memory Networks",
    "year": 2015,
-   "citations": 3388
+   "citations": 3388,
+   "in_set_citations": 18
   },
   {
    "s2_id": "a743115795375666593919cbd48590213c229ae9",
@@ -2250,7 +2492,8 @@
    "doi": "10.1109/ICCVW.2015.112",
    "title": "Geodesic Convolutional Neural Networks on Riemannian Manifolds",
    "year": 2015,
-   "citations": 802
+   "citations": 802,
+   "in_set_citations": 10
   },
   {
    "s2_id": "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
@@ -2258,7 +2501,8 @@
    "doi": "10.48550/arXiv.1409.0473",
    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
    "year": 2014,
-   "citations": 31047
+   "citations": 31047,
+   "in_set_citations": 24
   },
   {
    "s2_id": "e74f9b7f8eec6ba4704c206b93bc8079af3da4bd",
@@ -2266,7 +2510,8 @@
    "doi": "10.1007/s11263-015-0816-y",
    "title": "ImageNet Large Scale Visual Recognition Challenge",
    "year": 2014,
-   "citations": 44904
+   "citations": 44904,
+   "in_set_citations": 7
   },
   {
    "s2_id": "0b544dfe355a5070b60986319a3f51fb45d1348e",
@@ -2274,7 +2519,8 @@
    "doi": "10.3115/v1/D14-1179",
    "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
    "year": 2014,
-   "citations": 29032
+   "citations": 29032,
+   "in_set_citations": 25
   },
   {
    "s2_id": "fff114cbba4f3ba900f33da574283e3de7f26c83",
@@ -2282,7 +2528,8 @@
    "doi": "10.1145/2623330.2623732",
    "title": "DeepWalk: online learning of social representations",
    "year": 2014,
-   "citations": 11315
+   "citations": 11315,
+   "in_set_citations": 68
   },
   {
    "s2_id": "5e925a9f1e20df61d1e860a7aa71894b35a1c186",
@@ -2290,7 +2537,8 @@
    "doi": "10.48550/arXiv.1312.6203",
    "title": "Spectral Networks and Locally Connected Networks on Graphs",
    "year": 2013,
-   "citations": 5584
+   "citations": 5584,
+   "in_set_citations": 83
   },
   {
    "s2_id": "50d53cc562225549457cbc782546bfbe1ac6f0cf",
@@ -2298,7 +2546,8 @@
    "doi": null,
    "title": "Reasoning With Neural Tensor Networks for Knowledge Base Completion",
    "year": 2013,
-   "citations": 2151
+   "citations": 2151,
+   "in_set_citations": 5
   },
   {
    "s2_id": "2582ab7c70c9e7fcb84545944eba8f3a7f253248",
@@ -2306,7 +2555,8 @@
    "doi": null,
    "title": "Translating Embeddings for Modeling Multi-relational Data",
    "year": 2013,
-   "citations": 9583
+   "citations": 9583,
+   "in_set_citations": 11
   },
   {
    "s2_id": "f6b51c8753a871dc94ff32152c00c01e94f90f09",
@@ -2314,7 +2564,8 @@
    "doi": "10.48550/arXiv.1301.3781",
    "title": "Efficient Estimation of Word Representations in Vector Space",
    "year": 2013,
-   "citations": 36435
+   "citations": 36435,
+   "in_set_citations": 16
   },
   {
    "s2_id": "abd1c342495432171beb7ca8fd9551ef13cbd0ff",
@@ -2322,7 +2573,8 @@
    "doi": "10.1145/3065386",
    "title": "ImageNet classification with deep convolutional neural networks",
    "year": 2012,
-   "citations": 133657
+   "citations": 133657,
+   "in_set_citations": 33
   },
   {
    "s2_id": "39e223e6b5a6f8727e9f60b8b7c7720dc40a5dbc",
@@ -2330,7 +2582,8 @@
    "doi": "10.1109/MSP.2012.2235192",
    "title": "The emerging field of signal processing on graphs: Extending high-dimensional data analysis to networks and other irregular domains",
    "year": 2012,
-   "citations": 4783
+   "citations": 4783,
+   "in_set_citations": 25
   },
   {
    "s2_id": "e7af1047d643ca833a7561dea750ead7a336ff27",
@@ -2338,7 +2591,8 @@
    "doi": "10.14778/3402707.3402736",
    "title": "PathSim",
    "year": 2011,
-   "citations": 1634
+   "citations": 1634,
+   "in_set_citations": 6
   },
   {
    "s2_id": "3a758adba701dc81020e4d2858b1298044db71b5",
@@ -2346,7 +2600,8 @@
    "doi": "10.1109/IJCNN.2010.5596796",
    "title": "Graph Echo State Networks",
    "year": 2010,
-   "citations": 193
+   "citations": 193,
+   "in_set_citations": 1
   },
   {
    "s2_id": "8e8152d46c8ff1070805096c214df7f389c57b80",
@@ -2354,7 +2609,8 @@
    "doi": "10.48550/arXiv.0912.3848",
    "title": "Wavelets on Graphs via Spectral Graph Theory",
    "year": 2009,
-   "citations": 2421
+   "citations": 2421,
+   "in_set_citations": 17
   },
   {
    "s2_id": "ec2b2569b3a0d70a5b45d48b041dec9060d85eb7",
@@ -2362,7 +2618,8 @@
    "doi": "10.1109/TNN.2008.2010350",
    "title": "Neural Network for Graphs: A Contextual Constructive Approach",
    "year": 2009,
-   "citations": 686
+   "citations": 686,
+   "in_set_citations": 8
   },
   {
    "s2_id": "f020b61789112fe7241b871907268f0bdc5c84fa",
@@ -2370,7 +2627,8 @@
    "doi": "10.1145/1401890.1402008",
    "title": "ArnetMiner: extraction and mining of academic social networks",
    "year": 2008,
-   "citations": 2719
+   "citations": 2719,
+   "in_set_citations": 6
   },
   {
    "s2_id": "34795caa356317f2c662bd4553cd7608e0aeb657",
@@ -2378,7 +2636,8 @@
    "doi": "10.1109/TPAMI.2007.1115",
    "title": "Weighted Graph Cuts without Eigenvectors A Multilevel Approach",
    "year": 2007,
-   "citations": 1112
+   "citations": 1112,
+   "in_set_citations": 12
   },
   {
    "s2_id": "0b7e7da8149733462998992aad3254abadd3c97c",
@@ -2386,7 +2645,8 @@
    "doi": "10.1007/s10115-007-0103-5",
    "title": "Comparison of descriptor spaces for chemical compound retrieval and classification",
    "year": 2006,
-   "citations": 768
+   "citations": 768,
+   "in_set_citations": 9
   },
   {
    "s2_id": "e12c07178f0dc2fcccee21c96ed26f142dc1e08f",
@@ -2394,7 +2654,8 @@
    "doi": "10.1109/IJCNN.2005.1555942",
    "title": "A new model for learning in graph domains",
    "year": 2005,
-   "citations": 2255
+   "citations": 2255,
+   "in_set_citations": 31
   },
   {
    "s2_id": "9c842b2926fd60b9e6ff80fee28c65e7c1ae5f1d",
@@ -2402,7 +2663,8 @@
    "doi": "10.1109/CVPR.2005.38",
    "title": "A non-local algorithm for image denoising",
    "year": 2005,
-   "citations": 8043
+   "citations": 8044,
+   "in_set_citations": 1
   },
   {
    "s2_id": "443077eb859540108d3adb5f2fa42b394ddf2a06",
@@ -2410,7 +2672,8 @@
    "doi": "10.1109/TNN.2004.837783",
    "title": "Contextual processing of structured data by recursive cascade correlation",
    "year": 2004,
-   "citations": 64
+   "citations": 64,
+   "in_set_citations": 1
   },
   {
    "s2_id": "69da44a0c76e99aa1fbfe8fb501f5e68774d772a",
@@ -2418,7 +2681,8 @@
    "doi": "10.1016/J.NEUNET.2004.06.009",
    "title": "Recursive self-organizing network models",
    "year": 2004,
-   "citations": 137
+   "citations": 137,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c2815f76c690ec2ca6523b1faacf9b6a401bdff1",
@@ -2426,7 +2690,8 @@
    "doi": "10.1016/S0022-2836(03)00628-4",
    "title": "Distinguishing enzyme structures from non-enzymes without alignments.",
    "year": 2003,
-   "citations": 783
+   "citations": 783,
+   "in_set_citations": 11
   },
   {
    "s2_id": "508fbfbfb09768c92d35e5fae10ce8fa7e8753d2",
@@ -2434,7 +2699,8 @@
    "doi": "10.1093/bioinformatics/btg130",
    "title": "Statistical Evaluation of the Predictive Toxicology Challenge 2000-2001",
    "year": 2003,
-   "citations": 225
+   "citations": 225,
+   "in_set_citations": 3
   },
   {
    "s2_id": "46cb7584ba5838c67368fbb98748a662bd3b427e",
@@ -2442,7 +2708,8 @@
    "doi": "10.1002/9781118033074",
    "title": "An Introduction to Metric Spaces and Fixed Point Theory",
    "year": 2001,
-   "citations": 751
+   "citations": 751,
+   "in_set_citations": 2
   },
   {
    "s2_id": "a5eb96540ef53b49eac2246d6b13635fe6e54451",
@@ -2450,7 +2717,8 @@
    "doi": "10.1109/72.712151",
    "title": "A general framework for adaptive processing of data structures",
    "year": 1998,
-   "citations": 545
+   "citations": 545,
+   "in_set_citations": 2
   },
   {
    "s2_id": "bfeaf424a2ea6ca4702d545c6e959e2caeb68e9b",
@@ -2458,7 +2726,8 @@
    "doi": "10.1109/ICCV.1998.710815",
    "title": "Bilateral filtering for gray and color images",
    "year": 1998,
-   "citations": 9817
+   "citations": 9818,
+   "in_set_citations": 1
   },
   {
    "s2_id": "2e9d221c206e9503ceb452302d68d10e293f2a10",
@@ -2466,7 +2735,8 @@
    "doi": "10.1162/neco.1997.9.8.1735",
    "title": "Long Short-Term Memory",
    "year": 1997,
-   "citations": 115714
+   "citations": 115715,
+   "in_set_citations": 55
   },
   {
    "s2_id": "3e33eca03933caaec671e20692e79d1acc9527e1",
@@ -2474,7 +2744,8 @@
    "doi": "10.1109/72.572108",
    "title": "Supervised neural networks for the classification of structures",
    "year": 1997,
-   "citations": 781
+   "citations": 781,
+   "in_set_citations": 3
   },
   {
    "s2_id": "75d82765de0900fed1a7a073415d8f7c625f79e8",
@@ -2482,7 +2753,8 @@
    "doi": "10.1090/cbms/092",
    "title": "Spectral Graph Theory",
    "year": 1996,
-   "citations": 3594
+   "citations": 3594,
+   "in_set_citations": 3
   },
   {
    "s2_id": "ef77a8b0db638c675d032bd05dc3a012a2899da4",
@@ -2490,7 +2762,8 @@
    "doi": "10.1021/JM00106A046",
    "title": "Structure-activity relationship of mutagenic aromatic and heteroaromatic nitro compounds. Correlation with molecular orbital energies and hydrophobicity.",
    "year": 1991,
-   "citations": 1139
+   "citations": 1139,
+   "in_set_citations": 6
   },
   {
    "s2_id": "81a4fd3004df0eb05d6c1cef96ad33d5407820df",
@@ -2498,7 +2771,8 @@
    "doi": "10.1109/TNNLS.2020.2978386",
    "title": "A Comprehensive Survey on Graph Neural Networks",
    "year": 2019,
-   "citations": 12867
+   "citations": 12867,
+   "in_set_citations": 19
   },
   {
    "s2_id": "ce4f001c1d8ddb9a95cf54e14240ef02c44bd329",
@@ -2506,7 +2780,8 @@
    "doi": null,
    "title": "UvA-DARE ( Digital Academic Repository ) Attention , learn to solve routing problems !",
    "year": 2019,
-   "citations": 1771
+   "citations": 1771,
+   "in_set_citations": 0
   },
   {
    "s2_id": "df2b0e26d0599ce3e70df8a9da02e51594e0e992",
@@ -2514,7 +2789,8 @@
    "doi": "10.18653/v1/N19-1423",
    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
    "year": 2019,
-   "citations": 127358
+   "citations": 127358,
+   "in_set_citations": 11
   },
   {
    "s2_id": "6a7c6e9feab24ccf51ee9e53cbc0b42b9b421a7d",
@@ -2522,7 +2798,8 @@
    "doi": null,
    "title": "Logical Expressiveness of Graph Neural Networks",
    "year": 2019,
-   "citations": 328
+   "citations": 328,
+   "in_set_citations": 1
   },
   {
    "s2_id": "89b1766a77f7a34aadd67861123d5cf3cd3ece52",
@@ -2530,7 +2807,8 @@
    "doi": null,
    "title": "UvA-DARE (Digital Academic Repository) Neural Relational Inference for Interacting Systems Neural Relational Inference for Interacting Systems",
    "year": 2018,
-   "citations": 844
+   "citations": 843,
+   "in_set_citations": 4
   },
   {
    "s2_id": "233540909745db307bb1c0053788829976fb8d20",
@@ -2538,7 +2816,8 @@
    "doi": null,
    "title": "Structure-Aware Convolutional Neural Networks",
    "year": 2018,
-   "citations": 45
+   "citations": 45,
+   "in_set_citations": 0
   },
   {
    "s2_id": "89c650ccb646bdcce886e96e837db3767855c6d2",
@@ -2546,7 +2825,8 @@
    "doi": "10.18653/v1/D18-1032",
    "title": "Cross-lingual Knowledge Graph Alignment via Graph Convolutional Networks",
    "year": 2018,
-   "citations": 616
+   "citations": 616,
+   "in_set_citations": 1
   },
   {
    "s2_id": "0fccd6a89402642877beb1b213ae5e5158b2f392",
@@ -2554,7 +2834,8 @@
    "doi": null,
    "title": "2019 Formatting Instructions for Authors Using LaTeX",
    "year": 2018,
-   "citations": 684
+   "citations": 684,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c6339be44267b8b864b9fb8b35314ba6a1fc167c",
@@ -2562,7 +2843,8 @@
    "doi": null,
    "title": "“GraphRNN: Generating Realistic Graphs with Deep Auto-regressive Models”",
    "year": 2018,
-   "citations": 49
+   "citations": 49,
+   "in_set_citations": 0
   },
   {
    "s2_id": "fdc708aaa0d18c791f878ff2214201410fa52439",
@@ -2570,7 +2852,8 @@
    "doi": null,
    "title": "UvA-DARE ( Digital Academic Repository ) Graph Convolutional Matrix Completion",
    "year": 2017,
-   "citations": 1381
+   "citations": 1381,
+   "in_set_citations": 12
   },
   {
    "s2_id": "4f8d648c52edf74e41b0996128aa536e13cc7e82",
@@ -2578,7 +2861,8 @@
    "doi": "10.1142/s2425038416300184",
    "title": "Deep learning",
    "year": 2017,
-   "citations": 87469
+   "citations": 87469,
+   "in_set_citations": 18
   },
   {
    "s2_id": "7e928ef936c2815d7522c5176163d6ab7309a8b7",
@@ -2586,7 +2870,8 @@
    "doi": "10.18653/v1/D15-1174",
    "title": "Representing Text for Joint Embedding of Text and Knowledge Bases",
    "year": 2015,
-   "citations": 851
+   "citations": 851,
+   "in_set_citations": 1
   },
   {
    "s2_id": "10d85561e4aafc516d10064f30dff05b41f70afe",
@@ -2594,7 +2879,8 @@
    "doi": "10.1016/j.arcped.2012.01.013",
    "title": "[Et al].",
    "year": 2012,
-   "citations": 77617
+   "citations": 77618,
+   "in_set_citations": 10
   },
   {
    "s2_id": "104c4017c200f434dc7ecfbef143b5f135497abc",
@@ -2602,7 +2888,8 @@
    "doi": "10.1109/TNN.2008.2005141",
    "title": "Computational Capabilities of Graph Neural Networks",
    "year": 2009,
-   "citations": 239
+   "citations": 239,
+   "in_set_citations": 6
   },
   {
    "s2_id": "3efd851140aa28e95221b55fcc5659eea97b172d",
@@ -2610,7 +2897,8 @@
    "doi": "10.1109/TNN.2008.2005605",
    "title": "The Graph Neural Network Model",
    "year": 2009,
-   "citations": 10284
+   "citations": 10284,
+   "in_set_citations": 79
   },
   {
    "s2_id": "ba640c0682b242cb480bb4eb5b934ee6db949269",
@@ -2618,7 +2906,8 @@
    "doi": "10.1093/bioinformatics/bti1007",
    "title": "Protein function prediction via graph kernels",
    "year": 2005,
-   "citations": 1414
+   "citations": 1414,
+   "in_set_citations": 8
   },
   {
    "s2_id": "8430c0b9afa478ae660398704b11dca1221ccf22",
@@ -2626,7 +2915,8 @@
    "doi": null,
    "title": "The''echo state''approach to analysing and training recurrent neural networks",
    "year": 2001,
-   "citations": 3561
+   "citations": 3561,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ba39c4237646e49e3aa0b6549a61e7b0d94b83c4",
@@ -2634,7 +2924,8 @@
    "doi": null,
    "title": "Statistical evaluation of the predictive toxicology challenge",
    "year": 2000,
-   "citations": 120
+   "citations": 120,
+   "in_set_citations": 3
   },
   {
    "s2_id": "162d958ff885f1462aeda91cd72582323fd6a1f4",
@@ -2642,7 +2933,8 @@
    "doi": "10.1109/5.726791",
    "title": "Gradient-based learning applied to document recognition",
    "year": 1998,
-   "citations": 64982
+   "citations": 64982,
+   "in_set_citations": 21
   },
   {
    "s2_id": "c53acdacb1e4131a996b0deee882b345e835e23c",
@@ -2650,7 +2942,8 @@
    "doi": "10.1016/b978-0-12-466606-1.x5000-4",
    "title": "A wavelet tour of signal processing",
    "year": 1998,
-   "citations": 19922
+   "citations": 19922,
+   "in_set_citations": 5
   },
   {
    "s2_id": "97efafdb4a3942ab3efba53ded7413199f79c054",
@@ -2658,7 +2951,8 @@
    "doi": "10.1109/TNN.1998.712192",
    "title": "Reinforcement Learning: An Introduction",
    "year": 1998,
-   "citations": 47907
+   "citations": 47907,
+   "in_set_citations": 4
   },
   {
    "s2_id": "73f36ff3a6d340606e09d2d0091da27a13af7a6f",
@@ -2666,233 +2960,28 @@
    "doi": null,
    "title": "and as an in",
    "year": null,
-   "citations": 86276
+   "citations": 86272,
+   "in_set_citations": 3
   }
  ],
  "canonical": [
   {
-   "s2_id": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
-   "arxiv_id": "1512.03385",
-   "doi": "10.1109/cvpr.2016.90",
-   "title": "Deep Residual Learning for Image Recognition",
+   "s2_id": "492f57ee9ceb61fb5a47ad7aebfec1121887a175",
+   "arxiv_id": "1511.05493",
+   "doi": "10.48550/arXiv.1511.05493",
+   "title": "Gated Graph Sequence Neural Networks",
    "year": 2015,
-   "citations": 250715
+   "citations": 3775,
+   "in_set_citations": 78
   },
   {
-   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
-   "arxiv_id": "1706.03762",
-   "doi": "10.48550/arXiv.1706.03762",
-   "title": "Attention is All you Need",
-   "year": 2017,
-   "citations": 207258
-  },
-  {
-   "s2_id": "abd1c342495432171beb7ca8fd9551ef13cbd0ff",
-   "arxiv_id": null,
-   "doi": "10.1145/3065386",
-   "title": "ImageNet classification with deep convolutional neural networks",
-   "year": 2012,
-   "citations": 133657
-  },
-  {
-   "s2_id": "df2b0e26d0599ce3e70df8a9da02e51594e0e992",
-   "arxiv_id": "1810.04805",
-   "doi": "10.18653/v1/N19-1423",
-   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
-   "year": 2019,
-   "citations": 127358
-  },
-  {
-   "s2_id": "2e9d221c206e9503ceb452302d68d10e293f2a10",
-   "arxiv_id": null,
-   "doi": "10.1162/neco.1997.9.8.1735",
-   "title": "Long Short-Term Memory",
-   "year": 1997,
-   "citations": 115714
-  },
-  {
-   "s2_id": "4f8d648c52edf74e41b0996128aa536e13cc7e82",
-   "arxiv_id": null,
-   "doi": "10.1142/s2425038416300184",
-   "title": "Deep learning",
-   "year": 2017,
-   "citations": 87469
-  },
-  {
-   "s2_id": "162d958ff885f1462aeda91cd72582323fd6a1f4",
-   "arxiv_id": null,
-   "doi": "10.1109/5.726791",
-   "title": "Gradient-based learning applied to document recognition",
-   "year": 1998,
-   "citations": 64982
-  },
-  {
-   "s2_id": "97efafdb4a3942ab3efba53ded7413199f79c054",
-   "arxiv_id": null,
-   "doi": "10.1109/TNN.1998.712192",
-   "title": "Reinforcement Learning: An Introduction",
-   "year": 1998,
-   "citations": 47907
-  },
-  {
-   "s2_id": "5694e46284460a648fe29117cbc55f6c9be3fa3c",
-   "arxiv_id": "1608.06993",
-   "doi": "10.48550/arXiv.1608.06993",
-   "title": "Densely Connected Convolutional Networks",
-   "year": 2016,
-   "citations": 46831
-  },
-  {
-   "s2_id": "e74f9b7f8eec6ba4704c206b93bc8079af3da4bd",
-   "arxiv_id": "1409.0575",
-   "doi": "10.1007/s11263-015-0816-y",
-   "title": "ImageNet Large Scale Visual Recognition Challenge",
-   "year": 2014,
-   "citations": 44904
-  },
-  {
-   "s2_id": "36eff562f65125511b5dfab68ce7f7a943c27478",
-   "arxiv_id": "1609.02907",
-   "doi": "10.48550/arXiv.1609.02907",
-   "title": "Semi-Supervised Classification with Graph Convolutional Networks",
-   "year": 2016,
-   "citations": 39358
-  },
-  {
-   "s2_id": "f6b51c8753a871dc94ff32152c00c01e94f90f09",
-   "arxiv_id": "1301.3781",
-   "doi": "10.48550/arXiv.1301.3781",
-   "title": "Efficient Estimation of Word Representations in Vector Space",
-   "year": 2013,
-   "citations": 36435
-  },
-  {
-   "s2_id": "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
-   "arxiv_id": "1409.0473",
-   "doi": "10.48550/arXiv.1409.0473",
-   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
-   "year": 2014,
-   "citations": 31047
-  },
-  {
-   "s2_id": "33998aff64ce51df8dee45989cdca4b6b1329ec4",
-   "arxiv_id": "1710.10903",
-   "doi": "10.48550/arXiv.1710.10903",
-   "title": "Graph Attention Networks",
-   "year": 2017,
-   "citations": 30524
-  },
-  {
-   "s2_id": "0b544dfe355a5070b60986319a3f51fb45d1348e",
-   "arxiv_id": "1406.1078",
-   "doi": "10.3115/v1/D14-1179",
-   "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
-   "year": 2014,
-   "citations": 29032
-  },
-  {
-   "s2_id": "6b7d6e6416343b2a122f8416e69059ce919026ef",
-   "arxiv_id": "1706.02216",
-   "doi": "10.48550/arXiv.1706.02216",
-   "title": "Inductive Representation Learning on Large Graphs",
-   "year": 2017,
-   "citations": 22609
-  },
-  {
-   "s2_id": "c53acdacb1e4131a996b0deee882b345e835e23c",
-   "arxiv_id": null,
-   "doi": "10.1016/b978-0-12-466606-1.x5000-4",
-   "title": "A wavelet tour of signal processing",
-   "year": 1998,
-   "citations": 19922
-  },
-  {
-   "s2_id": "d997beefc0922d97202789d2ac307c55c2c52fba",
-   "arxiv_id": "1612.00593",
-   "doi": "10.1109/CVPR.2017.16",
-   "title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
-   "year": 2016,
-   "citations": 19385
-  },
-  {
-   "s2_id": "36ee2c8bd605afd48035d15fdc6b8c8842363376",
-   "arxiv_id": "1607.00653",
-   "doi": "10.1145/2939672.2939754",
-   "title": "node2vec: Scalable Feature Learning for Networks",
-   "year": 2016,
-   "citations": 13020
-  },
-  {
-   "s2_id": "81a4fd3004df0eb05d6c1cef96ad33d5407820df",
-   "arxiv_id": "1901.00596",
-   "doi": "10.1109/TNNLS.2020.2978386",
-   "title": "A Comprehensive Survey on Graph Neural Networks",
-   "year": 2019,
-   "citations": 12867
-  },
-  {
-   "s2_id": "77f0a39b8e02686fd85b01971f8feb7f60971f80",
-   "arxiv_id": "1603.05027",
-   "doi": "10.48550/arXiv.1603.05027",
-   "title": "Identity Mappings in Deep Residual Networks",
-   "year": 2016,
-   "citations": 11782
-  },
-  {
-   "s2_id": "fff114cbba4f3ba900f33da574283e3de7f26c83",
-   "arxiv_id": "1403.6652",
-   "doi": "10.1145/2623330.2623732",
-   "title": "DeepWalk: online learning of social representations",
-   "year": 2014,
-   "citations": 11315
-  },
-  {
-   "s2_id": "62ed9bf1d83c8db1f9cbf92ea2f57ea90ef683d9",
-   "arxiv_id": "1810.00826",
-   "doi": "10.48550/arXiv.1810.00826",
-   "title": "How Powerful are Graph Neural Networks?",
-   "year": 2018,
-   "citations": 11073
-  },
-  {
-   "s2_id": "8899094797e82c5c185a0893896320ef77f60e64",
-   "arxiv_id": "1711.07971",
-   "doi": "10.48550/arXiv.1711.07971",
-   "title": "Non-local Neural Networks",
-   "year": 2017,
-   "citations": 10804
-  },
-  {
-   "s2_id": "3efd851140aa28e95221b55fcc5659eea97b172d",
-   "arxiv_id": null,
-   "doi": "10.1109/TNN.2008.2005605",
-   "title": "The Graph Neural Network Model",
-   "year": 2009,
-   "citations": 10284
-  },
-  {
-   "s2_id": "e24cdf73b3e7e590c2fe5ecac9ae8aa983801367",
-   "arxiv_id": "1704.01212",
-   "doi": "10.48550/arXiv.1704.01212",
-   "title": "Neural Message Passing for Quantum Chemistry",
-   "year": 2017,
-   "citations": 10200
-  },
-  {
-   "s2_id": "bfeaf424a2ea6ca4702d545c6e959e2caeb68e9b",
-   "arxiv_id": null,
-   "doi": "10.1109/ICCV.1998.710815",
-   "title": "Bilateral filtering for gray and color images",
-   "year": 1998,
-   "citations": 9817
-  },
-  {
-   "s2_id": "2582ab7c70c9e7fcb84545944eba8f3a7f253248",
-   "arxiv_id": null,
-   "doi": null,
-   "title": "Translating Embeddings for Modeling Multi-relational Data",
-   "year": 2013,
-   "citations": 9583
+   "s2_id": "5d1bfeed240709725c78bc72ea40e55410b373dc",
+   "arxiv_id": "1509.09292",
+   "doi": "10.48550/arXiv.1509.09292",
+   "title": "Convolutional Networks on Graphs for Learning Molecular Fingerprints",
+   "year": 2015,
+   "citations": 3825,
+   "in_set_citations": 78
   },
   {
    "s2_id": "c41eb895616e453dcba1a70c9b942c5063cc656c",
@@ -2900,16 +2989,253 @@
    "doi": "10.48550/arXiv.1606.09375",
    "title": "Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering",
    "year": 2016,
-   "citations": 9066
+   "citations": 9066,
+   "in_set_citations": 94
   },
   {
-   "s2_id": "e1799aaf23c12af6932dc0ef3dfb1638f01413d1",
-   "arxiv_id": "1801.07829",
-   "doi": "10.1145/3326362",
-   "title": "Dynamic Graph CNN for Learning on Point Clouds",
+   "s2_id": "5e925a9f1e20df61d1e860a7aa71894b35a1c186",
+   "arxiv_id": "1312.6203",
+   "doi": "10.48550/arXiv.1312.6203",
+   "title": "Spectral Networks and Locally Connected Networks on Graphs",
+   "year": 2013,
+   "citations": 5584,
+   "in_set_citations": 83
+  },
+  {
+   "s2_id": "36eff562f65125511b5dfab68ce7f7a943c27478",
+   "arxiv_id": "1609.02907",
+   "doi": "10.48550/arXiv.1609.02907",
+   "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+   "year": 2016,
+   "citations": 39358,
+   "in_set_citations": 135
+  },
+  {
+   "s2_id": "3efd851140aa28e95221b55fcc5659eea97b172d",
+   "arxiv_id": null,
+   "doi": "10.1109/TNN.2008.2005605",
+   "title": "The Graph Neural Network Model",
+   "year": 2009,
+   "citations": 10284,
+   "in_set_citations": 79
+  },
+  {
+   "s2_id": "e49ff72d420c8d72e62a9353e3abc053445e59bd",
+   "arxiv_id": "1506.05163",
+   "doi": "10.48550/arXiv.1506.05163",
+   "title": "Deep Convolutional Networks on Graph-Structured Data",
+   "year": 2015,
+   "citations": 1694,
+   "in_set_citations": 46
+  },
+  {
+   "s2_id": "e24cdf73b3e7e590c2fe5ecac9ae8aa983801367",
+   "arxiv_id": "1704.01212",
+   "doi": "10.48550/arXiv.1704.01212",
+   "title": "Neural Message Passing for Quantum Chemistry",
+   "year": 2017,
+   "citations": 10200,
+   "in_set_citations": 71
+  },
+  {
+   "s2_id": "7c6de5a9e02a779e24504619050c6118f4eac181",
+   "arxiv_id": "1605.05273",
+   "doi": "10.48550/arXiv.1605.05273",
+   "title": "Learning Convolutional Neural Networks for Graphs",
+   "year": 2016,
+   "citations": 2328,
+   "in_set_citations": 46
+  },
+  {
+   "s2_id": "fff114cbba4f3ba900f33da574283e3de7f26c83",
+   "arxiv_id": "1403.6652",
+   "doi": "10.1145/2623330.2623732",
+   "title": "DeepWalk: online learning of social representations",
+   "year": 2014,
+   "citations": 11315,
+   "in_set_citations": 68
+  },
+  {
+   "s2_id": "6b7d6e6416343b2a122f8416e69059ce919026ef",
+   "arxiv_id": "1706.02216",
+   "doi": "10.48550/arXiv.1706.02216",
+   "title": "Inductive Representation Learning on Large Graphs",
+   "year": 2017,
+   "citations": 22609,
+   "in_set_citations": 80
+  },
+  {
+   "s2_id": "33998aff64ce51df8dee45989cdca4b6b1329ec4",
+   "arxiv_id": "1710.10903",
+   "doi": "10.48550/arXiv.1710.10903",
+   "title": "Graph Attention Networks",
+   "year": 2017,
+   "citations": 30525,
+   "in_set_citations": 74
+  },
+  {
+   "s2_id": "f09f7888aa5aeaf88a2a44aea768d9a8747e97d2",
+   "arxiv_id": "1611.08402",
+   "doi": "10.1109/CVPR.2017.576",
+   "title": "Geometric Deep Learning on Graphs and Manifolds Using Mixture Model CNNs",
+   "year": 2016,
+   "citations": 2020,
+   "in_set_citations": 34
+  },
+  {
+   "s2_id": "0834e74304b547c9354b6d7da6fa78ef47a48fa8",
+   "arxiv_id": "1503.03578",
+   "doi": "10.1145/2736277.2741093",
+   "title": "LINE: Large-scale Information Network Embedding",
+   "year": 2015,
+   "citations": 5816,
+   "in_set_citations": 44
+  },
+  {
+   "s2_id": "36ee2c8bd605afd48035d15fdc6b8c8842363376",
+   "arxiv_id": "1607.00653",
+   "doi": "10.1145/2939672.2939754",
+   "title": "node2vec: Scalable Feature Learning for Networks",
+   "year": 2016,
+   "citations": 13020,
+   "in_set_citations": 52
+  },
+  {
+   "s2_id": "0e779fd59353a7f1f5b559b9d65fa4bfe367890c",
+   "arxiv_id": "1611.08097",
+   "doi": "10.1109/MSP.2017.2693418",
+   "title": "Geometric Deep Learning: Going beyond Euclidean data",
+   "year": 2016,
+   "citations": 4121,
+   "in_set_citations": 39
+  },
+  {
+   "s2_id": "e12c07178f0dc2fcccee21c96ed26f142dc1e08f",
+   "arxiv_id": null,
+   "doi": "10.1109/IJCNN.2005.1555942",
+   "title": "A new model for learning in graph domains",
+   "year": 2005,
+   "citations": 2255,
+   "in_set_citations": 31
+  },
+  {
+   "s2_id": "3d846cb01f6a975554035d2210b578ca61344b22",
+   "arxiv_id": "1603.08861",
+   "doi": "10.48550/arXiv.1603.08861",
+   "title": "Revisiting Semi-Supervised Learning with Graph Embeddings",
+   "year": 2016,
+   "citations": 2743,
+   "in_set_citations": 30
+  },
+  {
+   "s2_id": "ecf6c42d84351f34e1625a6a2e4cc6526da45c74",
+   "arxiv_id": "1709.05584",
+   "doi": "10.48550/arXiv.1709.05584",
+   "title": "Representation Learning on Graphs: Methods and Applications",
+   "year": 2017,
+   "citations": 2219,
+   "in_set_citations": 28
+  },
+  {
+   "s2_id": "ae42c0cff384495683192b06bd985cdd7a54632a",
+   "arxiv_id": "1612.00222",
+   "doi": "10.48550/arXiv.1612.00222",
+   "title": "Interaction Networks for Learning about Objects, Relations and Physics",
+   "year": 2016,
+   "citations": 1672,
+   "in_set_citations": 26
+  },
+  {
+   "s2_id": "d18b48f77eb5c517a6d2c1fa434d2952a1b0a825",
+   "arxiv_id": "1806.08804",
+   "doi": "10.48550/arXiv.1806.08804",
+   "title": "Hierarchical Graph Representation Learning with Differentiable Pooling",
    "year": 2018,
-   "citations": 8361
+   "citations": 2687,
+   "in_set_citations": 28
+  },
+  {
+   "s2_id": "322cf9bcde458a45eaeca989a1eec92f7c6db984",
+   "arxiv_id": "1603.05629",
+   "doi": "10.48550/arXiv.1603.05629",
+   "title": "Discriminative Embeddings of Latent Variable Models for Structured Data",
+   "year": 2016,
+   "citations": 772,
+   "in_set_citations": 20
+  },
+  {
+   "s2_id": "18b47b83a373f33d6b902a3615f42c10f7600d72",
+   "arxiv_id": "1511.02136",
+   "doi": null,
+   "title": "Diffusion-Convolutional Neural Networks",
+   "year": 2015,
+   "citations": 1404,
+   "in_set_citations": 23
+  },
+  {
+   "s2_id": "2503dff90685857ce7295e37d0045e2eef41c8b8",
+   "arxiv_id": "1801.10247",
+   "doi": "10.48550/arXiv.1801.10247",
+   "title": "FastGCN: Fast Learning with Graph Convolutional Networks via Importance Sampling",
+   "year": 2018,
+   "citations": 1816,
+   "in_set_citations": 24
+  },
+  {
+   "s2_id": "cd8a9914d50b0ac63315872530274d158d6aff09",
+   "arxiv_id": "1703.06103",
+   "doi": "10.48550/arXiv.1703.06103",
+   "title": "Modeling Relational Data with Graph Convolutional Networks",
+   "year": 2017,
+   "citations": 6875,
+   "in_set_citations": 33
+  },
+  {
+   "s2_id": "d0b7c8828f0fca4dd901674e8fb5bd464a187664",
+   "arxiv_id": null,
+   "doi": "10.1145/2939672.2939753",
+   "title": "Structural Deep Network Embedding",
+   "year": 2016,
+   "citations": 2869,
+   "in_set_citations": 26
+  },
+  {
+   "s2_id": "2784000e1a3554374662f4d18cb5ad52f59c8de6",
+   "arxiv_id": "1704.04675",
+   "doi": "10.18653/v1/D17-1209",
+   "title": "Graph Convolutional Encoders for Syntax-aware Neural Machine Translation",
+   "year": 2017,
+   "citations": 526,
+   "in_set_citations": 17
+  },
+  {
+   "s2_id": "54906484f42e871f7c47bbfe784a358b1448231f",
+   "arxiv_id": "1611.07308",
+   "doi": "10.48550/arXiv.1611.07308",
+   "title": "Variational Graph Auto-Encoders",
+   "year": 2016,
+   "citations": 4727,
+   "in_set_citations": 28
+  },
+  {
+   "s2_id": "6c96c2d4a3fbd572fef2d59cb856521ee1746789",
+   "arxiv_id": "1806.01973",
+   "doi": "10.1145/3219819.3219890",
+   "title": "Graph Convolutional Neural Networks for Web-Scale Recommender Systems",
+   "year": 2018,
+   "citations": 4415,
+   "in_set_citations": 27
+  },
+  {
+   "s2_id": "561c3fa53d36405186da9cab02bd68635c3738aa",
+   "arxiv_id": "1603.00856",
+   "doi": "10.1007/s10822-016-9938-8",
+   "title": "Molecular graph convolutions: moving beyond fingerprints",
+   "year": 2016,
+   "citations": 1687,
+   "in_set_citations": 21
   }
  ],
- "built_at": "2026-12-05T12:05:12+00:00"
+ "canonical_method": "in_set_citations / citations^0.25, min in-set max(3, 2% of refs)",
+ "built_at": "2026-12-05T12:41:28+00:00"
 }

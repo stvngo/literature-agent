@@ -208,8 +208,10 @@ measures it two ways:
   span and root stats. The **Quality** button in the graph toolbar shows these
   for the version you are viewing, with the problem papers and edges listed.
 - **Benchmark** (graph vs. one well-known survey's reference list): recall of the
-  survey's 30 most-cited references, citation-weighted recall, a precision proxy,
-  and whether the root is canonical. Nine topics are committed in
+  30 references most central to the topic (most cited by the survey's *other*
+  references, damped so universally famous papers don't dominate),
+  centrality-weighted recall, a precision proxy, and whether the root is
+  canonical. Nine topics are committed in
   `backend/app/eval/benchmarks/`; read its README for why this is a proxy.
 
 ```bash

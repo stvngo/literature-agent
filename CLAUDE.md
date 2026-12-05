@@ -253,7 +253,16 @@ metric's computation and its `how` text in the same commit, and bump
   raw SDK, so `track_raw_sdk()` wraps `AsyncMessages.create` during a run and
   records only requests carrying a web-search tool.
 - Benchmarks are committed JSON; rebuilding one changes citation counts and so
-  the canonical set, which breaks comparability with older runs.
+  the canonical set, which breaks comparability with older runs. After a
+  rebuild or a metric change, bump `METRICS_VERSION` and rescore stored runs
+  with `python scripts/run_eval.py --rescore all` (free: graph versions are
+  immutable, so it re-scores without model calls and keeps cost and timings).
+- **The canonical set is chosen by topic centrality, not citation count.** Each
+  survey reference is scored by how many of the survey's other references cite
+  it, divided by the fourth root of its global citations (`select_canonical` in
+  `app/eval/benchmark.py`). Ranking by citation count made the RAG canon GPT-3,
+  T5 and InstructGPT — no retrieval paper — so it measured fame, not coverage,
+  and would have rewarded a pipeline for pulling in famous off-topic papers.
 - Percentages are stored 0-100. Booleans aggregate to "% of topics".
 
 ### `claude-opus-5` constraints

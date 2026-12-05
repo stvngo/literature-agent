@@ -223,7 +223,8 @@
    "doi": "10.48550/arXiv.2403.10131",
    "title": "RAFT: Adapting Language Model to Domain Specific RAG",
    "year": 2024,
-   "citations": 445
+   "citations": 445,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8107e5e02e7decbecfe986ebd2a0bb53c1d148c6",
@@ -231,7 +232,8 @@
    "doi": "10.48550/arXiv.2402.13482",
    "title": "Retrieval-Augmented Data Augmentation for Low-Resource Domain Tasks",
    "year": 2024,
-   "citations": 27
+   "citations": 27,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ce0d07a82ec152258d9ebf2496a16a6737cf89f6",
@@ -239,7 +241,8 @@
    "doi": "10.48550/arXiv.2402.09727",
    "title": "A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts",
    "year": 2024,
-   "citations": 204
+   "citations": 204,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a41d4a3b005c8ec4f821e6ee96672d930ca9596c",
@@ -247,7 +250,8 @@
    "doi": "10.48550/arXiv.2402.07630",
    "title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
    "year": 2024,
-   "citations": 460
+   "citations": 460,
+   "in_set_citations": 0
   },
   {
    "s2_id": "1d40f07569482d24e3335ffb31394d4bf1567e6f",
@@ -255,7 +259,8 @@
    "doi": "10.48550/arXiv.2401.18059",
    "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
    "year": 2024,
-   "citations": 932
+   "citations": 932,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e2050c0aa8aa27235c0708b5a5ff741dfd11e2a9",
@@ -263,7 +268,8 @@
    "doi": "10.1145/3701228",
    "title": "CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models",
    "year": 2024,
-   "citations": 163
+   "citations": 163,
+   "in_set_citations": 0
   },
   {
    "s2_id": "77179e5ff669452b9bea479a4236a6e2009ee422",
@@ -271,7 +277,8 @@
    "doi": "10.1145/3626772.3657834",
    "title": "The Power of Noise: Redefining Retrieval for RAG Systems",
    "year": 2024,
-   "citations": 592
+   "citations": 592,
+   "in_set_citations": 0
   },
   {
    "s2_id": "810b3f4475f22f6ca0f1bded3b8523f3cdebee8d",
@@ -279,7 +286,8 @@
    "doi": "10.48550/arXiv.2401.13256",
    "title": "UniMS-RAG: A Unified Multi-source Retrieval-Augmented Generation for Personalized Dialogue Systems",
    "year": 2024,
-   "citations": 67
+   "citations": 67,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f65ecb65d00f2e69a49465debfdd78efa0838cec",
@@ -287,7 +295,8 @@
    "doi": "10.48550/arXiv.2401.06954",
    "title": "Bridging the Preference Gap between Retrievers and LLMs",
    "year": 2024,
-   "citations": 103
+   "citations": 103,
+   "in_set_citations": 0
   },
   {
    "s2_id": "64852dd925065dab03322d8ca90c836a0725a547",
@@ -295,7 +304,8 @@
    "doi": null,
    "title": "HyKGE: A Hypothesis Knowledge Graph Enhanced Framework for Accurate and Reliable Medical LLMs Responses",
    "year": 2023,
-   "citations": 42
+   "citations": 42,
+   "in_set_citations": 0
   },
   {
    "s2_id": "71371b95a66cfc86d6f8f67119a01f7dad1bf8d4",
@@ -303,7 +313,8 @@
    "doi": null,
    "title": "\"Knowing When You Don't Know\": A Multilingual Relevance Assessment Dataset for Robust Retrieval-Augmented Generation",
    "year": 2023,
-   "citations": 17
+   "citations": 17,
+   "in_set_citations": 0
   },
   {
    "s2_id": "cefc2ba177feb6f0d193b6026e5a29220fe7dbf5",
@@ -311,7 +322,8 @@
    "doi": "10.48550/arXiv.2312.06648",
    "title": "Dense X Retrieval: What Retrieval Granularity Should We Use?",
    "year": 2023,
-   "citations": 182
+   "citations": 182,
+   "in_set_citations": 0
   },
   {
    "s2_id": "b512451d431df9e411bea4c99f7135d010275445",
@@ -319,7 +331,8 @@
    "doi": "10.48550/arXiv.2312.05934",
    "title": "Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs",
    "year": 2023,
-   "citations": 353
+   "citations": 353,
+   "in_set_citations": 0
   },
   {
    "s2_id": "dd40511ffd92fd377f029e6d4c79c90bb2b10376",
@@ -327,7 +340,8 @@
    "doi": "10.48550/arXiv.2312.05708",
    "title": "Context Tuning for Retrieval Augmented Generation",
    "year": 2023,
-   "citations": 18
+   "citations": 18,
+   "in_set_citations": 0
   },
   {
    "s2_id": "7e55d8701785818776323b4147cb13354c820469",
@@ -335,7 +349,8 @@
    "doi": "10.48550/arXiv.2312.07559",
    "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
    "year": 2023,
-   "citations": 251
+   "citations": 251,
+   "in_set_citations": 0
   },
   {
    "s2_id": "bd1ef429956cea3542c14006df67e890cb57a80b",
@@ -343,7 +358,8 @@
    "doi": "10.48550/arXiv.2311.18397",
    "title": "IAG: Induction-Augmented Generation Framework for Answering Reasoning Questions",
    "year": 2023,
-   "citations": 34
+   "citations": 34,
+   "in_set_citations": 0
   },
   {
    "s2_id": "4df2b1e7d54fe5ad81dc2ed6774b93ef7891b3c8",
@@ -351,7 +367,8 @@
    "doi": "10.48550/arXiv.2311.09476",
    "title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
    "year": 2023,
-   "citations": 571
+   "citations": 571,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6489640b1d30a8a3e7cb906bb6557f1ccd0d799d",
@@ -359,7 +376,8 @@
    "doi": "10.48550/arXiv.2311.09210",
    "title": "Chain-of-Note: Enhancing Robustness in Retrieval-Augmented Language Models",
    "year": 2023,
-   "citations": 277
+   "citations": 277,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c86631196b800b174390bd569d5244a5f95146cd",
@@ -367,7 +385,8 @@
    "doi": "10.48550/arXiv.2311.08147",
    "title": "RECALL: A Benchmark for LLMs Robustness against External Counterfactual Knowledge",
    "year": 2023,
-   "citations": 70
+   "citations": 70,
+   "in_set_citations": 0
   },
   {
    "s2_id": "7848d4b4e6ba0897a85cebb6467e94eb0b60d583",
@@ -375,7 +394,8 @@
    "doi": "10.48550/arXiv.2311.08377",
    "title": "Learning to Filter Context for Retrieval-Augmented Generation",
    "year": 2023,
-   "citations": 98
+   "citations": 98,
+   "in_set_citations": 1
   },
   {
    "s2_id": "ed4c4ca57c805d215a955377817ffb51242c044f",
@@ -383,7 +403,8 @@
    "doi": "10.48550/arXiv.2311.06595",
    "title": "From Classification to Generation: Insights into Crosslingual Retrieval Augmented ICL",
    "year": 2023,
-   "citations": 29
+   "citations": 29,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e5379c6b2328c1d4832a2efaf276e49324fbb05a",
@@ -391,7 +412,8 @@
    "doi": "10.48550/arXiv.2311.05876",
    "title": "Trends in Integration of Knowledge and Large Language Models: A Survey and Taxonomy of Methods, Benchmarks, and Applications",
    "year": 2023,
-   "citations": 58
+   "citations": 58,
+   "in_set_citations": 1
   },
   {
    "s2_id": "abf1ddd4f48b2cee7e5c71ee4609f07209189c75",
@@ -399,7 +421,8 @@
    "doi": "10.1145/3589335.3648298",
    "title": "Large Language Model based Long-tail Query Rewriting in Taobao Search",
    "year": 2023,
-   "citations": 127
+   "citations": 127,
+   "in_set_citations": 0
   },
   {
    "s2_id": "11ce7cd954d4691e2b3e1fa6563e1377d0cfb28f",
@@ -407,7 +430,8 @@
    "doi": "10.48550/arXiv.2311.04177",
    "title": "Enhancing LLM Intelligence with ARM-RAG: Auxiliary Rationale Memory for Retrieval Augmented Generation",
    "year": 2023,
-   "citations": 20
+   "citations": 20,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6c616dac72a2326c90d2cdcf55d3a19d174bbd9b",
@@ -415,7 +439,8 @@
    "doi": "10.48550/arXiv.2311.02616",
    "title": "Divide & Conquer for Entailment-aware Multi-hop Evidence Retrieval",
    "year": 2023,
-   "citations": 3
+   "citations": 3,
+   "in_set_citations": 0
   },
   {
    "s2_id": "d13d3c90274c2df96404fd55e84f73cbfbdd14f8",
@@ -423,7 +448,8 @@
    "doi": null,
    "title": "GAR-meets-RAG Paradigm for Zero-Shot Information Retrieval",
    "year": 2023,
-   "citations": 33
+   "citations": 33,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e4a5280a130e5613691dfff6e9eedf33b905ec88",
@@ -431,7 +457,8 @@
    "doi": "10.48550/arXiv.2310.16568",
    "title": "1-PAGER: One Pass Answer Generation and Evidence Retrieval",
    "year": 2023,
-   "citations": 10
+   "citations": 10,
+   "in_set_citations": 0
   },
   {
    "s2_id": "d824b7154ad6df729fef49030ee170466911414b",
@@ -439,7 +466,8 @@
    "doi": "10.48550/arXiv.2310.18347",
    "title": "PRCA: Fitting Black-Box Large Language Models for Retrieval Question Answering via Pluggable Reward-Driven Contextual Adapter",
    "year": 2023,
-   "citations": 60
+   "citations": 60,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c49fd6cac5382cdbc2bc31be195e42bc28dc615d",
@@ -447,7 +475,8 @@
    "doi": "10.48550/arXiv.2310.14696",
    "title": "Tree of Clarifications: Answering Ambiguous Questions with Retrieval-Augmented Large Language Models",
    "year": 2023,
-   "citations": 68
+   "citations": 68,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e17109b4ca2688753948c02e37912834b5c76fad",
@@ -455,7 +484,8 @@
    "doi": "10.48550/arXiv.2310.14503",
    "title": "Diversify Question Generation with Retrieval-Augmented Style Transfer",
    "year": 2023,
-   "citations": 24
+   "citations": 24,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ee7d457aad39c5aa82c18c63a8b3f84be6276de7",
@@ -463,7 +493,8 @@
    "doi": "10.48550/arXiv.2310.14528",
    "title": "Dual-Feedback Knowledge Retrieval for Task-Oriented Dialogue Systems",
    "year": 2023,
-   "citations": 12
+   "citations": 12,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c0aac09fe67c39fbb377e45e03e38cd0d9b24ab4",
@@ -471,7 +502,8 @@
    "doi": "10.48550/arXiv.2310.13682",
    "title": "Optimizing Retrieval-augmented Reader Models via Token Elimination",
    "year": 2023,
-   "citations": 17
+   "citations": 17,
+   "in_set_citations": 0
   },
   {
    "s2_id": "955ffeebf843f15334c5902fc1f74af512e5e8b6",
@@ -479,7 +511,8 @@
    "doi": "10.48550/arXiv.2310.13243",
    "title": "Open-source Large Language Models are Strong Zero-shot Query Likelihood Models for Document Ranking",
    "year": 2023,
-   "citations": 94
+   "citations": 94,
+   "in_set_citations": 0
   },
   {
    "s2_id": "df19bd0bb788474a578fac33d6cff9867af3eead",
@@ -487,7 +520,8 @@
    "doi": "10.1145/3625007.3627505",
    "title": "FABULA: Intelligence Report Generation Using Retrieval-Augmented Narrative Construction",
    "year": 2023,
-   "citations": 24
+   "citations": 24,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8236c7cb26222b98af6dbcb15f9166f957b6ea67",
@@ -495,7 +529,8 @@
    "doi": "10.48550/arXiv.2310.12836",
    "title": "Knowledge-Augmented Language Model Verification",
    "year": 2023,
-   "citations": 30
+   "citations": 30,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ea61232aa8932f79d6151a025496dc806e4603d6",
@@ -503,7 +538,8 @@
    "doi": "10.48550/arXiv.2310.12150",
    "title": "Understanding Retrieval Augmentation for Long-Form Question Answering",
    "year": 2023,
-   "citations": 57
+   "citations": 57,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ddbd8fe782ac98e9c64dd98710687a962195dd9b",
@@ -511,7 +547,8 @@
    "doi": null,
    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
    "year": 2023,
-   "citations": 3340
+   "citations": 3340,
+   "in_set_citations": 1
   },
   {
    "s2_id": "f3122c5e7524aaacc4dea5583cd876ccc53fe92a",
@@ -519,7 +556,8 @@
    "doi": "10.48550/arXiv.2310.09536",
    "title": "CarExpert: Leveraging Large Language Models for In-Car Conversational Question Answering",
    "year": 2023,
-   "citations": 28
+   "citations": 28,
+   "in_set_citations": 0
   },
   {
    "s2_id": "770a9858907e15de48053c803fdb3a28f24645eb",
@@ -527,7 +565,8 @@
    "doi": "10.48550/arXiv.2310.08840",
    "title": "Large Language Models as Source Planner for Personalized Knowledge-grounded Dialogue",
    "year": 2023,
-   "citations": 9
+   "citations": 9,
+   "in_set_citations": 0
   },
   {
    "s2_id": "43a47e64654e21c651aa5f4ddd202913e2698e5a",
@@ -535,7 +574,8 @@
    "doi": "10.48550/arXiv.2310.08877",
    "title": "Retrieval-Generation Alignment for End-to-End Task-Oriented Dialogue System",
    "year": 2023,
-   "citations": 21
+   "citations": 21,
+   "in_set_citations": 0
   },
   {
    "s2_id": "908dad62c0e43d80e3e3cb3c0402f7c71c70499c",
@@ -543,7 +583,8 @@
    "doi": "10.48550/arXiv.2310.08560",
    "title": "MemGPT: Towards LLMs as Operating Systems",
    "year": 2023,
-   "citations": 2037
+   "citations": 2037,
+   "in_set_citations": 0
   },
   {
    "s2_id": "675c87c9fed17b6dc1d9734606e12c9d0c46c573",
@@ -551,7 +592,8 @@
    "doi": "10.48550/arXiv.2310.07713",
    "title": "InstructRetro: Instruction Tuning post Retrieval-Augmented Pretraining",
    "year": 2023,
-   "citations": 86
+   "citations": 86,
+   "in_set_citations": 1
   },
   {
    "s2_id": "901bf97ff2ba7e2d61087afd495885c3ea992901",
@@ -559,7 +601,8 @@
    "doi": "10.18653/v1/2024.acl-long.194",
    "title": "A Multi-Task Embedder For Retrieval Augmented LLMs",
    "year": 2023,
-   "citations": 104
+   "citations": 104,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c06b76673ccca18e3123421e62458da4c3a3edcc",
@@ -567,7 +610,8 @@
    "doi": "10.48550/arXiv.2310.07815",
    "title": "Language Models As Semantic Indexers",
    "year": 2023,
-   "citations": 43
+   "citations": 43,
+   "in_set_citations": 0
   },
   {
    "s2_id": "4c0428917aeee6aa7bd434f337d039f35996b736",
@@ -575,7 +619,8 @@
    "doi": "10.48550/arXiv.2310.06839",
    "title": "LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression",
    "year": 2023,
-   "citations": 710
+   "citations": 710,
+   "in_set_citations": 1
   },
   {
    "s2_id": "0786c88990235414611478099e43611542d973b0",
@@ -583,7 +628,8 @@
    "doi": "10.48550/arXiv.2310.06117",
    "title": "Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models",
    "year": 2023,
-   "citations": 275
+   "citations": 275,
+   "in_set_citations": 0
   },
   {
    "s2_id": "2392b6d3a5cad9e5cf349169eaeee848266adf6a",
@@ -591,7 +637,8 @@
    "doi": "10.48550/arXiv.2310.05736",
    "title": "LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models",
    "year": 2023,
-   "citations": 469
+   "citations": 469,
+   "in_set_citations": 1
   },
   {
    "s2_id": "08dd6f6adf5657516d53db1946780a5d31a10676",
@@ -599,7 +646,8 @@
    "doi": "10.1109/ICASSP48485.2024.10448015",
    "title": "Retrieval-Generation Synergy Augmented Large Language Models",
    "year": 2023,
-   "citations": 59
+   "citations": 59,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8f72127459ade06831ec2990f7da4914cc1a6e22",
@@ -607,7 +655,8 @@
    "doi": "10.48550/arXiv.2310.05002",
    "title": "Self-Knowledge Guided Retrieval Augmentation for Large Language Models",
    "year": 2023,
-   "citations": 124
+   "citations": 124,
+   "in_set_citations": 0
   },
   {
    "s2_id": "1266477120913d274346b044b4cc72ea893b1382",
@@ -615,7 +664,8 @@
    "doi": "10.48550/arXiv.2310.05029",
    "title": "Walking Down the Memory Maze: Beyond Context Limit through Interactive Reading",
    "year": 2023,
-   "citations": 174
+   "citations": 174,
+   "in_set_citations": 0
   },
   {
    "s2_id": "23af54b82c951317f1fc1841164d8a441a2d8120",
@@ -623,7 +673,8 @@
    "doi": "10.48550/arXiv.2310.04408",
    "title": "RECOMP: Improving Retrieval-Augmented LMs with Compression and Selective Augmentation",
    "year": 2023,
-   "citations": 357
+   "citations": 357,
+   "in_set_citations": 1
   },
   {
    "s2_id": "2b35b946a8ad64e018c24b283bc1c6c65d36fb67",
@@ -631,7 +682,8 @@
    "doi": "10.48550/arXiv.2310.03025",
    "title": "Retrieval meets Long Context Large Language Models",
    "year": 2023,
-   "citations": 165
+   "citations": 165,
+   "in_set_citations": 0
   },
   {
    "s2_id": "3aee33831e0bdea1a1eaae21c7586e4f7c0396d6",
@@ -639,7 +691,8 @@
    "doi": "10.48550/arXiv.2310.01558",
    "title": "Making Retrieval-Augmented Language Models Robust to Irrelevant Context",
    "year": 2023,
-   "citations": 566
+   "citations": 566,
+   "in_set_citations": 6
   },
   {
    "s2_id": "368fb35a07076eba01c2e4700499323cd4524513",
@@ -647,7 +700,8 @@
    "doi": "10.48550/arXiv.2310.01352",
    "title": "RA-DIT: Retrieval-Augmented Dual Instruction Tuning",
    "year": 2023,
-   "citations": 283
+   "citations": 283,
+   "in_set_citations": 1
   },
   {
    "s2_id": "b47e96762351b2dbf7e863ece4640df6194bcc0c",
@@ -655,7 +709,8 @@
    "doi": "10.48550/arXiv.2310.01061",
    "title": "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning",
    "year": 2023,
-   "citations": 625
+   "citations": 625,
+   "in_set_citations": 0
   },
   {
    "s2_id": "dd4d82299b4209db539d639f836fcee663cf72b3",
@@ -663,7 +718,8 @@
    "doi": "10.48550/arXiv.2310.01469",
    "title": "LLM Lies: Hallucinations are not Bugs, but Features as Adversarial Examples",
    "year": 2023,
-   "citations": 339
+   "citations": 339,
+   "in_set_citations": 0
   },
   {
    "s2_id": "fdc53c2c10742464087c0525f77e32604827a21d",
@@ -671,7 +727,8 @@
    "doi": "10.48550/arXiv.2309.17453",
    "title": "Efficient Streaming Language Models with Attention Sinks",
    "year": 2023,
-   "citations": 3069
+   "citations": 3069,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f5e9e5bbe22f0263be1f1ce88c66978a2b927772",
@@ -679,7 +736,8 @@
    "doi": "10.48550/arXiv.2309.15217",
    "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
    "year": 2023,
-   "citations": 1514
+   "citations": 1514,
+   "in_set_citations": 0
   },
   {
    "s2_id": "20d0dbcdcf9356396086fe1bbd77637f65b9da1f",
@@ -687,7 +745,8 @@
    "doi": "10.48550/arXiv.2309.12871",
    "title": "AnglE-optimized Text Embeddings",
    "year": 2023,
-   "citations": 173
+   "citations": 173,
+   "in_set_citations": 0
   },
   {
    "s2_id": "4b0b56be0ae9479d2bd5c2f0943db1906343c10f",
@@ -695,7 +754,8 @@
    "doi": "10.48550/arXiv.2309.11495",
    "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
    "year": 2023,
-   "citations": 723
+   "citations": 723,
+   "in_set_citations": 3
   },
   {
    "s2_id": "28e2ecb4183ebc0eec504b12dddc677f8aef8745",
@@ -703,7 +763,8 @@
    "doi": "10.48550/arXiv.2309.01431",
    "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
    "year": 2023,
-   "citations": 789
+   "citations": 789,
+   "in_set_citations": 1
   },
   {
    "s2_id": "d00735241af700d21762d2f3ca00d920241a15a4",
@@ -711,7 +772,8 @@
    "doi": "10.1162/coli.a.16",
    "title": "Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models",
    "year": 2023,
-   "citations": 1278
+   "citations": 1278,
+   "in_set_citations": 1
   },
   {
    "s2_id": "b6f76b01d35d86890dbc793d4d9573ef7560a412",
@@ -719,7 +781,8 @@
    "doi": "10.18653/v1/2024.knowllm-1.7",
    "title": "Modeling Uncertainty and Using Post-fusion as Fallback Improves Retrieval Augmented Generation with LLMs",
    "year": 2023,
-   "citations": 4
+   "citations": 4,
+   "in_set_citations": 0
   },
   {
    "s2_id": "629f44f5fb78ec390ef66633dc627f1d04f3eb85",
@@ -727,7 +790,8 @@
    "doi": "10.48550/arXiv.2308.11730",
    "title": "Knowledge Graph Prompting for Multi-Document Question Answering",
    "year": 2023,
-   "citations": 401
+   "citations": 401,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c055baf5e8586edace51d1a7720de3c4ed345d72",
@@ -735,7 +799,8 @@
    "doi": "10.48550/arXiv.2308.10633",
    "title": "RaLLe: A Framework for Developing and Evaluating Retrieval-Augmented Large Language Models",
    "year": 2023,
-   "citations": 19
+   "citations": 19,
+   "in_set_citations": 0
   },
   {
    "s2_id": "5df24ed6fdf10d1e92885687abce7bd5e56f3f85",
@@ -743,7 +808,8 @@
    "doi": "10.48550/arXiv.2308.08833",
    "title": "CMB: A Comprehensive Medical Benchmark in Chinese",
    "year": 2023,
-   "citations": 188
+   "citations": 188,
+   "in_set_citations": 0
   },
   {
    "s2_id": "49408c5e1ac75854f1580e561384df2be870d559",
@@ -751,7 +817,8 @@
    "doi": "10.48550/arXiv.2308.11761",
    "title": "KnowledGPT: Enhancing Large Language Models with Retrieval and Storage Access on Knowledge Bases",
    "year": 2023,
-   "citations": 98
+   "citations": 98,
+   "in_set_citations": 0
   },
   {
    "s2_id": "76c8e90dfd0f1e78e6a94d702a5b14b3e7206003",
@@ -759,7 +826,8 @@
    "doi": "10.48550/arXiv.2308.07922",
    "title": "RAVEN: In-Context Learning with Retrieval Augmented Encoder-Decoder Language Models",
    "year": 2023,
-   "citations": 48
+   "citations": 48,
+   "in_set_citations": 2
   },
   {
    "s2_id": "84b77180228051040286423cec82b62c323a8fda",
@@ -767,7 +835,8 @@
    "doi": "10.48550/arXiv.2307.11019",
    "title": "Investigating the Factual Knowledge Boundary of Large Language Models with Retrieval Augmentation",
    "year": 2023,
-   "citations": 219
+   "citations": 219,
+   "in_set_citations": 4
   },
   {
    "s2_id": "104b0bb1da562d53cbda87aec79ef6a2827d191a",
@@ -775,7 +844,8 @@
    "doi": null,
    "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
    "year": 2023,
-   "citations": 19328
+   "citations": 19328,
+   "in_set_citations": 23
   },
   {
    "s2_id": "632a758099f412b13d0a8172830a3ac7ee5e0dd5",
@@ -783,7 +853,8 @@
    "doi": "10.48550/arXiv.2307.08674",
    "title": "TableGPT: Towards Unifying Tables, Nature Language and Commands into One GPT",
    "year": 2023,
-   "citations": 89
+   "citations": 89,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ae22f7c57916562e2729a1a7f34298e4220b77a7",
@@ -791,7 +862,8 @@
    "doi": "10.48550/arXiv.2307.07164",
    "title": "Learning to Retrieve In-Context Examples for Large Language Models",
    "year": 2023,
-   "citations": 97
+   "citations": 97,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8b25d0065d30ed3c9e6a6cae94de53ef132d656d",
@@ -799,7 +871,8 @@
    "doi": "10.48550/arXiv.2307.06962",
    "title": "Copy is All You Need",
    "year": 2023,
-   "citations": 38
+   "citations": 38,
+   "in_set_citations": 0
   },
   {
    "s2_id": "1733eb7792f7a43dd21f51f4d1017a1bffd217b5",
@@ -807,7 +880,8 @@
    "doi": "10.1162/tacl_a_00638",
    "title": "Lost in the Middle: How Language Models Use Long Contexts",
    "year": 2023,
-   "citations": 6377
+   "citations": 6377,
+   "in_set_citations": 12
   },
   {
    "s2_id": "3b8871e4c25d3aaca2bee6606c07bc870337253c",
@@ -815,7 +889,8 @@
    "doi": "10.48550/arXiv.2306.02224",
    "title": "Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions",
    "year": 2023,
-   "citations": 368
+   "citations": 368,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a57b90cfc2eab46b773e65240d4ff910f05f989e",
@@ -823,7 +898,8 @@
    "doi": "10.48550/arXiv.2305.19912",
    "title": "Structure-Aware Language Model Pretraining Improves Dense Retrieval on Structured Data",
    "year": 2023,
-   "citations": 39
+   "citations": 39,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f70bf522a90c09ed06c32c9bf36b7ee14b8a9856",
@@ -831,7 +907,8 @@
    "doi": "10.48550/arXiv.2305.18846",
    "title": "Knowledge Graph-Augmented Language Models for Knowledge-Grounded Dialogue Generation",
    "year": 2023,
-   "citations": 103
+   "citations": 103,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a5837ecf205f8506dbe96b0a46cd34cca982b74a",
@@ -839,7 +916,8 @@
    "doi": "10.48550/arXiv.2305.17653",
    "title": "Prompt-Guided Retrieval Augmentation for Non-Knowledge-Intensive Tasks",
    "year": 2023,
-   "citations": 35
+   "citations": 35,
+   "in_set_citations": 1
   },
   {
    "s2_id": "24811cadf16519910f643b6084107164e6ca4219",
@@ -847,7 +925,8 @@
    "doi": "10.48550/arXiv.2305.17331",
    "title": "Augmentation-Adapted Retriever Improves Generalization of Language Models as Generic Plug-In",
    "year": 2023,
-   "citations": 108
+   "citations": 108,
+   "in_set_citations": 2
   },
   {
    "s2_id": "a1675f47125aa409525c5f759b5e6bcc1c8831aa",
@@ -855,7 +934,8 @@
    "doi": "10.48550/arXiv.2305.15294",
    "title": "Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy",
    "year": 2023,
-   "citations": 652
+   "citations": 652,
+   "in_set_citations": 2
   },
   {
    "s2_id": "f743287be3ced6757de7ecb26d03815b22cd737b",
@@ -863,7 +943,8 @@
    "doi": "10.48550/arXiv.2305.14283",
    "title": "Query Rewriting for Retrieval-Augmented Large Language Models",
    "year": 2023,
-   "citations": 348
+   "citations": 348,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a22f3398ea865426c89ee66f4824ec626e56a864",
@@ -871,7 +952,8 @@
    "doi": "10.48550/arXiv.2305.14322",
    "title": "RET-LLM: Towards a General Read-Write Memory for Large Language Models",
    "year": 2023,
-   "citations": 73
+   "citations": 73,
+   "in_set_citations": 1
   },
   {
    "s2_id": "0744580e75a74357e466a57082c85cb42f548aa9",
@@ -879,7 +961,8 @@
    "doi": "10.48550/arXiv.2305.14045",
    "title": "The CoT Collection: Improving Zero-shot and Few-shot Learning of Language Models via Chain-of-Thought Fine-Tuning",
    "year": 2023,
-   "citations": 203
+   "citations": 203,
+   "in_set_citations": 0
   },
   {
    "s2_id": "88884b8806262a4095036041e3567d450dba39f7",
@@ -887,7 +970,8 @@
    "doi": "10.48550/arXiv.2305.06983",
    "title": "Active Retrieval Augmented Generation",
    "year": 2023,
-   "citations": 1053
+   "citations": 1053,
+   "in_set_citations": 7
   },
   {
    "s2_id": "e0dc8e113dbdd2896fb6420ac93e0b976c47f2a2",
@@ -895,7 +979,8 @@
    "doi": "10.48550/arXiv.2305.04757",
    "title": "Augmented Large Language Models with Parametric Knowledge Guiding",
    "year": 2023,
-   "citations": 67
+   "citations": 67,
+   "in_set_citations": 2
   },
   {
    "s2_id": "a289100678e7d94af836d91cd48d7821ebc5b83d",
@@ -903,7 +988,8 @@
    "doi": "10.48550/arXiv.2305.05065",
    "title": "Recommender Systems with Generative Retrieval",
    "year": 2023,
-   "citations": 585
+   "citations": 585,
+   "in_set_citations": 1
   },
   {
    "s2_id": "41b796b026a1d322de6ef0b280d3e2e68eee65bd",
@@ -911,7 +997,8 @@
    "doi": "10.48550/arXiv.2305.02437",
    "title": "Lift Yourself Up: Retrieval-augmented Text Generation with Self Memory",
    "year": 2023,
-   "citations": 182
+   "citations": 182,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6149600309757f286e29ad3f858ed32b40423908",
@@ -919,7 +1006,8 @@
    "doi": "10.1109/ICSE48619.2023.00205",
    "title": "Retrieval-Based Prompt Selection for Code-Related Few-Shot Learning",
    "year": 2023,
-   "citations": 190
+   "citations": 190,
+   "in_set_citations": 0
   },
   {
    "s2_id": "86df06f81428921f8edda574f6a4106ea260e962",
@@ -927,7 +1015,8 @@
    "doi": "10.48550/arXiv.2304.12986",
    "title": "Measuring Massive Multitask Chinese Understanding",
    "year": 2023,
-   "citations": 37
+   "citations": 37,
+   "in_set_citations": 0
   },
   {
    "s2_id": "b63e97330154acece935ffa6901e3f36518e5703",
@@ -935,7 +1024,8 @@
    "doi": "10.48550/arXiv.2304.06762",
    "title": "Shall We Pretrain Autoregressive Language Models with Retrieval? A Comprehensive Study",
    "year": 2023,
-   "citations": 86
+   "citations": 86,
+   "in_set_citations": 3
   },
   {
    "s2_id": "390eabbedf9a25d82eefd01a484b1f81fdd801df",
@@ -943,7 +1033,8 @@
    "doi": "10.1007/s11263-024-02042-6",
    "title": "InterGen: Diffusion-Based Multi-human Motion Generation Under Complex Interactions",
    "year": 2023,
-   "citations": 309
+   "citations": 309,
+   "in_set_citations": 0
   },
   {
    "s2_id": "0d502a1e300336ae628f5c8b99ee4d3766c8f60b",
@@ -951,7 +1042,8 @@
    "doi": "10.48550/arXiv.2304.11116",
    "title": "Graph-ToolFormer: To Empower LLMs with Graph Reasoning Ability via Prompt Augmented by ChatGPT",
    "year": 2023,
-   "citations": 124
+   "citations": 124,
+   "in_set_citations": 1
   },
   {
    "s2_id": "0cfdd655100055f234fd23ebecd915504b8e00e3",
@@ -959,7 +1051,8 @@
    "doi": null,
    "title": "Chat-REC: Towards Interactive and Explainable LLMs-Augmented Recommender System",
    "year": 2023,
-   "citations": 578
+   "citations": 578,
+   "in_set_citations": 2
   },
   {
    "s2_id": "0100785773b8217c44606ab260e3212f93b0a4fd",
@@ -967,7 +1060,8 @@
    "doi": "10.18653/v1/2023.findings-emnlp.710",
    "title": "Large Language Model Is Not a Good Few-shot Information Extractor, but a Good Reranker for Hard Samples!",
    "year": 2023,
-   "citations": 254
+   "citations": 254,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f7212245d3787c66b8dc1e9fa4bc48349cef1155",
@@ -975,7 +1069,8 @@
    "doi": "10.48550/arXiv.2303.08518",
    "title": "UPRISE: Universal Prompt Retrieval for Improving Zero-Shot Evaluation",
    "year": 2023,
-   "citations": 123
+   "citations": 123,
+   "in_set_citations": 2
   },
   {
    "s2_id": "ccc772d88c231275f24c4fac9b28bbe0942e1107",
@@ -983,7 +1078,8 @@
    "doi": "10.48550/arXiv.2303.07678",
    "title": "Query2doc: Query Expansion with Large Language Models",
    "year": 2023,
-   "citations": 362
+   "citations": 362,
+   "in_set_citations": 0
   },
   {
    "s2_id": "0938d0ccc1c633fa0f8c067d914358b1ef53a44b",
@@ -991,7 +1087,8 @@
    "doi": "10.1109/CVPR52729.2023.01032",
    "title": "Vid2Seq: Large-Scale Pretraining of a Visual Language Model for Dense Video Captioning",
    "year": 2023,
-   "citations": 461
+   "citations": 461,
+   "in_set_citations": 0
   },
   {
    "s2_id": "53d128ea815bcc0526856eb5a9c42cc977cb36a7",
@@ -999,7 +1096,8 @@
    "doi": "10.48550/arXiv.2302.04761",
    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
    "year": 2023,
-   "citations": 7064
+   "citations": 7064,
+   "in_set_citations": 16
   },
   {
    "s2_id": "bf8491bef353df126e2306ad2fe4b898697b906a",
@@ -1007,7 +1105,8 @@
    "doi": "10.18653/v1/2023.ijcnlp-main.45",
    "title": "A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity",
    "year": 2023,
-   "citations": 1888
+   "citations": 1888,
+   "in_set_citations": 10
   },
   {
    "s2_id": "3d68522abfadfc8ee6b7ec9edaaf91f1b2f38e5e",
@@ -1015,7 +1114,8 @@
    "doi": "10.48550/arXiv.2302.00093",
    "title": "Large Language Models Can Be Easily Distracted by Irrelevant Context",
    "year": 2023,
-   "citations": 1482
+   "citations": 1482,
+   "in_set_citations": 8
   },
   {
    "s2_id": "465471bb5bf1a945549d6291c2d23367966b4957",
@@ -1023,7 +1123,8 @@
    "doi": "10.1162/tacl_a_00605",
    "title": "In-Context Retrieval-Augmented Language Models",
    "year": 2023,
-   "citations": 1226
+   "citations": 1226,
+   "in_set_citations": 14
   },
   {
    "s2_id": "07b14c24833400b79978b0a5f084803337e30a15",
@@ -1031,7 +1132,8 @@
    "doi": "10.48550/arXiv.2301.12652",
    "title": "REPLUG: Retrieval-Augmented Black-Box Language Models",
    "year": 2023,
-   "citations": 1216
+   "citations": 1216,
+   "in_set_citations": 29
   },
   {
    "s2_id": "3f5b31c4f7350dc88002c121aecbdc82f86eb5bb",
@@ -1039,7 +1141,8 @@
    "doi": "10.48550/arXiv.2301.12597",
    "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
    "year": 2023,
-   "citations": 10203
+   "citations": 10203,
+   "in_set_citations": 0
   },
   {
    "s2_id": "d7b6b56c84b0005ac3b5d9c530b2a6f8def73145",
@@ -1047,7 +1150,8 @@
    "doi": "10.48550/arXiv.2301.02736",
    "title": "Using External Off-Policy Speech-To-Text Mappings in Contextual End-To-End Automated Speech Recognition",
    "year": 2023,
-   "citations": 8
+   "citations": 8,
+   "in_set_citations": 0
   },
   {
    "s2_id": "03532123ccffae8d411264320e8a5ae2b6eddea0",
@@ -1055,7 +1159,8 @@
    "doi": "10.48550/arXiv.2212.14024",
    "title": "Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP",
    "year": 2022,
-   "citations": 427
+   "citations": 427,
+   "in_set_citations": 16
   },
   {
    "s2_id": "f208ea909fa7f54fea82def9a92fd81dfc758c39",
@@ -1063,7 +1168,8 @@
    "doi": "10.48550/arXiv.2212.10509",
    "title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
    "year": 2022,
-   "citations": 1605
+   "citations": 1605,
+   "in_set_citations": 12
   },
   {
    "s2_id": "5c32c653735b43a0a8923ca65ac191bd4bf15311",
@@ -1071,7 +1177,8 @@
    "doi": "10.18653/v1/2023.acl-long.99",
    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
    "year": 2022,
-   "citations": 1146
+   "citations": 1146,
+   "in_set_citations": 5
   },
   {
    "s2_id": "3936fd3c6187f606c6e4e2e20b196dbc41cc4654",
@@ -1079,7 +1186,8 @@
    "doi": "10.48550/arXiv.2212.08073",
    "title": "Constitutional AI: Harmlessness from AI Feedback",
    "year": 2022,
-   "citations": 4140
+   "citations": 4140,
+   "in_set_citations": 4
   },
   {
    "s2_id": "c2aac903c0645395fd99c2b0e827971c867d541a",
@@ -1087,7 +1195,8 @@
    "doi": "10.48550/arXiv.2212.03140",
    "title": "Neural Machine Translation with Contrastive Translation Memories",
    "year": 2022,
-   "citations": 28
+   "citations": 28,
+   "in_set_citations": 1
   },
   {
    "s2_id": "75f7e9e2b59fb640ef9d1dff94097175daf46c4d",
@@ -1095,7 +1204,8 @@
    "doi": null,
    "title": "Large Language Models Struggle to Learn Long-Tail Knowledge",
    "year": 2022,
-   "citations": 837
+   "citations": 837,
+   "in_set_citations": 5
   },
   {
    "s2_id": "b8a69be1ea8b1e6cad89d939a5234f0f8ce11c61",
@@ -1103,7 +1213,8 @@
    "doi": "10.48550/arXiv.2211.07067",
    "title": "Retrieval-Augmented Generative Question Answering for Event Argument Extraction",
    "year": 2022,
-   "citations": 61
+   "citations": 61,
+   "in_set_citations": 1
   },
   {
    "s2_id": "b35ff9ceb83558ae96332fa210b17cea523c0cfc",
@@ -1111,7 +1222,8 @@
    "doi": "10.48550/arXiv.2210.08174",
    "title": "Generating Synthetic Speech from SpokenVocab for Speech Translation",
    "year": 2022,
-   "citations": 8
+   "citations": 8,
+   "in_set_citations": 0
   },
   {
    "s2_id": "591627746d0f8c3b642b7c9415bbc8af66e24a0e",
@@ -1119,7 +1231,8 @@
    "doi": "10.48550/arXiv.2210.03765",
    "title": "Visualize Before You Write: Imagination-Guided Open-Ended Text Generation",
    "year": 2022,
-   "citations": 40
+   "citations": 40,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6fcdad7b8d6b60b23bc51859e736c29f913b249a",
@@ -1127,7 +1240,8 @@
    "doi": "10.1162/tacl_a_00530",
    "title": "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering",
    "year": 2022,
-   "citations": 423
+   "citations": 423,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ed99a2572fb5f4240aa6068e3bf274832e831306",
@@ -1135,7 +1249,8 @@
    "doi": "10.48550/arXiv.2210.01296",
    "title": "Recitation-Augmented Language Models",
    "year": 2022,
-   "citations": 94
+   "citations": 94,
+   "in_set_citations": 8
   },
   {
    "s2_id": "ec97c3248537bb0b455b3fe9bc341110cfceffde",
@@ -1143,7 +1258,8 @@
    "doi": "10.48550/arXiv.2210.00185",
    "title": "Zemi: Learning Zero-Shot Semi-Parametric Language Models from Multiple Tasks",
    "year": 2022,
-   "citations": 12
+   "citations": 12,
+   "in_set_citations": 3
   },
   {
    "s2_id": "e86009d9f9b1cdf083a48d087552bc4153784451",
@@ -1151,7 +1267,8 @@
    "doi": "10.48550/arXiv.2209.11755",
    "title": "Promptagator: Few-shot Dense Retrieval From 8 Examples",
    "year": 2022,
-   "citations": 404
+   "citations": 404,
+   "in_set_citations": 3
   },
   {
    "s2_id": "b2542a738b75ee9b7ce1a13d8b78f9095d212412",
@@ -1159,7 +1276,8 @@
    "doi": null,
    "title": "Generate rather than Retrieve: Large Language Models are Strong Context Generators",
    "year": 2022,
-   "citations": 466
+   "citations": 466,
+   "in_set_citations": 16
   },
   {
    "s2_id": "916be31cbf847faa65cad0549e153f0c25b9f424",
@@ -1167,7 +1285,8 @@
    "doi": null,
    "title": "Few-shot Learning with Retrieval Augmented Language Models",
    "year": 2022,
-   "citations": 1531
+   "citations": 1531,
+   "in_set_citations": 35
   },
   {
    "s2_id": "bd1331b233e84bab7eba503abc60b31ac08e7881",
@@ -1175,7 +1294,8 @@
    "doi": null,
    "title": "Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",
    "year": 2022,
-   "citations": 2775
+   "citations": 2775,
+   "in_set_citations": 6
   },
   {
    "s2_id": "da1d6445b6b64ce9eb4587ba8abbdc490f648ec1",
@@ -1183,7 +1303,8 @@
    "doi": "10.48550/arXiv.2205.12674",
    "title": "Training Language Models with Memory Augmentation",
    "year": 2022,
-   "citations": 163
+   "citations": 163,
+   "in_set_citations": 8
   },
   {
    "s2_id": "5437e8adab596d7294124c0e798708e050e25321",
@@ -1191,7 +1312,8 @@
    "doi": "10.48550/arXiv.2205.10625",
    "title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
    "year": 2022,
-   "citations": 2073
+   "citations": 2073,
+   "in_set_citations": 4
   },
   {
    "s2_id": "f5c39402fdf1df86cfd19256b44f7662aa357128",
@@ -1199,7 +1321,8 @@
    "doi": "10.48550/arXiv.2205.04260",
    "title": "EASE: Entity-Aware Contrastive Learning of Sentence Embedding",
    "year": 2022,
-   "citations": 44
+   "citations": 44,
+   "in_set_citations": 0
   },
   {
    "s2_id": "fcd7bdf37cec0845f6960aa1ab87685b73fcfd2f",
@@ -1207,7 +1330,8 @@
    "doi": "10.48550/arXiv.2204.06092",
    "title": "ASQA: Factoid Questions Meet Long-Form Answers",
    "year": 2022,
-   "citations": 348
+   "citations": 348,
+   "in_set_citations": 4
   },
   {
    "s2_id": "43f571c55d61f93f409c53fd3deffac0a1c28fdd",
@@ -1215,7 +1339,8 @@
    "doi": "10.48550/arXiv.2203.08773",
    "title": "Training Data is More Valuable than You Think: A Simple and Effective Method by Retrieving from Training Data",
    "year": 2022,
-   "citations": 123
+   "citations": 123,
+   "in_set_citations": 2
   },
   {
    "s2_id": "081edae651e709e448bdd8a1f1b5760c7c7e1f53",
@@ -1223,7 +1348,8 @@
    "doi": "10.48550/arXiv.2203.05797",
    "title": "Long Time No See! Open-Domain Conversation with Long-Term Persona Memory",
    "year": 2022,
-   "citations": 174
+   "citations": 174,
+   "in_set_citations": 1
   },
   {
    "s2_id": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
@@ -1231,7 +1357,8 @@
    "doi": "10.52202/068431-2011",
    "title": "Training language models to follow instructions with human feedback",
    "year": 2022,
-   "citations": 26553
+   "citations": 26553,
+   "in_set_citations": 35
   },
   {
    "s2_id": "1b6e810ce0afd0dd093f789d2b2742d047e316d5",
@@ -1239,7 +1366,8 @@
    "doi": "10.48550/arXiv.2201.11903",
    "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
    "year": 2022,
-   "citations": 24714
+   "citations": 24714,
+   "in_set_citations": 30
   },
   {
    "s2_id": "f92535edac9d1c735feabdb4d94c1157f12d899c",
@@ -1247,7 +1375,8 @@
    "doi": "10.48550/arXiv.2201.12431",
    "title": "Neuro-Symbolic Language Modeling with Automaton-augmented Retrieval",
    "year": 2022,
-   "citations": 85
+   "citations": 85,
+   "in_set_citations": 4
   },
   {
    "s2_id": "2f3efe44083af91cef562c1a3451eee2f8601d22",
@@ -1255,7 +1384,8 @@
    "doi": "10.48550/arXiv.2112.09332",
    "title": "WebGPT: Browser-assisted question-answering with human feedback",
    "year": 2021,
-   "citations": 2255
+   "citations": 2255,
+   "in_set_citations": 19
   },
   {
    "s2_id": "3c209e0703ffff26231b1145268c935df494631a",
@@ -1263,7 +1393,8 @@
    "doi": "10.48550/arXiv.2112.08608",
    "title": "QuALITY: Question Answering with Long Input Texts, Yes!",
    "year": 2021,
-   "citations": 295
+   "citations": 295,
+   "in_set_citations": 2
   },
   {
    "s2_id": "77d2456630d7b22efe84bffcc7d4ad495ce50a6d",
@@ -1271,7 +1402,8 @@
    "doi": "10.48550/arXiv.2112.07622",
    "title": "ISEEQ: Information Seeking Question Generation using Dynamic Meta-Information Retrieval and Knowledge Graphs",
    "year": 2021,
-   "citations": 69
+   "citations": 69,
+   "in_set_citations": 0
   },
   {
    "s2_id": "002c256d30d6be4b23d365a8de8ae0e67e4c9641",
@@ -1279,7 +1411,8 @@
    "doi": "10.48550/arXiv.2112.04426",
    "title": "Improving language models by retrieving from trillions of tokens",
    "year": 2021,
-   "citations": 2090
+   "citations": 2090,
+   "in_set_citations": 35
   },
   {
    "s2_id": "d6045d2ccc9c09ca1671348de86d07da6bc28eea",
@@ -1287,7 +1420,8 @@
    "doi": "10.48550/arXiv.2110.14168",
    "title": "Training Verifiers to Solve Math Word Problems",
    "year": 2021,
-   "citations": 12615
+   "citations": 12615,
+   "in_set_citations": 10
   },
   {
    "s2_id": "ba4dc8bdf6f1b9756def3a9b6a52fd797d13f4d4",
@@ -1295,7 +1429,8 @@
    "doi": "10.48550/arXiv.2110.06207",
    "title": "Open-Set Recognition: A Good Closed-Set Classifier is All You Need",
    "year": 2021,
-   "citations": 718
+   "citations": 718,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f7a6b57adebb5f6a10d16e120f0b0ef55aab7b2b",
@@ -1303,7 +1438,8 @@
    "doi": "10.18653/v1/2021.emnlp-main.496",
    "title": "Simple Entity-Centric Questions Challenge Dense Retrievers",
    "year": 2021,
-   "citations": 256
+   "citations": 256,
+   "in_set_citations": 1
   },
   {
    "s2_id": "ef76276f9ef929496f03282fa85ae1bbcdc69767",
@@ -1311,7 +1447,8 @@
    "doi": "10.18653/v1/2021.emnlp-main.148",
    "title": "Robust Retrieval Augmented Generation for Zero-shot Slot Filling",
    "year": 2021,
-   "citations": 43
+   "citations": 43,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ec307b17f193b14292206b65a1bcc95bfd8f02ed",
@@ -1319,7 +1456,8 @@
    "doi": "10.1162/tacl_a_00475",
    "title": "♫ MuSiQue: Multihop Questions via Single-hop Question Composition",
    "year": 2021,
-   "citations": 1477
+   "citations": 1477,
+   "in_set_citations": 6
   },
   {
    "s2_id": "73ee65c312e64d7c5e581d55082d61c0f26707fb",
@@ -1327,7 +1465,8 @@
    "doi": "10.18653/v1/2021.acl-long.567",
    "title": "Neural Machine Translation with Monolingual Translation Memory",
    "year": 2021,
-   "citations": 135
+   "citations": 135,
+   "in_set_citations": 5
   },
   {
    "s2_id": "4e3935ef7da6bcbb202ec7f8b285c313cadcd044",
@@ -1335,7 +1474,8 @@
    "doi": "10.48550/arXiv.2105.03011",
    "title": "A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers",
    "year": 2021,
-   "citations": 726
+   "citations": 726,
+   "in_set_citations": 2
   },
   {
    "s2_id": "a2a7033a5a859e3a6e6f0a83018326400b4c5faa",
@@ -1343,7 +1483,8 @@
    "doi": "10.48550/arXiv.2104.07567",
    "title": "Retrieval Augmentation Reduces Hallucination in Conversation",
    "year": 2021,
-   "citations": 1350
+   "citations": 1350,
+   "in_set_citations": 17
   },
   {
    "s2_id": "2a15f541a8216782a7579f01f56762448e48b582",
@@ -1351,7 +1492,8 @@
    "doi": "10.48550/arXiv.2104.05919",
    "title": "Document-Level Event Argument Extraction by Conditional Generation",
    "year": 2021,
-   "citations": 404
+   "citations": 404,
+   "in_set_citations": 2
   },
   {
    "s2_id": "aa28873534c24e4a8c5deb7bff723cd5fc69a6f0",
@@ -1359,7 +1501,8 @@
    "doi": "10.48550/arXiv.2104.05938",
    "title": "QMSum: A New Benchmark for Query-based Multi-domain Meeting Summarization",
    "year": 2021,
-   "citations": 566
+   "citations": 566,
+   "in_set_citations": 4
   },
   {
    "s2_id": "346081161bdc8f18e2a4c4af7f51d35452b5cb01",
@@ -1367,7 +1510,8 @@
    "doi": "10.1162/tacl_a_00370",
    "title": "Did Aristotle Use a Laptop? A Question Answering Benchmark with Implicit Reasoning Strategies",
    "year": 2021,
-   "citations": 1281
+   "citations": 1281,
+   "in_set_citations": 13
   },
   {
    "s2_id": "24c26cb896e79391b6fbbc99db37345081b9da28",
@@ -1375,7 +1519,8 @@
    "doi": "10.18653/v1/2021.acl-long.518",
    "title": "Learning Dense Representations of Phrases at Scale",
    "year": 2020,
-   "citations": 132
+   "citations": 132,
+   "in_set_citations": 4
   },
   {
    "s2_id": "addd2d86d19c1e7c8854e827fb2656a50c250440",
@@ -1383,7 +1528,8 @@
    "doi": "10.1162/tacl_a_00362",
    "title": "WikiAsp: A Dataset for Multi-domain Aspect-based Summarization",
    "year": 2020,
-   "citations": 81
+   "citations": 81,
+   "in_set_citations": 1
   },
   {
    "s2_id": "9001eb3c3d5a96ad3d804410c2437e6f60feade9",
@@ -1391,7 +1537,8 @@
    "doi": "10.48550/arXiv.2011.01060",
    "title": "Constructing A Multi-hop QA Dataset for Comprehensive Evaluation of Reasoning Steps",
    "year": 2020,
-   "citations": 2033
+   "citations": 2033,
+   "in_set_citations": 9
   },
   {
    "s2_id": "5aa2474efae299af6550a23bb71793ab0d1ac97b",
@@ -1399,7 +1546,8 @@
    "doi": "10.48550/arXiv.2010.09926",
    "title": "Explainable Automated Fact-Checking for Public Health Claims",
    "year": 2020,
-   "citations": 401
+   "citations": 401,
+   "in_set_citations": 0
   },
   {
    "s2_id": "814a4f680b9ba6baba23b93499f4b48af1a27678",
@@ -1407,7 +1555,8 @@
    "doi": "10.48550/arXiv.2009.03300",
    "title": "Measuring Massive Multitask Language Understanding",
    "year": 2020,
-   "citations": 10847
+   "citations": 10847,
+   "in_set_citations": 13
   },
   {
    "s2_id": "7ce12a5de99a079f5e64a9a660f185262db97f7e",
@@ -1415,7 +1564,8 @@
    "doi": null,
    "title": "COVID-QA: A Question Answering Dataset for COVID-19",
    "year": 2020,
-   "citations": 175
+   "citations": 175,
+   "in_set_citations": 1
   },
   {
    "s2_id": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
@@ -1423,7 +1573,8 @@
    "doi": "10.48550/arXiv.2005.14165",
    "title": "Language Models are Few-Shot Learners",
    "year": 2020,
-   "citations": 67799
+   "citations": 67798,
+   "in_set_citations": 75
   },
   {
    "s2_id": "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31",
@@ -1431,7 +1582,8 @@
    "doi": "10.48550/arXiv.2005.11401",
    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
    "year": 2020,
-   "citations": 22330
+   "citations": 22330,
+   "in_set_citations": 64
   },
   {
    "s2_id": "60b8ad6177230ad5402af409a6edb5af441baeb4",
@@ -1439,7 +1591,8 @@
    "doi": "10.1145/3397271.3401075",
    "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
    "year": 2020,
-   "citations": 2981
+   "citations": 2981,
+   "in_set_citations": 11
   },
   {
    "s2_id": "5066c41ef26ac9876ba797a7c7f49548cf713f9b",
@@ -1447,7 +1600,8 @@
    "doi": "10.48550/arXiv.2004.06870",
    "title": "Coreferential Reasoning Learning for Language Representation",
    "year": 2020,
-   "citations": 192
+   "citations": 192,
+   "in_set_citations": 1
   },
   {
    "s2_id": "b26f2037f769d5ffc5f7bdcec2de8da28ec14bee",
@@ -1455,7 +1609,8 @@
    "doi": "10.48550/arXiv.2004.04906",
    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
    "year": 2020,
-   "citations": 8215
+   "citations": 8215,
+   "in_set_citations": 71
   },
   {
    "s2_id": "54da49c32d7a086433781846b28d03cc041025f9",
@@ -1463,7 +1618,8 @@
    "doi": "10.1109/CVPR42600.2020.01198",
    "title": "SCATTER: Selective Context Attentional Scene Text Recognizer",
    "year": 2020,
-   "citations": 158
+   "citations": 158,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e6c561d02500b2596a230b341a8eb8b921ca5bf2",
@@ -1471,7 +1627,8 @@
    "doi": "10.48550/arXiv.2001.08361",
    "title": "Scaling Laws for Neural Language Models",
    "year": 2020,
-   "citations": 9890
+   "citations": 9890,
+   "in_set_citations": 12
   },
   {
    "s2_id": "04f4e55e14150b7c48b0287ba77c7443df76ed45",
@@ -1479,7 +1636,8 @@
    "doi": "10.48550/arXiv.1911.11641",
    "title": "PIQA: Reasoning about Physical Commonsense in Natural Language",
    "year": 2019,
-   "citations": 3998
+   "citations": 3998,
+   "in_set_citations": 12
   },
   {
    "s2_id": "e424abd301379ac627add38366ec962db21dce71",
@@ -1487,7 +1645,8 @@
    "doi": "10.48550/arXiv.1911.03766",
    "title": "Multi-Sentence Argument Linking",
    "year": 2019,
-   "citations": 228
+   "citations": 228,
+   "in_set_citations": 2
   },
   {
    "s2_id": "7be8c119dbe065c52125ee7716601751f3116844",
@@ -1495,7 +1654,8 @@
    "doi": "10.48550/arXiv.1911.00172",
    "title": "Generalization through Memorization: Nearest Neighbor Language Models",
    "year": 2019,
-   "citations": 1254
+   "citations": 1254,
+   "in_set_citations": 30
   },
   {
    "s2_id": "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
@@ -1503,7 +1663,8 @@
    "doi": "10.48550/arXiv.1910.10683",
    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
    "year": 2019,
-   "citations": 28776
+   "citations": 28776,
+   "in_set_citations": 59
   },
   {
    "s2_id": "fc2e67fc2e04f2ef6cf2dd5784ba3dcb0e8a6bba",
@@ -1511,7 +1672,8 @@
    "doi": "10.48550/arXiv.1909.09436",
    "title": "CodeSearchNet Challenge: Evaluating the State of Semantic Code Search",
    "year": 2019,
-   "citations": 1566
+   "citations": 1566,
+   "in_set_citations": 2
   },
   {
    "s2_id": "d0086b86103a620a86bc918746df0aa642e2a8a3",
@@ -1519,7 +1681,8 @@
    "doi": "10.18653/v1/D19-1250",
    "title": "Language Models as Knowledge Bases?",
    "year": 2019,
-   "citations": 3472
+   "citations": 3472,
+   "in_set_citations": 16
   },
   {
    "s2_id": "17dbd7b72029181327732e4d11b52a08ed4630d0",
@@ -1527,7 +1690,8 @@
    "doi": "10.1162/tacl_a_00276",
    "title": "Natural Questions: A Benchmark for Question Answering Research",
    "year": 2019,
-   "citations": 5666
+   "citations": 5666,
+   "in_set_citations": 56
   },
   {
    "s2_id": "ad22813ec7a2f006d719129470f4c433dace5858",
@@ -1535,7 +1699,8 @@
    "doi": "10.1609/AAAI.V33I01.33017297",
    "title": "Graph Based Translation Memory for Neural Machine Translation",
    "year": 2019,
-   "citations": 53
+   "citations": 53,
+   "in_set_citations": 3
   },
   {
    "s2_id": "ebf59587f8f170ff4241c42263bbfb9da5bd2135",
@@ -1543,7 +1708,8 @@
    "doi": "10.18653/v1/P19-1346",
    "title": "ELI5: Long Form Question Answering",
    "year": 2019,
-   "citations": 912
+   "citations": 912,
+   "in_set_citations": 14
   },
   {
    "s2_id": "5f994dc8cae24ca9d1ed629e517fcc652660ddde",
@@ -1551,7 +1717,8 @@
    "doi": "10.18653/v1/P19-1139",
    "title": "ERNIE: Enhanced Language Representation with Informative Entities",
    "year": 2019,
-   "citations": 1652
+   "citations": 1652,
+   "in_set_citations": 4
   },
   {
    "s2_id": "d9f6ada77448664b71128bb19df15765336974a6",
@@ -1559,7 +1726,8 @@
    "doi": "10.48550/arXiv.1905.00537",
    "title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems",
    "year": 2019,
-   "citations": 3087
+   "citations": 3087,
+   "in_set_citations": 9
   },
   {
    "s2_id": "9770fff7379a7ab9006b48939462354dda9a2053",
@@ -1567,7 +1735,8 @@
    "doi": "10.18653/v1/N19-1300",
    "title": "BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions",
    "year": 2019,
-   "citations": 3037
+   "citations": 3037,
+   "in_set_citations": 10
   },
   {
    "s2_id": "8b0f27bb594b1eaaf493eaf1e2ee723a2b0a19ad",
@@ -1575,7 +1744,8 @@
    "doi": "10.18653/v1/P19-1472",
    "title": "HellaSwag: Can a Machine Really Finish Your Sentence?",
    "year": 2019,
-   "citations": 5562
+   "citations": 5562,
+   "in_set_citations": 13
   },
   {
    "s2_id": "227458886343b86bd15adf58c769be326b4b058a",
@@ -1583,7 +1753,8 @@
    "doi": "10.48550/arXiv.1811.01241",
    "title": "Wizard of Wikipedia: Knowledge-Powered Conversational agents",
    "year": 2018,
-   "citations": 1170
+   "citations": 1170,
+   "in_set_citations": 13
   },
   {
    "s2_id": "22655979df781d222eaf812b0d325fa9adf11594",
@@ -1591,7 +1762,8 @@
    "doi": "10.18653/v1/D18-1259",
    "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
    "year": 2018,
-   "citations": 6317
+   "citations": 6317,
+   "in_set_citations": 37
   },
   {
    "s2_id": "305b2cf37e5dece81e95c92883d5a6e28ac93b22",
@@ -1599,7 +1771,8 @@
    "doi": "10.18653/v1/D18-1206",
    "title": "Don’t Give Me the Details, Just the Summary! Topic-Aware Convolutional Neural Networks for Extreme Summarization",
    "year": 2018,
-   "citations": 2246
+   "citations": 2246,
+   "in_set_citations": 2
   },
   {
    "s2_id": "990a7b4eceedb6e053e6386269481bdfc42a1094",
@@ -1607,7 +1780,8 @@
    "doi": "10.1162/tacl_a_00266",
    "title": "CoQA: A Conversational Question Answering Challenge",
    "year": 2018,
-   "citations": 1696
+   "citations": 1696,
+   "in_set_citations": 8
   },
   {
    "s2_id": "11eaa4f1cba9281ecbc1ac44a6b3ba5817bf1a25",
@@ -1615,7 +1789,8 @@
    "doi": "10.63317/2yu5nu76n7bu",
    "title": "T-REx: A Large Scale Alignment of Natural Language with Knowledge Base Triples",
    "year": 2018,
-   "citations": 404
+   "citations": 404,
+   "in_set_citations": 9
   },
   {
    "s2_id": "88bb0a28bb58d847183ec505dda89b63771bb495",
@@ -1623,7 +1798,8 @@
    "doi": "10.48550/arXiv.1803.05457",
    "title": "Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge",
    "year": 2018,
-   "citations": 6419
+   "citations": 6419,
+   "in_set_citations": 9
   },
   {
    "s2_id": "b1d24e8e08435b7c52335485a0d635abf9bc604c",
@@ -1631,7 +1807,8 @@
    "doi": "10.18653/v1/N18-1074",
    "title": "FEVER: a Large-scale Dataset for Fact Extraction and VERification",
    "year": 2018,
-   "citations": 2726
+   "citations": 2726,
+   "in_set_citations": 18
   },
   {
    "s2_id": "e5a1d41e6212951cb6a831ed61a59d00b7ff6867",
@@ -1639,7 +1816,8 @@
    "doi": "10.48550/arXiv.1801.10314",
    "title": "Complex Sequential Question Answering: Towards Learning to Converse Over Linked Question Answer Pairs with a Knowledge Graph",
    "year": 2018,
-   "citations": 260
+   "citations": 260,
+   "in_set_citations": 2
   },
   {
    "s2_id": "d91043f0d48b9b2c8ff7ee321abb8fd7efafff7a",
@@ -1647,7 +1825,8 @@
    "doi": "10.1162/tacl_a_00023",
    "title": "The NarrativeQA Reading Comprehension Challenge",
    "year": 2017,
-   "citations": 1335
+   "citations": 1335,
+   "in_set_citations": 11
   },
   {
    "s2_id": "fa025e5d117929361bcf798437957762eb5bb6d4",
@@ -1655,7 +1834,8 @@
    "doi": "10.18653/v1/K17-1034",
    "title": "Zero-Shot Relation Extraction via Reading Comprehension",
    "year": 2017,
-   "citations": 919
+   "citations": 919,
+   "in_set_citations": 6
   },
   {
    "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
@@ -1663,7 +1843,8 @@
    "doi": "10.48550/arXiv.1706.03762",
    "title": "Attention is All you Need",
    "year": 2017,
-   "citations": 207258
+   "citations": 207258,
+   "in_set_citations": 54
   },
   {
    "s2_id": "f010affab57b5fcf1cd6be23df79d8ec98c7289c",
@@ -1671,7 +1852,8 @@
    "doi": "10.18653/v1/P17-1147",
    "title": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension",
    "year": 2017,
-   "citations": 4810
+   "citations": 4810,
+   "in_set_citations": 40
   },
   {
    "s2_id": "dd95f96e3322dcaee9b1e3f7871ecc3ebcd51bfe",
@@ -1679,7 +1861,8 @@
    "doi": "10.48550/arXiv.1611.09268",
    "title": "MS MARCO: A Human Generated MAchine Reading COmprehension Dataset",
    "year": 2016,
-   "citations": 4103
+   "citations": 4103,
+   "in_set_citations": 29
   },
   {
    "s2_id": "efbd381493bb9636f489b965a2034d529cd56bcd",
@@ -1687,7 +1870,8 @@
    "doi": "10.48550/arXiv.1609.07843",
    "title": "Pointer Sentinel Mixture Models",
    "year": 2016,
-   "citations": 5288
+   "citations": 5288,
+   "in_set_citations": 13
   },
   {
    "s2_id": "05dd7254b632376973f3a1b4d39485da17814df5",
@@ -1695,7 +1879,8 @@
    "doi": "10.18653/v1/D16-1264",
    "title": "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
    "year": 2016,
-   "citations": 10391
+   "citations": 10391,
+   "in_set_citations": 42
   },
   {
    "s2_id": "55289d3feef4bc1e4ff17008120e371eb7f55a24",
@@ -1703,7 +1888,8 @@
    "doi": "10.18653/v1/D16-1233",
    "title": "Conditional Generation and Snapshot Learning in Neural Dialogue Systems",
    "year": 2016,
-   "citations": 82
+   "citations": 82,
+   "in_set_citations": 0
   },
   {
    "s2_id": "604764133befe7a0aaa692919545846197e6e065",
@@ -1711,7 +1897,8 @@
    "doi": "10.18653/v1/D16-1128",
    "title": "Neural Text Generation from Structured Data with Application to the Biography Domain",
    "year": 2016,
-   "citations": 603
+   "citations": 603,
+   "in_set_citations": 1
   },
   {
    "s2_id": "36f652172792f8aab1cf3c4441a72a1bf79d17c8",
@@ -1719,7 +1906,8 @@
    "doi": "10.1145/2872427.2883037",
    "title": "Ups and Downs: Modeling the Visual Evolution of Fashion Trends with One-Class Collaborative Filtering",
    "year": 2016,
-   "citations": 2492
+   "citations": 2492,
+   "in_set_citations": 2
   },
   {
    "s2_id": "b7aee9dfb027d6061c6a653684c0fa9a9bba750d",
@@ -1727,7 +1915,8 @@
    "doi": "10.48550/arXiv.1511.06732",
    "title": "Sequence Level Training with Recurrent Neural Networks",
    "year": 2015,
-   "citations": 1934
+   "citations": 1934,
+   "in_set_citations": 1
   },
   {
    "s2_id": "687bac2d3320083eb4530bf18bb8f8f721477600",
@@ -1735,7 +1924,8 @@
    "doi": "10.18653/v1/d13-1170",
    "title": "Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank",
    "year": 2013,
-   "citations": 10076
+   "citations": 10076,
+   "in_set_citations": 9
   },
   {
    "s2_id": "b29447ba499507a259ae9d8f685d60cc1597d7d3",
@@ -1743,7 +1933,8 @@
    "doi": "10.18653/v1/d13-1160",
    "title": "Semantic Parsing on Freebase from Question-Answer Pairs",
    "year": 2013,
-   "citations": 2348
+   "citations": 2348,
+   "in_set_citations": 18
   },
   {
    "s2_id": "47ced790a563344efae66588b5fb7fe6cca29ed3",
@@ -1751,7 +1942,8 @@
    "doi": "10.1561/1500000019",
    "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
    "year": 2009,
-   "citations": 7416
+   "citations": 7416,
+   "in_set_citations": 36
   },
   {
    "s2_id": "b2c31dc5852a99a64f965049da8ea9a24f881713",
@@ -1759,7 +1951,8 @@
    "doi": "10.1561/1500000001",
    "title": "Open-Domain Question-Answering",
    "year": 2007,
-   "citations": 258
+   "citations": 258,
+   "in_set_citations": 2
   },
   {
    "s2_id": "1d9a8f3556c31eee9e0f77de6d04bd18978f8473",
@@ -1767,7 +1960,8 @@
    "doi": "10.48550/arXiv.cs/0609058",
    "title": "The JRC-Acquis: A Multilingual Aligned Parallel Corpus with 20+ Languages",
    "year": 2006,
-   "citations": 725
+   "citations": 725,
+   "in_set_citations": 3
   },
   {
    "s2_id": "2c8ac3e1f0edeed1fbd76813e61efdc384c319c7",
@@ -1775,7 +1969,8 @@
    "doi": "10.3115/1072228.1072378",
    "title": "Learning Question Classifiers",
    "year": 2002,
-   "citations": 1844
+   "citations": 1844,
+   "in_set_citations": 2
   },
   {
    "s2_id": "80fd20e175f83a699258b8780cf365418d1538b0",
@@ -1783,7 +1978,8 @@
    "doi": "10.48550/arXiv.2305.13269",
    "title": "Chain of Knowledge: A Framework for Grounding Large Language Models with Structured Knowledge Bases",
    "year": 2023,
-   "citations": 73
+   "citations": 73,
+   "in_set_citations": 1
   },
   {
    "s2_id": "277dd00ab02f122133bf56b485dfb7c730acdcde",
@@ -1791,7 +1987,8 @@
    "doi": "10.18653/v1/2023.acl-tutorials.6",
    "title": "Retrieval-based Language Models and Applications",
    "year": 2023,
-   "citations": 155
+   "citations": 155,
+   "in_set_citations": 2
   },
   {
    "s2_id": "a37153a5f42ee2951ad8a2c9ec86b52c4bf81c77",
@@ -1799,7 +1996,8 @@
    "doi": "10.48550/arXiv.2211.12561",
    "title": "Retrieval-Augmented Multimodal Language Modeling",
    "year": 2023,
-   "citations": 184
+   "citations": 184,
+   "in_set_citations": 3
   },
   {
    "s2_id": "4a275f81e103cf382d7926c7b746eaf02d86b3b6",
@@ -1807,7 +2005,8 @@
    "doi": "10.18653/v1/2023.banglalp-1.9",
    "title": "Vio-Lens: A Novel Dataset of Annotated Social Network Posts Leading to Different Forms of Communal Violence and its Evaluation",
    "year": 2023,
-   "citations": 17
+   "citations": 17,
+   "in_set_citations": 1
   },
   {
    "s2_id": "a9f8ccf9061bb98034c47bad0036fd2b97f36084",
@@ -1815,7 +2014,8 @@
    "doi": "10.18653/v1/2023.acl-long.17",
    "title": "Retrieve-and-Sample: Document-level Event Argument Extraction via Hybrid Retrieval Augmentation",
    "year": 2023,
-   "citations": 74
+   "citations": 74,
+   "in_set_citations": 0
   },
   {
    "s2_id": "811fb974cc96d7750c781be491d8af63e7392472",
@@ -1823,7 +2023,8 @@
    "doi": null,
    "title": "Search-in-the-Chain: Towards Accurate, Credible and Traceable Large Language Models for Knowledge-intensive Tasks",
    "year": 2023,
-   "citations": 5
+   "citations": 5,
+   "in_set_citations": 1
   },
   {
    "s2_id": "eb417981af7864bcd581ba2181011cb416fdebb6",
@@ -1831,7 +2032,8 @@
    "doi": null,
    "title": "Lingua: Addressing Scenarios for Live Interpretation and Automatic Dubbing",
    "year": 2022,
-   "citations": 14
+   "citations": 14,
+   "in_set_citations": 0
   },
   {
    "s2_id": "7b0f98f51040700aae3cd9f0e3432dedcd69fb30",
@@ -1839,7 +2041,8 @@
    "doi": "10.48550/arXiv.2212.10511",
    "title": "When Not to Trust Language Models: Investigating Effectiveness and Limitations of Parametric and Non-Parametric Memories",
    "year": 2022,
-   "citations": 216
+   "citations": 216,
+   "in_set_citations": 12
   },
   {
    "s2_id": "c21a4d70d83e0f6eb2a9e1c41d034842dd561e47",
@@ -1847,161 +2050,19 @@
    "doi": "10.18653/v1/N19-1421",
    "title": "CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge",
    "year": 2019,
-   "citations": 2854
+   "citations": 2854,
+   "in_set_citations": 11
   }
  ],
  "canonical": [
-  {
-   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
-   "arxiv_id": "1706.03762",
-   "doi": "10.48550/arXiv.1706.03762",
-   "title": "Attention is All you Need",
-   "year": 2017,
-   "citations": 207258
-  },
-  {
-   "s2_id": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
-   "arxiv_id": "2005.14165",
-   "doi": "10.48550/arXiv.2005.14165",
-   "title": "Language Models are Few-Shot Learners",
-   "year": 2020,
-   "citations": 67799
-  },
-  {
-   "s2_id": "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
-   "arxiv_id": "1910.10683",
-   "doi": "10.48550/arXiv.1910.10683",
-   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
-   "year": 2019,
-   "citations": 28776
-  },
-  {
-   "s2_id": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
-   "arxiv_id": "2203.02155",
-   "doi": "10.52202/068431-2011",
-   "title": "Training language models to follow instructions with human feedback",
-   "year": 2022,
-   "citations": 26553
-  },
-  {
-   "s2_id": "1b6e810ce0afd0dd093f789d2b2742d047e316d5",
-   "arxiv_id": "2201.11903",
-   "doi": "10.48550/arXiv.2201.11903",
-   "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
-   "year": 2022,
-   "citations": 24714
-  },
-  {
-   "s2_id": "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31",
-   "arxiv_id": "2005.11401",
-   "doi": "10.48550/arXiv.2005.11401",
-   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
-   "year": 2020,
-   "citations": 22330
-  },
-  {
-   "s2_id": "104b0bb1da562d53cbda87aec79ef6a2827d191a",
-   "arxiv_id": "2307.09288",
-   "doi": null,
-   "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
-   "year": 2023,
-   "citations": 19328
-  },
-  {
-   "s2_id": "d6045d2ccc9c09ca1671348de86d07da6bc28eea",
-   "arxiv_id": "2110.14168",
-   "doi": "10.48550/arXiv.2110.14168",
-   "title": "Training Verifiers to Solve Math Word Problems",
-   "year": 2021,
-   "citations": 12615
-  },
-  {
-   "s2_id": "814a4f680b9ba6baba23b93499f4b48af1a27678",
-   "arxiv_id": "2009.03300",
-   "doi": "10.48550/arXiv.2009.03300",
-   "title": "Measuring Massive Multitask Language Understanding",
-   "year": 2020,
-   "citations": 10847
-  },
-  {
-   "s2_id": "05dd7254b632376973f3a1b4d39485da17814df5",
-   "arxiv_id": "1606.05250",
-   "doi": "10.18653/v1/D16-1264",
-   "title": "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
-   "year": 2016,
-   "citations": 10391
-  },
-  {
-   "s2_id": "3f5b31c4f7350dc88002c121aecbdc82f86eb5bb",
-   "arxiv_id": "2301.12597",
-   "doi": "10.48550/arXiv.2301.12597",
-   "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
-   "year": 2023,
-   "citations": 10203
-  },
-  {
-   "s2_id": "687bac2d3320083eb4530bf18bb8f8f721477600",
-   "arxiv_id": null,
-   "doi": "10.18653/v1/d13-1170",
-   "title": "Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank",
-   "year": 2013,
-   "citations": 10076
-  },
-  {
-   "s2_id": "e6c561d02500b2596a230b341a8eb8b921ca5bf2",
-   "arxiv_id": "2001.08361",
-   "doi": "10.48550/arXiv.2001.08361",
-   "title": "Scaling Laws for Neural Language Models",
-   "year": 2020,
-   "citations": 9890
-  },
   {
    "s2_id": "b26f2037f769d5ffc5f7bdcec2de8da28ec14bee",
    "arxiv_id": "2004.04906",
    "doi": "10.48550/arXiv.2004.04906",
    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
    "year": 2020,
-   "citations": 8215
-  },
-  {
-   "s2_id": "47ced790a563344efae66588b5fb7fe6cca29ed3",
-   "arxiv_id": null,
-   "doi": "10.1561/1500000019",
-   "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
-   "year": 2009,
-   "citations": 7416
-  },
-  {
-   "s2_id": "53d128ea815bcc0526856eb5a9c42cc977cb36a7",
-   "arxiv_id": "2302.04761",
-   "doi": "10.48550/arXiv.2302.04761",
-   "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
-   "year": 2023,
-   "citations": 7064
-  },
-  {
-   "s2_id": "88bb0a28bb58d847183ec505dda89b63771bb495",
-   "arxiv_id": "1803.05457",
-   "doi": "10.48550/arXiv.1803.05457",
-   "title": "Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge",
-   "year": 2018,
-   "citations": 6419
-  },
-  {
-   "s2_id": "1733eb7792f7a43dd21f51f4d1017a1bffd217b5",
-   "arxiv_id": "2307.03172",
-   "doi": "10.1162/tacl_a_00638",
-   "title": "Lost in the Middle: How Language Models Use Long Contexts",
-   "year": 2023,
-   "citations": 6377
-  },
-  {
-   "s2_id": "22655979df781d222eaf812b0d325fa9adf11594",
-   "arxiv_id": "1809.09600",
-   "doi": "10.18653/v1/D18-1259",
-   "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
-   "year": 2018,
-   "citations": 6317
+   "citations": 8215,
+   "in_set_citations": 71
   },
   {
    "s2_id": "17dbd7b72029181327732e4d11b52a08ed4630d0",
@@ -2009,23 +2070,53 @@
    "doi": "10.1162/tacl_a_00276",
    "title": "Natural Questions: A Benchmark for Question Answering Research",
    "year": 2019,
-   "citations": 5666
+   "citations": 5666,
+   "in_set_citations": 56
   },
   {
-   "s2_id": "8b0f27bb594b1eaaf493eaf1e2ee723a2b0a19ad",
-   "arxiv_id": "1905.07830",
-   "doi": "10.18653/v1/P19-1472",
-   "title": "HellaSwag: Can a Machine Really Finish Your Sentence?",
+   "s2_id": "916be31cbf847faa65cad0549e153f0c25b9f424",
+   "arxiv_id": "2208.03299",
+   "doi": null,
+   "title": "Few-shot Learning with Retrieval Augmented Language Models",
+   "year": 2022,
+   "citations": 1531,
+   "in_set_citations": 35
+  },
+  {
+   "s2_id": "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31",
+   "arxiv_id": "2005.11401",
+   "doi": "10.48550/arXiv.2005.11401",
+   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "year": 2020,
+   "citations": 22330,
+   "in_set_citations": 64
+  },
+  {
+   "s2_id": "002c256d30d6be4b23d365a8de8ae0e67e4c9641",
+   "arxiv_id": "2112.04426",
+   "doi": "10.48550/arXiv.2112.04426",
+   "title": "Improving language models by retrieving from trillions of tokens",
+   "year": 2021,
+   "citations": 2090,
+   "in_set_citations": 35
+  },
+  {
+   "s2_id": "7be8c119dbe065c52125ee7716601751f3116844",
+   "arxiv_id": "1911.00172",
+   "doi": "10.48550/arXiv.1911.00172",
+   "title": "Generalization through Memorization: Nearest Neighbor Language Models",
    "year": 2019,
-   "citations": 5562
+   "citations": 1254,
+   "in_set_citations": 30
   },
   {
-   "s2_id": "efbd381493bb9636f489b965a2034d529cd56bcd",
-   "arxiv_id": "1609.07843",
-   "doi": "10.48550/arXiv.1609.07843",
-   "title": "Pointer Sentinel Mixture Models",
-   "year": 2016,
-   "citations": 5288
+   "s2_id": "07b14c24833400b79978b0a5f084803337e30a15",
+   "arxiv_id": "2301.12652",
+   "doi": "10.48550/arXiv.2301.12652",
+   "title": "REPLUG: Retrieval-Augmented Black-Box Language Models",
+   "year": 2023,
+   "citations": 1216,
+   "in_set_citations": 29
   },
   {
    "s2_id": "f010affab57b5fcf1cd6be23df79d8ec98c7289c",
@@ -2033,15 +2124,53 @@
    "doi": "10.18653/v1/P17-1147",
    "title": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension",
    "year": 2017,
-   "citations": 4810
+   "citations": 4810,
+   "in_set_citations": 40
   },
   {
-   "s2_id": "3936fd3c6187f606c6e4e2e20b196dbc41cc4654",
-   "arxiv_id": "2212.08073",
-   "doi": "10.48550/arXiv.2212.08073",
-   "title": "Constitutional AI: Harmlessness from AI Feedback",
-   "year": 2022,
-   "citations": 4140
+   "s2_id": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+   "arxiv_id": "2005.14165",
+   "doi": "10.48550/arXiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "citations": 67798,
+   "in_set_citations": 75
+  },
+  {
+   "s2_id": "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+   "arxiv_id": "1910.10683",
+   "doi": "10.48550/arXiv.1910.10683",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "year": 2019,
+   "citations": 28776,
+   "in_set_citations": 59
+  },
+  {
+   "s2_id": "05dd7254b632376973f3a1b4d39485da17814df5",
+   "arxiv_id": "1606.05250",
+   "doi": "10.18653/v1/D16-1264",
+   "title": "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
+   "year": 2016,
+   "citations": 10391,
+   "in_set_citations": 42
+  },
+  {
+   "s2_id": "22655979df781d222eaf812b0d325fa9adf11594",
+   "arxiv_id": "1809.09600",
+   "doi": "10.18653/v1/D18-1259",
+   "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+   "year": 2018,
+   "citations": 6317,
+   "in_set_citations": 37
+  },
+  {
+   "s2_id": "47ced790a563344efae66588b5fb7fe6cca29ed3",
+   "arxiv_id": null,
+   "doi": "10.1561/1500000019",
+   "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+   "year": 2009,
+   "citations": 7416,
+   "in_set_citations": 36
   },
   {
    "s2_id": "dd95f96e3322dcaee9b1e3f7871ecc3ebcd51bfe",
@@ -2049,48 +2178,154 @@
    "doi": "10.48550/arXiv.1611.09268",
    "title": "MS MARCO: A Human Generated MAchine Reading COmprehension Dataset",
    "year": 2016,
-   "citations": 4103
+   "citations": 4103,
+   "in_set_citations": 29
   },
   {
-   "s2_id": "04f4e55e14150b7c48b0287ba77c7443df76ed45",
-   "arxiv_id": "1911.11641",
-   "doi": "10.48550/arXiv.1911.11641",
-   "title": "PIQA: Reasoning about Physical Commonsense in Natural Language",
-   "year": 2019,
-   "citations": 3998
+   "s2_id": "03532123ccffae8d411264320e8a5ae2b6eddea0",
+   "arxiv_id": "2212.14024",
+   "doi": "10.48550/arXiv.2212.14024",
+   "title": "Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP",
+   "year": 2022,
+   "citations": 427,
+   "in_set_citations": 16
   },
   {
-   "s2_id": "d0086b86103a620a86bc918746df0aa642e2a8a3",
-   "arxiv_id": "1909.01066",
-   "doi": "10.18653/v1/D19-1250",
-   "title": "Language Models as Knowledge Bases?",
-   "year": 2019,
-   "citations": 3472
-  },
-  {
-   "s2_id": "ddbd8fe782ac98e9c64dd98710687a962195dd9b",
-   "arxiv_id": "2310.11511",
+   "s2_id": "b2542a738b75ee9b7ce1a13d8b78f9095d212412",
+   "arxiv_id": "2209.10063",
    "doi": null,
-   "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
-   "year": 2023,
-   "citations": 3340
+   "title": "Generate rather than Retrieve: Large Language Models are Strong Context Generators",
+   "year": 2022,
+   "citations": 466,
+   "in_set_citations": 16
   },
   {
-   "s2_id": "d9f6ada77448664b71128bb19df15765336974a6",
-   "arxiv_id": "1905.00537",
-   "doi": "10.48550/arXiv.1905.00537",
-   "title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems",
+   "s2_id": "7b0f98f51040700aae3cd9f0e3432dedcd69fb30",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2212.10511",
+   "title": "When Not to Trust Language Models: Investigating Effectiveness and Limitations of Parametric and Non-Parametric Memories",
+   "year": 2022,
+   "citations": 216,
+   "in_set_citations": 12
+  },
+  {
+   "s2_id": "a2a7033a5a859e3a6e6f0a83018326400b4c5faa",
+   "arxiv_id": "2104.07567",
+   "doi": "10.48550/arXiv.2104.07567",
+   "title": "Retrieval Augmentation Reduces Hallucination in Conversation",
+   "year": 2021,
+   "citations": 1350,
+   "in_set_citations": 17
+  },
+  {
+   "s2_id": "2f3efe44083af91cef562c1a3451eee2f8601d22",
+   "arxiv_id": "2112.09332",
+   "doi": "10.48550/arXiv.2112.09332",
+   "title": "WebGPT: Browser-assisted question-answering with human feedback",
+   "year": 2021,
+   "citations": 2255,
+   "in_set_citations": 19
+  },
+  {
+   "s2_id": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+   "arxiv_id": "2203.02155",
+   "doi": "10.52202/068431-2011",
+   "title": "Training language models to follow instructions with human feedback",
+   "year": 2022,
+   "citations": 26553,
+   "in_set_citations": 35
+  },
+  {
+   "s2_id": "b29447ba499507a259ae9d8f685d60cc1597d7d3",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/d13-1160",
+   "title": "Semantic Parsing on Freebase from Question-Answer Pairs",
+   "year": 2013,
+   "citations": 2348,
+   "in_set_citations": 18
+  },
+  {
+   "s2_id": "ed99a2572fb5f4240aa6068e3bf274832e831306",
+   "arxiv_id": "2210.01296",
+   "doi": "10.48550/arXiv.2210.01296",
+   "title": "Recitation-Augmented Language Models",
+   "year": 2022,
+   "citations": 94,
+   "in_set_citations": 8
+  },
+  {
+   "s2_id": "ebf59587f8f170ff4241c42263bbfb9da5bd2135",
+   "arxiv_id": "1907.09190",
+   "doi": "10.18653/v1/P19-1346",
+   "title": "ELI5: Long Form Question Answering",
    "year": 2019,
-   "citations": 3087
+   "citations": 912,
+   "in_set_citations": 14
   },
   {
-   "s2_id": "fdc53c2c10742464087c0525f77e32604827a21d",
-   "arxiv_id": "2309.17453",
-   "doi": "10.48550/arXiv.2309.17453",
-   "title": "Efficient Streaming Language Models with Attention Sinks",
+   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "arxiv_id": "1706.03762",
+   "doi": "10.48550/arXiv.1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "citations": 207258,
+   "in_set_citations": 54
+  },
+  {
+   "s2_id": "b1d24e8e08435b7c52335485a0d635abf9bc604c",
+   "arxiv_id": "1803.05355",
+   "doi": "10.18653/v1/N18-1074",
+   "title": "FEVER: a Large-scale Dataset for Fact Extraction and VERification",
+   "year": 2018,
+   "citations": 2726,
+   "in_set_citations": 18
+  },
+  {
+   "s2_id": "1b6e810ce0afd0dd093f789d2b2742d047e316d5",
+   "arxiv_id": "2201.11903",
+   "doi": "10.48550/arXiv.2201.11903",
+   "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+   "year": 2022,
+   "citations": 24714,
+   "in_set_citations": 30
+  },
+  {
+   "s2_id": "465471bb5bf1a945549d6291c2d23367966b4957",
+   "arxiv_id": "2302.00083",
+   "doi": "10.1162/tacl_a_00605",
+   "title": "In-Context Retrieval-Augmented Language Models",
    "year": 2023,
-   "citations": 3069
+   "citations": 1226,
+   "in_set_citations": 14
+  },
+  {
+   "s2_id": "da1d6445b6b64ce9eb4587ba8abbdc490f648ec1",
+   "arxiv_id": "2205.12674",
+   "doi": "10.48550/arXiv.2205.12674",
+   "title": "Training Language Models with Memory Augmentation",
+   "year": 2022,
+   "citations": 163,
+   "in_set_citations": 8
+  },
+  {
+   "s2_id": "227458886343b86bd15adf58c769be326b4b058a",
+   "arxiv_id": "1811.01241",
+   "doi": "10.48550/arXiv.1811.01241",
+   "title": "Wizard of Wikipedia: Knowledge-Powered Conversational agents",
+   "year": 2018,
+   "citations": 1170,
+   "in_set_citations": 13
+  },
+  {
+   "s2_id": "346081161bdc8f18e2a4c4af7f51d35452b5cb01",
+   "arxiv_id": "2101.02235",
+   "doi": "10.1162/tacl_a_00370",
+   "title": "Did Aristotle Use a Laptop? A Question Answering Benchmark with Implicit Reasoning Strategies",
+   "year": 2021,
+   "citations": 1281,
+   "in_set_citations": 13
   }
  ],
- "built_at": "2026-12-05T12:05:15+00:00"
+ "canonical_method": "in_set_citations / citations^0.25, min in-set max(3, 2% of refs)",
+ "built_at": "2026-12-05T12:41:39+00:00"
 }

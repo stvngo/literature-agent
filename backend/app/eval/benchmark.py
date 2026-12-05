@@ -8,6 +8,7 @@ See `benchmarks/README.md` for why this is a proxy and not ground truth.
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
 from typing import Any
 
@@ -18,6 +19,24 @@ from app.eval.intrinsic import pct
 
 BENCHMARK_DIR = Path(__file__).parent / "benchmarks"
 
+# ---- Canonical selection ----------------------------------------------------
+# A survey's most-cited references are dominated by papers famous across all of
+# machine learning (ResNet, "Attention Is All You Need", GPT-3), so ranking by
+# global citation count makes the canonical set measure "did the graph include
+# famous papers" rather than "did it find this topic's landmarks". Instead a
+# reference is scored by how many of the survey's *other* references cite it
+# (its centrality inside the topic's own literature), damped by the fourth root
+# of its global citation count so universally-cited papers don't crowd out the
+# topic's own work. Measured on the RAG and GNN surveys: plain in-set counts
+# still admitted GPT-3/T5/LSTM/ResNet near the top; dividing by sqrt(citations)
+# over-corrected, promoting obscure papers with 3-4 in-set citations and pushing
+# the original RAG paper to 23rd. The fourth root sits between the two.
+CANONICAL_SIZE = 30
+CANONICAL_METHOD = "in_set_citations / citations^0.25, min in-set max(3, 2% of refs)"
+GLOBAL_DAMPING = 0.25
+MIN_IN_SET_FRACTION = 0.02
+MIN_IN_SET_ABSOLUTE = 3
+
 
 class PaperRecord(BaseModel):
     s2_id: str | None = None
@@ -26,6 +45,9 @@ class PaperRecord(BaseModel):
     title: str = ""
     year: int | None = None
     citations: int | None = None
+    # How many of the survey's other references cite this one. Only present in
+    # benchmarks built with topic-centrality selection.
+    in_set_citations: int | None = None
 
 
 class Survey(BaseModel):
@@ -48,7 +70,43 @@ class Benchmark(BaseModel):
     reference_ids: list[str] = Field(default_factory=list)
     references: list[PaperRecord] = Field(default_factory=list)
     canonical: list[PaperRecord] = Field(default_factory=list)
+    canonical_method: str | None = None
     built_at: str | None = None
+
+
+def centrality_score(in_set: int, citations: int | None) -> float:
+    return in_set / ((citations or 0) + 1) ** GLOBAL_DAMPING
+
+
+def select_canonical(
+    references: list[dict[str, Any]],
+    in_set: dict[str, int],
+    size: int = CANONICAL_SIZE,
+) -> list[dict[str, Any]]:
+    """Pick a topic's landmark papers from a survey's reference list.
+
+    `references` are eligible reference records (with `s2_id` and `citations`);
+    `in_set` maps s2_id -> how many of the survey's other references cite it.
+    Returns the top `size` records by centrality, each annotated with its
+    `in_set_citations`, highest first. See the comment on CANONICAL_METHOD.
+    """
+    floor = max(MIN_IN_SET_ABSOLUTE, math.ceil(MIN_IN_SET_FRACTION * len(references)))
+    scored = []
+    for ref in references:
+        count = in_set.get(ref["s2_id"], 0)
+        if count < floor:
+            continue
+        scored.append((centrality_score(count, ref.get("citations")), {**ref, "in_set_citations": count}))
+    scored.sort(key=lambda pair: (pair[0], pair[1]["in_set_citations"]), reverse=True)
+    return [record for _, record in scored[:size]]
+
+
+def _weight(record: dict[str, Any]) -> float:
+    """Weight of a canonical paper in weighted recall: its centrality in the
+    topic when known, else (benchmarks built before centrality) its citations."""
+    if record.get("in_set_citations") is not None:
+        return float(record["in_set_citations"])
+    return float(record.get("citations") or 0)
 
 
 def list_benchmarks() -> list[Benchmark]:
@@ -70,7 +128,7 @@ def _paper(node: Any) -> dict[str, Any]:
 def compute_benchmark(
     graph: Any, bench: Benchmark, resolved_s2: dict[str, str] | None = None
 ) -> dict[str, Any]:
-    """Recall, citation-weighted recall, precision proxy and root check.
+    """Recall, centrality-weighted recall, precision proxy and root check.
 
     `resolved_s2` maps node id -> S2 paperId for nodes whose own id is an arXiv
     id or DOI (learned from the reference fetch); it lets them match on S2 id.
@@ -98,8 +156,8 @@ def compute_benchmark(
         else:
             missed.append(entry)
 
-    total_cites = sum(c["citations"] or 0 for c in canonical)
-    found_cites = sum(canonical[i]["citations"] or 0 for i in found_by)
+    total_weight = sum(_weight(c) for c in canonical)
+    found_weight = sum(_weight(canonical[i]) for i in found_by)
 
     # Precision proxy: graph papers the survey could have cited.
     cutoff = bench.cutoff_year or bench.survey.year
@@ -122,7 +180,7 @@ def compute_benchmark(
         "cutoff_year": cutoff,
         "metrics": {
             "canonical_recall": pct(len(found_by), len(canonical)),
-            "citation_weighted_recall": pct(found_cites, total_cites),
+            "citation_weighted_recall": pct(found_weight, total_weight),
             "precision_proxy": pct(len(cited), len(eligible)),
             "root_canonical": root_canonical,
         },
@@ -147,9 +205,11 @@ __all__ = [
     "Benchmark",
     "PaperRecord",
     "Survey",
+    "centrality_score",
     "compute_benchmark",
     "key_from_record",
     "key_matches",
     "list_benchmarks",
     "load_benchmark",
+    "select_canonical",
 ]

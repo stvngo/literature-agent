@@ -512,7 +512,8 @@
    "doi": "10.46647/ijetms.2022.v06i05.052",
    "title": "Federated Learning: Collaborative Machine Learning without\nCentralized Training Data",
    "year": 2022,
-   "citations": 822
+   "citations": 822,
+   "in_set_citations": 4
   },
   {
    "s2_id": "a1855ab6d8340dbc464b26321f4989c2c2ce5456",
@@ -520,7 +521,8 @@
    "doi": "10.1109/tit.2022.3161620",
    "title": "vqSGD: Vector Quantized Stochastic Gradient Descent",
    "year": 2022,
-   "citations": 139
+   "citations": 139,
+   "in_set_citations": 3
   },
   {
    "s2_id": "c3b4ad89bc1c76892a5dd62881663b229b9a7826",
@@ -528,7 +530,8 @@
    "doi": "10.48550/arXiv.2103.00039",
    "title": "Practical and Private (Deep) Learning without Sampling or Shuffling",
    "year": 2021,
-   "citations": 274
+   "citations": 274,
+   "in_set_citations": 1
   },
   {
    "s2_id": "23099e2bf6e6675caf021fd1337e0988f8ed7d40",
@@ -536,7 +539,8 @@
    "doi": "10.48550/arXiv.2102.06387",
    "title": "The Distributed Discrete Gaussian Mechanism for Federated Learning with Secure Aggregation",
    "year": 2021,
-   "citations": 335
+   "citations": 335,
+   "in_set_citations": 1
   },
   {
    "s2_id": "869e22d31439b8fe5003a2699d8bf8879cdb08ca",
@@ -544,7 +548,8 @@
    "doi": "10.1109/CVPR46437.2021.01195",
    "title": "DISCO: Dynamic and Invariant Sensitive Channel Obfuscation for deep neural networks",
    "year": 2020,
-   "citations": 72
+   "citations": 72,
+   "in_set_citations": 0
   },
   {
    "s2_id": "df7d26339adf4eb0c07160947b9d2973c24911ba",
@@ -552,7 +557,8 @@
    "doi": "10.48550/arXiv.2012.07805",
    "title": "Extracting Training Data from Large Language Models",
    "year": 2020,
-   "citations": 3704
+   "citations": 3704,
+   "in_set_citations": 1
   },
   {
    "s2_id": "5bb6315b650d3370df08c7af9e0c3937fd0adc90",
@@ -560,7 +566,8 @@
    "doi": "10.48550/arXiv.2012.05326",
    "title": "Privacy Amplification by Decentralization",
    "year": 2020,
-   "citations": 54
+   "citations": 54,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f864273db01ce9b728c3c16b08a5f7b22b917efb",
@@ -568,7 +575,8 @@
    "doi": "10.48550/arXiv.2011.11660",
    "title": "Differentially Private Learning Needs Better Features (or Much More Data)",
    "year": 2020,
-   "citations": 366
+   "citations": 366,
+   "in_set_citations": 2
   },
   {
    "s2_id": "3602b6d15b6106d08ea6301a21fa8446a9e9e0c5",
@@ -576,7 +584,8 @@
    "doi": "10.1145/3372297.3417885",
    "title": "Secure Single-Server Aggregation with (Poly)Logarithmic Overhead",
    "year": 2020,
-   "citations": 637
+   "citations": 637,
+   "in_set_citations": 5
   },
   {
    "s2_id": "0abeda2696a01819a2621a7a16fae66657c91bf6",
@@ -584,7 +593,8 @@
    "doi": "10.48550/arXiv.2009.09604",
    "title": "On Distributed Differential Privacy and Counting Distinct Elements",
    "year": 2020,
-   "citations": 36
+   "citations": 36,
+   "in_set_citations": 1
   },
   {
    "s2_id": "2695fae0a6650d08766397955371c460d7b7a168",
@@ -592,7 +602,8 @@
    "doi": "10.48550/arXiv.2009.10031",
    "title": "Training Production Language Models without Memorizing User Data",
    "year": 2020,
-   "citations": 98
+   "citations": 98,
+   "in_set_citations": 2
   },
   {
    "s2_id": "474a7b0b8fc3bc869e0379e942e484d04407c047",
@@ -600,7 +611,8 @@
    "doi": "10.48550/arXiv.2008.11036",
    "title": "Multiple-Source Adaptation with Domain Classifiers",
    "year": 2020,
-   "citations": 1
+   "citations": 1,
+   "in_set_citations": 0
   },
   {
    "s2_id": "802a086540c20ce2c48986f1679283c5a7438de8",
@@ -608,7 +620,8 @@
    "doi": "10.48550/arXiv.2008.09490",
    "title": "Beyond Individual and Group Fairness",
    "year": 2020,
-   "citations": 26
+   "citations": 26,
+   "in_set_citations": 0
   },
   {
    "s2_id": "d7738ddffa74ae9194911c05ab8bf19a5b5b8308",
@@ -616,7 +629,8 @@
    "doi": "10.1109/ICDMW51313.2020.00134",
    "title": "NoPeek: Information leakage reduction to share activations in distributed deep learning",
    "year": 2020,
-   "citations": 136
+   "citations": 136,
+   "in_set_citations": 1
   },
   {
    "s2_id": "5b9023c7d593de28b76db71795fb7c96d0c5bfa5",
@@ -624,7 +638,8 @@
    "doi": "10.48550/arXiv.2008.07180",
    "title": "Shuffled Model of Federated Learning: Privacy, Communication and Accuracy Trade-offs",
    "year": 2020,
-   "citations": 26
+   "citations": 26,
+   "in_set_citations": 1
   },
   {
    "s2_id": "4a066d008f9013004e941c9f19b959efea3e6330",
@@ -632,7 +647,8 @@
    "doi": "10.48550/arXiv.2008.03606",
    "title": "Mime: Mimicking Centralized Stochastic Algorithms in Federated Learning",
    "year": 2020,
-   "citations": 263
+   "citations": 263,
+   "in_set_citations": 0
   },
   {
    "s2_id": "195bad7b043542c9d0a7dccd93e04df3f4bdedcc",
@@ -640,7 +656,8 @@
    "doi": "10.48550/arXiv.2008.04137",
    "title": "SplitNN-driven Vertical Partitioning",
    "year": 2020,
-   "citations": 94
+   "citations": 94,
+   "in_set_citations": 0
   },
   {
    "s2_id": "7290945147946bc5ac06ec010e07d027e306d6aa",
@@ -648,7 +665,8 @@
    "doi": "10.48550/arXiv.2007.14191",
    "title": "Tempered Sigmoid Activations for Deep Learning with Differential Privacy",
    "year": 2020,
-   "citations": 229
+   "citations": 229,
+   "in_set_citations": 2
   },
   {
    "s2_id": "f00481a9dc86f798fe0f85fdf97169b9b960a3c2",
@@ -656,7 +674,8 @@
    "doi": null,
    "title": "Group Knowledge Transfer: Federated Learning of Large CNNs at the Edge",
    "year": 2020,
-   "citations": 627
+   "citations": 627,
+   "in_set_citations": 1
   },
   {
    "s2_id": "a199a03e11b68c4132be880b5fcabc57251bc477",
@@ -664,7 +683,8 @@
    "doi": null,
    "title": "Flower: A Friendly Federated Learning Research Framework",
    "year": 2020,
-   "citations": 1553
+   "citations": 1553,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c5c4142a01981787a71bf6ebcb791520c458ab5d",
@@ -672,7 +692,8 @@
    "doi": "10.48550/arXiv.2007.13518",
    "title": "FedML: A Research Library and Benchmark for Federated Machine Learning",
    "year": 2020,
-   "citations": 776
+   "citations": 776,
+   "in_set_citations": 3
   },
   {
    "s2_id": "7b4a21ef7584183621f3aeebd745e2cf93801635",
@@ -680,7 +701,8 @@
    "doi": "10.48550/arXiv.2007.13660",
    "title": "Learning discrete distributions: user vs item-level privacy",
    "year": 2020,
-   "citations": 67
+   "citations": 67,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8235709a810497beda5e01991ba4a92ab5a63ca1",
@@ -688,7 +710,8 @@
    "doi": "10.1109/TIT.2022.3218772",
    "title": "Breaking the Communication-Privacy-Accuracy Trilemma",
    "year": 2020,
-   "citations": 146
+   "citations": 146,
+   "in_set_citations": 1
   },
   {
    "s2_id": "6e9fb743a27d4d471d14b578f84cd0c57e9d3e55",
@@ -696,7 +719,8 @@
    "doi": "10.48550/arXiv.2007.10987",
    "title": "IBM Federated Learning: an Enterprise Framework White Paper V0.1",
    "year": 2020,
-   "citations": 206
+   "citations": 206,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f123dcf3ff07abf8c241e70d81470e1fd33b6f3d",
@@ -704,7 +728,8 @@
    "doi": "10.1109/JSAC.2020.3041404",
    "title": "Byzantine-Resilient Secure Federated Learning",
    "year": 2020,
-   "citations": 349
+   "citations": 349,
+   "in_set_citations": 2
   },
   {
    "s2_id": "c231b416e2589aff59474a7c6ee7e8b9dc72fa24",
@@ -712,7 +737,8 @@
    "doi": "10.48550/arXiv.2007.09762",
    "title": "A Theory of Multiple-Source Adaptation with Limited Target Labeled Data",
    "year": 2020,
-   "citations": 32
+   "citations": 32,
+   "in_set_citations": 0
   },
   {
    "s2_id": "4b6661347d5b58250130b89145dbd34ce310f2a0",
@@ -720,7 +746,8 @@
    "doi": "10.48550/arXiv.2007.07481",
    "title": "Tackling the Objective Inconsistency Problem in Heterogeneous Federated Optimization",
    "year": 2020,
-   "citations": 2418
+   "citations": 2418,
+   "in_set_citations": 2
   },
   {
    "s2_id": "a86aa46da4bcf1daef2e88b7656b7c8477db8e0f",
@@ -728,7 +755,8 @@
    "doi": "10.48550/arXiv.2007.06605",
    "title": "Privacy Amplification via Random Check-Ins",
    "year": 2020,
-   "citations": 88
+   "citations": 88,
+   "in_set_citations": 3
   },
   {
    "s2_id": "b0b1c8b38d6c8227ee9914d6d5bfb42e78123575",
@@ -736,7 +764,8 @@
    "doi": null,
    "title": "FedBoost: A Communication-Efficient Algorithm for Federated Learning",
    "year": 2020,
-   "citations": 256
+   "citations": 256,
+   "in_set_citations": 0
   },
   {
    "s2_id": "3ea6f03743de67bac8c1782e1c4b39303765e270",
@@ -744,7 +773,8 @@
    "doi": "10.48550/arXiv.2106.04247",
    "title": "Private Counting from Anonymous Messages: Near-Optimal Accuracy with Vanishing Communication Overhead",
    "year": 2020,
-   "citations": 63
+   "citations": 63,
+   "in_set_citations": 3
   },
   {
    "s2_id": "0a93fce82afa33b218728a19d19d0ae40401b396",
@@ -752,7 +782,8 @@
    "doi": "10.48550/arXiv.2007.05084",
    "title": "Attack of the Tails: Yes, You Really Can Backdoor Federated Learning",
    "year": 2020,
-   "citations": 903
+   "citations": 903,
+   "in_set_citations": 2
   },
   {
    "s2_id": "a5ac68f2172b5c5a7fa19f0f638cafee7dead1b7",
@@ -760,7 +791,8 @@
    "doi": "10.48550/arXiv.2007.03608",
    "title": "Backdoor attacks and defenses in feature-partitioned collaborative learning",
    "year": 2020,
-   "citations": 69
+   "citations": 69,
+   "in_set_citations": 1
   },
   {
    "s2_id": "9de2c6bb712b715edaf089b814c654e85717accf",
@@ -768,7 +800,8 @@
    "doi": "10.48550/arXiv.2007.01790",
    "title": "Harnessing Wireless Channels for Scalable and Privacy-Preserving Federated Learning",
    "year": 2020,
-   "citations": 73
+   "citations": 73,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ee15f2afe29f48a8bc455c909e873cc2f601b646",
@@ -776,7 +809,8 @@
    "doi": "10.48550/arXiv.2007.00914",
    "title": "Federated Learning and Differential Privacy: Software tools analysis, the Sherpa.ai FL framework and methodological guidelines for preserving data privacy",
    "year": 2020,
-   "citations": 129
+   "citations": 129,
+   "in_set_citations": 0
   },
   {
    "s2_id": "d91686bedf44f2371d97018c553ba8970de4e3c4",
@@ -784,7 +818,8 @@
    "doi": "10.48550/arXiv.2007.00878",
    "title": "On the Outsized Importance of Learning Rates in Local Update Methods",
    "year": 2020,
-   "citations": 62
+   "citations": 62,
+   "in_set_citations": 2
   },
   {
    "s2_id": "cc8379abcda8faa78e2c5e17deb96785ea447461",
@@ -792,7 +827,8 @@
    "doi": "10.1109/MIS.2020.2988525",
    "title": "A Secure Federated Transfer Learning Framework",
    "year": 2020,
-   "citations": 593
+   "citations": 593,
+   "in_set_citations": 2
   },
   {
    "s2_id": "3f45f596564d6025ed607bde2b3cb95386010f37",
@@ -800,7 +836,8 @@
    "doi": "10.1109/MIS.2020.2987774",
    "title": "A Sustainable Incentive Scheme for Federated Learning",
    "year": 2020,
-   "citations": 123
+   "citations": 123,
+   "in_set_citations": 0
   },
   {
    "s2_id": "eec423dd048f942d654d78c1a13dde7ff0d9516e",
@@ -808,7 +845,8 @@
    "doi": "10.48550/arXiv.2006.07709",
    "title": "Auditing Differentially Private Machine Learning: How Private is Private SGD?",
    "year": 2020,
-   "citations": 372
+   "citations": 372,
+   "in_set_citations": 4
   },
   {
    "s2_id": "384b6b4b0eb24fae73e200a35a313fb0ec2086a9",
@@ -816,7 +854,8 @@
    "doi": "10.48550/arXiv.2006.07218",
    "title": "Distributed Differentially Private Averaging with Improved Utility and Robustness to Malicious Parties",
    "year": 2020,
-   "citations": 26
+   "citations": 26,
+   "in_set_citations": 1
   },
   {
    "s2_id": "3fe186e3e3c2c85d5a32639c8493301a71b3a10d",
@@ -824,7 +863,8 @@
    "doi": "10.48550/arXiv.2006.07026",
    "title": "Backdoor Attacks on Federated Meta-Learning",
    "year": 2020,
-   "citations": 35
+   "citations": 35,
+   "in_set_citations": 1
   },
   {
    "s2_id": "70f1b279f96a9ba8e15f599635ba0e3ec449ef5f",
@@ -832,7 +872,8 @@
    "doi": "10.48550/arXiv.2006.08848",
    "title": "Personalized Federated Learning with Moreau Envelopes",
    "year": 2020,
-   "citations": 1639
+   "citations": 1639,
+   "in_set_citations": 2
   },
   {
    "s2_id": "f3d8e75ffef919b72e0e3d79e6618f4d73945a4d",
@@ -840,7 +881,8 @@
    "doi": "10.1109/JSAIT.2020.3042094",
    "title": "rTop-k: A Statistical Estimation Approach to Distributed SGD",
    "year": 2020,
-   "citations": 73
+   "citations": 73,
+   "in_set_citations": 1
   },
   {
    "s2_id": "ada2cdbd432b9e61c7eee78b2c863437bd235719",
@@ -848,7 +890,8 @@
    "doi": "10.1007/978-3-030-45721-1_3",
    "title": "Private Information Retrieval with Sublinear Online Time",
    "year": 2020,
-   "citations": 157
+   "citations": 157,
+   "in_set_citations": 0
   },
   {
    "s2_id": "219de01358f46f569e122cd6f3639d92be9f9014",
@@ -856,7 +899,8 @@
    "doi": "10.48550/arXiv.2004.12254",
    "title": "Privacy in Deep Learning: A Survey",
    "year": 2020,
-   "citations": 165
+   "citations": 165,
+   "in_set_citations": 1
   },
   {
    "s2_id": "1f2bce26b6914563ac9612c695e97646405bfd97",
@@ -864,7 +908,8 @@
    "doi": "10.48550/arXiv.2004.08546",
    "title": "FedNAS: Federated Deep Learning via Neural Architecture Search",
    "year": 2020,
-   "citations": 100
+   "citations": 100,
+   "in_set_citations": 2
   },
   {
    "s2_id": "21600bf1e54d13a8df323a0ae1ae287920e30f05",
@@ -872,7 +917,8 @@
    "doi": "10.48550/arXiv.2003.12238",
    "title": "MiLeNAS: Efficient Neural Architecture Search via Mixed-Level Reformulation",
    "year": 2020,
-   "citations": 148
+   "citations": 148,
+   "in_set_citations": 2
   },
   {
    "s2_id": "dd4b26d8e76318c619000b034f041cee1b8e3983",
@@ -880,7 +926,8 @@
    "doi": "10.48550/arXiv.2003.10422",
    "title": "A Unified Theory of Decentralized SGD with Changing Topology and Local Updates",
    "year": 2020,
-   "citations": 713
+   "citations": 713,
+   "in_set_citations": 3
   },
   {
    "s2_id": "de66ada65cd9d36e46f1f8dd2c8be480180038ec",
@@ -888,7 +935,8 @@
    "doi": "10.48550/arXiv.2003.03033",
    "title": "What is the State of Neural Network Pruning?",
    "year": 2020,
-   "citations": 1359
+   "citations": 1359,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8f5d6cfcc2b62a20ba0532879dc17e65a24bc3d2",
@@ -896,7 +944,8 @@
    "doi": "10.48550/arXiv.2003.00295",
    "title": "Adaptive Federated Optimization",
    "year": 2020,
-   "citations": 2355
+   "citations": 2355,
+   "in_set_citations": 10
   },
   {
    "s2_id": "1541ee91920808f28cfafc1177ca4adb4082b96d",
@@ -904,7 +953,8 @@
    "doi": "10.48550/arXiv.2002.12688",
    "title": "Decentralized gradient methods: does topology matter?",
    "year": 2020,
-   "citations": 70
+   "citations": 70,
+   "in_set_citations": 1
   },
   {
    "s2_id": "2d470f3f86bae26460339bef85420095e04c852b",
@@ -912,7 +962,8 @@
    "doi": "10.48550/arXiv.2002.10619",
    "title": "Three Approaches for Personalization with Applications to Federated Learning",
    "year": 2020,
-   "citations": 688
+   "citations": 688,
+   "in_set_citations": 2
   },
   {
    "s2_id": "f7e7eb69db25df3e9efa1fc2cb3e2f2d6537580d",
@@ -920,7 +971,8 @@
    "doi": "10.48550/arXiv.2002.07948",
    "title": "Personalized Federated Learning: A Meta-Learning Approach",
    "year": 2020,
-   "citations": 766
+   "citations": 766,
+   "in_set_citations": 5
   },
   {
    "s2_id": "a6e731a3b7dc4f34a95201c37cc4309ab92318f0",
@@ -928,7 +980,8 @@
    "doi": "10.48550/arXiv.2002.07839",
    "title": "Is Local SGD Better than Minibatch SGD?",
    "year": 2020,
-   "citations": 304
+   "citations": 304,
+   "in_set_citations": 4
   },
   {
    "s2_id": "1fad7869d48782062ea345b47081324b21e52f5d",
@@ -936,7 +989,8 @@
    "doi": "10.48550/arXiv.2002.04758",
    "title": "Salvaging Federated Learning by Local Adaptation",
    "year": 2020,
-   "citations": 330
+   "citations": 330,
+   "in_set_citations": 3
   },
   {
    "s2_id": "d4894357f167d3f68f88e917d18a896e6851115b",
@@ -944,7 +998,8 @@
    "doi": "10.1109/JSAIT.2021.3054610",
    "title": "Turbo-Aggregate: Breaking the Quadratic Aggregation Barrier in Secure Federated Learning",
    "year": 2020,
-   "citations": 417
+   "citations": 417,
+   "in_set_citations": 2
   },
   {
    "s2_id": "46e47337800120b64b60b37d327fce5a9bc0ecd5",
@@ -952,7 +1007,8 @@
    "doi": "10.48550/arXiv.2002.04599",
    "title": "Fundamental Tradeoffs between Invariance and Sensitivity to Adversarial Perturbations",
    "year": 2020,
-   "citations": 109
+   "citations": 109,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f549b220f6ea56a8dc4fab39b5ffbc4070206325",
@@ -960,7 +1016,8 @@
    "doi": "10.1145/3372297.3417242",
    "title": "Private Summation in the Multi-Message Shuffle Model",
    "year": 2020,
-   "citations": 128
+   "citations": 128,
+   "in_set_citations": 6
   },
   {
    "s2_id": "b3efbd463c2e54dd40a2935b9f4fed1e3c18b4ab",
@@ -968,7 +1025,8 @@
    "doi": "10.48550/arXiv.2002.01919",
    "title": "Pure Differentially Private Summation from Anonymous Messages",
    "year": 2020,
-   "citations": 51
+   "citations": 51,
+   "in_set_citations": 7
   },
   {
    "s2_id": "6629248b79ad3e87d7f9f5694a315613ed201cca",
@@ -976,7 +1034,8 @@
    "doi": "10.1109/TSP.2022.3153135",
    "title": "Robust Aggregation for Federated Learning",
    "year": 2019,
-   "citations": 1152
+   "citations": 1152,
+   "in_set_citations": 4
   },
   {
    "s2_id": "1addc1d380ed80ba1313203374a3ab0bf6724aa0",
@@ -984,7 +1043,8 @@
    "doi": "10.48550/arXiv.1912.11187",
    "title": "A Communication Efficient Vertical Federated Learning Framework",
    "year": 2019,
-   "citations": 79
+   "citations": 79,
+   "in_set_citations": 2
   },
   {
    "s2_id": "7649c30138613019dfb654847123ad7d3f24fcc5",
@@ -992,7 +1052,8 @@
    "doi": "10.48550/arXiv.1912.09925",
    "title": "Distributed Fixed Point Methods with Compressed Iterates",
    "year": 2019,
-   "citations": 18
+   "citations": 18,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6f1b85f3a4064505d2d982acb3d206b7691732ca",
@@ -1000,7 +1061,8 @@
    "doi": "10.48550/arXiv.1912.08951",
    "title": "The power of synergy in differential privacy: Combining a small curator with local randomizers",
    "year": 2019,
-   "citations": 17
+   "citations": 17,
+   "in_set_citations": 1
   },
   {
    "s2_id": "3c8a456509e6c0805354bd40a35e3f2dbf8069b1",
@@ -1008,7 +1070,8 @@
    "doi": "10.48550/arXiv.1912.01703",
    "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
    "year": 2019,
-   "citations": 59129
+   "citations": 59130,
+   "in_set_citations": 4
   },
   {
    "s2_id": "11e46d20cec066dad0c575ab981e361d159a495c",
@@ -1016,7 +1079,8 @@
    "doi": "10.1007/978-3-030-36033-7_17",
    "title": "Compressible FHE with Applications to PIR",
    "year": 2019,
-   "citations": 117
+   "citations": 117,
+   "in_set_citations": 0
   },
   {
    "s2_id": "4d0471a3c5930442c4cd8256a6e150557dc697ff",
@@ -1024,7 +1088,8 @@
    "doi": "10.1109/ASRU46091.2019.9003775",
    "title": "Personalization of End-to-End Speech Recognition on Mobile Devices for Named Entities",
    "year": 2019,
-   "citations": 86
+   "citations": 86,
+   "in_set_citations": 1
   },
   {
    "s2_id": "98c12fc8df694bbab0bcd33585210cdd27385a93",
@@ -1032,7 +1097,8 @@
    "doi": "10.4324/9781315463179-12",
    "title": "Our vision",
    "year": 2019,
-   "citations": 134
+   "citations": 134,
+   "in_set_citations": 0
   },
   {
    "s2_id": "0a1574ce29eec463bd3e0b50b82157f3e5a1f81d",
@@ -1040,7 +1106,8 @@
    "doi": "10.48550/arXiv.1911.11815",
    "title": "Local Model Poisoning Attacks to Byzantine-Robust Federated Learning",
    "year": 2019,
-   "citations": 1853
+   "citations": 1853,
+   "in_set_citations": 2
   },
   {
    "s2_id": "654a07c1a6790edf9d63b1d8a351097a39fb6d87",
@@ -1048,7 +1115,8 @@
    "doi": "10.48550/arXiv.1911.09030",
    "title": "Local AdaAlter: Communication-Efficient Stochastic Gradient Descent with Adaptive Learning Rates",
    "year": 2019,
-   "citations": 46
+   "citations": 46,
+   "in_set_citations": 3
   },
   {
    "s2_id": "fb4098dd30489715a7adc6a1f7839e283d1e37ee",
@@ -1056,7 +1124,8 @@
    "doi": "10.48550/arXiv.1911.07963",
    "title": "Can You Really Backdoor Federated Learning?",
    "year": 2019,
-   "citations": 807
+   "citations": 807,
+   "in_set_citations": 7
   },
   {
    "s2_id": "7306c2579f49d3ac3a5377d9b594788711cb3f57",
@@ -1064,7 +1133,8 @@
    "doi": "10.48550/arXiv.1911.06679",
    "title": "Generative Models for Effective ML on Private, Decentralized Datasets",
    "year": 2019,
-   "citations": 216
+   "citations": 216,
+   "in_set_citations": 6
   },
   {
    "s2_id": "39c047fa39d4926d7c5e001ad5d34742b7a56633",
@@ -1072,7 +1142,8 @@
    "doi": "10.48550/arXiv.1911.03405",
    "title": "Theoretical Guarantees for Model Auditing with Finite Adversaries",
    "year": 2019,
-   "citations": 2
+   "citations": 2,
+   "in_set_citations": 0
   },
   {
    "s2_id": "92b138df565ad85f295ec4b41c86a901e3ffe56b",
@@ -1080,7 +1151,8 @@
    "doi": "10.48550/arXiv.1911.02254",
    "title": "Secure Federated Submodel Learning",
    "year": 2019,
-   "citations": 35
+   "citations": 35,
+   "in_set_citations": 0
   },
   {
    "s2_id": "2e02bc0e23b2f146e3cb38afa4fb7e0b29159544",
@@ -1088,7 +1160,8 @@
    "doi": "10.1109/IEEECONF44664.2019.9049066",
    "title": "Federated Learning with Autotuned Communication-Efficient Secure Aggregation",
    "year": 2019,
-   "citations": 84
+   "citations": 84,
+   "in_set_citations": 4
   },
   {
    "s2_id": "cb340ba0b1b3c56e5003bfeb51ab6e4b60148364",
@@ -1096,7 +1169,8 @@
    "doi": "10.48550/arXiv.1910.13598",
    "title": "Local SGD with Periodic Averaging: Tighter Analysis and Adaptive Synchronization",
    "year": 2019,
-   "citations": 235
+   "citations": 235,
+   "in_set_citations": 2
   },
   {
    "s2_id": "08417f746ef488dee8b99c9630beacdf192c80f5",
@@ -1104,7 +1178,8 @@
    "doi": "10.2478/POPETS-2020-0077",
    "title": "Secure Evaluation of Quantized Neural Networks",
    "year": 2019,
-   "citations": 167
+   "citations": 167,
+   "in_set_citations": 0
   },
   {
    "s2_id": "650de714b28fca56b5f46d73c1aa266d1dd58c9d",
@@ -1112,7 +1187,8 @@
    "doi": "10.1145/3341301.3359660",
    "title": "Honeycrisp: large-scale differentially private aggregation without a trusted core",
    "year": 2019,
-   "citations": 76
+   "citations": 76,
+   "in_set_citations": 0
   },
   {
    "s2_id": "355869339c2eb7cb95f341350ad7a72e854ed712",
@@ -1120,7 +1196,8 @@
    "doi": "10.48550/arXiv.1910.10252",
    "title": "Federated Evaluation of On-device Personalization",
    "year": 2019,
-   "citations": 326
+   "citations": 326,
+   "in_set_citations": 3
   },
   {
    "s2_id": "36ea088ac120f7ab5a6f037b6e6a13132cd9075d",
@@ -1128,7 +1205,8 @@
    "doi": "10.48550/arXiv.1910.09126",
    "title": "Communication Efficient Decentralized Training with Multiple Local Updates",
    "year": 2019,
-   "citations": 57
+   "citations": 57,
+   "in_set_citations": 1
   },
   {
    "s2_id": "2a5ff56cc37299db46c6db80eb84c0757a2d17c4",
@@ -1136,7 +1214,8 @@
    "doi": null,
    "title": "Communication-Efficient Local Decentralized SGD Methods",
    "year": 2019,
-   "citations": 79
+   "citations": 79,
+   "in_set_citations": 2
   },
   {
    "s2_id": "fc7b1823bd8b59a590d0bc33bd7a145518fd71c5",
@@ -1144,7 +1223,8 @@
    "doi": null,
    "title": "SCAFFOLD: Stochastic Controlled Averaging for Federated Learning",
    "year": 2019,
-   "citations": 4995
+   "citations": 4995,
+   "in_set_citations": 9
   },
   {
    "s2_id": "0b3c23f137d9118093d1322fa70e4e098eb9f3b6",
@@ -1152,7 +1232,8 @@
    "doi": "10.48550/arXiv.1910.06378",
    "title": "SCAFFOLD: Stochastic Controlled Averaging for On-Device Federated Learning",
    "year": 2019,
-   "citations": 420
+   "citations": 420,
+   "in_set_citations": 9
   },
   {
    "s2_id": "809df4729035871cff8ebae3ddcbbd689ed073e5",
@@ -1160,7 +1241,8 @@
    "doi": "10.48550/arXiv.1910.11089",
    "title": "Real-World Image Datasets for Federated Learning",
    "year": 2019,
-   "citations": 112
+   "citations": 112,
+   "in_set_citations": 1
   },
   {
    "s2_id": "a59a74e7e1274dd7761806f12aca7796ec623231",
@@ -1168,7 +1250,8 @@
    "doi": "10.48550/arXiv.1910.04956",
    "title": "Central Server Free Federated Learning over Single-sided Trust Social Networks",
    "year": 2019,
-   "citations": 82
+   "citations": 82,
+   "in_set_citations": 3
   },
   {
    "s2_id": "3e5bca4f4fc74d8625c35674dae1edb617080db3",
@@ -1176,7 +1259,8 @@
    "doi": "10.48550/arXiv.1910.03731",
    "title": "ExpertMatcher: Automating ML Model Selection for Clients using Hidden Representations",
    "year": 2019,
-   "citations": 11
+   "citations": 11,
+   "in_set_citations": 1
   },
   {
    "s2_id": "e20848622d5145744127b82367f9b671c7ddb08e",
@@ -1184,7 +1268,8 @@
    "doi": "10.48550/arXiv.1910.00643",
    "title": "SlowMo: Improving Communication-Efficient Distributed SGD with Slow Momentum",
    "year": 2019,
-   "citations": 236
+   "citations": 236,
+   "in_set_citations": 2
   },
   {
    "s2_id": "206261db1196e4e391ca42077f6fca6b3ece34d0",
@@ -1192,7 +1277,8 @@
    "doi": "10.48550/arXiv.1910.00189",
    "title": "The Non-IID Data Quagmire of Decentralized Machine Learning",
    "year": 2019,
-   "citations": 748
+   "citations": 748,
+   "in_set_citations": 5
   },
   {
    "s2_id": "7f4d596e874cb83894e450bd375bbe731940e20f",
@@ -1200,7 +1286,8 @@
    "doi": "10.1038/s41591-019-0583-3",
    "title": "Deep learning-based classification of mesothelioma improves prediction of patient outcome",
    "year": 2019,
-   "citations": 514
+   "citations": 514,
+   "in_set_citations": 0
   },
   {
    "s2_id": "0088cd8408c2a77101412f37bfada0a57669b8bc",
@@ -1208,7 +1295,8 @@
    "doi": "10.48550/arXiv.1909.13014",
    "title": "FedPAQ: A Communication-Efficient Federated Learning Method with Periodic Averaging and Quantization",
    "year": 2019,
-   "citations": 1067
+   "citations": 1067,
+   "in_set_citations": 5
   },
   {
    "s2_id": "d2f73057b5c135235b2a908a3a9d2d68a025b0f5",
@@ -1216,7 +1304,8 @@
    "doi": "10.48550/arXiv.1910.00411",
    "title": "Learning Generative Adversarial RePresentations (GAP) under Fairness and Censoring Constraints",
    "year": 2019,
-   "citations": 22
+   "citations": 22,
+   "in_set_citations": 1
   },
   {
    "s2_id": "d909f9daf629cdbbc00133e6e79cf9ba0eab3b57",
@@ -1224,7 +1313,8 @@
    "doi": null,
    "title": "Censored and Fair Universal Representations using Generative Adversarial Models",
    "year": 2019,
-   "citations": 18
+   "citations": 18,
+   "in_set_citations": 1
   },
   {
    "s2_id": "743bb270d501bb4c4c2760ee68f8864344c83114",
@@ -1232,7 +1322,8 @@
    "doi": "10.48550/arXiv.1909.12488",
    "title": "Improving Federated Learning Personalization via Model Agnostic Meta Learning",
    "year": 2019,
-   "citations": 715
+   "citations": 715,
+   "in_set_citations": 7
   },
   {
    "s2_id": "10e270b24a5d027fca875ff33d670a2e9f59a026",
@@ -1240,7 +1331,8 @@
    "doi": "10.1007/978-3-030-45724-2_27",
    "title": "Private Aggregation from Fewer Anonymous Messages",
    "year": 2019,
-   "citations": 59
+   "citations": 59,
+   "in_set_citations": 7
   },
   {
    "s2_id": "2c7d94b44b42ce0a5f025634a7e89fd4cba094af",
@@ -1248,7 +1340,8 @@
    "doi": "10.48550/arXiv.1909.11225",
    "title": "Improved Summation from Shuffling",
    "year": 2019,
-   "citations": 23
+   "citations": 23,
+   "in_set_citations": 5
   },
   {
    "s2_id": "c15e9a2a208f98bbf17f1946a3ed9646992e8f79",
@@ -1256,7 +1349,8 @@
    "doi": "10.1145/3373376.3378523",
    "title": "HEAX: An Architecture for Computing on Encrypted Data",
    "year": 2019,
-   "citations": 305
+   "citations": 305,
+   "in_set_citations": 0
   },
   {
    "s2_id": "b74035c1b480303a9c8a88d02ea100e1b04ce0a6",
@@ -1264,7 +1358,8 @@
    "doi": "10.48550/arXiv.1909.09731",
    "title": "HEAX: High-Performance Architecture for Computation on Homomorphically Encrypted Data in the Cloud",
    "year": 2019,
-   "citations": 9
+   "citations": 9,
+   "in_set_citations": 0
   },
   {
    "s2_id": "b7cbbe2566765daf9af070c9ce3df4a6ba8c9cec",
@@ -1272,7 +1367,8 @@
    "doi": "10.48550/arXiv.1909.09145",
    "title": "Detailed comparison of communication efficiency of split learning and federated learning",
    "year": 2019,
-   "citations": 231
+   "citations": 231,
+   "in_set_citations": 2
   },
   {
    "s2_id": "bac1bf436896163cac6a0975e86be1266fd0cab7",
@@ -1280,7 +1376,8 @@
    "doi": "10.21437/Interspeech.2019-2415",
    "title": "Privacy-Preserving Adversarial Representation Learning in ASR: Reality or Illusion?",
    "year": 2019,
-   "citations": 86
+   "citations": 86,
+   "in_set_citations": 0
   },
   {
    "s2_id": "46d8c9e2dc9c12615eb5f6813d18f967d61c7e0d",
@@ -1288,7 +1385,8 @@
    "doi": "10.48550/arXiv.1909.06335",
    "title": "Measuring the Effects of Non-Identical Data Distribution for Federated Visual Classification",
    "year": 2019,
-   "citations": 1867
+   "citations": 1867,
+   "in_set_citations": 7
   },
   {
    "s2_id": "eb4fa3f726cf583a5c8ca574ca94543117e7dc97",
@@ -1296,7 +1394,8 @@
    "doi": "10.48550/arXiv.1909.05830",
    "title": "Differentially Private Meta-Learning",
    "year": 2019,
-   "citations": 131
+   "citations": 131,
+   "in_set_citations": 2
   },
   {
    "s2_id": "8293a18cc4eb2e0e6c839f4ce4e7c0b1f74c2d08",
@@ -1304,7 +1403,8 @@
    "doi": "10.48550/arXiv.1909.05350",
    "title": "The Error-Feedback Framework: Better Rates for SGD with Delayed Gradients and Compressed Communication",
    "year": 2019,
-   "citations": 191
+   "citations": 191,
+   "in_set_citations": 10
   },
   {
    "s2_id": "9251ad8137f9aea4596aeccc656f351cfeced551",
@@ -1312,7 +1412,8 @@
    "doi": "10.1109/JIOT.2019.2940820",
    "title": "Incentive Mechanism for Reliable Federated Learning: A Joint Optimization Approach to Combining Reputation and Contract Theory",
    "year": 2019,
-   "citations": 833
+   "citations": 833,
+   "in_set_citations": 0
   },
   {
    "s2_id": "89530edd6c3e3f94b7b34bebc2b30e9e4f605fde",
@@ -1320,7 +1421,8 @@
    "doi": "10.48550/arXiv.1909.04716",
    "title": "Gradient Descent with Compressed Iterates",
    "year": 2019,
-   "citations": 26
+   "citations": 26,
+   "in_set_citations": 1
   },
   {
    "s2_id": "f7693db1ab731aad131272cfc7536c74778fde34",
@@ -1328,7 +1430,8 @@
    "doi": "10.48550/arXiv.1909.04715",
    "title": "First Analysis of Local GD on Heterogeneous Data",
    "year": 2019,
-   "citations": 183
+   "citations": 183,
+   "in_set_citations": 6
   },
   {
    "s2_id": "fbe9efa74aa34e38bb79e3e96b68e9178c665735",
@@ -1336,7 +1439,8 @@
    "doi": "10.48550/arXiv.1909.04746",
    "title": "Better Communication Complexity for Local SGD",
    "year": 2019,
-   "citations": 31
+   "citations": 31,
+   "in_set_citations": 1
   },
   {
    "s2_id": "718692d0030f207fe7f3988496bd02e889e758aa",
@@ -1344,7 +1448,8 @@
    "doi": "10.48550/arXiv.1909.00047",
    "title": "GADMM: Fast and Communication Efficient Framework for Distributed Machine Learning",
    "year": 2019,
-   "citations": 97
+   "citations": 97,
+   "in_set_citations": 2
   },
   {
    "s2_id": "8093f81bab5b8809b6a68b389047ea8d3fc86e16",
@@ -1352,7 +1457,8 @@
    "doi": "10.1007/978-3-030-77883-5_16",
    "title": "On the Power of Multiple Anonymous Messages",
    "year": 2019,
-   "citations": 113
+   "citations": 113,
+   "in_set_citations": 8
   },
   {
    "s2_id": "cf1be616f9ae10cd5c36f60d3da659fdbc7af4ad",
@@ -1360,7 +1466,8 @@
    "doi": "10.48550/arXiv.1908.10530",
    "title": "Rényi Differential Privacy of the Sampled Gaussian Mechanism",
    "year": 2019,
-   "citations": 391
+   "citations": 391,
+   "in_set_citations": 3
   },
   {
    "s2_id": "0f342ae153111d0accc8e801c25cc1aa55bbe007",
@@ -1368,7 +1475,8 @@
    "doi": "10.1145/3357384.3357878",
    "title": "Privacy-Preserving Tensor Factorization for Collaborative Health Data Analysis",
    "year": 2019,
-   "citations": 55
+   "citations": 55,
+   "in_set_citations": 0
   },
   {
    "s2_id": "efc81fe4679c0d142c18a0e7dbae80f99108ec94",
@@ -1376,7 +1484,8 @@
    "doi": "10.48550/arXiv.1908.07643",
    "title": "AdaCliP: Adaptive Clipping for Private SGD",
    "year": 2019,
-   "citations": 157
+   "citations": 157,
+   "in_set_citations": 3
   },
   {
    "s2_id": "e0e2be702317e8232d3568cfbcafe8a091cb153b",
@@ -1384,7 +1493,8 @@
    "doi": "10.1007/978-3-030-26954-8_23",
    "title": "Scalable Zero Knowledge with No Trusted Setup",
    "year": 2019,
-   "citations": 270
+   "citations": 270,
+   "in_set_citations": 0
   },
   {
    "s2_id": "3d0cabd05b43d23f246d8414302c1ebd035162e1",
@@ -1392,7 +1502,8 @@
    "doi": "10.1007/978-3-030-26954-8_3",
    "title": "Zero-Knowledge Proofs on Secret-Shared Data via Fully Linear PCPs",
    "year": 2019,
-   "citations": 172
+   "citations": 172,
+   "in_set_citations": 0
   },
   {
    "s2_id": "9f8b15c3149d27c38669618d77a632b88b012f4b",
@@ -1400,7 +1511,8 @@
    "doi": "10.1007/978-3-030-26954-8_24",
    "title": "Libra: Succinct Zero-Knowledge Proofs with Optimal Prover Computation",
    "year": 2019,
-   "citations": 311
+   "citations": 311,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c50e20273ac64bf59d083ef95a244ed516a5b2eb",
@@ -1408,7 +1520,8 @@
    "doi": "10.48550/arXiv.1907.12205",
    "title": "DETOX: A Redundancy-based Framework for Faster and More Robust Gradient Aggregation",
    "year": 2019,
-   "citations": 173
+   "citations": 173,
+   "in_set_citations": 3
   },
   {
    "s2_id": "aa2c7e0dcd3186a3cfbb2a4f2bdae1dd67cee8ec",
@@ -1416,7 +1529,8 @@
    "doi": "10.48550/arXiv.1907.10595",
    "title": "Robust and Communication-Efficient Collaborative Learning",
    "year": 2019,
-   "citations": 100
+   "citations": 100,
+   "in_set_citations": 3
   },
   {
    "s2_id": "6105fc6d1058cd883037ed89f42332c56eef8160",
@@ -1424,7 +1538,8 @@
    "doi": "10.48550/arXiv.1907.09356",
    "title": "Decentralized Deep Learning with Arbitrary Communication Compression",
    "year": 2019,
-   "citations": 283
+   "citations": 283,
+   "in_set_citations": 4
   },
   {
    "s2_id": "13668e401f2ad20c9f6ba74c2072e014d2bcd1d1",
@@ -1432,7 +1547,8 @@
    "doi": "10.1109/ITW44776.2019.8989319",
    "title": "Preserving ON-OFF Privacy for Past and Future Requests",
    "year": 2019,
-   "citations": 6
+   "citations": 6,
+   "in_set_citations": 0
   },
   {
    "s2_id": "083c3f5b87c05c44ff92e04fdf1aba64fd1c290e",
@@ -1440,7 +1556,8 @@
    "doi": "10.48550/arXiv.1907.07735",
    "title": "Learning Privately over Distributed Features: An ADMM Sharing Approach",
    "year": 2019,
-   "citations": 39
+   "citations": 39,
+   "in_set_citations": 1
   },
   {
    "s2_id": "fad7b44daaa0b24e172ca05b9840931d4c037506",
@@ -1448,7 +1565,8 @@
    "doi": null,
    "title": "$\\texttt{DeepSqueeze}$: Decentralization Meets Error-Compensated Compression",
    "year": 2019,
-   "citations": 58
+   "citations": 58,
+   "in_set_citations": 3
   },
   {
    "s2_id": "bae445e4fab0274ab386cf459e4154e826824fe3",
@@ -1456,7 +1574,8 @@
    "doi": "10.1145/3319535.3339819",
    "title": "QUOTIENT: Two-Party Secure Neural Network Training and Prediction",
    "year": 2019,
-   "citations": 257
+   "citations": 257,
+   "in_set_citations": 1
   },
   {
    "s2_id": "cc39deedf1a2b42ee52e8688feeac9a56fe044a9",
@@ -1464,7 +1583,8 @@
    "doi": "10.1109/TIT.2020.3035868",
    "title": "Data Encoding for Byzantine-Resilient Distributed Optimization",
    "year": 2019,
-   "citations": 40
+   "citations": 40,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c802ceb7a9ff904220c48ee44ae9b671be6d6379",
@@ -1472,7 +1592,8 @@
    "doi": "10.48550/arXiv.1907.02189",
    "title": "On the Convergence of FedAvg on Non-IID Data",
    "year": 2019,
-   "citations": 3276
+   "citations": 3276,
+   "in_set_citations": 18
   },
   {
    "s2_id": "29c492118472441d595b6d322c0ab46e56388ace",
@@ -1480,7 +1601,8 @@
    "doi": "10.1109/ITW44776.2019.8989342",
    "title": "On the Upload versus Download Cost for Secure and Private Matrix Multiplication",
    "year": 2019,
-   "citations": 46
+   "citations": 46,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e6e019f399530cadc991b56f2aa57a4e03d32129",
@@ -1488,7 +1610,8 @@
    "doi": "10.48550/arXiv.1906.09116",
    "title": "Differentially Private Summation with Multi-Message Shuffling",
    "year": 2019,
-   "citations": 48
+   "citations": 48,
+   "in_set_citations": 9
   },
   {
    "s2_id": "f19f80c8c5b0172659df5cd47cd5075b69c8976d",
@@ -1496,7 +1619,8 @@
    "doi": "10.48550/arXiv.1906.08320",
    "title": "Scalable and Differentially Private Distributed Aggregation in the Shuffled Model",
    "year": 2019,
-   "citations": 106
+   "citations": 106,
+   "in_set_citations": 11
   },
   {
    "s2_id": "bb4e41fbede91624f28d2dd48970c11066ff4c3c",
@@ -1504,7 +1628,8 @@
    "doi": "10.48550/arXiv.1906.06624",
    "title": "Model Compression by Entropy Penalized Reparameterization",
    "year": 2019,
-   "citations": 5
+   "citations": 5,
+   "in_set_citations": 0
   },
   {
    "s2_id": "18ae1e0db26312ec1bc75cfe162ffcf293d02bca",
@@ -1512,7 +1637,8 @@
    "doi": "10.48550/arXiv.1906.04329",
    "title": "Federated Learning for Emoji Prediction in a Mobile Keyboard",
    "year": 2019,
-   "citations": 347
+   "citations": 347,
+   "in_set_citations": 5
   },
   {
    "s2_id": "23d7d2aae6308a840a597e823ae8214278304c5a",
@@ -1520,7 +1646,8 @@
    "doi": "10.48550/arXiv.1906.04358",
    "title": "Weight Agnostic Neural Networks",
    "year": 2019,
-   "citations": 275
+   "citations": 275,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8000a4a63ac97ffb84917f910e2ce747e48d409f",
@@ -1528,7 +1655,8 @@
    "doi": "10.1109/JSAIT.2020.2985917",
    "title": "Qsparse-Local-SGD: Distributed SGD With Quantization, Sparsification, and Local Computations",
    "year": 2019,
-   "citations": 474
+   "citations": 474,
+   "in_set_citations": 11
   },
   {
    "s2_id": "a491eab02566d7901314e5b1512cdb5e0b28e752",
@@ -1536,7 +1664,8 @@
    "doi": "10.48550/arXiv.1906.02717",
    "title": "Adaptive Gradient-Based Meta-Learning Methods",
    "year": 2019,
-   "citations": 410
+   "citations": 410,
+   "in_set_citations": 9
   },
   {
    "s2_id": "54c946a2369fc6463f7b6af098324c5272fbac3a",
@@ -1544,7 +1673,8 @@
    "doi": "10.1145/3314183.3323847",
    "title": "On the Compatibility of Privacy and Fairness",
    "year": 2019,
-   "citations": 184
+   "citations": 184,
+   "in_set_citations": 1
   },
   {
    "s2_id": "f831909a08e136f25274503198f8a5e9413db9fb",
@@ -1552,7 +1682,8 @@
    "doi": "10.1109/TPDS.2020.2996273",
    "title": "Towards Fair and Privacy-Preserving Federated Deep Models",
    "year": 2019,
-   "citations": 252
+   "citations": 252,
+   "in_set_citations": 0
   },
   {
    "s2_id": "180ba192ec7b0aee55c577ff9a873e863b471beb",
@@ -1560,7 +1691,8 @@
    "doi": "10.1145/3351095.3372872",
    "title": "Fair decision making using privacy-protected data",
    "year": 2019,
-   "citations": 126
+   "citations": 126,
+   "in_set_citations": 1
   },
   {
    "s2_id": "3b1941105317edaef6ac5995089d6d916e5fb483",
@@ -1568,7 +1700,8 @@
    "doi": "10.48550/arXiv.1905.12101",
    "title": "Differential Privacy Has Disparate Impact on Model Accuracy",
    "year": 2019,
-   "citations": 674
+   "citations": 674,
+   "in_set_citations": 5
   },
   {
    "s2_id": "8dbd03d92fb9556a14cb1eed0ee85951bab0c06b",
@@ -1576,7 +1709,8 @@
    "doi": "10.48550/arXiv.1905.10988",
    "title": "Natural Compression for Distributed Deep Learning",
    "year": 2019,
-   "citations": 192
+   "citations": 192,
+   "in_set_citations": 0
   },
   {
    "s2_id": "90fdbe550c6c04b4bd082e4f5714ed40d61738a6",
@@ -1584,7 +1718,8 @@
    "doi": "10.48550/arXiv.1905.10497",
    "title": "Fair Resource Allocation in Federated Learning",
    "year": 2019,
-   "citations": 1125
+   "citations": 1125,
+   "in_set_citations": 10
   },
   {
    "s2_id": "a03a29db2339ed0aba2622aed8d47111e29054c6",
@@ -1592,7 +1727,8 @@
    "doi": "10.48550/arXiv.1905.10335",
    "title": "Minimax Rates of Estimating Approximate Differential Privacy",
    "year": 2019,
-   "citations": 7
+   "citations": 7,
+   "in_set_citations": 0
   },
   {
    "s2_id": "296370f645b71b80cb8d5e43ba4e0d50131b0f9f",
@@ -1600,7 +1736,8 @@
    "doi": null,
    "title": "Bounding User Contributions: A Bias-Variance Trade-off in Differential Privacy",
    "year": 2019,
-   "citations": 84
+   "citations": 84,
+   "in_set_citations": 2
   },
   {
    "s2_id": "41b33d7fec34c7bfb633753f10abb04d8ffcca3d",
@@ -1608,7 +1745,8 @@
    "doi": "10.48550/arXiv.1905.10466",
    "title": "Decentralized Bayesian Learning over Graphs",
    "year": 2019,
-   "citations": 29
+   "citations": 29,
+   "in_set_citations": 1
   },
   {
    "s2_id": "4f39e93e1f53b573f3f1fb67921e3f7fa37b89ad",
@@ -1616,7 +1754,8 @@
    "doi": "10.1145/3319535.3354211",
    "title": "Privacy Risks of Securing Machine Learning Models against Adversarial Examples",
    "year": 2019,
-   "citations": 316
+   "citations": 316,
+   "in_set_citations": 0
   },
   {
    "s2_id": "72055aff17a462bcccb3250becaf62c9911cdd8b",
@@ -1624,7 +1763,8 @@
    "doi": "10.1109/ICC47138.2019.9123209",
    "title": "MATCHA: Speeding Up Decentralized SGD via Matching Decomposition Sampling",
    "year": 2019,
-   "citations": 192
+   "citations": 192,
+   "in_set_citations": 7
   },
   {
    "s2_id": "af1d5786fe23cd4869761f7e0f6185bee4351f43",
@@ -1632,7 +1772,8 @@
    "doi": "10.1109/VTS-APWCS.2019.8851649",
    "title": "Incentive Design for Efficient Federated Learning in Mobile Networks: A Contract Theory Approach",
    "year": 2019,
-   "citations": 256
+   "citations": 256,
+   "in_set_citations": 0
   },
   {
    "s2_id": "596f0411d1bd2db054d9ba1a4521ad37ffbeba35",
@@ -1640,7 +1781,8 @@
    "doi": "10.48550/arXiv.1905.05957",
    "title": "DoubleSqueeze: Parallel Stochastic Gradient Descent with Double-Pass Error-Compensated Compression",
    "year": 2019,
-   "citations": 244
+   "citations": 244,
+   "in_set_citations": 3
   },
   {
    "s2_id": "e42b5431582cbcea22a310e3f7f27d4b894b0a0a",
@@ -1648,7 +1790,8 @@
    "doi": null,
    "title": "Differentially Private Learning with Adaptive Clipping",
    "year": 2019,
-   "citations": 531
+   "citations": 531,
+   "in_set_citations": 5
   },
   {
    "s2_id": "1e13454c3388ccc2ae44ff307979256b09bed1bf",
@@ -1656,7 +1799,8 @@
    "doi": "10.48550/arXiv.1905.03817",
    "title": "On the Linear Speedup Analysis of Communication Efficient Momentum SGD for Distributed Non-Convex Optimization",
    "year": 2019,
-   "citations": 455
+   "citations": 455,
+   "in_set_citations": 11
   },
   {
    "s2_id": "29af500115dc4d449507958ea7fd090efa0286a3",
@@ -1664,7 +1808,8 @@
    "doi": "10.1109/ISIT.2019.8849461",
    "title": "ON-OFF Privacy with Correlated Requests",
    "year": 2019,
-   "citations": 9
+   "citations": 9,
+   "in_set_citations": 1
   },
   {
    "s2_id": "b4a632a7097e7d0631250884dfc6e1f76b376996",
@@ -1672,7 +1817,8 @@
    "doi": "10.48550/arXiv.1905.13727",
    "title": "PowerSGD: Practical Low-Rank Gradient Compression for Distributed Optimization",
    "year": 2019,
-   "citations": 508
+   "citations": 508,
+   "in_set_citations": 3
   },
   {
    "s2_id": "daf8cd0f2c159d022477914bfacee9ff6da70c8b",
@@ -1680,7 +1826,8 @@
    "doi": "10.48550/arXiv.1904.13000",
    "title": "Adversarial Training and Robustness for Multiple Perturbations",
    "year": 2019,
-   "citations": 446
+   "citations": 446,
+   "in_set_citations": 1
   },
   {
    "s2_id": "c92be891c5f8f0f60b6de206364f9a744612d1e8",
@@ -1688,7 +1835,8 @@
    "doi": "10.48550/arXiv.1904.12843",
    "title": "Adversarial Training for Free!",
    "year": 2019,
-   "citations": 1540
+   "citations": 1540,
+   "in_set_citations": 1
   },
   {
    "s2_id": "a1b6137c5d093e669b50a2eb43ac36293f80b45b",
@@ -1696,7 +1844,8 @@
    "doi": "10.48550/arXiv.1904.11325",
    "title": "Communication trade-offs for synchronized distributed SGD with large step size",
    "year": 2019,
-   "citations": 27
+   "citations": 27,
+   "in_set_citations": 4
   },
   {
    "s2_id": "d9a1f118566933a72c836bdb05f9ed7f667933f3",
@@ -1704,7 +1853,8 @@
    "doi": "10.48550/arXiv.1904.10120",
    "title": "Semi-Cyclic Stochastic Gradient Descent",
    "year": 2019,
-   "citations": 120
+   "citations": 120,
+   "in_set_citations": 2
   },
   {
    "s2_id": "42658c812d60d26a0bdad91b4d81e8620b994bf6",
@@ -1712,7 +1862,8 @@
    "doi": "10.1109/SP.2019.00031",
    "title": "Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks",
    "year": 2019,
-   "citations": 2105
+   "citations": 2105,
+   "in_set_citations": 3
   },
   {
    "s2_id": "fbf534d2a0574bad7367a2a892d5f2a1805ff647",
@@ -1720,7 +1871,8 @@
    "doi": "10.48550/arXiv.1903.10635",
    "title": "Federated Learning Of Out-Of-Vocabulary Words",
    "year": 2019,
-   "citations": 187
+   "citations": 187,
+   "in_set_citations": 4
   },
   {
    "s2_id": "176499077ee03ec2911001717a4f0db72a6040f3",
@@ -1728,7 +1880,8 @@
    "doi": "10.48550/arXiv.1903.10484",
    "title": "Exploiting Excessive Invariance caused by Norm-Bounded Adversarial Robustness",
    "year": 2019,
-   "citations": 49
+   "citations": 49,
+   "in_set_citations": 2
   },
   {
    "s2_id": "5ed15fa4db57275f1360ac5c41ebedca7d7bb85f",
@@ -1736,7 +1889,8 @@
    "doi": "10.48550/arXiv.1903.09860",
    "title": "Data Poisoning against Differentially-Private Learners: Attacks and Defenses",
    "year": 2019,
-   "citations": 185
+   "citations": 185,
+   "in_set_citations": 2
   },
   {
    "s2_id": "628e35c16b4aafdb166ba9f12222be7631044f12",
@@ -1744,7 +1898,8 @@
    "doi": null,
    "title": "Zeno++: Robust Fully Asynchronous SGD",
    "year": 2019,
-   "citations": 151
+   "citations": 151,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e7427178769fc7d3d65b8bebefdfb9045872d546",
@@ -1752,7 +1907,8 @@
    "doi": "10.48550/arXiv.1903.07020",
    "title": "Zeno++: robust asynchronous SGD with arbitrary number of Byzantine workers",
    "year": 2019,
-   "citations": 22
+   "citations": 22,
+   "in_set_citations": 1
   },
   {
    "s2_id": "211bdb4dc5af6048a60a35634b2bd4602c54aa65",
@@ -1760,7 +1916,8 @@
    "doi": "10.48550/arXiv.1903.06996",
    "title": "Practical Distributed Learning: Secure Machine Learning with Communication-Efficient Local Updates",
    "year": 2019,
-   "citations": 15
+   "citations": 15,
+   "in_set_citations": 1
   },
   {
    "s2_id": "29081e5c63d24fa8952e938dba68956cd47ac81d",
@@ -1768,7 +1925,8 @@
    "doi": "10.1109/TNNLS.2019.2944481",
    "title": "Robust and Communication-Efficient Federated Learning From Non-i.i.d. Data",
    "year": 2019,
-   "citations": 1803
+   "citations": 1803,
+   "in_set_citations": 7
   },
   {
    "s2_id": "254084c8f8911bbe2e6d3093f2e00555785351ef",
@@ -1776,7 +1934,8 @@
    "doi": "10.48550/arXiv.1903.02837",
    "title": "The Privacy Blanket of the Shuffle Model",
    "year": 2019,
-   "citations": 287
+   "citations": 287,
+   "in_set_citations": 16
   },
   {
    "s2_id": "391f312f823d5cc72a6793e0ca8ccce9ca935bdf",
@@ -1784,7 +1943,8 @@
    "doi": "10.48550/arXiv.1902.08534",
    "title": "Federated Heavy Hitters Discovery with Differential Privacy",
    "year": 2019,
-   "citations": 125
+   "citations": 125,
+   "in_set_citations": 5
   },
   {
    "s2_id": "364d8b12ace0aa0f80a3e56aff95baa1942cf3ad",
@@ -1792,7 +1952,8 @@
    "doi": "10.48550/arXiv.1902.07906",
    "title": "Wasserstein Adversarial Examples via Projected Sinkhorn Iterations",
    "year": 2019,
-   "citations": 232
+   "citations": 232,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c508f8ce3c84de19e41325be10ae6f9118534084",
@@ -1800,7 +1961,8 @@
    "doi": "10.48550/arXiv.1902.06156",
    "title": "A Little Is Enough: Circumventing Defenses For Distributed Learning",
    "year": 2019,
-   "citations": 829
+   "citations": 829,
+   "in_set_citations": 4
   },
   {
    "s2_id": "9a43ab4a3d1aab2095bfbba60a1ddb8396d5c084",
@@ -1808,7 +1970,8 @@
    "doi": null,
    "title": "Dirty Data, Bad Predictions: How Civil Rights Violations Impact Police Data, Predictive Policing Systems, and Justice",
    "year": 2019,
-   "citations": 462
+   "citations": 462,
+   "in_set_citations": 0
   },
   {
    "s2_id": "d82e01d4e3741dd44dd164dd17e6bd48446b62cc",
@@ -1816,7 +1979,8 @@
    "doi": null,
    "title": "Lower Bounds for Learning Distributions under Communication Constraints via Fisher Information",
    "year": 2019,
-   "citations": 88
+   "citations": 88,
+   "in_set_citations": 4
   },
   {
    "s2_id": "1beccee5d80b617ea52e0fd56d75ea1a52309f92",
@@ -1824,7 +1988,8 @@
    "doi": "10.48550/arXiv.1902.02890",
    "title": "Learning Distributions from their Samples under Communication Constraints",
    "year": 2019,
-   "citations": 18
+   "citations": 18,
+   "in_set_citations": 0
   },
   {
    "s2_id": "79cf9462a583e1889781868cbf8c31e43b36dd2f",
@@ -1832,7 +1997,8 @@
    "doi": "10.48550/arXiv.1902.01046",
    "title": "Towards Federated Learning at Scale: System Design",
    "year": 2019,
-   "citations": 3508
+   "citations": 3508,
+   "in_set_citations": 29
   },
   {
    "s2_id": "44b3b3bb40a9055eccdf86ea1702f6ae8b38934c",
@@ -1840,7 +2006,8 @@
    "doi": "10.48550/arXiv.1902.00340",
    "title": "Decentralized Stochastic Optimization and Gossip Algorithms with Compressed Communication",
    "year": 2019,
-   "citations": 705
+   "citations": 705,
+   "in_set_citations": 13
   },
   {
    "s2_id": "159395b0f7a2b9ea04f9a758d18887bcb970ee78",
@@ -1848,7 +2015,8 @@
    "doi": "10.48550/arXiv.1902.00146",
    "title": "Agnostic Federated Learning",
    "year": 2019,
-   "citations": 1214
+   "citations": 1214,
+   "in_set_citations": 15
   },
   {
    "s2_id": "2adbc5e297d242588200fbc02fe78506cfc41c67",
@@ -1856,7 +2024,8 @@
    "doi": "10.48550/arXiv.1901.11173",
    "title": "Peer-to-peer Federated Learning on Graphs",
    "year": 2019,
-   "citations": 235
+   "citations": 235,
+   "in_set_citations": 2
   },
   {
    "s2_id": "51f35c86c05b22fae5f731e9a778596e5a67c112",
@@ -1864,7 +2033,8 @@
    "doi": "10.1145/3559765",
    "title": "Decentralized Online Learning: Take Benefits from Others’ Data without Sharing Your Own to Track Global Trend",
    "year": 2019,
-   "citations": 19
+   "citations": 19,
+   "in_set_citations": 0
   },
   {
    "s2_id": "7c22a6a07e89461178b794681c675b209332ee15",
@@ -1872,7 +2042,8 @@
    "doi": "10.48550/arXiv.1901.09847",
    "title": "Error Feedback Fixes SignSGD and other Gradient Compression Schemes",
    "year": 2019,
-   "citations": 729
+   "citations": 729,
+   "in_set_citations": 12
   },
   {
    "s2_id": "62ccd99a65bfc7c735ae1f33b75b107665de95df",
@@ -1880,7 +2051,8 @@
    "doi": "10.1145/3298981",
    "title": "Federated Machine Learning",
    "year": 2019,
-   "citations": 3516
+   "citations": 3516,
+   "in_set_citations": 6
   },
   {
    "s2_id": "f71687796caa7d2a5d68406b53b51cb9ed57f586",
@@ -1888,7 +2060,8 @@
    "doi": "10.1109/MIS.2021.3082561",
    "title": "SecureBoost: A Lossless Federated Learning Framework",
    "year": 2019,
-   "citations": 741
+   "citations": 741,
+   "in_set_citations": 4
   },
   {
    "s2_id": "a3c5fe6c08bf02def114a1e8afdc4fc4f2991b37",
@@ -1896,7 +2069,8 @@
    "doi": null,
    "title": "Fully Decentralized Joint Learning of Personalized Models and Collaboration Graphs",
    "year": 2019,
-   "citations": 99
+   "citations": 99,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a962b134cc85fc15af2aca7c3cf8655b2ca70d94",
@@ -1904,7 +2078,8 @@
    "doi": "10.48550/arXiv.1901.02731",
    "title": "A Comprehensive guide to Bayesian Convolutional Neural Network with Variational Inference",
    "year": 2019,
-   "citations": 234
+   "citations": 234,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6bd51f59689ba5bc85ecf7a16a1b738fcfc61e67",
@@ -1912,7 +2087,8 @@
    "doi": "10.1109/TIT.2020.3028440",
    "title": "Inference Under Information Constraints I: Lower Bounds From Chi-Square Contraction",
    "year": 2018,
-   "citations": 127
+   "citations": 127,
+   "in_set_citations": 5
   },
   {
    "s2_id": "f4966c81b9fe6476e8d418b75308b36f44865541",
@@ -1920,7 +2096,8 @@
    "doi": "10.48550/arXiv.1812.06210",
    "title": "A General Approach to Adding Differential Privacy to Iterative Training Procedures",
    "year": 2018,
-   "citations": 221
+   "citations": 221,
+   "in_set_citations": 5
   },
   {
    "s2_id": "1284ed4bf6a043ecf8cebca09e4811f1e3b83b65",
@@ -1928,7 +2105,8 @@
    "doi": null,
    "title": "Federated Optimization in Heterogeneous Networks",
    "year": 2018,
-   "citations": 10039
+   "citations": 10039,
+   "in_set_citations": 19
   },
   {
    "s2_id": "41071dbbbcbb27af3fec70de045f19c28535f5b7",
@@ -1936,7 +2114,8 @@
    "doi": "10.1109/CVPR.2019.00059",
    "title": "Feature Denoising for Improving Adversarial Robustness",
    "year": 2018,
-   "citations": 1052
+   "citations": 1052,
+   "in_set_citations": 2
   },
   {
    "s2_id": "cc365ecf5e244c044837d365b7212e300867cac5",
@@ -1944,7 +2123,8 @@
    "doi": "10.48550/arXiv.1812.03337",
    "title": "Secure Federated Transfer Learning",
    "year": 2018,
-   "citations": 132
+   "citations": 132,
+   "in_set_citations": 3
   },
   {
    "s2_id": "7f7bb204806ed819b323953cf6ca04cc65a27698",
@@ -1952,7 +2132,8 @@
    "doi": "10.1109/JPROC.2019.2941458",
    "title": "Wireless Network Intelligence at the Edge",
    "year": 2018,
-   "citations": 624
+   "citations": 624,
+   "in_set_citations": 3
   },
   {
    "s2_id": "b97047c4dc75cbe8d6fc5cb3dd5a81d36458892d",
@@ -1960,7 +2141,8 @@
    "doi": "10.48550/arXiv.1812.02903",
    "title": "APPLIED FEDERATED LEARNING: IMPROVING GOOGLE KEYBOARD QUERY SUGGESTIONS",
    "year": 2018,
-   "citations": 793
+   "citations": 793,
+   "in_set_citations": 12
   },
   {
    "s2_id": "ba0453ba8004eec9d69e70896c2d15a580611fde",
@@ -1968,7 +2150,8 @@
    "doi": "10.48550/arXiv.1812.02696",
    "title": "Differentially Private Fair Learning",
    "year": 2018,
-   "citations": 179
+   "citations": 179,
+   "in_set_citations": 1
   },
   {
    "s2_id": "27b7f8655f4fb365154f4fb9865a3f797c913eaa",
@@ -1976,7 +2159,8 @@
    "doi": "10.48550/arXiv.1812.02428",
    "title": "A Review of Homomorphic Encryption Libraries for Secure Computation",
    "year": 2018,
-   "citations": 50
+   "citations": 50,
+   "in_set_citations": 0
   },
   {
    "s2_id": "bbabd8a25260bf2413befcd756077efa81b1c618",
@@ -1984,7 +2168,8 @@
    "doi": "10.48550/arXiv.1812.00564",
    "title": "Split learning for health: Distributed deep learning without sharing raw patient data",
    "year": 2018,
-   "citations": 1074
+   "citations": 1074,
+   "in_set_citations": 8
   },
   {
    "s2_id": "8dcbcaaf337d7bd22e580f1bb7a795ed4bb604fd",
@@ -1992,7 +2177,8 @@
    "doi": "10.48550/arXiv.1812.01097",
    "title": "LEAF: A Benchmark for Federated Settings",
    "year": 2018,
-   "citations": 1913
+   "citations": 1913,
+   "in_set_citations": 19
   },
   {
    "s2_id": "6d06c15481a422515728aeff27c36f17c67b2f38",
@@ -2000,7 +2186,8 @@
    "doi": "10.48550/arXiv.1812.00984",
    "title": "Protection Against Reconstruction and Its Applications in Private Federated Learning",
    "year": 2018,
-   "citations": 419
+   "citations": 419,
+   "in_set_citations": 7
   },
   {
    "s2_id": "87a54dacbd11e13dfd5b361184819798f002b342",
@@ -2008,7 +2195,8 @@
    "doi": "10.1109/SPW50608.2020.00025",
    "title": "SentiNet: Detecting Localized Universal Attacks Against Deep Learning Systems",
    "year": 2018,
-   "citations": 376
+   "citations": 376,
+   "in_set_citations": 0
   },
   {
    "s2_id": "fc441d3781c4d49355d40a4a41e69d21513b86e6",
@@ -2016,7 +2204,8 @@
    "doi": "10.48550/arXiv.1812.00292",
    "title": "SentiNet: Detecting Physical Attacks Against Deep Learning Systems",
    "year": 2018,
-   "citations": 112
+   "citations": 112,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8beb012c61fb7f9ea72b12f0e12a104b06b03d38",
@@ -2024,7 +2213,8 @@
    "doi": "10.48550/arXiv.1811.12040",
    "title": "The Power of the Hybrid Model for Mean Estimation",
    "year": 2018,
-   "citations": 19
+   "citations": 19,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6c66108edb9af0533309055e7b2ecb8922db03d8",
@@ -2032,7 +2222,8 @@
    "doi": "10.48550/arXiv.1811.12470",
    "title": "Analyzing Federated Learning through an Adversarial Lens",
    "year": 2018,
-   "citations": 1464
+   "citations": 1464,
+   "in_set_citations": 14
   },
   {
    "s2_id": "b88c0990cb25ac3d7786132e8121b01a0efef933",
@@ -2040,7 +2231,8 @@
    "doi": "10.48550/arXiv.1811.12469",
    "title": "Amplification by Shuffling: From Local to Central Differential Privacy via Anonymity",
    "year": 2018,
-   "citations": 534
+   "citations": 534,
+   "in_set_citations": 21
   },
   {
    "s2_id": "015562837d3bf7fbdfbaccb43eadc6981ee5e35e",
@@ -2048,7 +2240,8 @@
    "doi": "10.48550/arXiv.1811.11479",
    "title": "Communication-Efficient On-Device Machine Learning: Federated Distillation and Augmentation under Non-IID Private Data",
    "year": 2018,
-   "citations": 816
+   "citations": 816,
+   "in_set_citations": 5
   },
   {
    "s2_id": "1d0083bf225637076d6f8b6dbe022fa7cc9733a4",
@@ -2056,7 +2249,8 @@
    "doi": "10.1145/3313276.3316336",
    "title": "The structure of optimal private tests for simple hypotheses",
    "year": 2018,
-   "citations": 91
+   "citations": 91,
+   "in_set_citations": 1
   },
   {
    "s2_id": "07b1a0ed6ba8a497355ac105e9110a927e3cf913",
@@ -2064,7 +2258,8 @@
    "doi": "10.48550/arXiv.1811.10959",
    "title": "Dataset Distillation",
    "year": 2018,
-   "citations": 417
+   "citations": 417,
+   "in_set_citations": 0
   },
   {
    "s2_id": "c0904c5e1a690842a5a257f7f8f1d45c2728a99a",
@@ -2072,7 +2267,8 @@
    "doi": "10.1177/0093854818811379",
    "title": "Layers of Bias: A Unified Approach for Understanding Problems With Risk Assessment",
    "year": 2018,
-   "citations": 150
+   "citations": 150,
+   "in_set_citations": 1
   },
   {
    "s2_id": "7985ae16f8eeff20adc91cc0f40d9b728b5b1efb",
@@ -2080,7 +2276,8 @@
    "doi": null,
    "title": "Prediction-Based Decisions and Fairness: A Catalogue of Choices, Assumptions, and Definitions",
    "year": 2018,
-   "citations": 185
+   "citations": 185,
+   "in_set_citations": 0
   },
   {
    "s2_id": "633ccadcde3bfca87f91bfe5ef4aa297fb2da2f4",
@@ -2088,7 +2285,8 @@
    "doi": "10.48550/arXiv.1811.03728",
    "title": "Detecting Backdoor Attacks on Deep Neural Networks by Activation Clustering",
    "year": 2018,
-   "citations": 1075
+   "citations": 1075,
+   "in_set_citations": 2
   },
   {
    "s2_id": "76c6d39edecdb943ce0f68f5a44e6608db96e383",
@@ -2096,7 +2294,8 @@
    "doi": "10.48550/arXiv.1811.04017",
    "title": "A generic framework for privacy preserving deep learning",
    "year": 2018,
-   "citations": 519
+   "citations": 519,
+   "in_set_citations": 4
   },
   {
    "s2_id": "b72b6fae30561a7e29392e04e82ed1ad7bce8e78",
@@ -2104,7 +2303,8 @@
    "doi": "10.48550/arXiv.1811.03604",
    "title": "Federated Learning for Mobile Keyboard Prediction",
    "year": 2018,
-   "citations": 1993
+   "citations": 1993,
+   "in_set_citations": 25
   },
   {
    "s2_id": "11eeccc7e3f4effc08b7cd98dd1557e443eb5ec6",
@@ -2112,7 +2312,8 @@
    "doi": "10.1007/s10994-021-06119-y",
    "title": "Stronger data poisoning attacks break data sanitization defenses",
    "year": 2018,
-   "citations": 299
+   "citations": 299,
+   "in_set_citations": 3
   },
   {
    "s2_id": "71f212b84e8f784bb2c17bf9e2415b0b780f2e73",
@@ -2120,7 +2321,8 @@
    "doi": "10.48550/arXiv.1811.00636",
    "title": "Spectral Signatures in Backdoor Attacks",
    "year": 2018,
-   "citations": 1129
+   "citations": 1129,
+   "in_set_citations": 5
   },
   {
    "s2_id": "1de9dc2a70bca2cb0b689d777e7a41f460e39b5f",
@@ -2128,7 +2330,8 @@
    "doi": null,
    "title": "Learning with Bad Training Data via Iterative Trimmed Loss Minimization",
    "year": 2018,
-   "citations": 308
+   "citations": 308,
+   "in_set_citations": 1
   },
   {
    "s2_id": "44770b1357f3c39f2598e0692b704f986c79862e",
@@ -2136,7 +2339,8 @@
    "doi": "10.48550/arXiv.1810.07766",
    "title": "Distributed Learning over Unreliable Networks",
    "year": 2018,
-   "citations": 70
+   "citations": 70,
+   "in_set_citations": 1
   },
   {
    "s2_id": "791761a5bb48511268313e3bdfbe15e9417a6b12",
@@ -2144,7 +2348,8 @@
    "doi": "10.1101/441261",
    "title": "Hidden ‘risk’ in polygenic scores: clinical use today could exacerbate health disparities",
    "year": 2018,
-   "citations": 90
+   "citations": 90,
+   "in_set_citations": 0
   },
   {
    "s2_id": "bf5e17dea36f4eef23d8399af62560d3134dba51",
@@ -2152,7 +2357,8 @@
    "doi": "10.48550/arXiv.1810.05512",
    "title": "Federated Learning for Keyword Spotting",
    "year": 2018,
-   "citations": 320
+   "citations": 320,
+   "in_set_citations": 3
   },
   {
    "s2_id": "636b5ae84f6f90041186e1fca212611a11880002",
@@ -2160,7 +2366,8 @@
    "doi": "10.1145/3243734.3243821",
    "title": "Private Stateful Information Retrieval",
    "year": 2018,
-   "citations": 79
+   "citations": 79,
+   "in_set_citations": 1
   },
   {
    "s2_id": "3f0a2de309f21a957b4741dd68007eb08d9b12e3",
@@ -2168,7 +2375,8 @@
    "doi": "10.48550/arXiv.1812.09926",
    "title": "SNAS: Stochastic Neural Architecture Search",
    "year": 2018,
-   "citations": 1032
+   "citations": 1032,
+   "in_set_citations": 1
   },
   {
    "s2_id": "b42c38975f3d3f8bfe4b0c1a6e576c3e297cec38",
@@ -2176,7 +2384,8 @@
    "doi": "10.48550/arXiv.1811.10792",
    "title": "Stochastic Gradient Push for Distributed Deep Learning",
    "year": 2018,
-   "citations": 431
+   "citations": 431,
+   "in_set_citations": 9
   },
   {
    "s2_id": "88c13b3e82bfbca34f56369cc089cf62725de69a",
@@ -2184,7 +2393,8 @@
    "doi": "10.48550/arXiv.1812.07210",
    "title": "Expanding the Reach of Federated Learning by Reducing Client Resource Requirements",
    "year": 2018,
-   "citations": 552
+   "citations": 552,
+   "in_set_citations": 9
   },
   {
    "s2_id": "c865b3c1b2567a235ae8fa1eaac2d581cbae55cd",
@@ -2192,7 +2402,8 @@
    "doi": "10.1007/978-3-030-10925-7_31",
    "title": "Privacy Preserving Synthetic Data Release Using Deep Learning",
    "year": 2018,
-   "citations": 183
+   "citations": 183,
+   "in_set_citations": 0
   },
   {
    "s2_id": "93ef5b740fa1b54929ead6eb177e0698d7f19719",
@@ -2200,7 +2411,8 @@
    "doi": "10.48550/arXiv.1808.07217",
    "title": "Don't Use Large Mini-Batches, Use Local SGD",
    "year": 2018,
-   "citations": 489
+   "citations": 489,
+   "in_set_citations": 22
   },
   {
    "s2_id": "7a96002fe623c7b138584b1161a9bf2eb0a41876",
@@ -2208,7 +2420,8 @@
    "doi": "10.48550/arXiv.1808.07576",
    "title": "Cooperative SGD: A unified Framework for the Design and Analysis of Communication-Efficient SGD Algorithms",
    "year": 2018,
-   "citations": 366
+   "citations": 366,
+   "in_set_citations": 26
   },
   {
    "s2_id": "e73b0250971586e7d5a2ff71254a8acc60f9715a",
@@ -2216,7 +2429,8 @@
    "doi": "10.48550/arXiv.1808.07233",
    "title": "Neural Architecture Optimization",
    "year": 2018,
-   "citations": 743
+   "citations": 743,
+   "in_set_citations": 1
   },
   {
    "s2_id": "7a0d1e454ad5fdc1e67f35c3d4aa0bd60f579b3b",
@@ -2224,7 +2438,8 @@
    "doi": "10.1257/aer.20170627",
    "title": "An Economic Analysis of Privacy Protection and Statistical Accuracy as Social Choices",
    "year": 2018,
-   "citations": 154
+   "citations": 154,
+   "in_set_citations": 1
   },
   {
    "s2_id": "008231c64b35b7dcae295deda0044c3d9361907a",
@@ -2232,7 +2447,8 @@
    "doi": "10.1109/FOCS.2018.00056",
    "title": "Privacy Amplification by Iteration",
    "year": 2018,
-   "citations": 219
+   "citations": 219,
+   "in_set_citations": 10
   },
   {
    "s2_id": "a78c755b962f2da7cf90b79e17b0f81d7ef7b38a",
@@ -2240,7 +2456,8 @@
    "doi": "10.1007/978-3-319-96878-0_17",
    "title": "Fast Homomorphic Evaluation of Deep Discretized Neural Networks",
    "year": 2018,
-   "citations": 383
+   "citations": 383,
+   "in_set_citations": 4
   },
   {
    "s2_id": "721ba8f893ea219617f4ab4607abbf7d2cee0d54",
@@ -2248,7 +2465,8 @@
    "doi": null,
    "title": "Foreshadow: Extracting the Keys to the Intel SGX Kingdom with Transient Out-of-Order Execution",
    "year": 2018,
-   "citations": 1267
+   "citations": 1267,
+   "in_set_citations": 1
   },
   {
    "s2_id": "333420606f059a7d5574a6fb9e35591346d3f957",
@@ -2256,7 +2474,8 @@
    "doi": "10.48550/arXiv.1808.04866",
    "title": "Mitigating Sybils in Federated Learning Poisoning",
    "year": 2018,
-   "citations": 723
+   "citations": 723,
+   "in_set_citations": 7
   },
   {
    "s2_id": "3614edb0a91e151e2ab5073e1102faa0e34eca20",
@@ -2264,7 +2483,8 @@
    "doi": null,
    "title": "COLA: Decentralized Linear Learning",
    "year": 2018,
-   "citations": 144
+   "citations": 144,
+   "in_set_citations": 9
   },
   {
    "s2_id": "8bef3c56ab9c82398df1d111f6c71b1e11a05357",
@@ -2272,7 +2492,8 @@
    "doi": "10.1007/978-3-030-17653-2_13",
    "title": "Distributed Differential Privacy via Shuffling",
    "year": 2018,
-   "citations": 448
+   "citations": 448,
+   "in_set_citations": 16
   },
   {
    "s2_id": "5a445b322e87b5de04a06e665a65935b528cd180",
@@ -2280,7 +2501,8 @@
    "doi": "10.48550/arXiv.1810.06060",
    "title": "Distributed learning of deep neural network over multiple agents",
    "year": 2018,
-   "citations": 849
+   "citations": 849,
+   "in_set_citations": 7
   },
   {
    "s2_id": "65407d945f9289ec373b92f6b62a0da58a55627e",
@@ -2288,7 +2510,8 @@
    "doi": "10.48550/arXiv.1808.10056",
    "title": "Differentially Private Change-Point Detection",
    "year": 2018,
-   "citations": 39
+   "citations": 39,
+   "in_set_citations": 1
   },
   {
    "s2_id": "5492055559690be00d30b905ab4911451f096741",
@@ -2296,7 +2519,8 @@
    "doi": "10.48550/arXiv.1808.00087",
    "title": "Subsampled Rényi Differential Privacy and Analytical Moments Accountant",
    "year": 2018,
-   "citations": 559
+   "citations": 559,
+   "in_set_citations": 9
   },
   {
    "s2_id": "e0e152748ea0badfbd798dfed3ac743abb58af26",
@@ -2304,7 +2528,8 @@
    "doi": "10.1609/AAAI.V33I01.33015693",
    "title": "Parallel Restarted SGD with Faster Convergence and Less Communication: Demystifying Why Model Averaging Works for Deep Learning",
    "year": 2018,
-   "citations": 700
+   "citations": 700,
+   "in_set_citations": 20
   },
   {
    "s2_id": "e1fd42ad509ad98ae2a7a09dbbc559a694155992",
@@ -2312,7 +2537,8 @@
    "doi": "10.48550/arXiv.1807.06629",
    "title": "Parallel Restarted SGD for Non-Convex Optimization with Faster Convergence and Less Communication",
    "year": 2018,
-   "citations": 66
+   "citations": 66,
+   "in_set_citations": 11
   },
   {
    "s2_id": "1a717046a5ef236718dcbcf1b7fa52bf925f5633",
@@ -2320,7 +2546,8 @@
    "doi": "10.48550/arXiv.1807.04511",
    "title": "Training Neural Networks Using Features Replay",
    "year": 2018,
-   "citations": 78
+   "citations": 78,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ac5c598bd29c8a51e7b5917877e778dd8042be39",
@@ -2328,7 +2555,8 @@
    "doi": "10.48550/arXiv.1807.04369",
    "title": "Differentially-Private \"Draw and Discard\" Machine Learning",
    "year": 2018,
-   "citations": 39
+   "citations": 39,
+   "in_set_citations": 2
   },
   {
    "s2_id": "93436a26d744e0417e21df10abdfce2cc74b1e58",
@@ -2336,7 +2564,8 @@
    "doi": "10.48550/arXiv.1807.01774",
    "title": "BOHB: Robust and Efficient Hyperparameter Optimization at Scale",
    "year": 2018,
-   "citations": 1497
+   "citations": 1497,
+   "in_set_citations": 0
   },
   {
    "s2_id": "916c816f16e4934e41f09a3ff81a10e5fc4bb459",
@@ -2344,7 +2573,8 @@
    "doi": null,
    "title": "Multicalibration: Calibration for the (Computationally-Identifiable) Masses",
    "year": 2018,
-   "citations": 563
+   "citations": 563,
+   "in_set_citations": 0
   },
   {
    "s2_id": "14d8b4fdb0262c30ae9afe20ea8e7227b115c63e",
@@ -2352,7 +2582,8 @@
    "doi": "10.48550/arXiv.1807.00459",
    "title": "How To Backdoor Federated Learning",
    "year": 2018,
-   "citations": 2911
+   "citations": 2911,
+   "in_set_citations": 19
   },
   {
    "s2_id": "c1f457e31b611da727f9aef76c283a18157dfa83",
@@ -2360,7 +2591,8 @@
    "doi": "10.48550/arXiv.1806.09055",
    "title": "DARTS: Differentiable Architecture Search",
    "year": 2018,
-   "citations": 5295
+   "citations": 5295,
+   "in_set_citations": 6
   },
   {
    "s2_id": "21d6b3ef833e593f759829972944e5228dd913b9",
@@ -2368,7 +2600,8 @@
    "doi": "10.48550/arXiv.1806.08825",
    "title": "Staircase-PIR: Universally Robust Private Information Retrieval",
    "year": 2018,
-   "citations": 29
+   "citations": 29,
+   "in_set_citations": 0
   },
   {
    "s2_id": "16f0c508aa54e26aa18e3b0f3c91b0c143c6a605",
@@ -2376,7 +2609,8 @@
    "doi": "10.48550/arXiv.1806.08010",
    "title": "Fairness Without Demographics in Repeated Loss Minimization",
    "year": 2018,
-   "citations": 699
+   "citations": 699,
+   "in_set_citations": 2
   },
   {
    "s2_id": "662f3ca1f074e24803d33fcd6c7d19564de107f2",
@@ -2384,7 +2618,8 @@
    "doi": "10.48550/arXiv.1806.03287",
    "title": "Slalom: Fast, Verifiable and Private Execution of Neural Networks in Trusted Hardware",
    "year": 2018,
-   "citations": 548
+   "citations": 548,
+   "in_set_citations": 1
   },
   {
    "s2_id": "d75b98ecc8fc30f0566853586186907a84761e87",
@@ -2392,7 +2627,8 @@
    "doi": "10.48550/arXiv.1806.00469",
    "title": "On the Capacity of Secure Distributed Matrix Multiplication",
    "year": 2018,
-   "citations": 149
+   "citations": 149,
+   "in_set_citations": 1
   },
   {
    "s2_id": "790ec1befba47991e8fd50a24d13be6094253f93",
@@ -2400,7 +2636,8 @@
    "doi": "10.48550/arXiv.1805.12185",
    "title": "Fine-Pruning: Defending Against Backdooring Attacks on Deep Neural Networks",
    "year": 2018,
-   "citations": 1513
+   "citations": 1513,
+   "in_set_citations": 5
   },
   {
    "s2_id": "90d1be1c16e0df7d7a0e8839ec34171c13265678",
@@ -2408,7 +2645,8 @@
    "doi": "10.48550/arXiv.1805.10559",
    "title": "cpSGD: Communication-efficient and differentially-private distributed SGD",
    "year": 2018,
-   "citations": 565
+   "citations": 565,
+   "in_set_citations": 19
   },
   {
    "s2_id": "0a4230af7869cf63159a444510627b4f91e38eed",
@@ -2416,7 +2654,8 @@
    "doi": null,
    "title": "Zeno: Distributed Stochastic Gradient Descent with Suspicion-based Fault-tolerance",
    "year": 2018,
-   "citations": 344
+   "citations": 344,
+   "in_set_citations": 6
   },
   {
    "s2_id": "3823c8144ea9c43234fb2a9ed462a95ee17aaa27",
@@ -2424,7 +2663,8 @@
    "doi": "10.48550/arXiv.1805.10222",
    "title": "Graph Oracle Models, Lower Bounds, and Gaps for Parallel Stochastic Optimization",
    "year": 2018,
-   "citations": 134
+   "citations": 134,
+   "in_set_citations": 13
   },
   {
    "s2_id": "d1f4f433abd348b951bb3ed017ee1cf825458ca6",
@@ -2432,7 +2672,8 @@
    "doi": "10.1145/3243734.3243818",
    "title": "Detecting Violations of Differential Privacy",
    "year": 2018,
-   "citations": 170
+   "citations": 170,
+   "in_set_citations": 2
   },
   {
    "s2_id": "7cfa76a82be96c74b2eff514265b7fd271a179cd",
@@ -2440,7 +2681,8 @@
    "doi": "10.48550/arXiv.1805.09767",
    "title": "Local SGD Converges Fast and Communicates Little",
    "year": 2018,
-   "citations": 1345
+   "citations": 1345,
+   "in_set_citations": 33
   },
   {
    "s2_id": "0cf8acc092f6cb9ac317481940c9d57f2d3f3128",
@@ -2448,7 +2690,8 @@
    "doi": "10.48550/arXiv.1805.08727",
    "title": "Algorithms and Theory for Multiple-Source Adaptation",
    "year": 2018,
-   "citations": 194
+   "citations": 194,
+   "in_set_citations": 3
   },
   {
    "s2_id": "31a15c1fb68faf7864d7af7e86c0716c13d85216",
@@ -2456,7 +2699,8 @@
    "doi": "10.1109/SP.2018.00060",
    "title": "Doubly-Efficient zkSNARKs Without Trusted Setup",
    "year": 2018,
-   "citations": 388
+   "citations": 388,
+   "in_set_citations": 0
   },
   {
    "s2_id": "761c723a8ae01a8acc2b89567043d2f256bcd5cb",
@@ -2464,7 +2708,8 @@
    "doi": "10.1109/SP.2018.00062",
    "title": "PIR with Compressed Queries and Amortized Query Processing",
    "year": 2018,
-   "citations": 396
+   "citations": 396,
+   "in_set_citations": 2
   },
   {
    "s2_id": "31d5acdca6c2543a191c7ce3ca27c4e357a81be2",
@@ -2472,7 +2717,8 @@
    "doi": "10.1109/SP.2018.00020",
    "title": "Bulletproofs: Short Proofs for Confidential Transactions and More",
    "year": 2018,
-   "citations": 1411
+   "citations": 1411,
+   "in_set_citations": 1
   },
   {
    "s2_id": "2392c9c09d401e7318b2b3d3951d8d745eaad763",
@@ -2480,7 +2726,8 @@
    "doi": "10.48550/arXiv.1805.09253",
    "title": "Federated Learning for Ultra-Reliable Low-Latency V2V Communications",
    "year": 2018,
-   "citations": 249
+   "citations": 249,
+   "in_set_citations": 4
   },
   {
    "s2_id": "30e0ffeb519a4df2d4a2067e899c5fb5c5e85e70",
@@ -2488,7 +2735,8 @@
    "doi": "10.1109/SP.2019.00029",
    "title": "Exploiting Unintended Feature Leakage in Collaborative Learning",
    "year": 2018,
-   "citations": 1912
+   "citations": 1912,
+   "in_set_citations": 13
   },
   {
    "s2_id": "77e5aa8c33a9cb9dd3f0874b09fd84389360e88e",
@@ -2496,7 +2744,8 @@
    "doi": null,
    "title": "Efficient Multi-Objective Neural Architecture Search via Lamarckian Evolution",
    "year": 2018,
-   "citations": 592
+   "citations": 592,
+   "in_set_citations": 1
   },
   {
    "s2_id": "7645f35545a66b0669c56c6d34d2df3c8eacdabf",
@@ -2504,7 +2753,8 @@
    "doi": "10.48550/arXiv.1804.09081",
    "title": "Multi-objective Architecture Search for CNNs",
    "year": 2018,
-   "citations": 59
+   "citations": 59,
+   "in_set_citations": 1
   },
   {
    "s2_id": "8cc6a3d14a682261f63306c59999f9bb8b968eaa",
@@ -2512,7 +2762,8 @@
    "doi": "10.48550/arXiv.1804.06952",
    "title": "Distributed Simulation and Distributed Inference",
    "year": 2018,
-   "citations": 26
+   "citations": 26,
+   "in_set_citations": 1
   },
   {
    "s2_id": "c3a2176f4fa079793741966194f3a9a8e7491a24",
@@ -2520,7 +2771,8 @@
    "doi": "10.1109/EuroSP.2019.00023",
    "title": "Ekiden: A Platform for Confidentiality-Preserving, Trustworthy, and Performant Smart Contracts",
    "year": 2018,
-   "citations": 448
+   "citations": 448,
+   "in_set_citations": 1
   },
   {
    "s2_id": "b6f381ccf98493c0f7d84050f8771be500cc6d50",
@@ -2528,7 +2780,8 @@
    "doi": "10.1093/jamia/ocy017",
    "title": "Distributed deep learning networks among institutions for medical imaging",
    "year": 2018,
-   "citations": 332
+   "citations": 332,
+   "in_set_citations": 0
   },
   {
    "s2_id": "31f8806397907e197ca1d3676f598fd197087ad6",
@@ -2536,7 +2789,8 @@
    "doi": null,
    "title": "DRACO: Byzantine-resilient Distributed Training via Redundant Gradients",
    "year": 2018,
-   "citations": 277
+   "citations": 277,
+   "in_set_citations": 7
   },
   {
    "s2_id": "f1a0a3b89678408201e68cf2d6840b7126820218",
@@ -2544,7 +2798,8 @@
    "doi": "10.1109/LSP.2018.2859596",
    "title": "DJAM: Distributed Jacobi Asynchronous Method for Learning Personal Models",
    "year": 2018,
-   "citations": 12
+   "citations": 12,
+   "in_set_citations": 1
   },
   {
    "s2_id": "293346ebd2285e3ecbb297a2773830dddc4c0a34",
@@ -2552,7 +2807,8 @@
    "doi": "10.48550/arXiv.1803.08917",
    "title": "Byzantine Stochastic Gradient Descent",
    "year": 2018,
-   "citations": 328
+   "citations": 328,
+   "in_set_citations": 7
   },
   {
    "s2_id": "42f7bd35df5a280ccd47115a30901afab9f0776b",
@@ -2560,7 +2816,8 @@
    "doi": "10.48550/arXiv.1803.07068",
    "title": "D2: Decentralized Training over Decentralized Data",
    "year": 2018,
-   "citations": 420
+   "citations": 420,
+   "in_set_citations": 12
   },
   {
    "s2_id": "69b02ae0b978fb6397b9ccc347d0578348416629",
@@ -2568,7 +2825,8 @@
    "doi": "10.48550/arXiv.1803.06416",
    "title": "Differential Privacy for Growing Databases",
    "year": 2018,
-   "citations": 47
+   "citations": 47,
+   "in_set_citations": 0
   },
   {
    "s2_id": "90dc22818bd2d97d8deaff168b0137b75a962767",
@@ -2576,7 +2834,8 @@
    "doi": "10.48550/arXiv.1803.02999",
    "title": "On First-Order Meta-Learning Algorithms",
    "year": 2018,
-   "citations": 2792
+   "citations": 2792,
+   "in_set_citations": 10
   },
   {
    "s2_id": "f403d6c5c79d235c9d021e9e65ab691141e88a4c",
@@ -2584,7 +2843,8 @@
    "doi": "10.48550/arXiv.1803.02815",
    "title": "Sever: A Robust Meta-Algorithm for Stochastic Optimization",
    "year": 2018,
-   "citations": 327
+   "citations": 327,
+   "in_set_citations": 4
   },
   {
    "s2_id": "5ad1cfdc40f58c5ee078496312798f784fc80801",
@@ -2592,7 +2852,8 @@
    "doi": "10.48550/arXiv.1803.01498",
    "title": "Byzantine-Robust Distributed Learning: Towards Optimal Statistical Rates",
    "year": 2018,
-   "citations": 2755
+   "citations": 2755,
+   "in_set_citations": 18
   },
   {
    "s2_id": "6bb266939c989a0fb04e3b6d81c940f17e3c0b35",
@@ -2600,7 +2861,8 @@
    "doi": "10.48550/arXiv.1803.01113",
    "title": "Slow and Stale Gradients Can Win the Race: Error-Runtime Trade-offs in Distributed SGD",
    "year": 2018,
-   "citations": 225
+   "citations": 225,
+   "in_set_citations": 6
   },
   {
    "s2_id": "80379210f59298fb65f1c49014338143b04d735f",
@@ -2608,7 +2870,8 @@
    "doi": "10.48550/arXiv.1802.09386",
    "title": "Learning Anonymized Representations with Adversarial Neural Networks",
    "year": 2018,
-   "citations": 61
+   "citations": 61,
+   "in_set_citations": 1
   },
   {
    "s2_id": "00eb151f3c44cb09f04b31f2641c5e0a9f5a6fb8",
@@ -2616,7 +2879,8 @@
    "doi": "10.48550/arXiv.1802.08417",
    "title": "Geometric Lower Bounds for Distributed Parameter Estimation Under Communication Constraints",
    "year": 2018,
-   "citations": 103
+   "citations": 103,
+   "in_set_citations": 4
   },
   {
    "s2_id": "520ec00dc35475e0554dbb72f27bd2eeb6f4191d",
@@ -2624,7 +2888,8 @@
    "doi": null,
    "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
    "year": 2018,
-   "citations": 1572
+   "citations": 1572,
+   "in_set_citations": 8
   },
   {
    "s2_id": "f9313ada269360c9faa74385d966122e5a20e69a",
@@ -2632,7 +2897,8 @@
    "doi": "10.48550/arXiv.1802.08232",
    "title": "The Secret Sharer: Measuring Unintended Neural Network Memorization & Extracting Secrets",
    "year": 2018,
-   "citations": 201
+   "citations": 201,
+   "in_set_citations": 10
   },
   {
    "s2_id": "81af3058f2df78be332f50ea3813be5aa1f02f58",
@@ -2640,7 +2906,8 @@
    "doi": "10.48550/arXiv.1802.07927",
    "title": "The Hidden Vulnerability of Distributed Learning in Byzantium",
    "year": 2018,
-   "citations": 1182
+   "citations": 1182,
+   "in_set_citations": 10
   },
   {
    "s2_id": "4c3d8f053dab6cba866b044952dad0110f3bee4e",
@@ -2648,7 +2915,8 @@
    "doi": "10.48550/arXiv.1802.06443",
    "title": "Lifting Private Information Retrieval from Two to any Number of Messages",
    "year": 2018,
-   "citations": 17
+   "citations": 17,
+   "in_set_citations": 1
   },
   {
    "s2_id": "c657b3fc93a24349117bf87296ea2b9b780706cc",
@@ -2656,7 +2924,8 @@
    "doi": "10.48550/arXiv.1802.06309",
    "title": "Learning Adversarially Fair and Transferable Representations",
    "year": 2018,
-   "citations": 833
+   "citations": 833,
+   "in_set_citations": 0
   },
   {
    "s2_id": "3e86a51d1f2051ab8f448b66c6dcc17924d17cfa",
@@ -2664,7 +2933,8 @@
    "doi": "10.1109/SP.2019.00044",
    "title": "Certified Robustness to Adversarial Examples with Differential Privacy",
    "year": 2018,
-   "citations": 1098
+   "citations": 1098,
+   "in_set_citations": 5
   },
   {
    "s2_id": "fe9b8aac9fa3bfd9724db5a881a578e471e612d7",
@@ -2672,7 +2942,8 @@
    "doi": "10.48550/arXiv.1802.03268",
    "title": "Efficient Neural Architecture Search via Parameter Sharing",
    "year": 2018,
-   "citations": 3179
+   "citations": 3179,
+   "in_set_citations": 6
   },
   {
    "s2_id": "85a155a60bcd121cc3f195e86da75b215296a116",
@@ -2680,7 +2951,8 @@
    "doi": "10.48550/arXiv.1802.02638",
    "title": "Tight Lower Bounds for Locally Differentially Private Selection",
    "year": 2018,
-   "citations": 35
+   "citations": 35,
+   "in_set_citations": 3
   },
   {
    "s2_id": "50bdda28de3dcf82a0e10f9ec13eea248b19edb5",
@@ -2688,7 +2960,8 @@
    "doi": "10.48550/arXiv.1802.01548",
    "title": "Regularized Evolution for Image Classifier Architecture Search",
    "year": 2018,
-   "citations": 3576
+   "citations": 3576,
+   "in_set_citations": 7
   },
   {
    "s2_id": "651adaa058f821a890f2c5d1053d69eb481a8352",
@@ -2696,7 +2969,8 @@
    "doi": "10.48550/arXiv.1802.00420",
    "title": "Obfuscated Gradients Give a False Sense of Security: Circumventing Defenses to Adversarial Examples",
    "year": 2018,
-   "citations": 3820
+   "citations": 3820,
+   "in_set_citations": 11
   },
   {
    "s2_id": "18858cc936947fc96b5c06bbe3c6c2faa5614540",
@@ -2704,7 +2978,8 @@
    "doi": null,
    "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
    "year": 2018,
-   "citations": 6024
+   "citations": 6024,
+   "in_set_citations": 2
   },
   {
    "s2_id": "8caac5411e6e8d0d071ccf56ce1c57a74a64c483",
@@ -2712,7 +2987,8 @@
    "doi": "10.1016/j.ijmedinf.2018.01.007",
    "title": "Federated learning of predictive models from federated Electronic Health Records",
    "year": 2018,
-   "citations": 995
+   "citations": 995,
+   "in_set_citations": 6
   },
   {
    "s2_id": "b1e538dbf538fd9fdf5f5870c5b7416ae08c9882",
@@ -2720,7 +2996,8 @@
    "doi": "10.48550/arXiv.1712.07557",
    "title": "Differentially Private Federated Learning: A Client Level Perspective",
    "year": 2017,
-   "citations": 1848
+   "citations": 1848,
+   "in_set_citations": 20
   },
   {
    "s2_id": "34c303f5609b8d553c2114c0fb4c99393346a185",
@@ -2728,7 +3005,8 @@
    "doi": "10.1145/3219617.3219655",
    "title": "Distributed Statistical Machine Learning in Adversarial Settings: Byzantine Gradient Descent",
    "year": 2017,
-   "citations": 653
+   "citations": 653,
+   "in_set_citations": 11
   },
   {
    "s2_id": "cb4c2a2d7e50667914d1a648f1a9134056724780",
@@ -2736,7 +3014,8 @@
    "doi": "10.48550/arXiv.1712.05526",
    "title": "Targeted Backdoor Attacks on Deep Learning Systems Using Data Poisoning",
    "year": 2017,
-   "citations": 2514
+   "citations": 2514,
+   "in_set_citations": 12
   },
   {
    "s2_id": "1b225474e7a5794f98cdfbde8b12ccbc56799409",
@@ -2744,7 +3023,8 @@
    "doi": "10.48550/arXiv.1712.04248",
    "title": "Decision-Based Adversarial Attacks: Reliable Attacks Against Black-Box Machine Learning Models",
    "year": 2017,
-   "citations": 1633
+   "citations": 1633,
+   "in_set_citations": 2
   },
   {
    "s2_id": "0314e777333a63aca5735ea136c74e113aa8801d",
@@ -2752,7 +3032,8 @@
    "doi": null,
    "title": "Exploring the Landscape of Spatial Robustness",
    "year": 2017,
-   "citations": 589
+   "citations": 589,
+   "in_set_citations": 4
   },
   {
    "s2_id": "afa0d49c1399c752d6f4665d75ecec640c000468",
@@ -2760,7 +3041,8 @@
    "doi": "10.48550/arXiv.1712.02779",
    "title": "A Rotation and a Translation Suffice: Fooling CNNs with Simple Transformations",
    "year": 2017,
-   "citations": 389
+   "citations": 389,
+   "in_set_citations": 3
   },
   {
    "s2_id": "92495abbac86394cb759bec15a763dbf49a8e590",
@@ -2768,7 +3050,8 @@
    "doi": "10.48550/arXiv.1712.01887",
    "title": "Deep Gradient Compression: Reducing the Communication Bandwidth for Distributed Training",
    "year": 2017,
-   "citations": 1796
+   "citations": 1796,
+   "in_set_citations": 22
   },
   {
    "s2_id": "5bd910767e2960bdeafbcff31b8c672ae5753039",
@@ -2776,7 +3059,8 @@
    "doi": "10.48550/arXiv.1712.01524",
    "title": "Collecting Telemetry Data Privately",
    "year": 2017,
-   "citations": 827
+   "citations": 827,
+   "in_set_citations": 12
   },
   {
    "s2_id": "9583ac53a19cdf0db81fef6eb0b63e66adbe2324",
@@ -2784,7 +3068,8 @@
    "doi": null,
    "title": "Machine Learning with Adversaries: Byzantine Tolerant Gradient Descent",
    "year": 2017,
-   "citations": 3400
+   "citations": 3400,
+   "in_set_citations": 21
   },
   {
    "s2_id": "2a2725796adcd18b065c1b90031c769af7f784cf",
@@ -2792,7 +3077,8 @@
    "doi": "10.48550/arXiv.1711.10677",
    "title": "Private federated learning on vertically partitioned data via entity resolution and additively homomorphic encryption",
    "year": 2017,
-   "citations": 645
+   "citations": 645,
+   "in_set_citations": 10
   },
   {
    "s2_id": "c904db06ccd8288157513e3e4c75b6692a16740f",
@@ -2800,7 +3086,8 @@
    "doi": "10.1145/3183713.3196906",
    "title": "Marginal Release Under Local Differential Privacy",
    "year": 2017,
-   "citations": 147
+   "citations": 147,
+   "in_set_citations": 1
   },
   {
    "s2_id": "133eba30fbd96f0551d692c76f4c851d4d2f9f27",
@@ -2808,7 +3095,8 @@
    "doi": "10.1007/s10623-023-01222-8",
    "title": "Ligero: Lightweight Sublinear Arguments Without a Trusted Setup",
    "year": 2017,
-   "citations": 376
+   "citations": 376,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6afc5e895d2fa5a816cb47311dfc1768c8bf86c9",
@@ -2816,7 +3104,8 @@
    "doi": "10.48550/arXiv.1710.10733",
    "title": "Attacking the Madry Defense Model with L1-based Adversarial Examples",
    "year": 2017,
-   "citations": 120
+   "citations": 120,
+   "in_set_citations": 2
   },
   {
    "s2_id": "db0cc2f21b20cbc0ab8946090967399c25709614",
@@ -2824,7 +3113,8 @@
    "doi": "10.1145/3133956.3133982",
    "title": "Practical Secure Aggregation for Privacy-Preserving Machine Learning",
    "year": 2017,
-   "citations": 4952
+   "citations": 4952,
+   "in_set_citations": 43
   },
   {
    "s2_id": "bdd878d9dbe653907fc224290922e0b8f124b15e",
@@ -2832,7 +3122,8 @@
    "doi": "10.1145/3133956.3134098",
    "title": "A Formal Foundation for Secure Remote Execution of Enclaves",
    "year": 2017,
-   "citations": 155
+   "citations": 155,
+   "in_set_citations": 2
   },
   {
    "s2_id": "ed46493d568030b42f0154d9e5bf39bbd07962b3",
@@ -2840,7 +3131,8 @@
    "doi": null,
    "title": "Learning Differentially Private Recurrent Language Models",
    "year": 2017,
-   "citations": 1639
+   "citations": 1639,
+   "in_set_citations": 36
   },
   {
    "s2_id": "4bdf72818dd7235637c01f0964c56776e54fd9bb",
@@ -2848,7 +3140,8 @@
    "doi": "10.48550/arXiv.1710.06952",
    "title": "Asynchronous Decentralized Parallel Stochastic Gradient Descent",
    "year": 2017,
-   "citations": 572
+   "citations": 572,
+   "in_set_citations": 16
   },
   {
    "s2_id": "3b4d671a8c7018c0b42673ba581e5ff3ae762d6c",
@@ -2856,7 +3149,8 @@
    "doi": "10.48550/arXiv.1710.01878",
    "title": "To prune, or not to prune: exploring the efficacy of pruning for model compression",
    "year": 2017,
-   "citations": 1533
+   "citations": 1533,
+   "in_set_citations": 0
   },
   {
    "s2_id": "530456d7b6ffac5d825beac168acb68dfcb9daa5",
@@ -2864,7 +3158,8 @@
    "doi": "10.1145/3132747.3132769",
    "title": "Prochlo: Strong Privacy for Analytics in the Crowd",
    "year": 2017,
-   "citations": 297
+   "citations": 297,
+   "in_set_citations": 10
   },
   {
    "s2_id": "12961155e6f7a450027284886a1c3864b5f2b6a3",
@@ -2872,7 +3167,8 @@
    "doi": "10.1109/ALLERTON.2017.8262860",
    "title": "Private information retrieval with side information: The single server case",
    "year": 2017,
-   "citations": 39
+   "citations": 39,
+   "in_set_citations": 3
   },
   {
    "s2_id": "367191902e70f2259d2874de79c08c5bf01891cd",
@@ -2880,7 +3176,8 @@
    "doi": "10.1515/popets-2017-0053",
    "title": "Privacy-Preserving Distributed Linear Regression on High-Dimensional Data",
    "year": 2017,
-   "citations": 233
+   "citations": 233,
+   "in_set_citations": 2
   },
   {
    "s2_id": "4342a1109fef5aaaf438de2ffcb82d5a71a8ab95",
@@ -2888,7 +3185,8 @@
    "doi": "10.48550/arXiv.1709.02753",
    "title": "Privacy Loss in Apple's Implementation of Differential Privacy on MacOS 10.12",
    "year": 2017,
-   "citations": 335
+   "citations": 335,
+   "in_set_citations": 6
   },
   {
    "s2_id": "c8f216f663660ff3bc195ecd3a8ad61f0ed1d9d7",
@@ -2896,7 +3194,8 @@
    "doi": "10.1109/CSF.2018.00027",
    "title": "Privacy Risk in Machine Learning: Analyzing the Connection to Overfitting",
    "year": 2017,
-   "citations": 1730
+   "citations": 1730,
+   "in_set_citations": 7
   },
   {
    "s2_id": "573fd2ce97c70bb29097e8efb28a27af791225ca",
@@ -2904,7 +3203,8 @@
    "doi": "10.48550/arXiv.1708.06733",
    "title": "BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain",
    "year": 2017,
-   "citations": 2604
+   "citations": 2604,
+   "in_set_citations": 14
   },
   {
    "s2_id": "9ab7319dbe80549ba80e3320d0546d741a7a5791",
@@ -2912,7 +3212,8 @@
    "doi": "10.1145/3128572.3140448",
    "title": "ZOO: Zeroth Order Optimization Based Black-box Attacks to Deep Neural Networks without Training Substitute Models",
    "year": 2017,
-   "citations": 2339
+   "citations": 2339,
+   "in_set_citations": 2
   },
   {
    "s2_id": "168b7d0ab57a331a228ce21ffd1becbb93066f79",
@@ -2920,7 +3221,8 @@
    "doi": "10.48550/arXiv.1709.07417",
    "title": "Neural Optimizer Search with Reinforcement Learning",
    "year": 2017,
-   "citations": 414
+   "citations": 414,
+   "in_set_citations": 3
   },
   {
    "s2_id": "7ad66cba3b7e3abae7ef33122588512a146f7f77",
@@ -2928,7 +3230,8 @@
    "doi": "10.1109/TKDE.2021.3070203",
    "title": "A Survey on Multi-Task Learning",
    "year": 2017,
-   "citations": 3360
+   "citations": 3360,
+   "in_set_citations": 1
   },
   {
    "s2_id": "ccf35572bff5894ed5594a747c1b9a0f158ab8fd",
@@ -2936,7 +3239,8 @@
    "doi": "10.48550/arXiv.1707.04982",
    "title": "Practical Locally Private Heavy Hitters",
    "year": 2017,
-   "citations": 290
+   "citations": 290,
+   "in_set_citations": 11
   },
   {
    "s2_id": "7aa38b85fa8cba64d6a4010543f6695dbf5f1386",
@@ -2944,7 +3248,8 @@
    "doi": "10.48550/arXiv.1706.06083",
    "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
    "year": 2017,
-   "citations": 16507
+   "citations": 16507,
+   "in_set_citations": 18
   },
   {
    "s2_id": "d951a9a7b0d24cec84ffd1022900733186504d05",
@@ -2952,7 +3257,8 @@
    "doi": "10.48550/arXiv.1706.03691",
    "title": "Certified Defenses for Data Poisoning Attacks",
    "year": 2017,
-   "citations": 954
+   "citations": 954,
+   "in_set_citations": 14
   },
   {
    "s2_id": "276194e96ebd620b5cff35a9168bdda39a0be57b",
@@ -2960,7 +3266,8 @@
    "doi": "10.48550/arXiv.1705.10467",
    "title": "Federated Multi-Task Learning",
    "year": 2017,
-   "citations": 2237
+   "citations": 2237,
+   "in_set_citations": 29
   },
   {
    "s2_id": "3f1ab8b484f7881a68c8562ff908390742e4ba90",
@@ -2968,7 +3275,8 @@
    "doi": "10.48550/arXiv.1705.09056",
    "title": "Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent",
    "year": 2017,
-   "citations": 1610
+   "citations": 1610,
+   "in_set_citations": 30
   },
   {
    "s2_id": "9a29daea7d56d4224e7e9267243fadac08ecfbf0",
@@ -2976,7 +3284,8 @@
    "doi": null,
    "title": "Personalized and Private Peer-to-Peer Machine Learning",
    "year": 2017,
-   "citations": 173
+   "citations": 173,
+   "in_set_citations": 5
   },
   {
    "s2_id": "2b7f9117eb6608a58be4c078ca3d69c0e5ccb875",
@@ -2984,7 +3293,8 @@
    "doi": "10.1109/SP.2017.12",
    "title": "SecureML: A System for Scalable Privacy-Preserving Machine Learning",
    "year": 2017,
-   "citations": 2288
+   "citations": 2288,
+   "in_set_citations": 12
   },
   {
    "s2_id": "136dee73f203df2f4831994bf4f0c0a4ad2e764e",
@@ -2992,7 +3302,8 @@
    "doi": "10.48550/arXiv.1705.07204",
    "title": "Ensemble Adversarial Training: Attacks and Defenses",
    "year": 2017,
-   "citations": 3218
+   "citations": 3218,
+   "in_set_citations": 12
   },
   {
    "s2_id": "b107a64c9dc343ac35231c7959090bbc3059203f",
@@ -3000,7 +3311,8 @@
    "doi": "10.1145/3154503",
    "title": "Distributed Statistical Machine Learning in Adversarial Settings",
    "year": 2017,
-   "citations": 290
+   "citations": 290,
+   "in_set_citations": 9
   },
   {
    "s2_id": "68cf05b4efb856411549ad9802b66ec7d1cd239b",
@@ -3008,7 +3320,8 @@
    "doi": "10.29012/jpc.680",
    "title": "BLENDER: Enabling Local Search with a Hybrid Differential Privacy Model",
    "year": 2017,
-   "citations": 105
+   "citations": 105,
+   "in_set_citations": 6
   },
   {
    "s2_id": "dc2a6623eeeb815e1d286b99ea05ed7aea66fc2d",
@@ -3016,7 +3329,8 @@
    "doi": "10.1007/978-3-319-56614-6_8",
    "title": "High-Throughput Secure Three-Party Computation for Malicious Adversaries and an Honest Majority",
    "year": 2017,
-   "citations": 197
+   "citations": 197,
+   "in_set_citations": 2
   },
   {
    "s2_id": "c2f892df8840f42ee39d7191a48a3f91c82b40c3",
@@ -3024,7 +3338,8 @@
    "doi": "10.1109/EuroSP.2017.28",
    "title": "Sealed-Glass Proofs: Using Transparent Enclaves to Prove and Sell Knowledge",
    "year": 2017,
-   "citations": 125
+   "citations": 125,
+   "in_set_citations": 2
   },
   {
    "s2_id": "b17bddb4b0de3d4a897c018dcc0a408151db4bd8",
@@ -3032,7 +3347,8 @@
    "doi": "10.1145/3097983.3098118",
    "title": "Federated Tensor Factorization for Computational Phenotyping",
    "year": 2017,
-   "citations": 131
+   "citations": 131,
+   "in_set_citations": 1
   },
   {
    "s2_id": "116c256d6898e1c43542e306a2520773683e3c6d",
@@ -3040,7 +3356,8 @@
    "doi": "10.1109/FOCS.2017.57",
    "title": "Tight Lower Bounds for Differentially Private Selection",
    "year": 2017,
-   "citations": 90
+   "citations": 90,
+   "in_set_citations": 4
   },
   {
    "s2_id": "043f084e379a44608c470059c2aa174a323e9774",
@@ -3048,7 +3365,8 @@
    "doi": "10.48550/arXiv.1703.06856",
    "title": "Counterfactual Fairness",
    "year": 2017,
-   "citations": 2120
+   "citations": 2120,
+   "in_set_citations": 2
   },
   {
    "s2_id": "d31657d7ab4deb66ddfebe3e78ced326b9daf9af",
@@ -3056,7 +3374,8 @@
    "doi": "10.48550/arXiv.1703.06255",
    "title": "Prio: Private, Robust, and Scalable Computation of Aggregate Statistics",
    "year": 2017,
-   "citations": 474
+   "citations": 474,
+   "in_set_citations": 5
   },
   {
    "s2_id": "c269858a7bb34e8350f2442ccf37797856ae9bca",
@@ -3064,7 +3383,8 @@
    "doi": "10.48550/arXiv.1703.05175",
    "title": "Prototypical Networks for Few-shot Learning",
    "year": 2017,
-   "citations": 11337
+   "citations": 11337,
+   "in_set_citations": 4
   },
   {
    "s2_id": "08ad8fad21f6ec4cda4d56be1ca5e146b7c913a1",
@@ -3072,7 +3392,8 @@
    "doi": "10.48550/arXiv.1703.04730",
    "title": "Understanding Black-box Predictions via Influence Functions",
    "year": 2017,
-   "citations": 4093
+   "citations": 4093,
+   "in_set_citations": 11
   },
   {
    "s2_id": "c889d6f98e6d79b89c3a6adf8a921f88fa6ba518",
@@ -3080,7 +3401,8 @@
    "doi": "10.48550/arXiv.1703.03400",
    "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
    "year": 2017,
-   "citations": 15897
+   "citations": 15897,
+   "in_set_citations": 15
   },
   {
    "s2_id": "f108b65fe0003e387e1cd7e50f537af0531818e4",
@@ -3088,7 +3410,8 @@
    "doi": "10.48550/arXiv.1703.01041",
    "title": "Large-Scale Evolution of Image Classifiers",
    "year": 2017,
-   "citations": 1848
+   "citations": 1848,
+   "in_set_citations": 6
   },
   {
    "s2_id": "d660e89055644fa122f2b4b4cdd32c85a5e33648",
@@ -3096,7 +3419,8 @@
    "doi": "10.1109/CSF.2017.11",
    "title": "Rényi Differential Privacy",
    "year": 2017,
-   "citations": 1773
+   "citations": 1773,
+   "in_set_citations": 21
   },
   {
    "s2_id": "2ec7520568feeeda82c684357726beb159855a3b",
@@ -3104,7 +3428,8 @@
    "doi": "10.1145/3102980.3102996",
    "title": "Glimmers: Resolving the Privacy/Trust Quagmire",
    "year": 2017,
-   "citations": 17
+   "citations": 17,
+   "in_set_citations": 1
   },
   {
    "s2_id": "8c2a9f6c7721d3f39ed13be8ef1bb80670ed2282",
@@ -3112,7 +3437,8 @@
    "doi": "10.48550/arXiv.1702.05373",
    "title": "EMNIST: an extension of MNIST to handwritten letters",
    "year": 2017,
-   "citations": 846
+   "citations": 846,
+   "in_set_citations": 6
   },
   {
    "s2_id": "145258380c5173e2572284fc90c97a5c3ad132b8",
@@ -3120,7 +3446,8 @@
    "doi": "10.48550/arXiv.1702.00610",
    "title": "Optimal Schemes for Discrete Distribution Estimation Under Locally Differential Privacy",
    "year": 2017,
-   "citations": 207
+   "citations": 207,
+   "in_set_citations": 5
   },
   {
    "s2_id": "d4027ececcdac3e1acfefcd88620ae08f9590abf",
@@ -3128,7 +3455,8 @@
    "doi": "10.48550/arXiv.1612.02307",
    "title": "Over-the-air Function Computation in Sensor Networks",
    "year": 2016,
-   "citations": 136
+   "citations": 136,
+   "in_set_citations": 0
   },
   {
    "s2_id": "f173803acc6bbb11dffa7342d3fab5f4a381230f",
@@ -3136,7 +3464,8 @@
    "doi": "10.3389/fams.2018.00062",
    "title": "Randomized Distributed Mean Estimation: Accuracy vs. Communication",
    "year": 2016,
-   "citations": 113
+   "citations": 113,
+   "in_set_citations": 6
   },
   {
    "s2_id": "a97dc4eba33a2756d73178cd945f465fb4e193b1",
@@ -3144,7 +3473,8 @@
    "doi": "10.48550/arXiv.1611.04482",
    "title": "Practical Secure Aggregation for Federated Learning on User-Held Data",
    "year": 2016,
-   "citations": 707
+   "citations": 707,
+   "in_set_citations": 14
   },
   {
    "s2_id": "29c887794eed2ca9462638ff853e6fe1ab91d5d8",
@@ -3152,7 +3482,8 @@
    "doi": null,
    "title": "Optimization as a Model for Few-Shot Learning",
    "year": 2016,
-   "citations": 3844
+   "citations": 3844,
+   "in_set_citations": 7
   },
   {
    "s2_id": "e2a85a6766b982ff7c8980e57ca6342d22493827",
@@ -3160,7 +3491,8 @@
    "doi": "10.48550/arXiv.1611.01236",
    "title": "Adversarial Machine Learning at Scale",
    "year": 2016,
-   "citations": 3518
+   "citations": 3518,
+   "in_set_citations": 8
   },
   {
    "s2_id": "dbcee766687b947548803d41c66e7962f2aaebf7",
@@ -3168,7 +3500,8 @@
    "doi": "10.48550/arXiv.1611.00429",
    "title": "Distributed Mean Estimation with Limited Communication",
    "year": 2016,
-   "citations": 459
+   "citations": 459,
+   "in_set_citations": 20
   },
   {
    "s2_id": "13e622fca1a6b52aa85898e260f9455e4ba0d94b",
@@ -3176,7 +3509,8 @@
    "doi": "10.1145/2976749.2978331",
    "title": "High-Throughput Semi-Honest Secure Three-Party Computation with an Honest Majority",
    "year": 2016,
-   "citations": 499
+   "citations": 499,
+   "in_set_citations": 2
   },
   {
    "s2_id": "f0dcc9aa31dc9b31b836bcac1b140c8c94a2982d",
@@ -3184,7 +3518,8 @@
    "doi": "10.1109/SP.2017.41",
    "title": "Membership Inference Attacks Against Machine Learning Models",
    "year": 2016,
-   "citations": 6074
+   "citations": 6074,
+   "in_set_citations": 23
   },
   {
    "s2_id": "7fcb90f68529cbfab49f471b54719ded7528d0ef",
@@ -3192,7 +3527,8 @@
    "doi": "10.48550/arXiv.1610.05492",
    "title": "Federated Learning: Strategies for Improving Communication Efficiency",
    "year": 2016,
-   "citations": 5819
+   "citations": 5819,
+   "in_set_citations": 69
   },
   {
    "s2_id": "aaf4cec6c0ec0f195fc7aa3b0b175c73204fb575",
@@ -3200,7 +3536,8 @@
    "doi": "10.48550/arXiv.1610.05202",
    "title": "Decentralized Collaborative Learning of Personalized Models over Networks",
    "year": 2016,
-   "citations": 261
+   "citations": 261,
+   "in_set_citations": 6
   },
   {
    "s2_id": "d42b11ce90c9c69a20ed015b73dc33e0e4100a7b",
@@ -3208,7 +3545,8 @@
    "doi": "10.48550/arXiv.1610.02413",
    "title": "Equality of Opportunity in Supervised Learning",
    "year": 2016,
-   "citations": 5846
+   "citations": 5846,
+   "in_set_citations": 9
   },
   {
    "s2_id": "a3b4537344ddcd32be3a9b8c0882a2eb769983b4",
@@ -3216,7 +3554,8 @@
    "doi": null,
    "title": "QSGD: Communication-Optimal Stochastic Gradient Descent, with Applications to Training Neural Networks",
    "year": 2016,
-   "citations": 340
+   "citations": 340,
+   "in_set_citations": 11
   },
   {
    "s2_id": "27760cc69be4ce445962ccb270a02d1944a9d4c9",
@@ -3224,7 +3563,8 @@
    "doi": "10.48550/arXiv.1608.05343",
    "title": "Decoupled Neural Interfaces using Synthetic Gradients",
    "year": 2016,
-   "citations": 447
+   "citations": 447,
+   "in_set_citations": 1
   },
   {
    "s2_id": "df40ce107a71b770c9d0354b78fdd8989da80d2f",
@@ -3232,7 +3572,8 @@
    "doi": "10.1109/SP.2017.49",
    "title": "Towards Evaluating the Robustness of Neural Networks",
    "year": 2016,
-   "citations": 10627
+   "citations": 10627,
+   "in_set_citations": 18
   },
   {
    "s2_id": "07f5bae91cd45eafe82f3548a43268eb5c84df7a",
@@ -3240,7 +3581,8 @@
    "doi": "10.1007/978-3-319-46128-1_50",
    "title": "Linear Convergence of Gradient and Proximal-Gradient Methods Under the Polyak-Łojasiewicz Condition",
    "year": 2016,
-   "citations": 1669
+   "citations": 1669,
+   "in_set_citations": 3
   },
   {
    "s2_id": "1ee88e64945503c93b68344e639a7ae085f6e37d",
@@ -3248,7 +3590,8 @@
    "doi": "10.1145/2939672.2945397",
    "title": "CNTK: Microsoft's Open-Source Deep-Learning Toolkit",
    "year": 2016,
-   "citations": 448
+   "citations": 448,
+   "in_set_citations": 10
   },
   {
    "s2_id": "8a95423d0059f7c5b1422f0ef1aa60b9e26aab7e",
@@ -3256,7 +3599,8 @@
    "doi": "10.48550/arXiv.1609.02943",
    "title": "Stealing Machine Learning Models via Prediction APIs",
    "year": 2016,
-   "citations": 2319
+   "citations": 2319,
+   "in_set_citations": 14
   },
   {
    "s2_id": "ccce7f6c9063a097de0a0e99eb840f79ff562421",
@@ -3264,7 +3608,8 @@
    "doi": "10.1145/2933057.2933105",
    "title": "Fault-Tolerant Multi-Agent Optimization: Optimal Iterative Distributed Algorithms",
    "year": 2016,
-   "citations": 163
+   "citations": 163,
+   "in_set_citations": 3
   },
   {
    "s2_id": "e9a986c8ff6c2f381d026fe014f6aaa865f34da7",
@@ -3272,7 +3617,8 @@
    "doi": "10.1145/2976749.2978318",
    "title": "Deep Learning with Differential Privacy",
    "year": 2016,
-   "citations": 9059
+   "citations": 9059,
+   "in_set_citations": 56
   },
   {
    "s2_id": "c80d112ce59c72f943dc7b3e56e4c77dc3af1146",
@@ -3280,7 +3626,8 @@
    "doi": null,
    "title": "CryptoNets: Applying Neural Networks to Encrypted Data with High Throughput and Accuracy",
    "year": 2016,
-   "citations": 2092
+   "citations": 2092,
+   "in_set_citations": 9
   },
   {
    "s2_id": "dcf0610d5ba1182b4474302b59aa15354fa4b787",
@@ -3288,7 +3635,8 @@
    "doi": "10.48550/arXiv.1606.02421",
    "title": "Gossip Dual Averaging for Decentralized Optimization of Pairwise Functions",
    "year": 2016,
-   "citations": 112
+   "citations": 112,
+   "in_set_citations": 8
   },
   {
    "s2_id": "38735f5ddde4a637d3cfdc039874c120ce1d5bff",
@@ -3296,7 +3644,8 @@
    "doi": "10.1515/popets-2016-0010",
    "title": "XPIR : Private Information Retrieval for Everyone",
    "year": 2016,
-   "citations": 297
+   "citations": 297,
+   "in_set_citations": 1
   },
   {
    "s2_id": "62a9a74575860b3b7b804199b478a5fda7b1fba2",
@@ -3304,7 +3653,8 @@
    "doi": "10.1515/popets-2016-0008",
    "title": "Riffle",
    "year": 2016,
-   "citations": 84
+   "citations": 84,
+   "in_set_citations": 1
   },
   {
    "s2_id": "5c05c5e22c028566ca48b61d3b31d36028948e23",
@@ -3312,7 +3662,8 @@
    "doi": "10.48550/arXiv.1603.04002",
    "title": "Fast Learning from Distributed Datasets without Entity Matching",
    "year": 2016,
-   "citations": 13
+   "citations": 13,
+   "in_set_citations": 1
   },
   {
    "s2_id": "151750b36ca75e5639386cc40ebb5a1090449a02",
@@ -3320,7 +3671,8 @@
    "doi": "10.48550/arXiv.1602.07387",
    "title": "Discrete Distribution Estimation under Local Privacy",
    "year": 2016,
-   "citations": 390
+   "citations": 390,
+   "in_set_citations": 12
   },
   {
    "s2_id": "d1dbf643447405984eeef098b1b320dee0b3b8a7",
@@ -3328,7 +3680,8 @@
    "doi": null,
    "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
    "year": 2016,
-   "citations": 29826
+   "citations": 29826,
+   "in_set_citations": 112
   },
   {
    "s2_id": "53b047e503f4c24602f376a774d653f7ed56c024",
@@ -3336,7 +3689,8 @@
    "doi": "10.1145/3052973.3053009",
    "title": "Practical Black-Box Attacks against Machine Learning",
    "year": 2016,
-   "citations": 4325
+   "citations": 4325,
+   "in_set_citations": 13
   },
   {
    "s2_id": "66edb2a8d33db2d133d3a3c8c032a06a95c6cd3b",
@@ -3344,7 +3698,8 @@
    "doi": "10.48550/arXiv.1602.02355",
    "title": "Hyperparameter optimization with approximate gradient",
    "year": 2016,
-   "citations": 556
+   "citations": 556,
+   "in_set_citations": 2
   },
   {
    "s2_id": "6f8152f71351895d7a5f7783545725bd51551646",
@@ -3352,7 +3707,8 @@
    "doi": "10.48550/arXiv.1601.00236",
    "title": "Supervised Dimensionality Reduction via Distance Correlation Maximization",
    "year": 2016,
-   "citations": 41
+   "citations": 41,
+   "in_set_citations": 1
   },
   {
    "s2_id": "33da17e0070dfceed05aec1602a7d1e3284cf715",
@@ -3360,7 +3716,8 @@
    "doi": "10.48550/arXiv.1511.06393",
    "title": "Fixed Point Quantization of Deep Convolutional Networks",
    "year": 2015,
-   "citations": 949
+   "citations": 949,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a5733ff08daff727af834345b9cfff1d0aa109ec",
@@ -3368,7 +3725,8 @@
    "doi": "10.48550/arXiv.1511.00363",
    "title": "BinaryConnect: Training Deep Neural Networks with binary weights during propagations",
    "year": 2015,
-   "citations": 3450
+   "citations": 3450,
+   "in_set_citations": 2
   },
   {
    "s2_id": "d1b9a3b11e6c9571a1553556f82b605b2b4baec3",
@@ -3376,7 +3734,8 @@
    "doi": "10.1145/2810103.2813677",
    "title": "Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures",
    "year": 2015,
-   "citations": 3636
+   "citations": 3636,
+   "in_set_citations": 25
   },
   {
    "s2_id": "2d96ef55434ca6561891bd1769d07d9ba10c16fb",
@@ -3384,7 +3743,8 @@
    "doi": "10.1109/TDSC.2015.2484326",
    "title": "A Comprehensive Comparison of Multiparty Secure Additions with Differential Privacy",
    "year": 2015,
-   "citations": 165
+   "citations": 165,
+   "in_set_citations": 4
   },
   {
    "s2_id": "642d0f49b7826adcf986616f4af77e736229990f",
@@ -3392,7 +3752,8 @@
    "doi": "10.48550/arXiv.1510.00149",
    "title": "Deep Compression: Compressing Deep Neural Network with Pruning, Trained Quantization and Huffman Coding",
    "year": 2015,
-   "citations": 10940
+   "citations": 10940,
+   "in_set_citations": 12
   },
   {
    "s2_id": "4c64ee852f082f8f4e0113cfc1302b34e31539a2",
@@ -3400,7 +3761,8 @@
    "doi": "10.48550/arXiv.1507.05259",
    "title": "Fairness Constraints: Mechanisms for Fair Classification",
    "year": 2015,
-   "citations": 1419
+   "citations": 1419,
+   "in_set_citations": 2
   },
   {
    "s2_id": "794503ced3fb29e8c996f9e20e783014e5dbe185",
@@ -3408,7 +3770,8 @@
    "doi": "10.1145/2897518.2897582",
    "title": "Communication lower bounds for statistical estimation problems via a distributed data processing inequality",
    "year": 2015,
-   "citations": 202
+   "citations": 202,
+   "in_set_citations": 10
   },
   {
    "s2_id": "d3adc1a2728ebe7206adf5e587a2ec6d2e3701cc",
@@ -3416,7 +3779,8 @@
    "doi": "10.48550/arXiv.1506.00242",
    "title": "Privacy for the Protected (Only)",
    "year": 2015,
-   "citations": 6
+   "citations": 6,
+   "in_set_citations": 0
   },
   {
    "s2_id": "5fea4d68fce2c80effbc02499cb063c41766c960",
@@ -3424,7 +3788,8 @@
    "doi": "10.1109/SP.2015.23",
    "title": "Geppetto: Versatile Verifiable Computation",
    "year": 2015,
-   "citations": 247
+   "citations": 247,
+   "in_set_citations": 1
   },
   {
    "s2_id": "11f5b63c3d47acf6c161be6d6bdfbc8906291863",
@@ -3432,7 +3797,8 @@
    "doi": "10.1145/2746539.2746632",
    "title": "Local, Private, Efficient Protocols for Succinct Histograms",
    "year": 2015,
-   "citations": 525
+   "citations": 525,
+   "in_set_citations": 16
   },
   {
    "s2_id": "123d00c6a664ea6d4da57d0d89d980dd02347c79",
@@ -3440,7 +3806,8 @@
    "doi": "10.1007/978-0-387-29489-6",
    "title": "Privacy Preserving Data Mining",
    "year": 2015,
-   "citations": 3391
+   "citations": 3391,
+   "in_set_citations": 7
   },
   {
    "s2_id": "93bc65d2842b8cc5f3cf72ebc5b8f75daeacea35",
@@ -3448,7 +3815,8 @@
    "doi": null,
    "title": "Scalable Bayesian Optimization Using Deep Neural Networks",
    "year": 2015,
-   "citations": 1249
+   "citations": 1249,
+   "in_set_citations": 1
   },
   {
    "s2_id": "9512facd37bba2ff1ece31900c08901bb011f1ce",
@@ -3456,7 +3824,8 @@
    "doi": "10.1609/aaai.v29i1.9569",
    "title": "Using Machine Teaching to Identify Optimal Training-Set Attacks on Machine Learners",
    "year": 2015,
-   "citations": 447
+   "citations": 447,
+   "in_set_citations": 9
   },
   {
    "s2_id": "f83ca18f3834d45a70e9b54578e2c33870dde67d",
@@ -3464,7 +3833,8 @@
    "doi": "10.1609/aaai.v29i1.9761",
    "title": "Machine Teaching: An Inverse Problem to Machine Learning and an Approach Toward Optimal Education",
    "year": 2015,
-   "citations": 310
+   "citations": 310,
+   "in_set_citations": 1
   },
   {
    "s2_id": "d1e4365de165463e51134f10bf3939f2b00a6667",
@@ -3472,7 +3842,8 @@
    "doi": "10.48550/arXiv.1412.6651",
    "title": "Deep learning with Elastic Averaging SGD",
    "year": 2014,
-   "citations": 654
+   "citations": 654,
+   "in_set_citations": 20
   },
   {
    "s2_id": "bee044c8e8903fb67523c1f8c105ab4718600cdb",
@@ -3480,7 +3851,8 @@
    "doi": "10.48550/arXiv.1412.6572",
    "title": "Explaining and Harnessing Adversarial Examples",
    "year": 2014,
-   "citations": 24138
+   "citations": 24138,
+   "in_set_citations": 30
   },
   {
    "s2_id": "059bb976c8dc292ed4ce43a8060689b7a52f82b9",
@@ -3488,7 +3860,8 @@
    "doi": "10.1007/978-3-319-16295-9_13",
    "title": "On Key Recovery Attacks Against Existing Somewhat Homomorphic Encryption Schemes",
    "year": 2014,
-   "citations": 50
+   "citations": 50,
+   "in_set_citations": 0
   },
   {
    "s2_id": "0023582fde36430c7e3ae81611a14e558c8f4bae",
@@ -3496,7 +3869,8 @@
    "doi": "10.1561/0400000042",
    "title": "The Algorithmic Foundations of Differential Privacy",
    "year": 2014,
-   "citations": 10806
+   "citations": 10806,
+   "in_set_citations": 50
   },
   {
    "s2_id": "94168692edb14b8b15f16ec0d793d22d3137be48",
@@ -3504,7 +3878,8 @@
    "doi": "10.1145/2660267.2660348",
    "title": "RAPPOR: Randomized Aggregatable Privacy-Preserving Ordinal Response",
    "year": 2014,
-   "citations": 2392
+   "citations": 2392,
+   "in_set_citations": 33
   },
   {
    "s2_id": "b6b1d641a832d54144653493e3f364fbec040c25",
@@ -3512,7 +3887,8 @@
    "doi": "10.48550/arXiv.1407.1338",
    "title": "Extremal Mechanisms for Local Differential Privacy",
    "year": 2014,
-   "citations": 706
+   "citations": 706,
+   "in_set_citations": 14
   },
   {
    "s2_id": "517d88b6ab20c6041876ace670199054a1509f22",
@@ -3520,7 +3896,8 @@
    "doi": "10.1145/2633600",
    "title": "(Leveled) Fully Homomorphic Encryption without Bootstrapping",
    "year": 2014,
-   "citations": 3495
+   "citations": 3495,
+   "in_set_citations": 5
   },
   {
    "s2_id": "3797d924fc5f832b72a84c512e92021906793965",
@@ -3528,7 +3905,8 @@
    "doi": "10.1109/SP.2014.36",
    "title": "Zerocash: Decentralized Anonymous Payments from Bitcoin",
    "year": 2014,
-   "citations": 2216
+   "citations": 2216,
+   "in_set_citations": 1
   },
   {
    "s2_id": "5d5d7d98ec914789a3aa455558624c8cb279d5fd",
@@ -3536,7 +3914,8 @@
    "doi": "10.1145/2592798.2592824",
    "title": "TrustLite: a security architecture for tiny embedded devices",
    "year": 2014,
-   "citations": 388
+   "citations": 388,
+   "in_set_citations": 0
   },
   {
    "s2_id": "5f63f1d618d0138e8ea3cd245c6e9a433c207aab",
@@ -3544,7 +3923,8 @@
    "doi": "10.1007/978-3-642-54631-0_18",
    "title": "Scale-Invariant Fully Homomorphic Encryption over the Integers",
    "year": 2014,
-   "citations": 203
+   "citations": 203,
+   "in_set_citations": 0
   },
   {
    "s2_id": "bea3621bdce4cbc7ebdf17fc9f932915664ce85a",
@@ -3552,7 +3932,8 @@
    "doi": "10.7873/DATE.2014.257",
    "title": "A minimalist approach to Remote Attestation",
    "year": 2014,
-   "citations": 148
+   "citations": 148,
+   "in_set_citations": 0
   },
   {
    "s2_id": "fc5121ccb110c70115897c0bc367beb1af7e7599",
@@ -3560,7 +3941,8 @@
    "doi": "10.1145/2684464.2684480",
    "title": "Differentially Private Distributed Optimization",
    "year": 2014,
-   "citations": 320
+   "citations": 320,
+   "in_set_citations": 3
   },
   {
    "s2_id": "d20a8ad3495f2d9637e63e980cb0976c18417c2f",
@@ -3568,7 +3950,8 @@
    "doi": "10.1145/2514689",
    "title": "Pufferfish",
    "year": 2014,
-   "citations": 201
+   "citations": 201,
+   "in_set_citations": 2
   },
   {
    "s2_id": "d891dc72cbd40ffaeefdc79f2e7afe1e530a23ad",
@@ -3576,7 +3959,8 @@
    "doi": "10.48550/arXiv.1312.6199",
    "title": "Intriguing properties of neural networks",
    "year": 2013,
-   "citations": 17504
+   "citations": 17504,
+   "in_set_citations": 28
   },
   {
    "s2_id": "1ab5c006caf3bf8c128fdfad80e58277cb8b1455",
@@ -3584,7 +3968,8 @@
    "doi": null,
    "title": "Learning with Noisy Labels",
    "year": 2013,
-   "citations": 1391
+   "citations": 1391,
+   "in_set_citations": 1
   },
   {
    "s2_id": "a310cf55afffe76aa627b79ae8744c2a90f27818",
@@ -3592,7 +3977,8 @@
    "doi": "10.48550/arXiv.1405.0782",
    "title": "Information-theoretic lower bounds for distributed statistical estimation with communication constraints",
    "year": 2013,
-   "citations": 291
+   "citations": 291,
+   "in_set_citations": 15
   },
   {
    "s2_id": "88dda59076c3b96a6f8866d8da395165b65955c6",
@@ -3600,7 +3986,8 @@
    "doi": "10.1109/TIT.2017.2685505",
    "title": "The Composition Theorem for Differential Privacy",
    "year": 2013,
-   "citations": 897
+   "citations": 897,
+   "in_set_citations": 14
   },
   {
    "s2_id": "a2febe19d2a1a70fafda677698c62448f5cc0d03",
@@ -3608,7 +3995,8 @@
    "doi": "10.1109/FOCS.2013.53",
    "title": "Local Privacy and Statistical Minimax Rates",
    "year": 2013,
-   "citations": 1363
+   "citations": 1363,
+   "in_set_citations": 29
   },
   {
    "s2_id": "033c08ca48aaed2d5ab0a17d668d410538678ed8",
@@ -3616,7 +4004,8 @@
    "doi": "10.1007/978-3-642-40994-3_25",
    "title": "Evasion Attacks against Machine Learning at Test Time",
    "year": 2013,
-   "citations": 2418
+   "citations": 2418,
+   "in_set_citations": 12
   },
   {
    "s2_id": "e8f3c22566f7dbca63b5b5828bba22a0cd72defa",
@@ -3624,7 +4013,8 @@
    "doi": "10.1007/978-3-642-38348-9_37",
    "title": "Quadratic Span Programs and Succinct NIZKs without PCPs",
    "year": 2013,
-   "citations": 947
+   "citations": 947,
+   "in_set_citations": 1
   },
   {
    "s2_id": "0eefa33a1ad9118ba91a2e4a88e555b453a952f1",
@@ -3632,7 +4022,8 @@
    "doi": "10.1109/SP.2013.30",
    "title": "Privacy-Preserving Ridge Regression on Hundreds of Millions of Records",
    "year": 2013,
-   "citations": 500
+   "citations": 500,
+   "in_set_citations": 4
   },
   {
    "s2_id": "27c5577bc583efc3ce9a3b063a5909dff7773116",
@@ -3640,7 +4031,8 @@
    "doi": "10.1145/2856449",
    "title": "Pinocchio: Nearly Practical Verifiable Computation",
    "year": 2013,
-   "citations": 1292
+   "citations": 1292,
+   "in_set_citations": 1
   },
   {
    "s2_id": "5776d0fea69d826519ee3649f620e8755a490efe",
@@ -3648,7 +4040,8 @@
    "doi": null,
    "title": "Lifelong Machine Learning Systems: Beyond Learning Algorithms",
    "year": 2013,
-   "citations": 383
+   "citations": 383,
+   "in_set_citations": 0
   },
   {
    "s2_id": "3127190433230b3dc1abd0680bb58dced4bcd90e",
@@ -3656,7 +4049,8 @@
    "doi": null,
    "title": "Large Scale Distributed Deep Networks",
    "year": 2012,
-   "citations": 4372
+   "citations": 4372,
+   "in_set_citations": 39
   },
   {
    "s2_id": "a5a7a87f95352ec8e9ef23eb688d70729b896b0c",
@@ -3664,7 +4058,8 @@
    "doi": "10.1145/2382196.2382264",
    "title": "On significance of the least significant bits for differential privacy",
    "year": 2012,
-   "citations": 267
+   "citations": 267,
+   "in_set_citations": 3
   },
   {
    "s2_id": "2e641ac0cf0d9eae8037a9318ed5c726f652c76a",
@@ -3672,7 +4067,8 @@
    "doi": "10.1007/978-3-642-32009-5_50",
    "title": "Fully Homomorphic Encryption without Modulus Switching from Classical GapSVP",
    "year": 2012,
-   "citations": 1451
+   "citations": 1451,
+   "in_set_citations": 1
   },
   {
    "s2_id": "4c31f58bf05b51a46bf99603a0127aa8112fb2a3",
@@ -3680,7 +4076,8 @@
    "doi": "10.1007/978-3-642-31164-2",
    "title": "Data Matching",
    "year": 2012,
-   "citations": 841
+   "citations": 841,
+   "in_set_citations": 2
   },
   {
    "s2_id": "990a02f20529f5ce3b382f1d54648afaab391179",
@@ -3688,7 +4085,8 @@
    "doi": null,
    "title": "Poisoning Attacks against Support Vector Machines",
    "year": 2012,
-   "citations": 1962
+   "citations": 1962,
+   "in_set_citations": 22
   },
   {
    "s2_id": "cdfdaccd946dc2fe4863aed048b12b5d2282f285",
@@ -3696,7 +4094,8 @@
    "doi": null,
    "title": "Learning to Label Aerial Images from Noisy Data",
    "year": 2012,
-   "citations": 413
+   "citations": 413,
+   "in_set_citations": 0
   },
   {
    "s2_id": "65a0c8b20fefef72bacfe69b93191cfbdfd86dc0",
@@ -3704,7 +4103,8 @@
    "doi": "10.1007/978-3-642-32946-3_5",
    "title": "Deploying Secure Multi-Party Computation for Financial Data Analysis - (Short Paper)",
    "year": 2012,
-   "citations": 111
+   "citations": 111,
+   "in_set_citations": 0
   },
   {
    "s2_id": "555a239220db7e3fdcbf43b4de7f2bb7c6d101fe",
@@ -3712,7 +4112,8 @@
    "doi": "10.1007/978-3-642-32946-3_15",
    "title": "Privacy-Preserving Stream Aggregation with Fault Tolerance",
    "year": 2012,
-   "citations": 231
+   "citations": 231,
+   "in_set_citations": 2
   },
   {
    "s2_id": "7324173f68e7f23690d37051539a396dd293cfde",
@@ -3720,7 +4121,8 @@
    "doi": "10.1145/2090236.2090263",
    "title": "From extractable collision resistance to succinct non-interactive arguments of knowledge, and back again",
    "year": 2012,
-   "citations": 614
+   "citations": 614,
+   "in_set_citations": 0
   },
   {
    "s2_id": "03911c85305d42aa2eeb02be82ef6fb7da644dd0",
@@ -3728,7 +4130,8 @@
    "doi": null,
    "title": "Algorithms for Hyper-Parameter Optimization",
    "year": 2011,
-   "citations": 6371
+   "citations": 6371,
+   "in_set_citations": 4
   },
   {
    "s2_id": "0d0229e1b8ae086b353ceca91e31460e71e57535",
@@ -3736,7 +4139,8 @@
    "doi": "10.1109/ICDMW.2011.83",
    "title": "Fairness-aware Learning through Regularization Approach",
    "year": 2011,
-   "citations": 481
+   "citations": 481,
+   "in_set_citations": 2
   },
   {
    "s2_id": "7a1bc9d13c484610133ee50ac3126f5adc5b29b9",
@@ -3744,7 +4148,8 @@
    "doi": "10.1145/2063384.2063405",
    "title": "Parallel random numbers: As easy as 1, 2, 3",
    "year": 2011,
-   "citations": 361
+   "citations": 361,
+   "in_set_citations": 1
   },
   {
    "s2_id": "1e48fc5e033897f411a11e62adba0495bdab1a0e",
@@ -3752,7 +4157,8 @@
    "doi": "10.1007/978-3-642-22792-9_8",
    "title": "Secure Computation on the Web: Computing without Simultaneous Interaction",
    "year": 2011,
-   "citations": 152
+   "citations": 152,
+   "in_set_citations": 1
   },
   {
    "s2_id": "4b8f1518b21b73d30cedf31560a83a8322f8147d",
@@ -3760,7 +4166,8 @@
    "doi": null,
    "title": "Differential Privacy Under Fire",
    "year": 2011,
-   "citations": 221
+   "citations": 221,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e7590aa6a2e74642e82586b5713661b18cd84e20",
@@ -3768,7 +4175,8 @@
    "doi": "10.48550/arXiv.1106.4574",
    "title": "Better Mini-Batch Algorithms via Accelerated Gradient Methods",
    "year": 2011,
-   "citations": 335
+   "citations": 335,
+   "in_set_citations": 4
   },
   {
    "s2_id": "902ddd904effe50d228ea25ab23c16ae664d3ce5",
@@ -3776,7 +4184,8 @@
    "doi": "10.1007/978-3-642-24178-9_9",
    "title": "I Have a DREAM! (DiffeRentially privatE smArt Metering)",
    "year": 2011,
-   "citations": 457
+   "citations": 457,
+   "in_set_citations": 4
   },
   {
    "s2_id": "adaa0523a5c9d5f92aa2009a51226391d8e62380",
@@ -3784,7 +4193,8 @@
    "doi": "10.1145/2090236.2090255",
    "title": "Fairness through awareness",
    "year": 2011,
-   "citations": 4926
+   "citations": 4926,
+   "in_set_citations": 8
   },
   {
    "s2_id": "7803c2fef40690688aaaaf81a47180d678acf65d",
@@ -3792,7 +4202,8 @@
    "doi": "10.1007/978-3-642-27576-0_13",
    "title": "Revisiting the Computational Practicality of Private Information Retrieval",
    "year": 2011,
-   "citations": 144
+   "citations": 144,
+   "in_set_citations": 1
   },
   {
    "s2_id": "413c1142de9d91804d6d11c67ff3fed59c9fc279",
@@ -3800,7 +4211,8 @@
    "doi": "10.5555/1953048.2021068",
    "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
    "year": 2011,
-   "citations": 12089
+   "citations": 12089,
+   "in_set_citations": 17
   },
   {
    "s2_id": "1621f05894ad5fd6a8fcb8827a8c7aca36c81775",
@@ -3808,7 +4220,8 @@
    "doi": "10.1007/s10107-010-0434-y",
    "title": "An optimal method for stochastic composite optimization",
    "year": 2011,
-   "citations": 628
+   "citations": 628,
+   "in_set_citations": 3
   },
   {
    "s2_id": "4b197d60de05e14781d67a318b29a4d4600a7460",
@@ -3816,7 +4229,8 @@
    "doi": "10.5555/2503308.2188391",
    "title": "Optimal Distributed Online Prediction Using Mini-Batches",
    "year": 2010,
-   "citations": 733
+   "citations": 733,
+   "in_set_citations": 16
   },
   {
    "s2_id": "f8558a09553fc35415b271019be9f7d44354073e",
@@ -3824,7 +4238,8 @@
    "doi": "10.1109/FOCS.2010.12",
    "title": "Boosting and Differential Privacy",
    "year": 2010,
-   "citations": 1200
+   "citations": 1200,
+   "in_set_citations": 18
   },
   {
    "s2_id": "a25fbcbbae1e8f79c4360d26aa11a3abf1a11972",
@@ -3832,7 +4247,8 @@
    "doi": "10.1109/TKDE.2009.191",
    "title": "A Survey on Transfer Learning",
    "year": 2010,
-   "citations": 24950
+   "citations": 24950,
+   "in_set_citations": 7
   },
   {
    "s2_id": "9da2bf868e73cb340dff83d24503217562aef0a7",
@@ -3840,7 +4256,8 @@
    "doi": "10.1007/978-3-642-14623-7_25",
    "title": "Non-interactive Verifiable Computing: Outsourcing Computation to Untrusted Workers",
    "year": 2010,
-   "citations": 1252
+   "citations": 1252,
+   "in_set_citations": 0
   },
   {
    "s2_id": "b0e32f83369313c18e3ad38b47a0f0dbe42decac",
@@ -3848,7 +4265,8 @@
    "doi": null,
    "title": "SEPIA: Privacy-Preserving Aggregation of Multi-Domain Network Events and Statistics",
    "year": 2010,
-   "citations": 376
+   "citations": 376,
+   "in_set_citations": 4
   },
   {
    "s2_id": "3751ece306198102d15c70c7559447bbc129187b",
@@ -3856,7 +4274,8 @@
    "doi": "10.1145/1807167.1807247",
    "title": "Differentially private aggregation of distributed time-series with transformation and encryption",
    "year": 2010,
-   "citations": 631
+   "citations": 631,
+   "in_set_citations": 3
   },
   {
    "s2_id": "66d398aeaeb7ec24ededb1adaa4b4f09a6c1bcde",
@@ -3864,7 +4283,8 @@
    "doi": "10.1007/s10994-009-5152-4",
    "title": "A theory of learning from different domains",
    "year": 2010,
-   "citations": 4600
+   "citations": 4600,
+   "in_set_citations": 2
   },
   {
    "s2_id": "172a5ffc5a9b5b64c781d85dddc605c8b96b8abd",
@@ -3872,7 +4292,8 @@
    "doi": "10.48550/arXiv.1002.4908",
    "title": "Adaptive Bound Optimization for Online Convex Optimization",
    "year": 2010,
-   "citations": 447
+   "citations": 447,
+   "in_set_citations": 6
   },
   {
    "s2_id": "f3c906a820c3d2fccc4cc4922a4073e64a1a9acf",
@@ -3880,7 +4301,8 @@
    "doi": "10.1007/978-3-642-03356-8_8",
    "title": "Computational Differential Privacy",
    "year": 2009,
-   "citations": 304
+   "citations": 304,
+   "in_set_citations": 2
   },
   {
    "s2_id": "828aa404edcc80d53e268dffbc96144de4748886",
@@ -3888,7 +4310,8 @@
    "doi": "10.1007/978-3-642-03549-4_20",
    "title": "Secure Multiparty Computation Goes Live",
    "year": 2009,
-   "citations": 622
+   "citations": 622,
+   "in_set_citations": 0
   },
   {
    "s2_id": "6e6e67042c647b8dd6818f893cbe1ffd474636a3",
@@ -3896,7 +4319,8 @@
    "doi": "10.1145/1536414.1536440",
    "title": "Fully homomorphic encryption using ideal lattices",
    "year": 2009,
-   "citations": 7490
+   "citations": 7490,
+   "in_set_citations": 6
   },
   {
    "s2_id": "c62043a7d2537bbf40a84b9913957452a47fdb83",
@@ -3904,7 +4328,8 @@
    "doi": "10.7551/MITPRESS/9780262170055.001.0001",
    "title": "Dataset Shift in Machine Learning",
    "year": 2009,
-   "citations": 2505
+   "citations": 2505,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a9606fe31a66df53cd36ceffbcb44a68e3b52d67",
@@ -3912,7 +4337,8 @@
    "doi": "10.48550/arXiv.0902.3430",
    "title": "Domain Adaptation: Learning Bounds and Algorithms",
    "year": 2009,
-   "citations": 960
+   "citations": 960,
+   "in_set_citations": 6
   },
   {
    "s2_id": "99990944b8516536f4ff2e5af6d9ea1c5993c0bd",
@@ -3920,7 +4346,8 @@
    "doi": null,
    "title": "Domain Adaptation with Multiple Sources",
    "year": 2008,
-   "citations": 609
+   "citations": 609,
+   "in_set_citations": 7
   },
   {
    "s2_id": "b2b8b5ef47ddc9059c35bd9851223f21ea6b9321",
@@ -3928,7 +4355,8 @@
    "doi": "10.1145/1536414.1536464",
    "title": "Universally utility-maximizing privacy mechanisms",
    "year": 2008,
-   "citations": 618
+   "citations": 618,
+   "in_set_citations": 5
   },
   {
    "s2_id": "e6bfbd85d618739163ba111a92404db05a1873b0",
@@ -3936,7 +4364,8 @@
    "doi": "10.1109/SP.2008.11",
    "title": "Casting out Demons: Sanitizing Training Data for Anomaly Sensors",
    "year": 2008,
-   "citations": 260
+   "citations": 260,
+   "in_set_citations": 4
   },
   {
    "s2_id": "1f333fdd54bfbfeca15c4f0b12db40f300945296",
@@ -3944,7 +4373,8 @@
    "doi": "10.1145/1374376.1374396",
    "title": "Delegating computation: interactive proofs for muggles",
    "year": 2008,
-   "citations": 779
+   "citations": 779,
+   "in_set_citations": 1
   },
   {
    "s2_id": "70fda5147aedd42c64143a464117b5ffde18a2e4",
@@ -3952,7 +4382,8 @@
    "doi": "10.1007/978-3-540-79228-4_1",
    "title": "Differential Privacy: A Survey of Results",
    "year": 2008,
-   "citations": 4316
+   "citations": 4316,
+   "in_set_citations": 24
   },
   {
    "s2_id": "1311443061e0b387fceee95f813022ab5e3c273d",
@@ -3960,7 +4391,8 @@
    "doi": "10.1137/090756090",
    "title": "What Can We Learn Privately?",
    "year": 2008,
-   "citations": 1738
+   "citations": 1738,
+   "in_set_citations": 32
   },
   {
    "s2_id": "a09dcece804c6cd11fd3f0025dda7d327121ae67",
@@ -3968,7 +4400,8 @@
    "doi": "10.1007/s10115-007-0073-7",
    "title": "Privacy-preserving SVM classification",
    "year": 2008,
-   "citations": 192
+   "citations": 192,
+   "in_set_citations": 1
   },
   {
    "s2_id": "d966257057f3f06ee7bf9041509f337ce9273ec9",
@@ -3976,7 +4409,8 @@
    "doi": "10.1214/009053607000000505",
    "title": "Measuring and testing dependence by correlation of distances",
    "year": 2007,
-   "citations": 3189
+   "citations": 3189,
+   "in_set_citations": 2
   },
   {
    "s2_id": "295ad29df1ff30052dbb22f9912b0370811b40c5",
@@ -3984,7 +4418,8 @@
    "doi": "10.1137/070712109",
    "title": "Pseudorandom Bits for Polynomials",
    "year": 2007,
-   "citations": 1875
+   "citations": 1875,
+   "in_set_citations": 18
   },
   {
    "s2_id": "54d96ab8cd2102319faf26750c63d74b4f2852cf",
@@ -3992,7 +4427,8 @@
    "doi": "10.1109/TIT.2006.874516",
    "title": "Randomized gossip algorithms",
    "year": 2006,
-   "citations": 2781
+   "citations": 2781,
+   "in_set_citations": 11
   },
   {
    "s2_id": "3f70dc09f979b102c010d4bb500ceb09f18e3b17",
@@ -4000,7 +4436,8 @@
    "doi": "10.1007/11761679_29",
    "title": "Our Data, Ourselves: Privacy Via Distributed Noise Generation",
    "year": 2006,
-   "citations": 2560
+   "citations": 2560,
+   "in_set_citations": 37
   },
   {
    "s2_id": "e4ce10063cd25447dcde75c2d9ce327446ced952",
@@ -4008,7 +4445,8 @@
    "doi": "10.29012/JPC.V7I3.405",
    "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
    "year": 2006,
-   "citations": 10232
+   "citations": 10232,
+   "in_set_citations": 70
   },
   {
    "s2_id": "f2a185e0010a5401dd21e11ab8ee14f6cd3d6449",
@@ -4016,7 +4454,8 @@
    "doi": "10.1145/1095810.1095812",
    "title": "Pioneer: verifying code integrity and enforcing untampered code execution on legacy systems",
    "year": 2005,
-   "citations": 506
+   "citations": 506,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e25689fc6731d6b542e73715c63fee8aab37762a",
@@ -4024,7 +4463,8 @@
    "doi": "10.1137/06065773X",
    "title": "A geometric approach to information-theoretic private information retrieval",
    "year": 2005,
-   "citations": 135
+   "citations": 135,
+   "in_set_citations": 1
   },
   {
    "s2_id": "ffb967a1754500aa3ab35295aa05c10992719f64",
@@ -4032,7 +4472,8 @@
    "doi": "10.1007/978-3-540-45146-4_9",
    "title": "Extending Oblivious Transfers Efficiently",
    "year": 2003,
-   "citations": 877
+   "citations": 877,
+   "in_set_citations": 1
   },
   {
    "s2_id": "8171f7c0fb91922887776ce2040fd7eaf7a61315",
@@ -4040,7 +4481,8 @@
    "doi": "10.1056/NEJMLIM035027",
    "title": "HIPAA regulations - a new era of medical-record privacy?",
    "year": 2003,
-   "citations": 398
+   "citations": 398,
+   "in_set_citations": 1
   },
   {
    "s2_id": "35516916cd8840566acc05d0226f711bee1b563b",
@@ -4048,7 +4490,8 @@
    "doi": "10.1007/3-540-45748-8_24",
    "title": "The Sybil Attack",
    "year": 2002,
-   "citations": 5751
+   "citations": 5751,
+   "in_set_citations": 4
   },
   {
    "s2_id": "97e531393c2aea32066048423a5b697a209fe1db",
@@ -4056,7 +4499,8 @@
    "doi": "10.1007/3-540-44495-5_11",
    "title": "Efficient Asynchronous Secure Multiparty Distributed Computation",
    "year": 2000,
-   "citations": 41
+   "citations": 41,
+   "in_set_citations": 0
   },
   {
    "s2_id": "d3a95ea430c0e33b044e9212a4857942e49621d5",
@@ -4064,7 +4508,8 @@
    "doi": "10.1137/S0097539795284959",
    "title": "Computationally Sound Proofs",
    "year": 2000,
-   "citations": 480
+   "citations": 480,
+   "in_set_citations": 0
   },
   {
    "s2_id": "727e1e16ede6eaad241bad11c525da07b154c688",
@@ -4072,7 +4517,8 @@
    "doi": "10.1613/jair.731",
    "title": "A Model of Inductive Bias Learning",
    "year": 2000,
-   "citations": 1382
+   "citations": 1382,
+   "in_set_citations": 5
   },
   {
    "s2_id": "c7ab37b7b436eceef669f9c53f80ff06df62fae4",
@@ -4080,7 +4526,8 @@
    "doi": "10.1109/SFCS.1997.646125",
    "title": "Replication is not needed: single database, computationally-private information retrieval",
    "year": 1997,
-   "citations": 1216
+   "citations": 1216,
+   "in_set_citations": 2
   },
   {
    "s2_id": "b4465c399f2937990077eb57200ef7be6788e428",
@@ -4088,7 +4535,8 @@
    "doi": "10.1109/SFCS.1995.492461",
    "title": "Private information retrieval",
    "year": 1995,
-   "citations": 3005
+   "citations": 3005,
+   "in_set_citations": 7
   },
   {
    "s2_id": "b29c6e1b9dc6355ab84782b7adb9ef70294262bc",
@@ -4096,7 +4544,8 @@
    "doi": "10.1016/B978-1-55860-377-6.50045-1",
    "title": "Autmatic parameter selection by minimizing estimated error",
    "year": 1995,
-   "citations": 234
+   "citations": 234,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a77001bfde7233334da78d0dfb65d82639944bc2",
@@ -4104,7 +4553,8 @@
    "doi": "10.1080/08839519508945477",
    "title": "STATLOG: COMPARISON OF CLASSIFICATION ALGORITHMS ON LARGE REAL-WORLD PROBLEMS",
    "year": 1995,
-   "citations": 379
+   "citations": 379,
+   "in_set_citations": 0
   },
   {
    "s2_id": "b17e4595d3554d8f7f80dfc76918d442367c7d57",
@@ -4112,7 +4562,8 @@
    "doi": "10.1080/01621459.1993.10476368",
    "title": "Post-Stratification: A Modeler's Perspective",
    "year": 1993,
-   "citations": 355
+   "citations": 355,
+   "in_set_citations": 0
   },
   {
    "s2_id": "bcb7c38948ecfb5c81316ffd2a949c9c20f2bdaf",
@@ -4120,7 +4571,8 @@
    "doi": "10.1145/103418.103428",
    "title": "Checking computations in polylogarithmic time",
    "year": 1991,
-   "citations": 701
+   "citations": 701,
+   "in_set_citations": 0
   },
   {
    "s2_id": "8d69c06d48b618a090dd19185aea7a13def894a5",
@@ -4128,7 +4580,8 @@
    "doi": "10.1007/3-540-46885-4_68",
    "title": "Efficient Identification and Signatures for Smart Cards (Abstract)",
    "year": 1989,
-   "citations": 2131
+   "citations": 2131,
+   "in_set_citations": 0
   },
   {
    "s2_id": "9ccf7b6cb32cf89752a35bd910555adac54773e0",
@@ -4136,7 +4589,8 @@
    "doi": "10.1137/0218012",
    "title": "The Knowledge Complexity of Interactive Proof Systems",
    "year": 1989,
-   "citations": 5027
+   "citations": 5027,
+   "in_set_citations": 2
   },
   {
    "s2_id": "df2473061df11b76cebb7400c50246d0b354390c",
@@ -4144,7 +4598,8 @@
    "doi": "10.1145/28395.28420",
    "title": "How to play ANY mental game",
    "year": 1987,
-   "citations": 4575
+   "citations": 4575,
+   "in_set_citations": 8
   },
   {
    "s2_id": "29b0f06d18949fc7f3a38bb0022571aa15725dc7",
@@ -4152,7 +4607,8 @@
    "doi": "10.1109/SFCS.1986.25",
    "title": "How to generate and exchange secrets",
    "year": 1986,
-   "citations": 2355
+   "citations": 2355,
+   "in_set_citations": 2
   },
   {
    "s2_id": "0e0427aedfed65c8dd688c094b181feacf4eaab4",
@@ -4160,7 +4616,8 @@
    "doi": "10.1109/SFCS.1982.88",
    "title": "Protocols for secure computations",
    "year": 1982,
-   "citations": 4532
+   "citations": 4532,
+   "in_set_citations": 8
   },
   {
    "s2_id": "1689f401f9cd18c8fd033d99d1e2ce99b71e6047",
@@ -4168,7 +4625,8 @@
    "doi": "10.1145/357172.357176",
    "title": "The Byzantine Generals Problem",
    "year": 1982,
-   "citations": 7735
+   "citations": 7735,
+   "in_set_citations": 9
   },
   {
    "s2_id": "2949851ab9827fdd334ecc3b392296df2aacaf92",
@@ -4176,7 +4634,8 @@
    "doi": "10.1145/358549.358563",
    "title": "Untraceable electronic mail, return addresses, and digital pseudonyms",
    "year": 1981,
-   "citations": 5091
+   "citations": 5091,
+   "in_set_citations": 5
   },
   {
    "s2_id": "38256f79a019b8f1a5d50168717ed1066ddd0a1b",
@@ -4184,7 +4643,8 @@
    "doi": "10.1080/01621459.1965.10480775",
    "title": "Randomized response: a survey technique for eliminating evasive answer bias.",
    "year": 1965,
-   "citations": 3710
+   "citations": 3710,
+   "in_set_citations": 28
   },
   {
    "s2_id": "be96ad1d3aebc532803df4bf3da0dd060b9c3bf9",
@@ -4192,7 +4652,8 @@
    "doi": "10.1007/978-3-030-85559-8_13",
    "title": "Federated Learning: Challenges, Methods, and Future Directions",
    "year": 2022,
-   "citations": 17
+   "citations": 17,
+   "in_set_citations": 0
   },
   {
    "s2_id": "76417e1ad78eae5bb737e2862eab96cba549d89d",
@@ -4200,7 +4661,8 @@
    "doi": "10.1007/978-3-030-92075-3_21",
    "title": "Private Join and Compute from PIR with Default",
    "year": 2020,
-   "citations": 42
+   "citations": 42,
+   "in_set_citations": 0
   },
   {
    "s2_id": "1c5b068ce6dff86bf152312b99f3360456a00faf",
@@ -4208,7 +4670,8 @@
    "doi": "10.48550/arXiv.1908.08016",
    "title": "Testing Robustness Against Unforeseen Adversaries",
    "year": 2019,
-   "citations": 150
+   "citations": 150,
+   "in_set_citations": 1
   },
   {
    "s2_id": "f0040916a73c5055837a4b1cbc8557195107eaf8",
@@ -4216,7 +4679,8 @@
    "doi": null,
    "title": "On Deploying Secure Computing Commercially: Private Intersection-Sum Protocols and their Business Applications",
    "year": 2019,
-   "citations": 51
+   "citations": 51,
+   "in_set_citations": 0
   },
   {
    "s2_id": "af76b4c1c74f35d9d3158924417cfbf12e22bf93",
@@ -4224,7 +4688,8 @@
    "doi": null,
    "title": "R EDUCING LEAKAGE IN DISTRIBUTED DEEP LEARNING FOR SENSITIVE HEALTH DATA",
    "year": 2019,
-   "citations": 103
+   "citations": 103,
+   "in_set_citations": 4
   },
   {
    "s2_id": "db84623609246f1b6ede0ebe544a5f849105e241",
@@ -4232,7 +4697,8 @@
    "doi": null,
    "title": "Communication-Computation Trade-offs in PIR",
    "year": 2019,
-   "citations": 141
+   "citations": 141,
+   "in_set_citations": 0
   },
   {
    "s2_id": "5b756762b6d4f1a30f8e6ea7b4aad24561dbfbea",
@@ -4240,7 +4706,8 @@
    "doi": "10.48550/arXiv.1907.07346",
    "title": "DeepSqueeze: Parallel Stochastic Gradient Descent with Double-Pass Error-Compensated Compression",
    "year": 2019,
-   "citations": 36
+   "citations": 36,
+   "in_set_citations": 0
   },
   {
    "s2_id": "08f7ac64b420210aa46fcbbdb0f206215f2e0644",
@@ -4248,7 +4715,8 @@
    "doi": "10.14722/NDSS.2018.23291",
    "title": "Trojaning Attack on Neural Networks",
    "year": 2018,
-   "citations": 1515
+   "citations": 1515,
+   "in_set_citations": 10
   },
   {
    "s2_id": "1d573d0c5919f08b62ce3650631833127971f2ba",
@@ -4256,7 +4724,8 @@
    "doi": null,
    "title": "Turning HATE Into LOVE: Homomorphic Ad Hoc Threshold Encryption for Scalable MPC",
    "year": 2018,
-   "citations": 16
+   "citations": 16,
+   "in_set_citations": 1
   },
   {
    "s2_id": "b70cc5e32a1f6db7f973fbde79650413a7cccdef",
@@ -4264,7 +4733,8 @@
    "doi": null,
    "title": "\"Privacy is not for me, it's for those rich women\": Performative Privacy Practices on Mobile Phones by Women in South Asia",
    "year": 2018,
-   "citations": 236
+   "citations": 236,
+   "in_set_citations": 0
   },
   {
    "s2_id": "9636bc7f4da9b935a6fea4a2c0b711d12d5ebf53",
@@ -4272,7 +4742,8 @@
    "doi": null,
    "title": "Private Intersection-Sum Protocol with Applications to Attributing Aggregate Ad Conversions",
    "year": 2017,
-   "citations": 109
+   "citations": 109,
+   "in_set_citations": 0
   },
   {
    "s2_id": "09dbfa4033baa29ad196f28d0aaee8690ba6ab47",
@@ -4280,7 +4751,8 @@
    "doi": null,
    "title": "Multiscale Quantization for Fast Similarity Search",
    "year": 2017,
-   "citations": 84
+   "citations": 84,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a6b03eaccbe40bd3a0e0e9bd3cacdc97afe06791",
@@ -4288,7 +4760,8 @@
    "doi": null,
    "title": "Sanctum: Minimal Hardware Extensions for Strong Software Isolation",
    "year": 2016,
-   "citations": 669
+   "citations": 669,
+   "in_set_citations": 2
   },
   {
    "s2_id": "2d7f3f4ca3fbb15ae04533456e5031e0d0dc845a",
@@ -4296,7 +4769,8 @@
    "doi": null,
    "title": "Intel SGX Explained",
    "year": 2016,
-   "citations": 2330
+   "citations": 2330,
+   "in_set_citations": 3
   },
   {
    "s2_id": "d2a02c1f61f520e1f4265e393dd4607a1b3b0d6a",
@@ -4304,7 +4778,8 @@
    "doi": "10.1109/SECDEV.2016.027",
    "title": "Secure MPC for Analytics as a Web Application",
    "year": 2016,
-   "citations": 25
+   "citations": 25,
+   "in_set_citations": 0
   },
   {
    "s2_id": "3c50bb6cc3f5417c3325a36ee190e24f0dc87257",
@@ -4312,7 +4787,8 @@
    "doi": null,
    "title": "ETHEREUM: A SECURE DECENTRALISED GENERALISED TRANSACTION LEDGER",
    "year": 2014,
-   "citations": 6724
+   "citations": 6724,
+   "in_set_citations": 0
   },
   {
    "s2_id": "1e63c9f982a5c3b3588a9987c8fca8bd5cb6b655",
@@ -4320,7 +4796,8 @@
    "doi": "10.1016/J.TCS.2013.09.027",
    "title": "Domain adaptation and sample bias correction theory and algorithm for regression",
    "year": 2014,
-   "citations": 224
+   "citations": 224,
+   "in_set_citations": 4
   },
   {
    "s2_id": "14d4ea3b10916709d6a059f4b858083f9b244cbd",
@@ -4328,7 +4805,8 @@
    "doi": null,
    "title": "Efficient private record linkage of very large datasets",
    "year": 2013,
-   "citations": 9
+   "citations": 9,
+   "in_set_citations": 1
   },
   {
    "s2_id": "727236294d1034b6216fd545782a5b5ae83e75f0",
@@ -4336,7 +4814,8 @@
    "doi": null,
    "title": "SMART: Secure and Minimal Architecture for (Establishing Dynamic) Root of Trust",
    "year": 2012,
-   "citations": 373
+   "citations": 373,
+   "in_set_citations": 0
   },
   {
    "s2_id": "ac50b590dcefef497411418fbfca9043b453e808",
@@ -4344,7 +4823,8 @@
    "doi": "10.1016/J.PATCOG.2011.06.019",
    "title": "A unifying view on dataset shift in classification",
    "year": 2012,
-   "citations": 1344
+   "citations": 1344,
+   "in_set_citations": 0
   },
   {
    "s2_id": "531f8e756ea280f093138788ee896b3fa8ca085a",
@@ -4352,7 +4832,8 @@
    "doi": null,
    "title": "Somewhat Practical Fully Homomorphic Encryption",
    "year": 2012,
-   "citations": 2406
+   "citations": 2406,
+   "in_set_citations": 2
   },
   {
    "s2_id": "cd09eaf6e6df520a63742c91aad75770733faf94",
@@ -4360,7 +4841,8 @@
    "doi": null,
    "title": "SMART: Secure and Minimal Architecture for (Establishing a Dynamic) Root of Trust",
    "year": 2012,
-   "citations": 178
+   "citations": 178,
+   "in_set_citations": 0
   },
   {
    "s2_id": "100a038fdf29b4b20801887f0ec40e3f10d9a4f9",
@@ -4368,7 +4850,8 @@
    "doi": null,
    "title": "One shot learning of simple visual concepts",
    "year": 2011,
-   "citations": 915
+   "citations": 915,
+   "in_set_citations": 6
   },
   {
    "s2_id": "7cc53ef35f8398181bd09755ecc2fa8f52d0da1d",
@@ -4376,7 +4859,8 @@
    "doi": null,
    "title": "Privacy-Preserving Aggregation of Time-Series Data",
    "year": 2011,
-   "citations": 668
+   "citations": 668,
+   "in_set_citations": 6
   },
   {
    "s2_id": "0c49c769615c97e70d22b2edbf7f386d9e7ede20",
@@ -4384,7 +4868,8 @@
    "doi": "10.2139/ssrn.3549247",
    "title": "A Novel Error-Tolerant Anonymous Linking Code",
    "year": 2011,
-   "citations": 84
+   "citations": 84,
+   "in_set_citations": 1
   },
   {
    "s2_id": "e34538a7af0c378e5d8a27b6e5c7765355c86512",
@@ -4392,7 +4877,8 @@
    "doi": null,
    "title": "A Lattice-Based Computationally-Efficient Private Information Retrieval Protocol",
    "year": 2007,
-   "citations": 126
+   "citations": 126,
+   "in_set_citations": 0
   },
   {
    "s2_id": "a18c51ae4419a12b884b0fbf520b2ffc713f12c1",
@@ -4400,7 +4886,8 @@
    "doi": null,
    "title": "On the Computational Practicality of Private Information Retrieval",
    "year": 2006,
-   "citations": 218
+   "citations": 218,
+   "in_set_citations": 2
   },
   {
    "s2_id": "2c2bbb1c4f434109f6b611ea6490c3e6eca50f8d",
@@ -4408,7 +4895,8 @@
    "doi": null,
    "title": "Information Theory: 1948-1998 - Guest Editorial",
    "year": 1998,
-   "citations": 45614
+   "citations": 45613,
+   "in_set_citations": 11
   },
   {
    "s2_id": "f8c4869392e5a52c3511fb907bd719391d9b9726",
@@ -4416,7 +4904,8 @@
    "doi": "10.1007/978-1-4899-3099-6_2",
    "title": "Statistical aspects of neural networks",
    "year": 1993,
-   "citations": 536
+   "citations": 536,
+   "in_set_citations": 0
   },
   {
    "s2_id": "e01e6a1d2424708b749a0e0fcb708483ced70511",
@@ -4424,7 +4913,8 @@
    "doi": "10.1007/978-1-4899-3099-6",
    "title": "Networks and Chaos - Statistical and Probabilistic Aspects",
    "year": 1993,
-   "citations": 226
+   "citations": 226,
+   "in_set_citations": 0
   },
   {
    "s2_id": "2ba91b8e58fea3d6a5f1ab9748f0e976bd659e0d",
@@ -4432,7 +4922,8 @@
    "doi": null,
    "title": "USENIX Association",
    "year": 1992,
-   "citations": 2448
+   "citations": 2448,
+   "in_set_citations": 1
   },
   {
    "s2_id": "356413dedfdc41a61aa9a581ff92fee26b2bab9c",
@@ -4440,7 +4931,8 @@
    "doi": "10.1016/0022-0000(84)90069-2",
    "title": "Communication Complexity",
    "year": 1984,
-   "citations": 1581
+   "citations": 1581,
+   "in_set_citations": 3
   },
   {
    "s2_id": "c365f01d330b2211e74069120e88cff37eacbcf5",
@@ -4448,193 +4940,19 @@
    "doi": null,
    "title": "ON DATA BANKS AND PRIVACY HOMOMORPHISMS",
    "year": 1978,
-   "citations": 2773
+   "citations": 2773,
+   "in_set_citations": 5
   }
  ],
  "canonical": [
-  {
-   "s2_id": "3c8a456509e6c0805354bd40a35e3f2dbf8069b1",
-   "arxiv_id": "1912.01703",
-   "doi": "10.48550/arXiv.1912.01703",
-   "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
-   "year": 2019,
-   "citations": 59129
-  },
-  {
-   "s2_id": "2c2bbb1c4f434109f6b611ea6490c3e6eca50f8d",
-   "arxiv_id": null,
-   "doi": null,
-   "title": "Information Theory: 1948-1998 - Guest Editorial",
-   "year": 1998,
-   "citations": 45614
-  },
   {
    "s2_id": "d1dbf643447405984eeef098b1b320dee0b3b8a7",
    "arxiv_id": "1602.05629",
    "doi": null,
    "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
    "year": 2016,
-   "citations": 29826
-  },
-  {
-   "s2_id": "a25fbcbbae1e8f79c4360d26aa11a3abf1a11972",
-   "arxiv_id": null,
-   "doi": "10.1109/TKDE.2009.191",
-   "title": "A Survey on Transfer Learning",
-   "year": 2010,
-   "citations": 24950
-  },
-  {
-   "s2_id": "bee044c8e8903fb67523c1f8c105ab4718600cdb",
-   "arxiv_id": "1412.6572",
-   "doi": "10.48550/arXiv.1412.6572",
-   "title": "Explaining and Harnessing Adversarial Examples",
-   "year": 2014,
-   "citations": 24138
-  },
-  {
-   "s2_id": "d891dc72cbd40ffaeefdc79f2e7afe1e530a23ad",
-   "arxiv_id": "1312.6199",
-   "doi": "10.48550/arXiv.1312.6199",
-   "title": "Intriguing properties of neural networks",
-   "year": 2013,
-   "citations": 17504
-  },
-  {
-   "s2_id": "7aa38b85fa8cba64d6a4010543f6695dbf5f1386",
-   "arxiv_id": "1706.06083",
-   "doi": "10.48550/arXiv.1706.06083",
-   "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
-   "year": 2017,
-   "citations": 16507
-  },
-  {
-   "s2_id": "c889d6f98e6d79b89c3a6adf8a921f88fa6ba518",
-   "arxiv_id": "1703.03400",
-   "doi": "10.48550/arXiv.1703.03400",
-   "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
-   "year": 2017,
-   "citations": 15897
-  },
-  {
-   "s2_id": "413c1142de9d91804d6d11c67ff3fed59c9fc279",
-   "arxiv_id": null,
-   "doi": "10.5555/1953048.2021068",
-   "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
-   "year": 2011,
-   "citations": 12089
-  },
-  {
-   "s2_id": "c269858a7bb34e8350f2442ccf37797856ae9bca",
-   "arxiv_id": "1703.05175",
-   "doi": "10.48550/arXiv.1703.05175",
-   "title": "Prototypical Networks for Few-shot Learning",
-   "year": 2017,
-   "citations": 11337
-  },
-  {
-   "s2_id": "642d0f49b7826adcf986616f4af77e736229990f",
-   "arxiv_id": "1510.00149",
-   "doi": "10.48550/arXiv.1510.00149",
-   "title": "Deep Compression: Compressing Deep Neural Network with Pruning, Trained Quantization and Huffman Coding",
-   "year": 2015,
-   "citations": 10940
-  },
-  {
-   "s2_id": "0023582fde36430c7e3ae81611a14e558c8f4bae",
-   "arxiv_id": null,
-   "doi": "10.1561/0400000042",
-   "title": "The Algorithmic Foundations of Differential Privacy",
-   "year": 2014,
-   "citations": 10806
-  },
-  {
-   "s2_id": "df40ce107a71b770c9d0354b78fdd8989da80d2f",
-   "arxiv_id": "1608.04644",
-   "doi": "10.1109/SP.2017.49",
-   "title": "Towards Evaluating the Robustness of Neural Networks",
-   "year": 2016,
-   "citations": 10627
-  },
-  {
-   "s2_id": "e4ce10063cd25447dcde75c2d9ce327446ced952",
-   "arxiv_id": null,
-   "doi": "10.29012/JPC.V7I3.405",
-   "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
-   "year": 2006,
-   "citations": 10232
-  },
-  {
-   "s2_id": "1284ed4bf6a043ecf8cebca09e4811f1e3b83b65",
-   "arxiv_id": "1812.06127",
-   "doi": null,
-   "title": "Federated Optimization in Heterogeneous Networks",
-   "year": 2018,
-   "citations": 10039
-  },
-  {
-   "s2_id": "e9a986c8ff6c2f381d026fe014f6aaa865f34da7",
-   "arxiv_id": "1607.00133",
-   "doi": "10.1145/2976749.2978318",
-   "title": "Deep Learning with Differential Privacy",
-   "year": 2016,
-   "citations": 9059
-  },
-  {
-   "s2_id": "1689f401f9cd18c8fd033d99d1e2ce99b71e6047",
-   "arxiv_id": null,
-   "doi": "10.1145/357172.357176",
-   "title": "The Byzantine Generals Problem",
-   "year": 1982,
-   "citations": 7735
-  },
-  {
-   "s2_id": "6e6e67042c647b8dd6818f893cbe1ffd474636a3",
-   "arxiv_id": null,
-   "doi": "10.1145/1536414.1536440",
-   "title": "Fully homomorphic encryption using ideal lattices",
-   "year": 2009,
-   "citations": 7490
-  },
-  {
-   "s2_id": "3c50bb6cc3f5417c3325a36ee190e24f0dc87257",
-   "arxiv_id": null,
-   "doi": null,
-   "title": "ETHEREUM: A SECURE DECENTRALISED GENERALISED TRANSACTION LEDGER",
-   "year": 2014,
-   "citations": 6724
-  },
-  {
-   "s2_id": "03911c85305d42aa2eeb02be82ef6fb7da644dd0",
-   "arxiv_id": null,
-   "doi": null,
-   "title": "Algorithms for Hyper-Parameter Optimization",
-   "year": 2011,
-   "citations": 6371
-  },
-  {
-   "s2_id": "f0dcc9aa31dc9b31b836bcac1b140c8c94a2982d",
-   "arxiv_id": "1610.05820",
-   "doi": "10.1109/SP.2017.41",
-   "title": "Membership Inference Attacks Against Machine Learning Models",
-   "year": 2016,
-   "citations": 6074
-  },
-  {
-   "s2_id": "18858cc936947fc96b5c06bbe3c6c2faa5614540",
-   "arxiv_id": null,
-   "doi": null,
-   "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
-   "year": 2018,
-   "citations": 6024
-  },
-  {
-   "s2_id": "d42b11ce90c9c69a20ed015b73dc33e0e4100a7b",
-   "arxiv_id": "1610.02413",
-   "doi": "10.48550/arXiv.1610.02413",
-   "title": "Equality of Opportunity in Supervised Learning",
-   "year": 2016,
-   "citations": 5846
+   "citations": 29826,
+   "in_set_citations": 112
   },
   {
    "s2_id": "7fcb90f68529cbfab49f471b54719ded7528d0ef",
@@ -4642,47 +4960,62 @@
    "doi": "10.48550/arXiv.1610.05492",
    "title": "Federated Learning: Strategies for Improving Communication Efficiency",
    "year": 2016,
-   "citations": 5819
+   "citations": 5819,
+   "in_set_citations": 69
   },
   {
-   "s2_id": "35516916cd8840566acc05d0226f711bee1b563b",
+   "s2_id": "e4ce10063cd25447dcde75c2d9ce327446ced952",
    "arxiv_id": null,
-   "doi": "10.1007/3-540-45748-8_24",
-   "title": "The Sybil Attack",
-   "year": 2002,
-   "citations": 5751
+   "doi": "10.29012/JPC.V7I3.405",
+   "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
+   "year": 2006,
+   "citations": 10232,
+   "in_set_citations": 70
   },
   {
-   "s2_id": "c1f457e31b611da727f9aef76c283a18157dfa83",
-   "arxiv_id": "1806.09055",
-   "doi": "10.48550/arXiv.1806.09055",
-   "title": "DARTS: Differentiable Architecture Search",
+   "s2_id": "7a96002fe623c7b138584b1161a9bf2eb0a41876",
+   "arxiv_id": "1808.07576",
+   "doi": "10.48550/arXiv.1808.07576",
+   "title": "Cooperative SGD: A unified Framework for the Design and Analysis of Communication-Efficient SGD Algorithms",
    "year": 2018,
-   "citations": 5295
+   "citations": 366,
+   "in_set_citations": 26
   },
   {
-   "s2_id": "2949851ab9827fdd334ecc3b392296df2aacaf92",
-   "arxiv_id": null,
-   "doi": "10.1145/358549.358563",
-   "title": "Untraceable electronic mail, return addresses, and digital pseudonyms",
-   "year": 1981,
-   "citations": 5091
+   "s2_id": "e9a986c8ff6c2f381d026fe014f6aaa865f34da7",
+   "arxiv_id": "1607.00133",
+   "doi": "10.1145/2976749.2978318",
+   "title": "Deep Learning with Differential Privacy",
+   "year": 2016,
+   "citations": 9059,
+   "in_set_citations": 56
   },
   {
-   "s2_id": "9ccf7b6cb32cf89752a35bd910555adac54773e0",
-   "arxiv_id": null,
-   "doi": "10.1137/0218012",
-   "title": "The Knowledge Complexity of Interactive Proof Systems",
-   "year": 1989,
-   "citations": 5027
-  },
-  {
-   "s2_id": "fc7b1823bd8b59a590d0bc33bd7a145518fd71c5",
+   "s2_id": "ed46493d568030b42f0154d9e5bf39bbd07962b3",
    "arxiv_id": null,
    "doi": null,
-   "title": "SCAFFOLD: Stochastic Controlled Averaging for Federated Learning",
-   "year": 2019,
-   "citations": 4995
+   "title": "Learning Differentially Private Recurrent Language Models",
+   "year": 2017,
+   "citations": 1639,
+   "in_set_citations": 36
+  },
+  {
+   "s2_id": "7cfa76a82be96c74b2eff514265b7fd271a179cd",
+   "arxiv_id": "1805.09767",
+   "doi": "10.48550/arXiv.1805.09767",
+   "title": "Local SGD Converges Fast and Communicates Little",
+   "year": 2018,
+   "citations": 1345,
+   "in_set_citations": 33
+  },
+  {
+   "s2_id": "3f70dc09f979b102c010d4bb500ceb09f18e3b17",
+   "arxiv_id": null,
+   "doi": "10.1007/11761679_29",
+   "title": "Our Data, Ourselves: Privacy Via Distributed Noise Generation",
+   "year": 2006,
+   "citations": 2560,
+   "in_set_citations": 37
   },
   {
    "s2_id": "db0cc2f21b20cbc0ab8946090967399c25709614",
@@ -4690,8 +5023,199 @@
    "doi": "10.1145/3133956.3133982",
    "title": "Practical Secure Aggregation for Privacy-Preserving Machine Learning",
    "year": 2017,
-   "citations": 4952
+   "citations": 4952,
+   "in_set_citations": 43
+  },
+  {
+   "s2_id": "1311443061e0b387fceee95f813022ab5e3c273d",
+   "arxiv_id": "0803.0924",
+   "doi": "10.1137/090756090",
+   "title": "What Can We Learn Privately?",
+   "year": 2008,
+   "citations": 1738,
+   "in_set_citations": 32
+  },
+  {
+   "s2_id": "0023582fde36430c7e3ae81611a14e558c8f4bae",
+   "arxiv_id": null,
+   "doi": "10.1561/0400000042",
+   "title": "The Algorithmic Foundations of Differential Privacy",
+   "year": 2014,
+   "citations": 10806,
+   "in_set_citations": 50
+  },
+  {
+   "s2_id": "3127190433230b3dc1abd0680bb58dced4bcd90e",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Large Scale Distributed Deep Networks",
+   "year": 2012,
+   "citations": 4372,
+   "in_set_citations": 39
+  },
+  {
+   "s2_id": "a2febe19d2a1a70fafda677698c62448f5cc0d03",
+   "arxiv_id": null,
+   "doi": "10.1109/FOCS.2013.53",
+   "title": "Local Privacy and Statistical Minimax Rates",
+   "year": 2013,
+   "citations": 1363,
+   "in_set_citations": 29
+  },
+  {
+   "s2_id": "3f1ab8b484f7881a68c8562ff908390742e4ba90",
+   "arxiv_id": "1705.09056",
+   "doi": "10.48550/arXiv.1705.09056",
+   "title": "Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent",
+   "year": 2017,
+   "citations": 1610,
+   "in_set_citations": 30
+  },
+  {
+   "s2_id": "94168692edb14b8b15f16ec0d793d22d3137be48",
+   "arxiv_id": "1407.6981",
+   "doi": "10.1145/2660267.2660348",
+   "title": "RAPPOR: Randomized Aggregatable Privacy-Preserving Ordinal Response",
+   "year": 2014,
+   "citations": 2392,
+   "in_set_citations": 33
+  },
+  {
+   "s2_id": "93ef5b740fa1b54929ead6eb177e0698d7f19719",
+   "arxiv_id": "1808.07217",
+   "doi": "10.48550/arXiv.1808.07217",
+   "title": "Don't Use Large Mini-Batches, Use Local SGD",
+   "year": 2018,
+   "citations": 489,
+   "in_set_citations": 22
+  },
+  {
+   "s2_id": "b88c0990cb25ac3d7786132e8121b01a0efef933",
+   "arxiv_id": "1811.12469",
+   "doi": "10.48550/arXiv.1811.12469",
+   "title": "Amplification by Shuffling: From Local to Central Differential Privacy via Anonymity",
+   "year": 2018,
+   "citations": 534,
+   "in_set_citations": 21
+  },
+  {
+   "s2_id": "dbcee766687b947548803d41c66e7962f2aaebf7",
+   "arxiv_id": "1611.00429",
+   "doi": "10.48550/arXiv.1611.00429",
+   "title": "Distributed Mean Estimation with Limited Communication",
+   "year": 2016,
+   "citations": 459,
+   "in_set_citations": 20
+  },
+  {
+   "s2_id": "276194e96ebd620b5cff35a9168bdda39a0be57b",
+   "arxiv_id": "1705.10467",
+   "doi": "10.48550/arXiv.1705.10467",
+   "title": "Federated Multi-Task Learning",
+   "year": 2017,
+   "citations": 2237,
+   "in_set_citations": 29
+  },
+  {
+   "s2_id": "d1e4365de165463e51134f10bf3939f2b00a6667",
+   "arxiv_id": "1412.6651",
+   "doi": "10.48550/arXiv.1412.6651",
+   "title": "Deep learning with Elastic Averaging SGD",
+   "year": 2014,
+   "citations": 654,
+   "in_set_citations": 20
+  },
+  {
+   "s2_id": "90d1be1c16e0df7d7a0e8839ec34171c13265678",
+   "arxiv_id": "1805.10559",
+   "doi": "10.48550/arXiv.1805.10559",
+   "title": "cpSGD: Communication-efficient and differentially-private distributed SGD",
+   "year": 2018,
+   "citations": 565,
+   "in_set_citations": 19
+  },
+  {
+   "s2_id": "e0e152748ea0badfbd798dfed3ac743abb58af26",
+   "arxiv_id": "1807.06629",
+   "doi": "10.1609/AAAI.V33I01.33015693",
+   "title": "Parallel Restarted SGD with Faster Convergence and Less Communication: Demystifying Why Model Averaging Works for Deep Learning",
+   "year": 2018,
+   "citations": 700,
+   "in_set_citations": 20
+  },
+  {
+   "s2_id": "254084c8f8911bbe2e6d3093f2e00555785351ef",
+   "arxiv_id": "1903.02837",
+   "doi": "10.48550/arXiv.1903.02837",
+   "title": "The Privacy Blanket of the Shuffle Model",
+   "year": 2019,
+   "citations": 287,
+   "in_set_citations": 16
+  },
+  {
+   "s2_id": "e1fd42ad509ad98ae2a7a09dbbc559a694155992",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.1807.06629",
+   "title": "Parallel Restarted SGD for Non-Convex Optimization with Faster Convergence and Less Communication",
+   "year": 2018,
+   "citations": 66,
+   "in_set_citations": 11
+  },
+  {
+   "s2_id": "3823c8144ea9c43234fb2a9ed462a95ee17aaa27",
+   "arxiv_id": "1805.10222",
+   "doi": "10.48550/arXiv.1805.10222",
+   "title": "Graph Oracle Models, Lower Bounds, and Gaps for Parallel Stochastic Optimization",
+   "year": 2018,
+   "citations": 134,
+   "in_set_citations": 13
+  },
+  {
+   "s2_id": "79cf9462a583e1889781868cbf8c31e43b36dd2f",
+   "arxiv_id": "1902.01046",
+   "doi": "10.48550/arXiv.1902.01046",
+   "title": "Towards Federated Learning at Scale: System Design",
+   "year": 2019,
+   "citations": 3508,
+   "in_set_citations": 29
+  },
+  {
+   "s2_id": "b72b6fae30561a7e29392e04e82ed1ad7bce8e78",
+   "arxiv_id": "1811.03604",
+   "doi": "10.48550/arXiv.1811.03604",
+   "title": "Federated Learning for Mobile Keyboard Prediction",
+   "year": 2018,
+   "citations": 1993,
+   "in_set_citations": 25
+  },
+  {
+   "s2_id": "a310cf55afffe76aa627b79ae8744c2a90f27818",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.1405.0782",
+   "title": "Information-theoretic lower bounds for distributed statistical estimation with communication constraints",
+   "year": 2013,
+   "citations": 291,
+   "in_set_citations": 15
+  },
+  {
+   "s2_id": "38256f79a019b8f1a5d50168717ed1066ddd0a1b",
+   "arxiv_id": null,
+   "doi": "10.1080/01621459.1965.10480775",
+   "title": "Randomized response: a survey technique for eliminating evasive answer bias.",
+   "year": 1965,
+   "citations": 3710,
+   "in_set_citations": 28
+  },
+  {
+   "s2_id": "8bef3c56ab9c82398df1d111f6c71b1e11a05357",
+   "arxiv_id": "1808.01394",
+   "doi": "10.1007/978-3-030-17653-2_13",
+   "title": "Distributed Differential Privacy via Shuffling",
+   "year": 2018,
+   "citations": 448,
+   "in_set_citations": 16
   }
  ],
- "built_at": "2026-12-05T12:05:28+00:00"
+ "canonical_method": "in_set_citations / citations^0.25, min in-set max(3, 2% of refs)",
+ "built_at": "2026-12-05T12:46:02+00:00"
 }

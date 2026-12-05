@@ -197,22 +197,26 @@ METRICS: list[MetricDef] = [
         group="benchmark",
         unit="%",
         direction="higher",
-        how="The benchmark's canonical set is the survey's 30 most-cited references. "
-        "Recall = canonical papers found in the graph / 30. Papers are matched by S2 "
-        "id, then arXiv id, then DOI, then normalised title.",
+        how="The benchmark's canonical set is the 30 references most central to the "
+        "topic: each of the survey's references is scored by how many of its other "
+        "references cite it, damped by the fourth root of its total citation count so "
+        "papers famous across all of ML (ResNet, Transformers) don't crowd out the "
+        "topic's own landmarks. Recall = canonical papers found in the graph / 30. "
+        "Papers are matched by S2 id, then arXiv id, then DOI, then normalised title.",
         good="Higher is better. A 50-node graph that finds half of a field's 30 "
         "landmark papers is doing well; the survey's own view is a proxy, not truth.",
     ),
     MetricDef(
         id="citation_weighted_recall",
-        label="Citation-weighted recall",
+        label="Centrality-weighted recall",
         group="benchmark",
         unit="%",
         direction="higher",
-        how="Like canonical recall, but each canonical paper counts by its citation "
-        "count: sum of citations of found canonical papers / sum over all 30.",
+        how="Like canonical recall, but each canonical paper counts by how central it "
+        "is to the topic: the number of the survey's other references that cite it. "
+        "Sum of that count over found canonical papers / sum over all 30.",
         good="Higher is better. Higher than plain recall means the graph finds the "
-        "most-cited landmarks and misses the long tail.",
+        "papers the topic's literature leans on most and misses the periphery.",
     ),
     MetricDef(
         id="precision_proxy",
@@ -267,4 +271,5 @@ METRICS_BY_ID = {m.id: m for m in METRICS}
 
 # Bump when any metric's computation changes; cached quality results with an
 # older version are recomputed.
-METRICS_VERSION = 1
+# 2: canonical set chosen by topic centrality, not global citation count.
+METRICS_VERSION = 2

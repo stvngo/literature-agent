@@ -6,8 +6,11 @@
 
 For each candidate survey (by arXiv id) this resolves the survey in Semantic
 Scholar, checks the title is the one we expect, pulls its full reference list,
-and writes backend/app/eval/benchmarks/<id>.json with the canonical set = the
-30 most-cited references. A survey with fewer than 40 resolvable references is
+then fetches each reference's own reference list to count how many of the
+survey's other references cite it. It writes
+backend/app/eval/benchmarks/<id>.json with the canonical set = the 30
+references most central to the topic (see CANONICAL_METHOD in
+app/eval/benchmark.py). A survey with fewer than 40 resolvable references is
 dropped. Needs no API key; requests are spaced 1.1s apart.
 
 The output is committed so evaluation is reproducible offline.
@@ -24,12 +27,19 @@ import httpx
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
 
-from app.eval.benchmark import BENCHMARK_DIR  # noqa: E402
+from app.eval.benchmark import (  # noqa: E402
+    BENCHMARK_DIR,
+    CANONICAL_METHOD,
+    CANONICAL_SIZE,
+    select_canonical,
+)
 from app.eval.s2_refs import _headers, request  # noqa: E402
 from app.models.schemas import normalize_title  # noqa: E402
 
-CANONICAL_SIZE = 30
 MIN_REFERENCES = 40
+# /paper/batch accepts 500 ids; reference lists make each item large, so stay
+# well under it.
+BATCH_SIZE = 200
 REF_FIELDS = "paperId,title,year,externalIds,citationCount"
 
 # (topic id, arXiv id, expected title, prompt a user would type)
@@ -110,6 +120,31 @@ async def fetch_references(client: httpx.AsyncClient, paper_id: str) -> list[dic
         offset = page["next"]
 
 
+async def in_set_citations(client: httpx.AsyncClient, ref_ids: list[str]) -> dict[str, int]:
+    """For each reference, how many of the *other* references cite it."""
+    members = set(ref_ids)
+    counts = {pid: 0 for pid in ref_ids}
+    for start in range(0, len(ref_ids), BATCH_SIZE):
+        chunk = ref_ids[start : start + BATCH_SIZE]
+        data = await request(
+            client,
+            "POST",
+            "/paper/batch",
+            params={"fields": "paperId,references.paperId"},
+            json={"ids": chunk},
+        )
+        for citing, item in zip(chunk, data or []):
+            if not item:
+                continue
+            cited = {
+                r["paperId"] for r in (item.get("references") or []) if r and r.get("paperId")
+            }
+            for pid in cited & members:
+                if pid != citing:
+                    counts[pid] += 1
+    return counts
+
+
 async def build_one(client: httpx.AsyncClient, topic: str, arxiv_id: str, expected: str, prompt: str) -> dict | None:
     found = await request(
         client,
@@ -133,8 +168,14 @@ async def build_one(client: httpx.AsyncClient, topic: str, arxiv_id: str, expect
         print(f"  ✗ {topic}: only {len(unique)} resolvable references (< {MIN_REFERENCES})")
         return None
 
+    counts = await in_set_citations(client, [r["s2_id"] for r in unique])
+    for ref in unique:
+        ref["in_set_citations"] = counts.get(ref["s2_id"], 0)
     eligible = [r for r in unique if canonical_eligible(r)]
-    canonical = sorted(eligible, key=lambda r: r["citations"] or 0, reverse=True)[:CANONICAL_SIZE]
+    canonical = select_canonical(eligible, counts, CANONICAL_SIZE)
+    if len(canonical) < CANONICAL_SIZE:
+        print(f"  ✗ {topic}: only {len(canonical)} references are central enough to be canonical")
+        return None
     years = [r["year"] for r in unique if r["year"]]
     survey = record(paper)
     survey.pop("citations")
@@ -147,6 +188,7 @@ async def build_one(client: httpx.AsyncClient, topic: str, arxiv_id: str, expect
         "reference_ids": [r["s2_id"] for r in unique],
         "references": unique,
         "canonical": canonical,
+        "canonical_method": CANONICAL_METHOD,
         "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
 

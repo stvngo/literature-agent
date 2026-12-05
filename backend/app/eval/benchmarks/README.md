@@ -26,11 +26,30 @@ reproducible offline and comparable across branches.
   survey could have cited. The precision proxy only considers graph papers up
   to this year.
 - `reference_ids`: every resolvable reference's S2 id
-- `references`: the same list with arXiv id, DOI, title, year and citation count,
-  so matching works without the network
-- `canonical`: the 30 most-cited references. Entries without a year, with a
+- `references`: the same list with arXiv id, DOI, title, year, citation count
+  and `in_set_citations` (how many of the survey's other references cite it), so
+  matching works without the network
+- `canonical`: the 30 references most central to the topic, and
+  `canonical_method` describing the rule. Each reference is scored by
+  `in_set_citations / (citations + 1)^0.25` and must have at least
+  max(3, 2% of the references) in-set citations. Entries without a year, with a
   title under two words, or with "et al" in the title are skipped: these are S2
   parsing debris that S2 has attached to a highly-cited paper.
+
+### Why centrality, not citation count
+
+The first version took the 30 most-cited references. That measured "did the
+graph include famous papers": the RAG benchmark's canonical set was GPT-3, T5,
+InstructGPT and chain-of-thought — not one retrieval paper — so a graph full of
+genuine RAG work scored 0% recall. Counting how often the topic's own
+literature (the survey's other references) cites a paper finds the field's
+landmarks: for RAG, Dense Passage Retrieval, RAG itself, RETRO, Atlas, kNN-LM,
+REPLUG and the QA benchmarks; for GNNs, GCN, ChebNet, GGNN, spectral networks
+and the original GNN model. The fourth-root damping keeps universally-cited
+papers (ResNet, LSTM, "Attention Is All You Need") from dominating; dividing by
+the square root over-corrected and promoted obscure papers with three or four
+in-set citations. `METRICS_VERSION` 2 marks runs scored this way; older runs
+can be rescored with `python scripts/run_eval.py --rescore <run_id>`.
 
 ## This is a proxy, not ground truth
 
@@ -39,10 +58,9 @@ reproducible offline and comparable across branches.
 - **Biased to pre-survey work.** Nothing published after the survey can be in
   its reference list, so a graph that finds the newest work scores no better
   for it. Recall rewards finding the *established* canon.
-- **Citation count favours general-purpose papers.** The canonical set of a
-  survey often includes Adam, ResNet or "Attention Is All You Need". These are
-  real landmarks but not specific to the topic, so a focused graph can
-  reasonably miss them.
+- **General-purpose papers can still appear.** Centrality damps them but a
+  paper the topic genuinely builds on (T5 and GPT-3 for RAG) can stay
+  canonical; that is arguably correct, but a focused graph may miss them.
 - **S2 reference lists are incomplete.** Some references don't resolve to a
   paper and are dropped.
 
@@ -61,4 +79,5 @@ benchmarks, not as an absolute grade.
 
 Rebuilding an existing benchmark changes citation counts (and so possibly the
 canonical set), which makes old and new runs less comparable. Avoid it unless
-the file is wrong.
+the file is wrong, and rescore stored runs afterwards
+(`python scripts/run_eval.py --rescore <run_id>`) so comparisons stay fair.
