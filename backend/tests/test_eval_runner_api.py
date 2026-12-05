@@ -14,7 +14,14 @@ from app import db as db_module
 from app.db import get_db
 from app.eval import s2_refs, store
 from app.eval.benchmark import Benchmark
-from app.eval.runner import EVAL_USERNAME, aggregate, build_run, run_topic, score_existing
+from app.eval.runner import (
+    EVAL_USERNAME,
+    aggregate,
+    build_run,
+    rescore_run,
+    run_topic,
+    score_existing,
+)
 from app.eval.s2_refs import ResolvedPaper
 from app.main import app
 from app.models.schemas import GraphEdge, GraphVersion, PaperNode
@@ -140,6 +147,40 @@ async def test_score_existing_and_aggregate(stub_s2):
         assert agg["root_canonical"] == 100.0
         run = build_run(kind="score_only", results=[ok, missing], settings={}, git={}, benches=[bench()], duration_s=1)
         assert run["status"] == "partial"
+    finally:
+        await graph_store.delete_chat(db, chat.id)
+
+
+async def test_rescore_keeps_cost_and_timings_and_updates_scores(stub_s2, monkeypatch):
+    import app.eval.benchmark as benchmark_module
+    from app.eval.definitions import METRICS_VERSION
+
+    db = get_db()
+    chat = await graph_store.create_chat(db, "eval_test", "t")
+    await graph_store.save_graph_version(db, stub_graph(chat.id))
+    try:
+        # A stored run from an older metric version whose recall was computed
+        # against a benchmark where nothing matched.
+        old_result = {
+            "topic_id": "stub", "chat_id": chat.id, "version": 1, "status": "ok",
+            "cost_usd": 0.4, "duration_s": 200.0, "usage": {"total_usd": 0.4},
+            "node_timings": [{"node": "search_papers", "seconds": 80}],
+            "benchmark": {"metrics": {"canonical_recall": 0.0}},
+        }
+        old = build_run(kind="agent", results=[old_result], settings={}, git={}, benches=[], duration_s=200)
+        old["metrics_version"] = 1
+        # rescore_run imports load_benchmark at call time, so patch the module.
+        monkeypatch.setattr(benchmark_module, "load_benchmark", lambda topic_id: bench())
+
+        new = await rescore_run(db, old)
+        result = new["results"][0]
+        assert result["benchmark"]["metrics"]["canonical_recall"] == 100.0
+        assert result["cost_usd"] == 0.4 and result["node_timings"] == old_result["node_timings"]
+        assert new["aggregates"]["canonical_recall"] == 100.0
+        assert new["aggregates"]["cost_usd"] == old["aggregates"]["cost_usd"]
+        assert new["metrics_version"] == METRICS_VERSION
+        assert new["rescored_from_metrics_version"] == 1
+        assert new["id"] == old["id"]
     finally:
         await graph_store.delete_chat(db, chat.id)
 

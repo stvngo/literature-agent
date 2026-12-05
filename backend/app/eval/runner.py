@@ -167,6 +167,52 @@ async def score_existing(
     return result
 
 
+async def rescore_run(db: AsyncIOMotorDatabase, run: dict[str, Any]) -> dict[str, Any]:
+    """Re-score a stored run's graphs with the current metric code and benchmarks.
+
+    Graph versions are immutable, so this needs no model calls: it keeps each
+    topic's cost, usage and timings and replaces only its scores. Use it after a
+    metric or benchmark change so old runs stay comparable with new ones.
+    """
+    from app.eval.benchmark import load_benchmark
+
+    results = []
+    for old in run.get("results") or []:
+        result = dict(old)
+        if old.get("status") == "ok" and old.get("chat_id") and old.get("version") is not None:
+            graph = await graph_store.get_graph_version(db, old["chat_id"], old["version"])
+            if graph is None:
+                result["rescore_error"] = "graph version no longer exists"
+            else:
+                try:
+                    bench = load_benchmark(old["topic_id"]) if old.get("topic_id") else None
+                except FileNotFoundError:
+                    bench = None  # benchmark removed since: keep intrinsic scores only
+                result.update(await score_graph(graph, bench))
+                result.pop("rescore_error", None)
+        results.append(result)
+    benches = []
+    for topic_id in sorted({r["topic_id"] for r in results if r.get("topic_id")}):
+        try:
+            benches.append(load_benchmark(topic_id))
+        except FileNotFoundError:
+            pass
+    return {
+        **run,
+        "results": results,
+        "aggregates": {
+            **aggregate(results),
+            # Cost and duration describe the original run, not the rescore.
+            "cost_usd": (run.get("aggregates") or {}).get("cost_usd"),
+            "duration_s": (run.get("aggregates") or {}).get("duration_s"),
+        },
+        "benchmarks": {b.id: {"survey": b.survey.title, "built_at": b.built_at} for b in benches},
+        "metrics_version": METRICS_VERSION,
+        "rescored_at": utcnow(),
+        "rescored_from_metrics_version": run.get("metrics_version"),
+    }
+
+
 # ---------------- aggregation ----------------
 
 

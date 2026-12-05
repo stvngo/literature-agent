@@ -24,6 +24,10 @@ async def save_run(db: AsyncIOMotorDatabase, run: dict[str, Any]) -> None:
     await db.eval_runs.insert_one({**run, "_id": run["id"]})
 
 
+async def replace_run(db: AsyncIOMotorDatabase, run: dict[str, Any]) -> None:
+    await db.eval_runs.replace_one({"_id": run["id"]}, {**run, "_id": run["id"]})
+
+
 def _summary(doc: dict[str, Any]) -> dict[str, Any]:
     doc.pop("_id", None)
     return doc

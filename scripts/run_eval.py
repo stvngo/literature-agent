@@ -5,6 +5,8 @@
     python scripts/run_eval.py                         # every benchmark topic
     python scripts/run_eval.py --from-chat <chat_id> --topics gnn   # score an existing graph (free)
     python scripts/run_eval.py --list                  # show benchmark topics
+    python scripts/run_eval.py --rescore <run_id>      # re-score a stored run (free)
+    python scripts/run_eval.py --rescore all           # re-score every stored run
 
 Each topic runs in a new chat under the username `eval`, using the current
 code and stored settings. Results go to Mongo `eval_runs` (in MONGODB_DB) and
@@ -30,13 +32,14 @@ from app.eval.benchmark import list_benchmarks, load_benchmark  # noqa: E402
 from app.eval.runner import (  # noqa: E402
     build_run,
     load_run_settings,
+    rescore_run,
     run_topic,
     score_existing,
 )
 
 HEADLINE = [
     ("canonical_recall", "recall"),
-    ("citation_weighted_recall", "cw-recall"),
+    ("citation_weighted_recall", "weighted recall"),
     ("precision_proxy", "precision"),
     ("layout_consistency", "layout"),
     ("inferred_edge_support", "edge support"),
@@ -92,6 +95,12 @@ async def main() -> int:
     parser.add_argument("--note", help="free-text note stored with the run")
     parser.add_argument("--no-save", action="store_true", help="print results without storing them")
     parser.add_argument("--list", action="store_true", help="list benchmark topics and exit")
+    parser.add_argument(
+        "--rescore",
+        metavar="RUN_ID",
+        help="re-score a stored run's graphs with the current metrics and benchmarks "
+        "(no model calls); 'all' rescores every stored run",
+    )
     parser.add_argument("--json", action="store_true", help="print the full run document as JSON")
     args = parser.parse_args()
     logging.basicConfig(level=logging.WARNING)
@@ -99,6 +108,28 @@ async def main() -> int:
     if args.list:
         for bench in list_benchmarks():
             print(f"{bench.id:16} {bench.survey.title[:60]} ({bench.survey.year}) — “{bench.prompt}”")
+        return 0
+
+    if args.rescore:
+        db = get_db()
+        if args.rescore == "all":
+            ids = [r["id"] for r in await store.list_runs(db)]
+        else:
+            ids = [args.rescore]
+        for run_id in ids:
+            old = await store.get_run(db, run_id)
+            if not old:
+                print(f"✗ no eval run {run_id}")
+                continue
+            new = await rescore_run(db, old)
+            print(f"Rescored {run_id} (metrics v{old.get('metrics_version')} → v{new['metrics_version']})")
+            for result in new["results"]:
+                print_result(result)
+            agg = new["aggregates"]
+            print("  means: " + ", ".join(f"{label} {fmt(agg.get(key))}" for key, label in HEADLINE))
+            if not args.no_save:
+                await store.replace_run(db, new)
+        await close_client()
         return 0
 
     if args.topics:
