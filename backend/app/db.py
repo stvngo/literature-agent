@@ -20,6 +20,9 @@ def get_db() -> AsyncIOMotorDatabase:
 async def init_indexes() -> None:
     db = get_db()
     await db.users.create_index("username", unique=True)
+    # Lease locks (services/locks.py). Expired leases are taken over on acquire
+    # regardless; the TTL index only keeps abandoned ones from piling up.
+    await db.locks.create_index("expires_at", expireAfterSeconds=0)
     await db.chats.create_index([("username", 1), ("updated_at", -1)])
     await db.graph_versions.create_index(
         [("chat_id", 1), ("version", -1)], unique=True
