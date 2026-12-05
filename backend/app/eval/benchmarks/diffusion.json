@@ -1,0 +1,3689 @@
+{
+ "id": "diffusion",
+ "prompt": "Map the literature on diffusion models",
+ "mode": "broad_survey",
+ "survey": {
+  "s2_id": "e342165a614588878ad0f4bc9bacf3905df34d08",
+  "arxiv_id": "2209.00796",
+  "doi": "10.1145/3626235",
+  "title": "Diffusion Models: A Comprehensive Survey of Methods and Applications",
+  "year": 2022
+ },
+ "cutoff_year": 2024,
+ "reference_ids": [
+  "c6fea25996cc56001bd9bc52941a0320db2e8f60",
+  "c5e9fd131cde68c218d0ea69cd617a67c7f35d42",
+  "dc7b2a39421f93ae134fbb43ef62763056ebe1c7",
+  "8f2a8d67ae617fefe396ff62de715f150f756312",
+  "d84616f108ccbd958735fef7622e58d148b32139",
+  "923a03032014a12c4e8b26511c0394e1b915fe74",
+  "14ccb8bcceb6de10eda6ad08bec242a4f2946497",
+  "eaa3a21fe70d7c2e4de3c92274daa4a8eca7b277",
+  "323400245885e08ad498cd108e30e18020662278",
+  "af997821231898a5f8d0fd78dad4eec526acabe5",
+  "59713b444d3268528416f23fe860ba63bb03fc04",
+  "57e849d0de13ed5f91d086936296721d4ff75a75",
+  "f5324c908e840995f681ac677c40d5d6b1555622",
+  "efbe97d20c4ffe356e8826c01dc550bacc405add",
+  "884be3f18a201af62e0cecd1324dad065b0b39ba",
+  "1e05c5427d6a35a3b1bf37fb955f2ea94995a71d",
+  "f62dff69bcab1f3002f326bdb5e9c35a847c88bf",
+  "2e965b5d97c2d6fb4af284307735be39283792ba",
+  "84aab3dd7d6186b7756da1fcd8552a5442165b5a",
+  "9432bd77fa374d794bf2c8703b0e0e460380771f",
+  "1367dcff4ccb927a5e95c452041288b3f0dd0eff",
+  "736973165f98105fec3729b7db414ae4d80fcbeb",
+  "8f80620a8bf12fc6001248ca0cc3d2449db10a8f",
+  "22775e58932cdfbd273a2a835a22c5d86800a458",
+  "5c99b2ea5fce5ca2ad8bef47fa06b9de9b523f66",
+  "bdf4af8311637c681904e71cf50f96fd0026f578",
+  "97029b53d0252ea68472423dea33e5aa2316926d",
+  "793939b83e10903f58d8edbb7534963df627a1fe",
+  "0231f2aed9a96cb516242fb57f2cb63f5651c4d8",
+  "3d8a2753649f3c493e2c237b0f4049858e958ae6",
+  "0b9770a377b3f96cef9f268cee1791d39a0d4893",
+  "522d00e2540df1c4a4c4b7f8da843ffd937f77c4",
+  "69144d537f90f214d5b07a7c79121d16afd7da16",
+  "23e261a20a315059b4de5492ed071c97a20c12e7",
+  "37355fe82b7a9cf96ead194018b1775eec9af605",
+  "2a29e1bcbed17c588ffbae1fea2af3baaab924b8",
+  "9793e6f3883e5ce5dbb92c0b940df06021ece1ae",
+  "c69361b20ad3d88ad4c5e9e1a3a66d0932f2bc43",
+  "625d57bd52c60cd79aa4add6c4420dc2ad3b808a",
+  "498ac9b2e494601d20a3d0211c16acf2b7954a54",
+  "bf8d98979f1dfd1df492be21d760d5c0e7f22359",
+  "1e33716e8820b867d5a8aaebab44c2d3135ea4ac",
+  "4c94d04afa4309ec2f06bdd0fe3781f91461b362",
+  "15736f7c205d961c00378a938daffaacb5a0718d",
+  "fcb1c4999332c3abf5f1bf1d56a08a43349212a4",
+  "767d7a843c6ab60b1917127670e575ff7053f6bd",
+  "0ef76368047bd5a80204a1a319d85f6df0c16b4e",
+  "c17a983b11381fabb53f28066f76d4b2dc5a6a17",
+  "1bbf99b5bfe9869876ac3bdd2999e16b2632c283",
+  "355e7b4ec396fef5c0ae1e12b0fd2d8130b21dc2",
+  "616c95094f582623ae31926e7f95484b7788df4c",
+  "a888dd6d8dd0087fc7d74da8a005922d0923ad2b",
+  "5b19bf6c3f4b25cac96362c98b930cf4b37f6744",
+  "17d068e78e6f25e65cb08319b19b58279bb8b214",
+  "4ca18aa5c9f619f24ecabccdfe87df97a4da288e",
+  "ef7993ab30d0a8afabb4ebab080e471c0d5c743c",
+  "525f459f369032e2f2fa3eb1d60da34ab99191bc",
+  "fdcd785502144fdee49e4169212962cfd3de4818",
+  "c6f47df5eb5353433ee2c26be422f3394ff04277",
+  "a815b0a955db2163617baf308020c3d770da099d",
+  "de83854962abf6d36969957976cc2f26df1f9718",
+  "a845a950b5ef6a0aaeb88b18f46b9704f1a74ab1",
+  "b64537bdf7a103aa01972ba06ea24a9c08f7cd74",
+  "af9f365ed86614c800f082bd8eb14be76072ad16",
+  "c036f75da24ba64a583e0b6d41c5b792347bffa6",
+  "f9583f36414287bd4b7f34a9b178aa9cc3cd471a",
+  "952f953ef4fcf8ededb4d3f0f59d710d6c049964",
+  "dd7b8d097cf6ee0d42d200b2019912af582b31dd",
+  "6fc1c18418a74b4ed46e00ee5f70e46c8ddc8460",
+  "f1409ad3eb093888cd69b103adbeea574649467e",
+  "30438276aefb976dd2ce0f26df345f315f2dfc14",
+  "5645dfeae81d6d5bc7c5648267837e1e0696100d",
+  "0bff4af924788d9779041513b6894385eac51ffd",
+  "44b3fb61bec49f5e4d8a3b81ddc6082aedd771fe",
+  "10acfe3d1e014678e9ee8426eb4c7f60909a2c5c",
+  "dac3a172b504f4e33c029655e9befb3386e5f63a",
+  "3dfacece8dd1efe41b96b762b6be4a016467f136",
+  "5a826383a109aa971fddc200f563121ed615e00e",
+  "670bab7b71be5e432b0dc60f406a6115cf6c0633",
+  "869a562216d3079876c3daa1ac1cd68f21cbd983",
+  "a4754e9045a4dfd8aba54df0cb847ddc0eb6965a",
+  "425e568c1b4e42f79734cbb0b1444097db857246",
+  "9c3ceae3cf605f934cc5f04a44feae23b5252faa",
+  "e806518c6eac26e978e10d358e717033022d514d",
+  "4530c25da949bb2185c50663158ef19d52e3c6b5",
+  "2f4c451922e227cbbd4f090b74298445bbd900d0",
+  "20f6fce7726e7b3ab4ca45ef40d92b79f093f825",
+  "d0c5fea7fa6d98e026583450c01ec745673ba230",
+  "4d42859c7cb7a3ca8728f36c373c801789af2292",
+  "082aa5c92202719a5740c8e2edee65cc4bf3ccfa",
+  "5eefe31c1494c34446363d223adb2993ae0cfb55",
+  "254e21a16df4a45899e6fd5e1fab9202c3491e4c",
+  "e9b9a47cd81c66603c827f0f2bc4fba0d9ae77c4",
+  "764c9b5da16278cbbb903743b6dc110d2ad4a5e5",
+  "1386b8a11929cf02da291c56aca353e33bbc22ed",
+  "c4a8cba9599809f1ace6ca22c7ad92ead91cf5a4",
+  "8bfb1b701c801fc8fa470379c4a86341a9ea36e0",
+  "77ee8ee73f146043e888574638adfc3fb05dbf7f",
+  "f8d56373df3023f36af2a0c45cd371bf9fe924a8",
+  "8299db3c4c58f0962e2cd6ebb5319cbed621e9dd",
+  "9695824d7a01fad57ba9c01d7d76a519d78d65e7",
+  "868f052bf099692d4d188675488b21dce35fdd07",
+  "3ebdd3db0dd91069fa0cd31cbf8308b60b1b565e",
+  "9b41d745fe3a76443bd0420bc5f2df28be2bd65f",
+  "ecd7332cd3d34220a8cf01c30385da123c61dff0",
+  "ebb4fb76395d0099fbc5f55d36ea3c4d95d31f1d",
+  "a26a7a74f1e5fd562be95c3611a0680759fbdf84",
+  "80ef57aeefb2f34ee4d2b739a3810871debcdbe9",
+  "13a0d8bb38f739990c8cd65a44061c6534f17221",
+  "6651ff3d8c89a3cddfeef0c5d03ac4cb121758e3",
+  "6979ce65b9f657672cd3a0b9217ead51511c1838",
+  "c57293882b2561e1ba03017902df9fc2f289dea2",
+  "3b2a675bb617ae1a920e8e29d535cdf27826e999",
+  "094ff971d6a8b8ff870946c9b3ce5aa173617bfb",
+  "aa112036fb83fe4590bf36c2a7a752dbe25a9e7c",
+  "741decb682ceccec1d06e53e6bc65b159d4e80f1",
+  "2b009e12a42efe77b8daeffd218b912fd23c19aa",
+  "1641774b55a471a23eb31b722ee05c2e032fec7a",
+  "be60e95fabbe3469d1ec3556c8a8c3efca56b7c8",
+  "c871d2dc802d276608a6734637f8bc9e6da0d837",
+  "469e9b5c3a9a978c27dd902e18a2dc1a6721a6a9",
+  "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+  "ab7c0f8d69f81c44716a7bc33fa1e49e2981fc04",
+  "ef4741b12cb8f01bcc68708c8cffcdc4237383f7",
+  "82482585e94192b4e9913727e461f89cd08e9725",
+  "55b717812e5d1c4eb80b621732c357399357f9bf",
+  "04248a087a834af24bfe001c9fc9ea28dab63c26",
+  "7e839c2667479d91e21e84583c27257dc7dc1a36",
+  "3bc63b8ebe8195525e7a6a2c06fe129814789928",
+  "7c597874535c1537d7ddff3b3723015b4dc79d30",
+  "7d2ff802094eb24bed1faa363a8d07947905be3e",
+  "3312af738432a817e0d3d913dca87d7445a85696",
+  "4980a95f1b4010b40168e5abddf2d72563b545e5",
+  "a3b42a83669998f65df60d7c065a70d07ca95e99",
+  "3d3c5fcbc40aadccceda58d3d9c5cd00588ea0b7",
+  "1e91fa21b890a8f5d615578f4ddf46c3cb394691",
+  "9b7b218b0f4e14f97260b6192add37da5e9ae2c5",
+  "ef3b15260a610473c95662f5df2c195ac19f64d6",
+  "f58acfeb022ba15282ec5fc047c98010311fa9da",
+  "7002ae048e4b8c9133a55428441e8066070995cb",
+  "4f73a26f7c2c942d7f1b8267e1307d6f5207613b",
+  "a28cdccba07dbf977795e15ff2c9b7ec80dac050",
+  "97de17fb7281032d3a14489bf268940503c97472",
+  "96ba3947d48f5d6866556aa043ebbeaaf20e7759",
+  "c940509c5b1ee8db9e4ce70254726719b8d56c54",
+  "42f2271cebb7f272b0066c1f22d33381f139ee68",
+  "9eeb5f7c36654dff1dc93adb7150e7bab52cd3e2",
+  "1c1cc65908dd5ca3d0103d650de896e053e0e7d7",
+  "b582edb16f5425642767cb6c26839111f867f4dc",
+  "414e554d281d529401c873cb9c97186365ec5dd8",
+  "88e8801e4daf404d3d40f1648ef29faeb8e6d58a",
+  "35356feaaf1a739a7db2b76f32e3e5a71ec74eb5",
+  "21ec90872abd986c12afe39bebe807732ffa70c9",
+  "49f6dbf4ead6a8a3d26f9cf218a654f2f3d1d896",
+  "9b8515947b91600137e1400ac3f941ed53931ab5",
+  "37c9c4e7648f639c0b36f150fc6c6c90b3682f4a",
+  "48078a161e14d42bb122eee2b621e6973b6e0473",
+  "af4d0b59aba23effec13bed5f6fa7a40b43a71ce",
+  "509e166d5e66df10675a0e15063daad518dcc5ad",
+  "9c8d46b59e871e18d8d2e1ec1aa9b96d2f3d7342",
+  "bd9446f3b978e4e2b05a7e9b256aedb6d5c42a1b",
+  "f50f877b07d64f116de7bf161cf009d2ebad7d15",
+  "ff85a9d7182063bb71b47ab239d662fd2975c4fc",
+  "ae08b179c730b05dc651c273ce8d45dcb5124fbe",
+  "8f8dedb511c0324d1cb7f9750560109ca9290b5f",
+  "599bc7cfe98c2b57ddbe111412203a636da57be0",
+  "6330f74d8606c269cb2a8e06182971c0d90994ca",
+  "cf122c84af8c85e15c3dffaca4069dd455b56a1e",
+  "6296aa7cab06eaf058f7291040b320b5a83c0091",
+  "76e9e2ec3de437ffb30d8b7b629f7fe3e61de5c2",
+  "f671a09e3e5922e6d38cb77dda8d76d5ceac2a27",
+  "979f996f457139e7fe51e6a288bd5e2e550c5199",
+  "bf609444f08d1cc5b44e7e3bc39869575a654cd1",
+  "5ab818d229b175c673ec8d033aefa917b0c48b86",
+  "dc32a984b651256a8ec282be52310e6bd33d9815",
+  "91b32fc0a23f0af53229fceaae9cce43a0406d2e",
+  "8982bb695dcebdacbfd079c62cd7acca8a8b48dc",
+  "b363cc1fda5aa3d91aa94f5291a7d99fb2527d97",
+  "8d5e017a1efded971146c2af3d49875a51c04f67",
+  "47e0dab08c920b589a9ddd11643c694d47ccd1c4",
+  "baaf5d042fbb4287991efd858ce70081b044a49d",
+  "16ed895f278a4c7809734d325415d15093f34d10",
+  "3f8109dfcca0bf6154ae860f5571fbcc4fc69930",
+  "ad14e11bc97cc2fed0fd344e7cb7d7ce4205bfc6",
+  "cdc86a4a9cd487eecd722f55da0b004d62e7ffeb",
+  "cb5323ef22a5a38cfba318abadcadee822ccf8a9",
+  "95f5bafba97beb9b4f8c1fe607f04ec28efab7f9",
+  "63d6a3cc7f2f52c9b4e224bb8b18f17b03f6de1e",
+  "a34d52c39c0a49dbcccbae8ac525365458e04000",
+  "fad8bd00bca79005f89a0b0e2aa13fddc864fe22",
+  "0f183bcfe65781c06b1a48a6f56e0f3c63e8e4a4",
+  "9d6e6488bb3d1ecd55e8a50b78c2e4cbedf2f437",
+  "dfb90bbc13949bf332683773562eff5c73b2a87b",
+  "d7a7ebd1565c3795bc2bcdec4334d42a65ad17c5",
+  "b7e760d2ffafcee5f6853da3f2c37a335c1010e9",
+  "2e32cde6e080f990873638f2e113767a6a19c824",
+  "64ea8f180d0682e6c18d1eb688afdb2027c02794",
+  "11b4b30b567fe9251852c9a628eda6e0134d3b15",
+  "fe92f3f7ceec008118842d42b578dc25bcba63f9",
+  "d0cefc4621a55540c77e8ade9b8ae1bfeb530f42",
+  "8bcb5534227214b83255f5b9dedbc0d46a44794a",
+  "bc7e6165b00f0c39d40ca2c7a4eb33fcc0e3200d",
+  "b6c4a96e09b9f11e7c70e7f1fbe3f3971b92762d",
+  "8762a085024dbc3de27999b5a75b8b9f82cafca0",
+  "0649abe307a6d76e3dfd78382aa224b82286ebe8",
+  "c32fd8ea1b3f2df410410fb18d569dede102c53a",
+  "6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4",
+  "795a9f6d81a4b9c636c5711dead7786109ada440",
+  "de18baa4964804cf471d85a5a090498242d2e79f",
+  "1913d3edcc00d0aba097a9df190dd16f6fdfbf0c",
+  "2ec659c6699933567a0924053de48359ae0eb00e",
+  "a251b419223c71345f5ced4ae47da991639fa937",
+  "9cf6f42806a35fd1d410dbc34d8e8df73a29d094",
+  "6aa6df9c94bf6dd696ef8e58aef326ff75ac9186",
+  "ba2f73db4e38324f751fbf30f7dde0bf4e7fa520",
+  "7d1cd398a9a035ccc2cba2cf79ea79943a758889",
+  "75400de0e514abd0e98663513d348562772db36d",
+  "90695f261c12265fb2694fe89cf390aad029a7dc",
+  "633e2fbfc0b21e959a244100937c5853afca4853",
+  "3e577c9bdc82cb7fed337a74f90bbc4505fdfb69",
+  "3443efc855cebd17d1512d1a703b6e9ee2e4da8b",
+  "1f30957b8d4b0b1d45c21c3dbf21e61339a6c354",
+  "f79ac81de3dd81ea0b5504d13391caaac5e68a85",
+  "34bf13e58c7226d615afead0c0f679432502940e",
+  "44ffbc35b36e7cedcacb4f41fc613cc2eeabdb63",
+  "bce42bc2e230a63fbe4e12b65ef478a8e896bcd1",
+  "a25b9904556e347cc133cf20e4b4c45ba4e4343d",
+  "e9675f461418a9c591486e5d4cecd4b42addfd75",
+  "579ad7dc135cb6957707581b0dfbdd5f412ff848",
+  "f6d32ed0eee5fb3f6ac518f3aebc8ceff2aae397",
+  "937ad45f3a4533957d584904e72aeb4f4ade1fac",
+  "5c126ae3421f05768d8edd97ecd44b1364e2c99a",
+  "3187be0c7603619a4bd056494147afd7c947327b",
+  "26652f1c61ef387731fc909baacb393e418ed16b",
+  "90fce7c2f2d4f18a7ef629275b7d230f10f59742",
+  "4bf76588122827157c43a59e656dccc6b6a22e90",
+  "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+  "120cc7cdc52992b9769c738c3470d9e1cd8e99be",
+  "6708c62e1234aa1de38b52dddef51198f1c718fa",
+  "29c3ed6c15fdfab4109f8c8a4347f458c5dac69d",
+  "1c7a71d415710599c0c94161e6de846346d3ab5e",
+  "d4e11246175a7430b20bad0a1fd922a393223836",
+  "b16492ec402d3d38b2d61de9c4ad37f03966ab9f",
+  "5f27443ea5e03d1e876426df613268e68ce58891",
+  "be2a43bfd092781058e2a1597335061d3dc5d5ce",
+  "5d10d21718475fb2523b232dc7e9e9966ed5d8b4",
+  "036d743c7ca1e513adf0a91594fc8111e03dc30c",
+  "fbc5486a1ffb9039dbb5046b84f0eb32e4ce8eea",
+  "98a45cd6faf30fa0b3987d4b993885beec172afd",
+  "9e950f0d2a5edf389788379544c84c7df7fbd574",
+  "501c02c7caa7fc2c7077405299b4cbe7d294b170",
+  "1a98549aa8ab011480f0be5fe074fbe6b2acc2dd",
+  "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+  "002e7ffbee5539486fb607ac11301819959e47a5",
+  "828ef1369814c540e2cbe04babeb9e4485093683",
+  "e04a80263d252a3d8a382ba37a249b9345620570",
+  "7cc106cc903926a975653349c9b2bfb60d475890",
+  "75acc731bdd2b626edc74672a30da3bc51010ae8",
+  "965359b3008ab50dd04e171551220ec0e7f83aba",
+  "820b8c5e2630e663c191467a7654a377a83cdc55",
+  "36e30516683032634975c53e60f3737b6e35ff80",
+  "329b84a919bfd1771be5bd14fa81e7b3f74cc961",
+  "13c185b8c461034af2634f25dd8a85889e8ee135",
+  "81664382e5db10bc6598db0b8814a8e765d30576",
+  "d52961a91f03061c6732a69e292bd1e403e7f8b8",
+  "b158b038fd34bc1cddd2711d6cd719a22b244b2e",
+  "21da617a0f79aabf94272107184606cefe90ab75",
+  "fc95af32cdb2eedf07a557c5f7bed5aceb5ef29d",
+  "daa69245c8e956c12583d64acd718210c57c32ba",
+  "4691bf35efa3d50bfb87492e8cff8ec60580b143",
+  "26bf9f0e39fc020633c95cbe18d1076c19714bec",
+  "5239f449210b089b75ab335fc74720dbf2e02b58",
+  "ea5dd6a3d8f210d05e53a7b6fa5e16f1b115f693",
+  "ceb2ebef0b41e31c1a21b28c2734123900c005e2",
+  "21b786b3f870fc7fa247c143aa41de88b1fc6141",
+  "c292e473b3825eeb9db03c70b2e1c033aea190d5",
+  "449310e3538b08b43227d660227dfd2875c3c3c1",
+  "33cb7b4d3b1e849748f4163cee821bf1306a118b",
+  "46b5d408d950287637dd21ce04772d9b2bacfd14",
+  "f2c882fd290d616ff96c1c5d6af4578682e26556",
+  "fd17bd9a5dc24a081ad9743570f50dd6750f54b2",
+  "9723066a5587e6267d8abfd7feefd0637a5a211c",
+  "21ae4ed57d395aba2158a4f86e93935be66dea20",
+  "99c81b2dc2a5def38f62db269bba7765cff129e0",
+  "e83291498a3bc6b0efe8f9571e9c9ca1811707bd",
+  "6e36fc1485ee735796a6ac39ff8155bb2c4f7017",
+  "f792f75f6d2bf265569d4e63dd139c4d04ec7fdb",
+  "c62e11dee8c687a226cfb398285246e8f938391b",
+  "ecf6c42d84351f34e1625a6a2e4cc6526da45c74",
+  "7cfa5c97164129ce3630511f639040d28db1d4b7",
+  "58c6f890a1ae372958b7decf56132fe258152722",
+  "2397ce306e5d7f3d0492276e357fb1833536b5d8",
+  "7aa38b85fa8cba64d6a4010543f6695dbf5f1386",
+  "6b7d6e6416343b2a122f8416e69059ce919026ef",
+  "3c57a1aa483d8bffe1339914b80d2913f2dc8376",
+  "62619f2e7289bf8af020ea4af1f6ea9f031616bb",
+  "4eebe0d12aefeedf3ca85256bc8aa3b4292d47d9",
+  "e24cdf73b3e7e590c2fe5ecac9ae8aa983801367",
+  "e163a2e89c136cb4442e34c72f7173a0ff46dc79",
+  "12f67fb182bc934fc95ce97acff553d83e2ca72e",
+  "8acbe90d5b852dadea7810345451a99608ee54c7",
+  "a31d0e5668b311b1ec74c5607a9f96c35b395fa8",
+  "b220e0e2bab04132b2e1c160dc8a546a87dfd922",
+  "df0402517a7338ae28bc54acaac400de6b456a46",
+  "2ba23d9b46027e47b4483243871760e315213ffe",
+  "0c413d8af5e31ae3f210b509087148c7abd58dbf",
+  "2932c27534879345a1ff9c753c95ac60f8469179",
+  "4ab53de69372ec2cd2d90c126b6a100165dc8ed1",
+  "bd723bc768baa78b7bd3e6f28a401d6d5cfe87f8",
+  "09879f7956dddc2a9328f5c1472feeb8402bcbcf",
+  "92e2f30ab8c0010b7ba8c296d6964a3088c700f4",
+  "2da0ccacb4931f1e89cf7febdafd23a3cff079a4",
+  "41f1d50c85d3180476c4c7b3eea121278b0d8474",
+  "39e0c341351f8f4a39ac890b96217c7f4bde5369",
+  "5d1bfeed240709725c78bc72ea40e55410b373dc",
+  "0f899b92b7fb03b609fee887e4b6f3b633eaf30d",
+  "97ad70a9fa3f99adf18030e5e38ebe3d90daa2db",
+  "94618b949f8f18a18f7289dc742162996d376433",
+  "2dcef55a07f8607a819c21fe84131ea269cc2e3c",
+  "dc8301b67f98accbb331190dd7bd987952a692af",
+  "66ad2fbc8b73242a889699868611fcf239e3435d",
+  "484ad17c926292fbe0d5211540832a8c8a8e958b",
+  "5f5dc5b9a2ba710937e2c413b37b053cd673df02",
+  "5d833331b0e22ff359db05c62a8bca18c4f04b68",
+  "857036a25401c19e484cc32d974c90cd9a46cd66",
+  "bb1847fbde3d4809a6998c435fad81c782a38a39",
+  "6471fd1cbc081fb3b7b5b14d6ab9eaaba02b5c17",
+  "6609f2a04229c01f939151e6398c28c86b9ca989",
+  "638f454d6ccb6fb3e5cea263dafdd5ec51aaa536",
+  "ed8235bff4cc8a1943f665f68158e30a8c3a72f7",
+  "2c00d89a098bccb41f05df742a61f614c921a9a7",
+  "872bae24c109f7c30e052ac218b17a8b028d08a0",
+  "b68c34c55925a75804f97491b745de66b1ffc4be",
+  "fc7252912614c8c2e8d5e74b3580c648176c2a44",
+  "fecdca829c0d0e2a21ab9700c28ce87354137051",
+  "36eb6fea39ce06e2807f074fa3d5e79ed0f2bcef",
+  "d2c733e34d48784a37d717fe43d9e93277a8c53e",
+  "843959ffdccf31c6694d135fad07425924f785b1",
+  "e7b18110c70ccb71305dda7a973f89630ffd9879",
+  "e17569de21dfb06a86fb1ee599a057eb91958c1a",
+  "e12c07178f0dc2fcccee21c96ed26f142dc1e08f",
+  "9966e890f2eedb4577e11b9d5a66380a4d9341fe",
+  "6c2b28f9354f667cd5bd07afc0471d8334430da7",
+  "12d8ecf781a13d8d33262ccdfe831c58f75ca4b4",
+  "6a4270fec5e31a93abf3c804bec612e45d5aa334",
+  "1a8bddd2b1666f3a862d7e2bdbcd89e3037ba172",
+  "8fe2ea0a67954f1380b3387e3262f1cdb9f9b3e5",
+  "c7a5128b45edb4db9105ec5167210b887617ddf2",
+  "68d69386151f50b8374d9d5793ca6fc8e17548cf",
+  "13fd50a1d3455501703176c7aec614886a2dfb42",
+  "11f42721f56f36a64638677ccde7784040829656",
+  "af3dfcecbf4d35820d039cfc31c80477374f49b2",
+  "23070cb7b4e282f784237c2e475b518238ff7e44",
+  "1f2e53db34c120290f8d36863399e674fbdfbdb6",
+  "425bd431cd48ae4dbe15d83bd433b11b4ba84c79",
+  "8eb00104fbc6f9bed30d0d01d8b29a5a10004766",
+  "7db7fb25a8753c9efc6b3722d178f94fcc1f82d3",
+  "6b9328e602f9a5ae16a0921ea063a644fcfd45a2",
+  "4d2a05140dd9bafaf035a846e7bda05f956304d2",
+  "44e3ff3200676d7566def609cc415529ebd94816",
+  "58d3278e45284e2910d5d972b2ec2c7ce6e34c4f",
+  "059fb28b8a61093c696fa63fea848a562baf9b23",
+  "08d350a25720d865a52c00f3af6cb80e7af52d58",
+  "81a4fd3004df0eb05d6c1cef96ad33d5407820df",
+  "9405cc0d6169988371b2755e573cc28650d14dfe",
+  "9c32203d79e469ca77cee36468fad608143d71c8",
+  "c68796f833a7151f0a63d1d1608dc902b4fdc9b6",
+  "a0d540e15e4377e20e8490758eace078e92a6a1b",
+  "0e984ccc4fbfc748836b2dde6fb1bdb5f9bf071a",
+  "1ed1b8fa1a57b860701071300dc6a9c441db6866",
+  "cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+  "b893e7053c9c7e266a23fb13a42261a88f650210",
+  "5d90f06bb70a0a3dced62413346235c02b1aa086",
+  "3efd851140aa28e95221b55fcc5659eea97b172d",
+  "7fc604e1a3e45cd2d2742f96d62741930a363efa",
+  "9b13e4862e7e914bdaf4928b3fe1e6dcecbc0155",
+  "9ecae668ad78e5ab6ef099808fea219f815cf5c4",
+  "c26a960eb8bb7d1c2007fe8a200afc4ed6809188",
+  "548fe25043edbe4539c68550383875466ed0d777",
+  "5537987153925c5968038dc3ed8e195a72c99d5f",
+  "3e9229dd827dda0d462dffbdec7fdf50b724d587"
+ ],
+ "references": [
+  {
+   "s2_id": "c6fea25996cc56001bd9bc52941a0320db2e8f60",
+   "arxiv_id": null,
+   "doi": "10.1109/TAI.2024.3454591",
+   "title": "AugDiff: Diffusion-Based Feature Augmentation for Multiple Instance Learning in Whole Slide Image",
+   "year": 2024,
+   "citations": 35
+  },
+  {
+   "s2_id": "c5e9fd131cde68c218d0ea69cd617a67c7f35d42",
+   "arxiv_id": "2305.16213",
+   "doi": "10.48550/arXiv.2305.16213",
+   "title": "ProlificDreamer: High-Fidelity and Diverse Text-to-3D Generation with Variational Score Distillation",
+   "year": 2023,
+   "citations": 1589
+  },
+  {
+   "s2_id": "dc7b2a39421f93ae134fbb43ef62763056ebe1c7",
+   "arxiv_id": "2305.02463",
+   "doi": "10.48550/arXiv.2305.02463",
+   "title": "Shap-E: Generating Conditional 3D Implicit Functions",
+   "year": 2023,
+   "citations": 546
+  },
+  {
+   "s2_id": "8f2a8d67ae617fefe396ff62de715f150f756312",
+   "arxiv_id": null,
+   "doi": "10.1038/s43588-023-00440-3",
+   "title": "Score-based generative modeling for de novo protein design",
+   "year": 2023,
+   "citations": 153
+  },
+  {
+   "s2_id": "d84616f108ccbd958735fef7622e58d148b32139",
+   "arxiv_id": "2303.14184",
+   "doi": "10.1109/ICCV51070.2023.02086",
+   "title": "Make-It-3D: High-Fidelity 3D Creation from A Single Image with Diffusion Prior",
+   "year": 2023,
+   "citations": 446
+  },
+  {
+   "s2_id": "923a03032014a12c4e8b26511c0394e1b915fe74",
+   "arxiv_id": "2303.13439",
+   "doi": "10.1109/ICCV51070.2023.01462",
+   "title": "Text2Video-Zero: Text-to-Image Diffusion Models are Zero-Shot Video Generators",
+   "year": 2023,
+   "citations": 936
+  },
+  {
+   "s2_id": "14ccb8bcceb6de10eda6ad08bec242a4f2946497",
+   "arxiv_id": "2303.09535",
+   "doi": "10.1109/ICCV51070.2023.01460",
+   "title": "FateZero: Fusing Attentions for Zero-shot Text-based Video Editing",
+   "year": 2023,
+   "citations": 632
+  },
+  {
+   "s2_id": "eaa3a21fe70d7c2e4de3c92274daa4a8eca7b277",
+   "arxiv_id": "2303.06555",
+   "doi": "10.48550/arXiv.2303.06555",
+   "title": "One Transformer Fits All Distributions in Multi-Modal Diffusion at Scale",
+   "year": 2023,
+   "citations": 299
+  },
+  {
+   "s2_id": "323400245885e08ad498cd108e30e18020662278",
+   "arxiv_id": "2303.04803",
+   "doi": "10.1109/CVPR52729.2023.00289",
+   "title": "Open-Vocabulary Panoptic Segmentation with Text-to-Image Diffusion Models",
+   "year": 2023,
+   "citations": 541
+  },
+  {
+   "s2_id": "af997821231898a5f8d0fd78dad4eec526acabe5",
+   "arxiv_id": "2303.04671",
+   "doi": "10.48550/arXiv.2303.04671",
+   "title": "Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models",
+   "year": 2023,
+   "citations": 939
+  },
+  {
+   "s2_id": "59713b444d3268528416f23fe860ba63bb03fc04",
+   "arxiv_id": "2303.03543",
+   "doi": "10.48550/arXiv.2303.03543",
+   "title": "3D Equivariant Diffusion for Target-Aware Molecule Generation and Affinity Prediction",
+   "year": 2023,
+   "citations": 376
+  },
+  {
+   "s2_id": "57e849d0de13ed5f91d086936296721d4ff75a75",
+   "arxiv_id": "2302.13971",
+   "doi": null,
+   "title": "LLaMA: Open and Efficient Foundation Language Models",
+   "year": 2023,
+   "citations": 22987
+  },
+  {
+   "s2_id": "f5324c908e840995f681ac677c40d5d6b1555622",
+   "arxiv_id": "2302.10586",
+   "doi": "10.48550/arXiv.2302.10586",
+   "title": "Diffusion Models and Semi-Supervised Learners Benefit Mutually with Few Labels",
+   "year": 2023,
+   "citations": 65
+  },
+  {
+   "s2_id": "efbe97d20c4ffe356e8826c01dc550bacc405add",
+   "arxiv_id": "2302.05543",
+   "doi": "10.1109/ICCV51070.2023.00355",
+   "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+   "year": 2023,
+   "citations": 8580
+  },
+  {
+   "s2_id": "884be3f18a201af62e0cecd1324dad065b0b39ba",
+   "arxiv_id": "2302.04638",
+   "doi": "10.48550/arXiv.2302.04638",
+   "title": "Better Diffusion Models Further Improve Adversarial Training",
+   "year": 2023,
+   "citations": 349
+  },
+  {
+   "s2_id": "1e05c5427d6a35a3b1bf37fb955f2ea94995a71d",
+   "arxiv_id": "2302.07944",
+   "doi": "10.48550/arXiv.2302.07944",
+   "title": "Effective Data Augmentation With Diffusion Models",
+   "year": 2023,
+   "citations": 466
+  },
+  {
+   "s2_id": "f62dff69bcab1f3002f326bdb5e9c35a847c88bf",
+   "arxiv_id": "2302.02503",
+   "doi": "10.48550/arXiv.2302.02503",
+   "title": "Leaving Reality to Imagination: Robust Classification via Generated Datasets",
+   "year": 2023,
+   "citations": 126
+  },
+  {
+   "s2_id": "2e965b5d97c2d6fb4af284307735be39283792ba",
+   "arxiv_id": "2301.13188",
+   "doi": "10.48550/arXiv.2301.13188",
+   "title": "Extracting Training Data from Diffusion Models",
+   "year": 2023,
+   "citations": 1155
+  },
+  {
+   "s2_id": "84aab3dd7d6186b7756da1fcd8552a5442165b5a",
+   "arxiv_id": "2301.12334",
+   "doi": "10.48550/arXiv.2301.12334",
+   "title": "Don't Play Favorites: Minority Guidance for Diffusion Models",
+   "year": 2023,
+   "citations": 49
+  },
+  {
+   "s2_id": "9432bd77fa374d794bf2c8703b0e0e460380771f",
+   "arxiv_id": "2212.14704",
+   "doi": "10.1109/CVPR52729.2023.02003",
+   "title": "Dream3D: Zero-Shot Text-to-3D Synthesis Using 3D Shape Prior and Text-to-Image Diffusion Models",
+   "year": 2022,
+   "citations": 215
+  },
+  {
+   "s2_id": "1367dcff4ccb927a5e95c452041288b3f0dd0eff",
+   "arxiv_id": "2212.11565",
+   "doi": "10.1109/ICCV51070.2023.00701",
+   "title": "Tune-A-Video: One-Shot Tuning of Image Diffusion Models for Text-to-Video Generation",
+   "year": 2022,
+   "citations": 1305
+  },
+  {
+   "s2_id": "736973165f98105fec3729b7db414ae4d80fcbeb",
+   "arxiv_id": "2212.09748",
+   "doi": "10.1109/ICCV51070.2023.00387",
+   "title": "Scalable Diffusion Models with Transformers",
+   "year": 2022,
+   "citations": 8663
+  },
+  {
+   "s2_id": "8f80620a8bf12fc6001248ca0cc3d2449db10a8f",
+   "arxiv_id": "2211.16374",
+   "doi": "10.1109/CVPR52729.2023.01365",
+   "title": "DATID-3D: Diversity-Preserved Domain Adaptation Using Text-to-Image Diffusion for 3D Generative Model",
+   "year": 2022,
+   "citations": 52
+  },
+  {
+   "s2_id": "22775e58932cdfbd273a2a835a22c5d86800a458",
+   "arxiv_id": "2211.15089",
+   "doi": "10.48550/arXiv.2211.15089",
+   "title": "Continuous diffusion for categorical data",
+   "year": 2022,
+   "citations": 261
+  },
+  {
+   "s2_id": "5c99b2ea5fce5ca2ad8bef47fa06b9de9b523f66",
+   "arxiv_id": "2211.11138",
+   "doi": "10.48550/arXiv.2211.11138",
+   "title": "Diffusion-Based Scene Graph to Image Generation with Masked Contrastive Pre-Training",
+   "year": 2022,
+   "citations": 84
+  },
+  {
+   "s2_id": "bdf4af8311637c681904e71cf50f96fd0026f578",
+   "arxiv_id": "2211.10440",
+   "doi": "10.1109/CVPR52729.2023.00037",
+   "title": "Magic3D: High-Resolution Text-to-3D Content Creation",
+   "year": 2022,
+   "citations": 1804
+  },
+  {
+   "s2_id": "97029b53d0252ea68472423dea33e5aa2316926d",
+   "arxiv_id": "2211.08332",
+   "doi": "10.1109/ICCV51070.2023.00713",
+   "title": "Versatile Diffusion: Text, Images and Variations All in One Diffusion Model",
+   "year": 2022,
+   "citations": 307
+  },
+  {
+   "s2_id": "793939b83e10903f58d8edbb7534963df627a1fe",
+   "arxiv_id": "2211.07600",
+   "doi": "10.1109/CVPR52729.2023.01218",
+   "title": "Latent-NeRF for Shape-Guided Generation of 3D Shapes and Textures",
+   "year": 2022,
+   "citations": 646
+  },
+  {
+   "s2_id": "0231f2aed9a96cb516242fb57f2cb63f5651c4d8",
+   "arxiv_id": "2211.05105",
+   "doi": "10.1109/CVPR52729.2023.02157",
+   "title": "Safe Latent Diffusion: Mitigating Inappropriate Degeneration in Diffusion Models",
+   "year": 2022,
+   "citations": 717
+  },
+  {
+   "s2_id": "3d8a2753649f3c493e2c237b0f4049858e958ae6",
+   "arxiv_id": "2211.00802",
+   "doi": "10.48550/arXiv.2211.00802",
+   "title": "Concrete Score Matching: Generalized Score Matching for Discrete Data",
+   "year": 2022,
+   "citations": 177
+  },
+  {
+   "s2_id": "0b9770a377b3f96cef9f268cee1791d39a0d4893",
+   "arxiv_id": "2210.17432",
+   "doi": "10.48550/arXiv.2210.17432",
+   "title": "SSD-LM: Semi-autoregressive Simplex-based Diffusion Language Model for Text Generation and Modular Control",
+   "year": 2022,
+   "citations": 255
+  },
+  {
+   "s2_id": "522d00e2540df1c4a4c4b7f8da843ffd937f77c4",
+   "arxiv_id": "2210.13695",
+   "doi": "10.1038/s43588-024-00737-x",
+   "title": "Structure-based drug design with equivariant diffusion models",
+   "year": 2022,
+   "citations": 563
+  },
+  {
+   "s2_id": "69144d537f90f214d5b07a7c79121d16afd7da16",
+   "arxiv_id": "2210.08933",
+   "doi": "10.48550/arXiv.2210.08933",
+   "title": "DiffuSeq: Sequence to Sequence Text Generation with Diffusion Models",
+   "year": 2022,
+   "citations": 679
+  },
+  {
+   "s2_id": "23e261a20a315059b4de5492ed071c97a20c12e7",
+   "arxiv_id": "2210.09276",
+   "doi": "10.1109/CVPR52729.2023.00582",
+   "title": "Imagic: Text-Based Real Image Editing with Diffusion Models",
+   "year": 2022,
+   "citations": 1626
+  },
+  {
+   "s2_id": "37355fe82b7a9cf96ead194018b1775eec9af605",
+   "arxiv_id": null,
+   "doi": "10.1101/2022.07.10.499510",
+   "title": "Antigen-Specific Antibody Design and Optimization with Diffusion-Based Generative Models for Protein Structures",
+   "year": 2022,
+   "citations": 356
+  },
+  {
+   "s2_id": "2a29e1bcbed17c588ffbae1fea2af3baaab924b8",
+   "arxiv_id": "2210.07574",
+   "doi": "10.48550/arXiv.2210.07574",
+   "title": "Is synthetic data from generative models ready for image recognition?",
+   "year": 2022,
+   "citations": 470
+  },
+  {
+   "s2_id": "9793e6f3883e5ce5dbb92c0b940df06021ece1ae",
+   "arxiv_id": "2210.06978",
+   "doi": "10.48550/arXiv.2210.06978",
+   "title": "LION: Latent Point Diffusion Models for 3D Shape Generation",
+   "year": 2022,
+   "citations": 792
+  },
+  {
+   "s2_id": "c69361b20ad3d88ad4c5e9e1a3a66d0932f2bc43",
+   "arxiv_id": "2210.05475",
+   "doi": "10.48550/arXiv.2210.05475",
+   "title": "GENIE: Higher-Order Denoising Diffusion Solvers",
+   "year": 2022,
+   "citations": 164
+  },
+  {
+   "s2_id": "625d57bd52c60cd79aa4add6c4420dc2ad3b808a",
+   "arxiv_id": "2210.03142",
+   "doi": "10.1109/CVPR52729.2023.01374",
+   "title": "On Distillation of Guided Diffusion Models",
+   "year": 2022,
+   "citations": 931
+  },
+  {
+   "s2_id": "498ac9b2e494601d20a3d0211c16acf2b7954a54",
+   "arxiv_id": "2210.02303",
+   "doi": "10.48550/arXiv.2210.02303",
+   "title": "Imagen Video: High Definition Video Generation with Diffusion Models",
+   "year": 2022,
+   "citations": 2277
+  },
+  {
+   "s2_id": "bf8d98979f1dfd1df492be21d760d5c0e7f22359",
+   "arxiv_id": "2210.01765",
+   "doi": "10.48550/arXiv.2210.01765",
+   "title": "One Transformer Can Understand Both 2D & 3D Molecular Data",
+   "year": 2022,
+   "citations": 140
+  },
+  {
+   "s2_id": "1e33716e8820b867d5a8aaebab44c2d3135ea4ac",
+   "arxiv_id": "2209.14792",
+   "doi": null,
+   "title": "Make-A-Video: Text-to-Video Generation without Text-Video Data",
+   "year": 2022,
+   "citations": 2327
+  },
+  {
+   "s2_id": "4c94d04afa4309ec2f06bdd0fe3781f91461b362",
+   "arxiv_id": "2209.14988",
+   "doi": "10.48550/arXiv.2209.14988",
+   "title": "DreamFusion: Text-to-3D using 2D Diffusion",
+   "year": 2022,
+   "citations": 4097
+  },
+  {
+   "s2_id": "15736f7c205d961c00378a938daffaacb5a0718d",
+   "arxiv_id": "2209.14916",
+   "doi": "10.48550/arXiv.2209.14916",
+   "title": "Human Motion Diffusion Model",
+   "year": 2022,
+   "citations": 1608
+  },
+  {
+   "s2_id": "fcb1c4999332c3abf5f1bf1d56a08a43349212a4",
+   "arxiv_id": "2209.09733",
+   "doi": "10.1109/ISBI53787.2023.10230638",
+   "title": "Metal Inpainting in CBCT Projections Using Score-based Generative Model",
+   "year": 2022,
+   "citations": 12
+  },
+  {
+   "s2_id": "767d7a843c6ab60b1917127670e575ff7053f6bd",
+   "arxiv_id": "2209.06950",
+   "doi": "10.48550/arXiv.2209.06950",
+   "title": "Lossy Image Compression with Conditional Diffusion Models",
+   "year": 2022,
+   "citations": 283
+  },
+  {
+   "s2_id": "0ef76368047bd5a80204a1a319d85f6df0c16b4e",
+   "arxiv_id": "2209.00865",
+   "doi": "10.48550/arXiv.2209.00865",
+   "title": "Diffusion-based Molecule Generation with Informative Prior Bridges",
+   "year": 2022,
+   "citations": 171
+  },
+  {
+   "s2_id": "c17a983b11381fabb53f28066f76d4b2dc5a6a17",
+   "arxiv_id": "2209.00349",
+   "doi": "10.48550/arXiv.2209.00349",
+   "title": "FLAME: Free-form Language-based Motion Synthesis & Editing",
+   "year": 2022,
+   "citations": 319
+  },
+  {
+   "s2_id": "1bbf99b5bfe9869876ac3bdd2999e16b2632c283",
+   "arxiv_id": "2208.15001",
+   "doi": "10.1109/TPAMI.2024.3355414",
+   "title": "MotionDiffuse: Text-Driven Human Motion Generation With Diffusion Model",
+   "year": 2022,
+   "citations": 1189
+  },
+  {
+   "s2_id": "355e7b4ec396fef5c0ae1e12b0fd2d8130b21dc2",
+   "arxiv_id": "2208.14699",
+   "doi": "10.48550/arXiv.2208.14699",
+   "title": "Let us Build Bridges: Understanding and Extending Diffusion Generative Models",
+   "year": 2022,
+   "citations": 121
+  },
+  {
+   "s2_id": "616c95094f582623ae31926e7f95484b7788df4c",
+   "arxiv_id": "2208.14125",
+   "doi": "10.1109/ISBI53787.2023.10230752",
+   "title": "A Diffusion Model Predicts 3D Shapes from 2D Microscopy Images",
+   "year": 2022,
+   "citations": 55
+  },
+  {
+   "s2_id": "a888dd6d8dd0087fc7d74da8a005922d0923ad2b",
+   "arxiv_id": "2208.13753",
+   "doi": "10.48550/arXiv.2208.13753",
+   "title": "Frido: Feature Pyramid Diffusion for Complex Scene Image Synthesis",
+   "year": 2022,
+   "citations": 125
+  },
+  {
+   "s2_id": "5b19bf6c3f4b25cac96362c98b930cf4b37f6744",
+   "arxiv_id": "2208.12242",
+   "doi": "10.1109/CVPR52729.2023.02155",
+   "title": "DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation",
+   "year": 2022,
+   "citations": 4829
+  },
+  {
+   "s2_id": "17d068e78e6f25e65cb08319b19b58279bb8b214",
+   "arxiv_id": "2208.11970",
+   "doi": "10.48550/arXiv.2208.11970",
+   "title": "Understanding Diffusion Models: A Unified Perspective",
+   "year": 2022,
+   "citations": 572
+  },
+  {
+   "s2_id": "4ca18aa5c9f619f24ecabccdfe87df97a4da288e",
+   "arxiv_id": "2208.09801",
+   "doi": "10.48550/arXiv.2208.09801",
+   "title": "PointDP: Diffusion-driven Purification against Adversarial Attacks on 3D Point Cloud Recognition",
+   "year": 2022,
+   "citations": 34
+  },
+  {
+   "s2_id": "ef7993ab30d0a8afabb4ebab080e471c0d5c743c",
+   "arxiv_id": "2208.09399",
+   "doi": "10.48550/arXiv.2208.09399",
+   "title": "Diffusion-based Time Series Imputation and Forecasting with Structured State Space Models",
+   "year": 2022,
+   "citations": 373
+  },
+  {
+   "s2_id": "525f459f369032e2f2fa3eb1d60da34ab99191bc",
+   "arxiv_id": "2208.09392",
+   "doi": "10.48550/arXiv.2208.09392",
+   "title": "Cold Diffusion: Inverting Arbitrary Image Transforms Without Noise",
+   "year": 2022,
+   "citations": 506
+  },
+  {
+   "s2_id": "fdcd785502144fdee49e4169212962cfd3de4818",
+   "arxiv_id": "2208.08664",
+   "doi": "10.48550/arXiv.2208.08664",
+   "title": "Enhancing Diffusion-Based Image Synthesis with Robust Classifier Guidance",
+   "year": 2022,
+   "citations": 54
+  },
+  {
+   "s2_id": "c6f47df5eb5353433ee2c26be422f3394ff04277",
+   "arxiv_id": "2208.07949",
+   "doi": "10.48550/arXiv.2208.07949",
+   "title": "Riemannian Diffusion Models",
+   "year": 2022,
+   "citations": 165
+  },
+  {
+   "s2_id": "a815b0a955db2163617baf308020c3d770da099d",
+   "arxiv_id": "2208.07791",
+   "doi": "10.48550/arXiv.2208.07791",
+   "title": "Your ViT is Secretly a Hybrid Discriminative-Generative Diffusion Model",
+   "year": 2022,
+   "citations": 72
+  },
+  {
+   "s2_id": "de83854962abf6d36969957976cc2f26df1f9718",
+   "arxiv_id": "2208.07131",
+   "doi": "10.48550/arXiv.2208.07131",
+   "title": "Applying Regularized Schrödinger-Bridge-Based Stochastic Process in Generative Modeling",
+   "year": 2022,
+   "citations": 10
+  },
+  {
+   "s2_id": "a845a950b5ef6a0aaeb88b18f46b9704f1a74ab1",
+   "arxiv_id": "2208.05481",
+   "doi": "10.1109/TMI.2024.3351702",
+   "title": "High-Frequency Space Diffusion Model for Accelerated MRI",
+   "year": 2022,
+   "citations": 112
+  },
+  {
+   "s2_id": "b64537bdf7a103aa01972ba06ea24a9c08f7cd74",
+   "arxiv_id": "2208.04202",
+   "doi": "10.48550/arXiv.2208.04202",
+   "title": "Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning",
+   "year": 2022,
+   "citations": 592
+  },
+  {
+   "s2_id": "af9f365ed86614c800f082bd8eb14be76072ad16",
+   "arxiv_id": "2207.12598",
+   "doi": "10.48550/arXiv.2207.12598",
+   "title": "Classifier-Free Diffusion Guidance",
+   "year": 2022,
+   "citations": 8111
+  },
+  {
+   "s2_id": "c036f75da24ba64a583e0b6d41c5b792347bffa6",
+   "arxiv_id": "2207.09983",
+   "doi": "10.1109/TASLP.2023.3268730",
+   "title": "Diffsound: Discrete Diffusion Model for Text-to-Sound Generation",
+   "year": 2022,
+   "citations": 454
+  },
+  {
+   "s2_id": "f9583f36414287bd4b7f34a9b178aa9cc3cd471a",
+   "arxiv_id": "2207.08208",
+   "doi": "10.1109/TMI.2023.3290149",
+   "title": "Unsupervised Medical Image Translation With Adversarial Diffusion Models",
+   "year": 2022,
+   "citations": 590
+  },
+  {
+   "s2_id": "952f953ef4fcf8ededb4d3f0f59d710d6c049964",
+   "arxiv_id": "2207.08089",
+   "doi": "10.48550/arXiv.2207.08089",
+   "title": "Threat Model-Agnostic Adversarial Defense using Diffusion Models",
+   "year": 2022,
+   "citations": 41
+  },
+  {
+   "s2_id": "dd7b8d097cf6ee0d42d200b2019912af582b31dd",
+   "arxiv_id": "2207.06635",
+   "doi": "10.48550/arXiv.2207.06635",
+   "title": "EGSDE: Unpaired Image-to-Image Translation via Energy-Guided Stochastic Differential Equations",
+   "year": 2022,
+   "citations": 290
+  },
+  {
+   "s2_id": "6fc1c18418a74b4ed46e00ee5f70e46c8ddc8460",
+   "arxiv_id": "2207.06389",
+   "doi": "10.1145/3503161.3547855",
+   "title": "ProDiff: Progressive Fast Diffusion Model for High-Quality Text-to-Speech",
+   "year": 2022,
+   "citations": 266
+  },
+  {
+   "s2_id": "f1409ad3eb093888cd69b103adbeea574649467e",
+   "arxiv_id": "2207.05876",
+   "doi": "10.1016/j.media.2023.102872",
+   "title": "Adaptive Diffusion Priors for Accelerated MRI Reconstruction",
+   "year": 2022,
+   "citations": 311
+  },
+  {
+   "s2_id": "30438276aefb976dd2ce0f26df345f315f2dfc14",
+   "arxiv_id": "2207.04316",
+   "doi": "10.48550/arXiv.2207.04316",
+   "title": "Improving Diffusion Model Efficiency Through Patching",
+   "year": 2022,
+   "citations": 23
+  },
+  {
+   "s2_id": "5645dfeae81d6d5bc7c5648267837e1e0696100d",
+   "arxiv_id": "2206.13602",
+   "doi": "10.48550/arXiv.2206.13602",
+   "title": "Molecular Geometry Pretraining with SE(3)-Invariant Denoising Distance Matching",
+   "year": 2022,
+   "citations": 114
+  },
+  {
+   "s2_id": "0bff4af924788d9779041513b6894385eac51ffd",
+   "arxiv_id": "2206.09426",
+   "doi": "10.48550/arXiv.2206.09426",
+   "title": "ADBench: Anomaly Detection Benchmark",
+   "year": 2022,
+   "citations": 568
+  },
+  {
+   "s2_id": "44b3fb61bec49f5e4d8a3b81ddc6082aedd771fe",
+   "arxiv_id": "2206.09012",
+   "doi": "10.52202/068431-1070",
+   "title": "Diffusion models as plug-and-play priors",
+   "year": 2022,
+   "citations": 337
+  },
+  {
+   "s2_id": "10acfe3d1e014678e9ee8426eb4c7f60909a2c5c",
+   "arxiv_id": "2206.08265",
+   "doi": "10.48550/arXiv.2206.08265",
+   "title": "Maximum Likelihood Training for Score-Based Diffusion ODEs by High-Order Denoising Score Matching",
+   "year": 2022,
+   "citations": 124
+  },
+  {
+   "s2_id": "dac3a172b504f4e33c029655e9befb3386e5f63a",
+   "arxiv_id": "2206.07682",
+   "doi": "10.48550/arXiv.2206.07682",
+   "title": "Emergent Abilities of Large Language Models",
+   "year": 2022,
+   "citations": 4071
+  },
+  {
+   "s2_id": "3dfacece8dd1efe41b96b762b6be4a016467f136",
+   "arxiv_id": "2206.07275",
+   "doi": "10.48550/arXiv.2206.07275",
+   "title": "CARD: Classification and Regression Diffusion Models",
+   "year": 2022,
+   "citations": 201
+  },
+  {
+   "s2_id": "5a826383a109aa971fddc200f563121ed615e00e",
+   "arxiv_id": "2206.05895",
+   "doi": "10.48550/arXiv.2206.05895",
+   "title": "Latent Diffusion Energy-Based Model for Interpretable Text Modeling",
+   "year": 2022,
+   "citations": 107
+  },
+  {
+   "s2_id": "670bab7b71be5e432b0dc60f406a6115cf6c0633",
+   "arxiv_id": "2206.05564",
+   "doi": "10.48550/arXiv.2206.05564",
+   "title": "gDDIM: Generalized denoising diffusion implicit models",
+   "year": 2022,
+   "citations": 181
+  },
+  {
+   "s2_id": "869a562216d3079876c3daa1ac1cd68f21cbd983",
+   "arxiv_id": "2206.05173",
+   "doi": "10.3390/e25040633",
+   "title": "How Much Is Enough? A Study on Diffusion Times in Score-Based Generative Models",
+   "year": 2022,
+   "citations": 62
+  },
+  {
+   "s2_id": "a4754e9045a4dfd8aba54df0cb847ddc0eb6965a",
+   "arxiv_id": "2206.04119",
+   "doi": "10.48550/arXiv.2206.04119",
+   "title": "Diffusion probabilistic modeling of protein backbones in 3D for the motif-scaffolding problem",
+   "year": 2022,
+   "citations": 377
+  },
+  {
+   "s2_id": "425e568c1b4e42f79734cbb0b1444097db857246",
+   "arxiv_id": "2206.07632",
+   "doi": "10.48550/arXiv.2206.07632",
+   "title": "Exploring Chemical Space with Score-based Out-of-distribution Generation",
+   "year": 2022,
+   "citations": 146
+  },
+  {
+   "s2_id": "9c3ceae3cf605f934cc5f04a44feae23b5252faa",
+   "arxiv_id": "2206.02262",
+   "doi": "10.48550/arXiv.2206.02262",
+   "title": "Diffusion-GAN: Training GANs with Diffusion",
+   "year": 2022,
+   "citations": 378
+  },
+  {
+   "s2_id": "e806518c6eac26e978e10d358e717033022d514d",
+   "arxiv_id": "2206.02246",
+   "doi": "10.48550/arXiv.2206.02246",
+   "title": "Zero-Shot Voice Conditioning for Denoising Diffusion TTS Models",
+   "year": 2022,
+   "citations": 33
+  },
+  {
+   "s2_id": "4530c25da949bb2185c50663158ef19d52e3c6b5",
+   "arxiv_id": "2206.00927",
+   "doi": "10.48550/arXiv.2206.00927",
+   "title": "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps",
+   "year": 2022,
+   "citations": 2844
+  },
+  {
+   "s2_id": "2f4c451922e227cbbd4f090b74298445bbd900d0",
+   "arxiv_id": "2206.00364",
+   "doi": "10.48550/arXiv.2206.00364",
+   "title": "Elucidating the Design Space of Diffusion-Based Generative Models",
+   "year": 2022,
+   "citations": 4385
+  },
+  {
+   "s2_id": "20f6fce7726e7b3ab4ca45ef40d92b79f093f825",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPRW56347.2022.00080",
+   "title": "AnoDDPM: Anomaly Detection with Denoising Diffusion Probabilistic Models using Simplex Noise",
+   "year": 2022,
+   "citations": 573
+  },
+  {
+   "s2_id": "d0c5fea7fa6d98e026583450c01ec745673ba230",
+   "arxiv_id": "2206.01729",
+   "doi": "10.48550/arXiv.2206.01729",
+   "title": "Torsional Diffusion for Molecular Conformer Generation",
+   "year": 2022,
+   "citations": 440
+  },
+  {
+   "s2_id": "4d42859c7cb7a3ca8728f36c373c801789af2292",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPRW56347.2022.00462",
+   "title": "Denoising Pretraining for Semantic Segmentation",
+   "year": 2022,
+   "citations": 152
+  },
+  {
+   "s2_id": "082aa5c92202719a5740c8e2edee65cc4bf3ccfa",
+   "arxiv_id": "2206.00133",
+   "doi": "10.48550/arXiv.2206.00133",
+   "title": "Pre-training via Denoising for Molecular Property Prediction",
+   "year": 2022,
+   "citations": 181
+  },
+  {
+   "s2_id": "5eefe31c1494c34446363d223adb2993ae0cfb55",
+   "arxiv_id": "2205.15746",
+   "doi": "10.48550/arXiv.2205.15746",
+   "title": "Omni-Granular Ego-Semantic Propagation for Self-Supervised Graph Representation Learning",
+   "year": 2022,
+   "citations": 12
+  },
+  {
+   "s2_id": "254e21a16df4a45899e6fd5e1fab9202c3491e4c",
+   "arxiv_id": "2205.14969",
+   "doi": "10.48550/arXiv.2205.14969",
+   "title": "Guided Diffusion Model for Adversarial Purification",
+   "year": 2022,
+   "citations": 140
+  },
+  {
+   "s2_id": "e9b9a47cd81c66603c827f0f2bc4fba0d9ae77c4",
+   "arxiv_id": "2205.14987",
+   "doi": "10.48550/arXiv.2205.14987",
+   "title": "A Continuous Time Framework for Discrete Denoising Models",
+   "year": 2022,
+   "citations": 562
+  },
+  {
+   "s2_id": "764c9b5da16278cbbb903743b6dc110d2ad4a5e5",
+   "arxiv_id": "2205.15370",
+   "doi": "10.48550/arXiv.2205.15370",
+   "title": "Guided-TTS 2: A Diffusion Model for High-quality Adaptive Text-to-Speech with Untranscribed Data",
+   "year": 2022,
+   "citations": 67
+  },
+  {
+   "s2_id": "1386b8a11929cf02da291c56aca353e33bbc22ed",
+   "arxiv_id": "2205.14217",
+   "doi": "10.48550/arXiv.2205.14217",
+   "title": "Diffusion-LM Improves Controllable Text Generation",
+   "year": 2022,
+   "citations": 1710
+  },
+  {
+   "s2_id": "c4a8cba9599809f1ace6ca22c7ad92ead91cf5a4",
+   "arxiv_id": "2205.13699",
+   "doi": "10.48550/arXiv.2205.13699",
+   "title": "Maximum Likelihood Training of Implicit Nonlinear Diffusion Models",
+   "year": 2022,
+   "citations": 64
+  },
+  {
+   "s2_id": "8bfb1b701c801fc8fa470379c4a86341a9ea36e0",
+   "arxiv_id": "2205.15019",
+   "doi": "10.48550/arXiv.2205.15019",
+   "title": "Protein Structure and Sequence Generation with Equivariant Denoising Diffusion Probabilistic Models",
+   "year": 2022,
+   "citations": 216
+  },
+  {
+   "s2_id": "77ee8ee73f146043e888574638adfc3fb05dbf7f",
+   "arxiv_id": "2205.12524",
+   "doi": "10.48550/arXiv.2205.12524",
+   "title": "Accelerating Diffusion Models via Early Stop of the Diffusion Process",
+   "year": 2022,
+   "citations": 146
+  },
+  {
+   "s2_id": "f8d56373df3023f36af2a0c45cd371bf9fe924a8",
+   "arxiv_id": "2205.12952",
+   "doi": "10.48550/arXiv.2205.12952",
+   "title": "Pretraining is All You Need for Image-to-Image Translation",
+   "year": 2022,
+   "citations": 222
+  },
+  {
+   "s2_id": "8299db3c4c58f0962e2cd6ebb5319cbed621e9dd",
+   "arxiv_id": "2205.11495",
+   "doi": "10.48550/arXiv.2205.11495",
+   "title": "Flexible Diffusion Modeling of Long Videos",
+   "year": 2022,
+   "citations": 396
+  },
+  {
+   "s2_id": "9695824d7a01fad57ba9c01d7d76a519d78d65e7",
+   "arxiv_id": "2205.11487",
+   "doi": "10.48550/arXiv.2205.11487",
+   "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+   "year": 2022,
+   "citations": 9408
+  },
+  {
+   "s2_id": "868f052bf099692d4d188675488b21dce35fdd07",
+   "arxiv_id": "2205.11423",
+   "doi": "10.48550/arXiv.2205.11423",
+   "title": "Decoder Denoising Pretraining for Semantic Segmentation",
+   "year": 2022,
+   "citations": 28
+  },
+  {
+   "s2_id": "3ebdd3db0dd91069fa0cd31cbf8308b60b1b565e",
+   "arxiv_id": "2205.09991",
+   "doi": "10.48550/arXiv.2205.09991",
+   "title": "Planning with Diffusion for Flexible Behavior Synthesis",
+   "year": 2022,
+   "citations": 1624
+  },
+  {
+   "s2_id": "9b41d745fe3a76443bd0420bc5f2df28be2bd65f",
+   "arxiv_id": "2205.07460",
+   "doi": "10.48550/arXiv.2205.07460",
+   "title": "Diffusion Models for Adversarial Purification",
+   "year": 2022,
+   "citations": 832
+  },
+  {
+   "s2_id": "ecd7332cd3d34220a8cf01c30385da123c61dff0",
+   "arxiv_id": "2205.07249",
+   "doi": "10.48550/arXiv.2205.07249",
+   "title": "Pocket2Mol: Efficient Molecular Sampling Based on 3D Protein Pockets",
+   "year": 2022,
+   "citations": 374
+  },
+  {
+   "s2_id": "ebb4fb76395d0099fbc5f55d36ea3c4d95d31f1d",
+   "arxiv_id": "2205.04321",
+   "doi": "10.48550/arXiv.2205.04321",
+   "title": "Evaluating the Fairness Impact of Differentially Private Synthetic Data",
+   "year": 2022,
+   "citations": 18
+  },
+  {
+   "s2_id": "a26a7a74f1e5fd562be95c3611a0680759fbdf84",
+   "arxiv_id": "2205.01917",
+   "doi": "10.48550/arXiv.2205.01917",
+   "title": "CoCa: Contrastive Captioners are Image-Text Foundation Models",
+   "year": 2022,
+   "citations": 1935
+  },
+  {
+   "s2_id": "80ef57aeefb2f34ee4d2b739a3810871debcdbe9",
+   "arxiv_id": "2205.01490",
+   "doi": "10.1007/978-3-031-20050-2_17",
+   "title": "Subspace Diffusion Generative Models",
+   "year": 2022,
+   "citations": 96
+  },
+  {
+   "s2_id": "13a0d8bb38f739990c8cd65a44061c6534f17221",
+   "arxiv_id": "2205.01068",
+   "doi": null,
+   "title": "OPT: Open Pre-trained Transformer Language Models",
+   "year": 2022,
+   "citations": 5236
+  },
+  {
+   "s2_id": "6651ff3d8c89a3cddfeef0c5d03ac4cb121758e3",
+   "arxiv_id": "2204.13902",
+   "doi": "10.48550/arXiv.2204.13902",
+   "title": "Fast Sampling of Diffusion Models with Exponential Integrator",
+   "year": 2022,
+   "citations": 693
+  },
+  {
+   "s2_id": "6979ce65b9f657672cd3a0b9217ead51511c1838",
+   "arxiv_id": "2204.08583",
+   "doi": "10.48550/arXiv.2204.08583",
+   "title": "VQGAN-CLIP: Open Domain Image Generation and Editing with Natural Language Guidance",
+   "year": 2022,
+   "citations": 495
+  },
+  {
+   "s2_id": "c57293882b2561e1ba03017902df9fc2f289dea2",
+   "arxiv_id": "2204.06125",
+   "doi": "10.48550/arXiv.2204.06125",
+   "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+   "year": 2022,
+   "citations": 9827
+  },
+  {
+   "s2_id": "3b2a675bb617ae1a920e8e29d535cdf27826e999",
+   "arxiv_id": "2204.03458",
+   "doi": "10.48550/arXiv.2204.03458",
+   "title": "Video Diffusion Models",
+   "year": 2022,
+   "citations": 3193
+  },
+  {
+   "s2_id": "094ff971d6a8b8ff870946c9b3ce5aa173617bfb",
+   "arxiv_id": "2204.02311",
+   "doi": null,
+   "title": "PaLM: Scaling Language Modeling with Pathways",
+   "year": 2022,
+   "citations": 8727
+  },
+  {
+   "s2_id": "aa112036fb83fe4590bf36c2a7a752dbe25a9e7c",
+   "arxiv_id": "2203.17003",
+   "doi": "10.48550/arXiv.2203.17003",
+   "title": "Equivariant Diffusion for Molecule Generation in 3D",
+   "year": 2022,
+   "citations": 1111
+  },
+  {
+   "s2_id": "741decb682ceccec1d06e53e6bc65b159d4e80f1",
+   "arxiv_id": "2203.17260",
+   "doi": "10.1109/CVPR52688.2022.01120",
+   "title": "Generating High Fidelity Data from Low-density Regions using Diffusion Models",
+   "year": 2022,
+   "citations": 101
+  },
+  {
+   "s2_id": "2b009e12a42efe77b8daeffd218b912fd23c19aa",
+   "arxiv_id": "2203.12621",
+   "doi": "10.1109/TMI.2022.3220681",
+   "title": "MR Image Denoising and Super-Resolution Using Regularized Reverse Diffusion",
+   "year": 2022,
+   "citations": 190
+  },
+  {
+   "s2_id": "1641774b55a471a23eb31b722ee05c2e032fec7a",
+   "arxiv_id": "2203.09481",
+   "doi": "10.3390/e25101469",
+   "title": "Diffusion Probabilistic Modeling for Video Generation",
+   "year": 2022,
+   "citations": 344
+  },
+  {
+   "s2_id": "be60e95fabbe3469d1ec3556c8a8c3efca56b7c8",
+   "arxiv_id": "2203.04292",
+   "doi": "10.48550/arXiv.2203.04292",
+   "title": "Towards performant and reliable undersampled MR reconstruction via diffusion model sampling",
+   "year": 2022,
+   "citations": 145
+  },
+  {
+   "s2_id": "c871d2dc802d276608a6734637f8bc9e6da0d837",
+   "arxiv_id": "2203.02923",
+   "doi": "10.48550/arXiv.2203.02923",
+   "title": "GeoDiff: a Geometric Diffusion Model for Molecular Conformation Generation",
+   "year": 2022,
+   "citations": 807
+  },
+  {
+   "s2_id": "469e9b5c3a9a978c27dd902e18a2dc1a6721a6a9",
+   "arxiv_id": "2203.03623",
+   "doi": "10.48550/arXiv.2203.03623",
+   "title": "Measurement-conditioned Denoising Diffusion Probabilistic Model for Under-sampled Medical Image Reconstruction",
+   "year": 2022,
+   "citations": 146
+  },
+  {
+   "s2_id": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+   "arxiv_id": "2203.02155",
+   "doi": "10.52202/068431-2011",
+   "title": "Training language models to follow instructions with human feedback",
+   "year": 2022,
+   "citations": 26553
+  },
+  {
+   "s2_id": "ab7c0f8d69f81c44716a7bc33fa1e49e2981fc04",
+   "arxiv_id": "2202.13460",
+   "doi": "10.48550/arXiv.2202.13460",
+   "title": "Conditional Simulation Using Diffusion Schrödinger Bridges",
+   "year": 2022,
+   "citations": 84
+  },
+  {
+   "s2_id": "ef4741b12cb8f01bcc68708c8cffcdc4237383f7",
+   "arxiv_id": "2202.10571",
+   "doi": "10.48550/arXiv.2202.10571",
+   "title": "Generating Videos with Dynamics-aware Implicit Generative Adversarial Networks",
+   "year": 2022,
+   "citations": 245
+  },
+  {
+   "s2_id": "82482585e94192b4e9913727e461f89cd08e9725",
+   "arxiv_id": "2202.09778",
+   "doi": "10.48550/arXiv.2202.09778",
+   "title": "Pseudo Numerical Methods for Diffusion Models on Manifolds",
+   "year": 2022,
+   "citations": 975
+  },
+  {
+   "s2_id": "55b717812e5d1c4eb80b621732c357399357f9bf",
+   "arxiv_id": "2202.09671",
+   "doi": "10.48550/arXiv.2202.09671",
+   "title": "Truncated Diffusion Probabilistic Models",
+   "year": 2022,
+   "citations": 59
+  },
+  {
+   "s2_id": "04248a087a834af24bfe001c9fc9ea28dab63c26",
+   "arxiv_id": "2202.10936",
+   "doi": "10.48550/arXiv.2202.10936",
+   "title": "A Survey of Vision-Language Pre-Trained Models",
+   "year": 2022,
+   "citations": 294
+  },
+  {
+   "s2_id": "7e839c2667479d91e21e84583c27257dc7dc1a36",
+   "arxiv_id": "2202.05830",
+   "doi": "10.48550/arXiv.2202.05830",
+   "title": "Learning Fast Samplers for Diffusion Models by Differentiating Through Sample Quality",
+   "year": 2022,
+   "citations": 252
+  },
+  {
+   "s2_id": "3bc63b8ebe8195525e7a6a2c06fe129814789928",
+   "arxiv_id": "2202.04770",
+   "doi": null,
+   "title": "Unsupervised Time-Series Representation Learning with Iterative Bilinear Temporal-Spectral Fusion",
+   "year": 2022,
+   "citations": 185
+  },
+  {
+   "s2_id": "7c597874535c1537d7ddff3b3723015b4dc79d30",
+   "arxiv_id": "2202.04200",
+   "doi": "10.1109/CVPR52688.2022.01103",
+   "title": "MaskGIT: Masked Generative Image Transformer",
+   "year": 2022,
+   "citations": 1446
+  },
+  {
+   "s2_id": "7d2ff802094eb24bed1faa363a8d07947905be3e",
+   "arxiv_id": "2202.02763",
+   "doi": "10.48550/arXiv.2202.02763",
+   "title": "Riemannian Score-Based Generative Modeling",
+   "year": 2022,
+   "citations": 335
+  },
+  {
+   "s2_id": "3312af738432a817e0d3d913dca87d7445a85696",
+   "arxiv_id": "2202.02514",
+   "doi": "10.48550/arXiv.2202.02514",
+   "title": "Score-based Generative Modeling of Graphs via the System of Stochastic Differential Equations",
+   "year": 2022,
+   "citations": 451
+  },
+  {
+   "s2_id": "4980a95f1b4010b40168e5abddf2d72563b545e5",
+   "arxiv_id": "2201.12519",
+   "doi": "10.48550/arXiv.2201.12519",
+   "title": "ItôWave: Itô Stochastic Differential Equation is all You Need for Wave Generation",
+   "year": 2022,
+   "citations": 10
+  },
+  {
+   "s2_id": "a3b42a83669998f65df60d7c065a70d07ca95e99",
+   "arxiv_id": "2201.12086",
+   "doi": "10.48550/arXiv.2201.12086",
+   "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+   "year": 2022,
+   "citations": 7847
+  },
+  {
+   "s2_id": "3d3c5fcbc40aadccceda58d3d9c5cd00588ea0b7",
+   "arxiv_id": "2201.11793",
+   "doi": "10.48550/arXiv.2201.11793",
+   "title": "Denoising Diffusion Restoration Models",
+   "year": 2022,
+   "citations": 1546
+  },
+  {
+   "s2_id": "1e91fa21b890a8f5d615578f4ddf46c3cb394691",
+   "arxiv_id": "2201.09865",
+   "doi": "10.1109/CVPR52688.2022.01117",
+   "title": "RePaint: Inpainting using Denoising Diffusion Probabilistic Models",
+   "year": 2022,
+   "citations": 2493
+  },
+  {
+   "s2_id": "9b7b218b0f4e14f97260b6192add37da5e9ae2c5",
+   "arxiv_id": "2201.06503",
+   "doi": "10.48550/arXiv.2201.06503",
+   "title": "Analytic-DPM: an Analytic Estimate of the Optimal Reverse Variance in Diffusion Probabilistic Models",
+   "year": 2022,
+   "citations": 443
+  },
+  {
+   "s2_id": "ef3b15260a610473c95662f5df2c195ac19f64d6",
+   "arxiv_id": "2201.01293",
+   "doi": "10.1109/IGARSS46834.2022.9883686",
+   "title": "A Transformer-Based Siamese Network for Change Detection",
+   "year": 2022,
+   "citations": 1262
+  },
+  {
+   "s2_id": "f58acfeb022ba15282ec5fc047c98010311fa9da",
+   "arxiv_id": "2112.10752",
+   "doi": "10.1109/CVPR52688.2022.01042",
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "year": 2021,
+   "citations": 29874
+  },
+  {
+   "s2_id": "7002ae048e4b8c9133a55428441e8066070995cb",
+   "arxiv_id": "2112.10741",
+   "doi": "10.48550/arXiv.2112.10741",
+   "title": "GLIDE: Towards Photorealistic Image Generation and Editing with Text-Guided Diffusion Models",
+   "year": 2021,
+   "citations": 5261
+  },
+  {
+   "s2_id": "4f73a26f7c2c942d7f1b8267e1307d6f5207613b",
+   "arxiv_id": "2112.07804",
+   "doi": "10.48550/arXiv.2112.07804",
+   "title": "Tackling the Generative Learning Trilemma with Denoising Diffusion GANs",
+   "year": 2021,
+   "citations": 840
+  },
+  {
+   "s2_id": "a28cdccba07dbf977795e15ff2c9b7ec80dac050",
+   "arxiv_id": "2112.07068",
+   "doi": "10.48550/arXiv.2112.07068",
+   "title": "Score-Based Generative Modeling with Critically-Damped Langevin Diffusion",
+   "year": 2021,
+   "citations": 302
+  },
+  {
+   "s2_id": "97de17fb7281032d3a14489bf268940503c97472",
+   "arxiv_id": "2112.06749",
+   "doi": "10.48550/arXiv.2112.06749",
+   "title": "Step-unrolled Denoising Autoencoders for Text Generation",
+   "year": 2021,
+   "citations": 163
+  },
+  {
+   "s2_id": "96ba3947d48f5d6866556aa043ebbeaaf20e7759",
+   "arxiv_id": "2112.05146",
+   "doi": "10.1109/CVPR52688.2022.01209",
+   "title": "Come-Closer-Diffuse-Faster: Accelerating Conditional Diffusion Models for Inverse Problems through Stochastic Contraction",
+   "year": 2021,
+   "citations": 500
+  },
+  {
+   "s2_id": "c940509c5b1ee8db9e4ce70254726719b8d56c54",
+   "arxiv_id": "2112.03530",
+   "doi": "10.48550/arXiv.2112.03530",
+   "title": "A Conditional Point Diffusion-Refinement Paradigm for 3D Point Cloud Completion",
+   "year": 2021,
+   "citations": 171
+  },
+  {
+   "s2_id": "42f2271cebb7f272b0066c1f22d33381f139ee68",
+   "arxiv_id": "2112.03126",
+   "doi": "10.48550/arXiv.2112.03126",
+   "title": "Label-Efficient Semantic Segmentation with Diffusion Models",
+   "year": 2021,
+   "citations": 768
+  },
+  {
+   "s2_id": "9eeb5f7c36654dff1dc93adb7150e7bab52cd3e2",
+   "arxiv_id": "2112.02475",
+   "doi": "10.1109/CVPR52688.2022.01581",
+   "title": "Deblurring via Stochastic Refinement",
+   "year": 2021,
+   "citations": 419
+  },
+  {
+   "s2_id": "1c1cc65908dd5ca3d0103d650de896e053e0e7d7",
+   "arxiv_id": "2112.00390",
+   "doi": "10.48550/arXiv.2112.00390",
+   "title": "SegDiff: Image Segmentation with Diffusion Probabilistic Models",
+   "year": 2021,
+   "citations": 472
+  },
+  {
+   "s2_id": "b582edb16f5425642767cb6c26839111f867f4dc",
+   "arxiv_id": "2111.15640",
+   "doi": "10.1109/CVPR52688.2022.01036",
+   "title": "Diffusion Autoencoders: Toward a Meaningful and Decodable Representation",
+   "year": 2021,
+   "citations": 679
+  },
+  {
+   "s2_id": "414e554d281d529401c873cb9c97186365ec5dd8",
+   "arxiv_id": "2111.14822",
+   "doi": "10.1109/CVPR52688.2022.01043",
+   "title": "Vector Quantized Diffusion Model for Text-to-Image Synthesis",
+   "year": 2021,
+   "citations": 1183
+  },
+  {
+   "s2_id": "88e8801e4daf404d3d40f1648ef29faeb8e6d58a",
+   "arxiv_id": "2111.14818",
+   "doi": "10.1109/CVPR52688.2022.01767",
+   "title": "Blended Diffusion for Text-driven Editing of Natural Images",
+   "year": 2021,
+   "citations": 1399
+  },
+  {
+   "s2_id": "35356feaaf1a739a7db2b76f32e3e5a71ec74eb5",
+   "arxiv_id": "2111.13606",
+   "doi": "10.48550/arXiv.2111.13606",
+   "title": "Conditional Image Generation with Score-Based Diffusion Models",
+   "year": 2021,
+   "citations": 305
+  },
+  {
+   "s2_id": "21ec90872abd986c12afe39bebe807732ffa70c9",
+   "arxiv_id": "2111.11432",
+   "doi": "10.48550/arXiv.2111.11432",
+   "title": "Florence: A New Foundation Model for Computer Vision",
+   "year": 2021,
+   "citations": 1188
+  },
+  {
+   "s2_id": "49f6dbf4ead6a8a3d26f9cf218a654f2f3d1d896",
+   "arxiv_id": "2111.08005",
+   "doi": "10.48550/arXiv.2111.08005",
+   "title": "Solving Inverse Problems in Medical Imaging with Score-Based Generative Models",
+   "year": 2021,
+   "citations": 854
+  },
+  {
+   "s2_id": "9b8515947b91600137e1400ac3f941ed53931ab5",
+   "arxiv_id": "2111.07243",
+   "doi": "10.48550/arXiv.2111.07243",
+   "title": "Simulating Diffusion Bridges with Score Matching",
+   "year": 2021,
+   "citations": 70
+  },
+  {
+   "s2_id": "37c9c4e7648f639c0b36f150fc6c6c90b3682f4a",
+   "arxiv_id": "2111.05826",
+   "doi": "10.1145/3528233.3530757",
+   "title": "Palette: Image-to-Image Diffusion Models",
+   "year": 2021,
+   "citations": 2556
+  },
+  {
+   "s2_id": "48078a161e14d42bb122eee2b621e6973b6e0473",
+   "arxiv_id": "2111.04726",
+   "doi": "10.48550/arXiv.2111.04726",
+   "title": "Estimating High Order Gradients of the Data Distribution by Denoising",
+   "year": 2021,
+   "citations": 93
+  },
+  {
+   "s2_id": "af4d0b59aba23effec13bed5f6fa7a40b43a71ce",
+   "arxiv_id": "2111.00396",
+   "doi": "10.48550/arXiv.2111.00396",
+   "title": "Efficiently Modeling Long Sequences with Structured State Spaces",
+   "year": 2021,
+   "citations": 4913
+  },
+  {
+   "s2_id": "509e166d5e66df10675a0e15063daad518dcc5ad",
+   "arxiv_id": "2110.11291",
+   "doi": "10.48550/arXiv.2110.11291",
+   "title": "Likelihood Training of Schrödinger Bridge using Forward-Backward SDEs Theory",
+   "year": 2021,
+   "citations": 299
+  },
+  {
+   "s2_id": "9c8d46b59e871e18d8d2e1ec1aa9b96d2f3d7342",
+   "arxiv_id": "2110.09468",
+   "doi": "10.48550/arXiv.2110.09468",
+   "title": "Improving Robustness using Generated Data",
+   "year": 2021,
+   "citations": 404
+  },
+  {
+   "s2_id": "bd9446f3b978e4e2b05a7e9b256aedb6d5c42a1b",
+   "arxiv_id": "2110.07579",
+   "doi": "10.48550/arXiv.2110.07579",
+   "title": "Diffusion Normalizing Flow",
+   "year": 2021,
+   "citations": 121
+  },
+  {
+   "s2_id": "f50f877b07d64f116de7bf161cf009d2ebad7d15",
+   "arxiv_id": "2110.06197",
+   "doi": "10.48550/arXiv.2110.06197",
+   "title": "Crystal Diffusion Variational Autoencoder for Periodic Material Generation",
+   "year": 2021,
+   "citations": 542
+  },
+  {
+   "s2_id": "ff85a9d7182063bb71b47ab239d662fd2975c4fc",
+   "arxiv_id": "2110.05243",
+   "doi": "10.48550/arXiv.2110.05243",
+   "title": "Score-based diffusion models for accelerated MRI",
+   "year": 2021,
+   "citations": 655
+  },
+  {
+   "s2_id": "ae08b179c730b05dc651c273ce8d45dcb5124fbe",
+   "arxiv_id": "2110.02584",
+   "doi": "10.48550/arXiv.2110.02584",
+   "title": "EdiTTS: Score-based Editing for Controllable Text-to-Speech",
+   "year": 2021,
+   "citations": 52
+  },
+  {
+   "s2_id": "8f8dedb511c0324d1cb7f9750560109ca9290b5f",
+   "arxiv_id": "2110.02711",
+   "doi": "10.1109/CVPR52688.2022.00246",
+   "title": "DiffusionCLIP: Text-Guided Diffusion Models for Robust Image Manipulation",
+   "year": 2021,
+   "citations": 964
+  },
+  {
+   "s2_id": "599bc7cfe98c2b57ddbe111412203a636da57be0",
+   "arxiv_id": "2110.02037",
+   "doi": "10.48550/arXiv.2110.02037",
+   "title": "Autoregressive Diffusion Models",
+   "year": 2021,
+   "citations": 269
+  },
+  {
+   "s2_id": "6330f74d8606c269cb2a8e06182971c0d90994ca",
+   "arxiv_id": "2110.00473",
+   "doi": "10.48550/arXiv.2110.00473",
+   "title": "Score-Based Generative Classifiers",
+   "year": 2021,
+   "citations": 79
+  },
+  {
+   "s2_id": "cf122c84af8c85e15c3dffaca4069dd455b56a1e",
+   "arxiv_id": "2109.13157",
+   "doi": "10.48550/arXiv.2109.13157",
+   "title": "Visual Anomaly Detection for Images: A Survey",
+   "year": 2021,
+   "citations": 45
+  },
+  {
+   "s2_id": "6296aa7cab06eaf058f7291040b320b5a83c0091",
+   "arxiv_id": "2203.00667",
+   "doi": "10.1109/ICCCNT56998.2023.10306417",
+   "title": "Generative Adversarial Networks",
+   "year": 2021,
+   "citations": 28342
+  },
+  {
+   "s2_id": "76e9e2ec3de437ffb30d8b7b629f7fe3e61de5c2",
+   "arxiv_id": "2108.07258",
+   "doi": "10.48550/arXiv.2108.07258",
+   "title": "On the Opportunities and Risks of Foundation Models",
+   "year": 2021,
+   "citations": 8085
+  },
+  {
+   "s2_id": "f671a09e3e5922e6d38cb77dda8d76d5ceac2a27",
+   "arxiv_id": "2108.01073",
+   "doi": null,
+   "title": "SDEdit: Guided Image Synthesis and Editing with Stochastic Differential Equations",
+   "year": 2021,
+   "citations": 2647
+  },
+  {
+   "s2_id": "979f996f457139e7fe51e6a288bd5e2e550c5199",
+   "arxiv_id": "2107.13136",
+   "doi": "10.1109/TPAMI.2023.3260684",
+   "title": "Insights From Generative Modeling for Neural Video Compression",
+   "year": 2021,
+   "citations": 19
+  },
+  {
+   "s2_id": "bf609444f08d1cc5b44e7e3bc39869575a654cd1",
+   "arxiv_id": "2107.10981",
+   "doi": "10.1109/ICCV48922.2021.00454",
+   "title": "Score-Based Point Cloud Denoising",
+   "year": 2021,
+   "citations": 259
+  },
+  {
+   "s2_id": "5ab818d229b175c673ec8d033aefa917b0c48b86",
+   "arxiv_id": "2107.10072",
+   "doi": "10.48550/arXiv.2107.10072",
+   "title": "Interpreting diffusion score matching using normalizing flow",
+   "year": 2021,
+   "citations": 14
+  },
+  {
+   "s2_id": "dc32a984b651256a8ec282be52310e6bd33d9815",
+   "arxiv_id": null,
+   "doi": "10.1038/s41586-021-03819-2",
+   "title": "Highly accurate protein structure prediction with AlphaFold",
+   "year": 2021,
+   "citations": 41857
+  },
+  {
+   "s2_id": "91b32fc0a23f0af53229fceaae9cce43a0406d2e",
+   "arxiv_id": "2107.03006",
+   "doi": "10.48550/arXiv.2107.03006",
+   "title": "Structured Denoising Diffusion Models in Discrete State-Spaces",
+   "year": 2021,
+   "citations": 2542
+  },
+  {
+   "s2_id": "8982bb695dcebdacbfd079c62cd7acca8a8b48dc",
+   "arxiv_id": "2107.03502",
+   "doi": "10.48550/arXiv.2107.03502",
+   "title": "CSDI: Conditional Score-based Diffusion Models for Probabilistic Time Series Imputation",
+   "year": 2021,
+   "citations": 1410
+  },
+  {
+   "s2_id": "b363cc1fda5aa3d91aa94f5291a7d99fb2527d97",
+   "arxiv_id": "2107.00630",
+   "doi": "10.48550/arXiv.2107.00630",
+   "title": "Variational Diffusion Models",
+   "year": 2021,
+   "citations": 1676
+  },
+  {
+   "s2_id": "8d5e017a1efded971146c2af3d49875a51c04f67",
+   "arxiv_id": "2106.15671",
+   "doi": "10.48550/arXiv.2106.15671",
+   "title": "Diffusion Priors In Variational Autoencoders",
+   "year": 2021,
+   "citations": 36
+  },
+  {
+   "s2_id": "47e0dab08c920b589a9ddd11643c694d47ccd1c4",
+   "arxiv_id": "2106.14112",
+   "doi": "10.48550/arXiv.2106.14112",
+   "title": "Time-Series Representation Learning via Temporal and Contextual Contrasting",
+   "year": 2021,
+   "citations": 981
+  },
+  {
+   "s2_id": "baaf5d042fbb4287991efd858ce70081b044a49d",
+   "arxiv_id": "2106.10121",
+   "doi": "10.48550/arXiv.2106.10121",
+   "title": "ScoreGrad: Multivariate Probabilistic Time Series Forecasting with Continuous Energy-based Generative Models",
+   "year": 2021,
+   "citations": 63
+  },
+  {
+   "s2_id": "16ed895f278a4c7809734d325415d15093f34d10",
+   "arxiv_id": "2106.06041",
+   "doi": "10.48550/arXiv.2106.06041",
+   "title": "Adversarial purification with Score-based generative models",
+   "year": 2021,
+   "citations": 231
+  },
+  {
+   "s2_id": "3f8109dfcca0bf6154ae860f5571fbcc4fc69930",
+   "arxiv_id": "2106.05527",
+   "doi": null,
+   "title": "Soft Truncation: A Universal Training Technique of Score-based Diffusion Model for High Precision Score Estimation",
+   "year": 2021,
+   "citations": 125
+  },
+  {
+   "s2_id": "ad14e11bc97cc2fed0fd344e7cb7d7ce4205bfc6",
+   "arxiv_id": "2106.05931",
+   "doi": "10.48550/arXiv.2106.05931",
+   "title": "Score-based Generative Modeling in Latent Space",
+   "year": 2021,
+   "citations": 936
+  },
+  {
+   "s2_id": "cdc86a4a9cd487eecd722f55da0b004d62e7ffeb",
+   "arxiv_id": "2106.04113",
+   "doi": "10.48550/arXiv.2106.04113",
+   "title": "Self-supervised Graph-level Representation Learning with Local and Global Structure",
+   "year": 2021,
+   "citations": 269
+  },
+  {
+   "s2_id": "cb5323ef22a5a38cfba318abadcadee822ccf8a9",
+   "arxiv_id": "2106.04399",
+   "doi": "10.48550/arXiv.2106.04399",
+   "title": "Flow Network based Generative Models for Non-Iterative Diverse Candidate Generation",
+   "year": 2021,
+   "citations": 611
+  },
+  {
+   "s2_id": "95f5bafba97beb9b4f8c1fe607f04ec28efab7f9",
+   "arxiv_id": "2106.03802",
+   "doi": "10.48550/arXiv.2106.03802",
+   "title": "Learning to Efficiently Sample from Diffusion Probabilistic Models",
+   "year": 2021,
+   "citations": 171
+  },
+  {
+   "s2_id": "63d6a3cc7f2f52c9b4e224bb8b18f17b03f6de1e",
+   "arxiv_id": "2106.02808",
+   "doi": "10.48550/arXiv.2106.02808",
+   "title": "A Variational Perspective on Diffusion-Based Generative Models and Score Matching",
+   "year": 2021,
+   "citations": 249
+  },
+  {
+   "s2_id": "a34d52c39c0a49dbcccbae8ac525365458e04000",
+   "arxiv_id": "2106.02466",
+   "doi": "10.1016/j.knosys.2022.109631",
+   "title": "Graph Barlow Twins: A self-supervised representation learning framework for graphs",
+   "year": 2021,
+   "citations": 194
+  },
+  {
+   "s2_id": "fad8bd00bca79005f89a0b0e2aa13fddc864fe22",
+   "arxiv_id": "2106.01357",
+   "doi": "10.48550/arXiv.2106.01357",
+   "title": "Diffusion Schrödinger Bridge with Applications to Score-Based Generative Modeling",
+   "year": 2021,
+   "citations": 860
+  },
+  {
+   "s2_id": "0f183bcfe65781c06b1a48a6f56e0f3c63e8e4a4",
+   "arxiv_id": "2106.15282",
+   "doi": "10.48550/arXiv.2106.15282",
+   "title": "Cascaded Diffusion Models for High Fidelity Image Generation",
+   "year": 2021,
+   "citations": 1785
+  },
+  {
+   "s2_id": "9d6e6488bb3d1ecd55e8a50b78c2e4cbedf2f437",
+   "arxiv_id": "2105.14257",
+   "doi": null,
+   "title": "Diffusion Based Representation Learning",
+   "year": 2021,
+   "citations": 87
+  },
+  {
+   "s2_id": "dfb90bbc13949bf332683773562eff5c73b2a87b",
+   "arxiv_id": "2105.14080",
+   "doi": "10.48550/arXiv.2105.14080",
+   "title": "Gotta Go Fast When Generating Data with Score-Based Models",
+   "year": 2021,
+   "citations": 276
+  },
+  {
+   "s2_id": "d7a7ebd1565c3795bc2bcdec4334d42a65ad17c5",
+   "arxiv_id": "2105.10311",
+   "doi": "10.48550/arXiv.2105.10311",
+   "title": "Pretrained Language Models for Text Generation: A Survey",
+   "year": 2021,
+   "citations": 213
+  },
+  {
+   "s2_id": "b7e760d2ffafcee5f6853da3f2c37a335c1010e9",
+   "arxiv_id": "2105.07583",
+   "doi": null,
+   "title": "It\\^oTTS and It\\^oWave: Linear Stochastic Differential Equation Is All You Need For Audio Generation",
+   "year": 2021,
+   "citations": 11
+  },
+  {
+   "s2_id": "2e32cde6e080f990873638f2e113767a6a19c824",
+   "arxiv_id": "2105.06337",
+   "doi": "10.48550/arXiv.2105.06337",
+   "title": "Grad-TTS: A Diffusion Probabilistic Model for Text-to-Speech",
+   "year": 2021,
+   "citations": 825
+  },
+  {
+   "s2_id": "64ea8f180d0682e6c18d1eb688afdb2027c02794",
+   "arxiv_id": "2105.05233",
+   "doi": "10.48550/arXiv.2105.05233",
+   "title": "Diffusion Models Beat GANs on Image Synthesis",
+   "year": 2021,
+   "citations": 14096
+  },
+  {
+   "s2_id": "11b4b30b567fe9251852c9a628eda6e0134d3b15",
+   "arxiv_id": "2105.03902",
+   "doi": "10.48550/arXiv.2105.03902",
+   "title": "Learning Gradient Fields for Molecular Conformation Generation",
+   "year": 2021,
+   "citations": 272
+  },
+  {
+   "s2_id": "fe92f3f7ceec008118842d42b578dc25bcba63f9",
+   "arxiv_id": "2105.02446",
+   "doi": "10.1609/aaai.v36i10.21350",
+   "title": "DiffSinger: Singing Voice Synthesis via Shallow Diffusion Mechanism",
+   "year": 2021,
+   "citations": 395
+  },
+  {
+   "s2_id": "d0cefc4621a55540c77e8ade9b8ae1bfeb530f42",
+   "arxiv_id": "2104.14951",
+   "doi": "10.48550/arXiv.2104.14951",
+   "title": "SRDiff: Single Image Super-Resolution with Diffusion Probabilistic Models",
+   "year": 2021,
+   "citations": 964
+  },
+  {
+   "s2_id": "8bcb5534227214b83255f5b9dedbc0d46a44794a",
+   "arxiv_id": "2104.09425",
+   "doi": null,
+   "title": "Robust Learning Meets Generative Models: Can Proxy Distributions Improve Adversarial Robustness?",
+   "year": 2021,
+   "citations": 165
+  },
+  {
+   "s2_id": "bc7e6165b00f0c39d40ca2c7a4eb33fcc0e3200d",
+   "arxiv_id": "2104.07636",
+   "doi": "10.1109/TPAMI.2022.3204461",
+   "title": "Image Super-Resolution via Iterative Refinement",
+   "year": 2021,
+   "citations": 2837
+  },
+  {
+   "s2_id": "b6c4a96e09b9f11e7c70e7f1fbe3f3971b92762d",
+   "arxiv_id": "2104.05218",
+   "doi": "10.18653/v1/2021.naacl-main.276",
+   "title": "FUDGE: Controlled Text Generation With Future Discriminators",
+   "year": 2021,
+   "citations": 555
+  },
+  {
+   "s2_id": "8762a085024dbc3de27999b5a75b8b9f82cafca0",
+   "arxiv_id": "2104.03670",
+   "doi": "10.48550/arXiv.2104.03670",
+   "title": "3D Shape Generation and Completion through Point-Voxel Diffusion",
+   "year": 2021,
+   "citations": 753
+  },
+  {
+   "s2_id": "0649abe307a6d76e3dfd78382aa224b82286ebe8",
+   "arxiv_id": "2103.15089",
+   "doi": "10.48550/arXiv.2103.15089",
+   "title": "Improved Autoregressive Modeling with Distribution Smoothing",
+   "year": 2021,
+   "citations": 24
+  },
+  {
+   "s2_id": "c32fd8ea1b3f2df410410fb18d569dede102c53a",
+   "arxiv_id": "2103.01458",
+   "doi": "10.1109/CVPR46437.2021.00286",
+   "title": "Diffusion Probabilistic Models for 3D Point Cloud Generation",
+   "year": 2021,
+   "citations": 1143
+  },
+  {
+   "s2_id": "6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4",
+   "arxiv_id": "2103.00020",
+   "doi": "10.48550/arXiv.2103.00020",
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "year": 2021,
+   "citations": 62177
+  },
+  {
+   "s2_id": "795a9f6d81a4b9c636c5711dead7786109ada440",
+   "arxiv_id": "2102.12092",
+   "doi": "10.48550/arXiv.2102.12092",
+   "title": "Zero-Shot Text-to-Image Generation",
+   "year": 2021,
+   "citations": 7002
+  },
+  {
+   "s2_id": "de18baa4964804cf471d85a5a090498242d2e79f",
+   "arxiv_id": "2102.09672",
+   "doi": "10.48550/arXiv.2102.09672",
+   "title": "Improved Denoising Diffusion Probabilistic Models",
+   "year": 2021,
+   "citations": 6318
+  },
+  {
+   "s2_id": "1913d3edcc00d0aba097a9df190dd16f6fdfbf0c",
+   "arxiv_id": "2102.05379",
+   "doi": null,
+   "title": "Argmax Flows and Multinomial Diffusion: Learning Categorical Distributions",
+   "year": 2021,
+   "citations": 848
+  },
+  {
+   "s2_id": "2ec659c6699933567a0924053de48359ae0eb00e",
+   "arxiv_id": "2101.12072",
+   "doi": "10.48550/arXiv.2101.12072",
+   "title": "Autoregressive Denoising Diffusion Models for Multivariate Probabilistic Time Series Forecasting",
+   "year": 2021,
+   "citations": 704
+  },
+  {
+   "s2_id": "a251b419223c71345f5ced4ae47da991639fa937",
+   "arxiv_id": "2101.09552",
+   "doi": "10.1109/ICCVW54120.2021.00213",
+   "title": "Stochastic Image Denoising by Sampling from the Posterior Distribution",
+   "year": 2021,
+   "citations": 74
+  },
+  {
+   "s2_id": "9cf6f42806a35fd1d410dbc34d8e8df73a29d094",
+   "arxiv_id": "2101.09258",
+   "doi": null,
+   "title": "Maximum Likelihood Training of Score-Based Diffusion Models",
+   "year": 2021,
+   "citations": 1014
+  },
+  {
+   "s2_id": "6aa6df9c94bf6dd696ef8e58aef326ff75ac9186",
+   "arxiv_id": "2101.03288",
+   "doi": "10.48550/arXiv.2101.03288",
+   "title": "How to Train Your Energy-Based Models",
+   "year": 2021,
+   "citations": 410
+  },
+  {
+   "s2_id": "ba2f73db4e38324f751fbf30f7dde0bf4e7fa520",
+   "arxiv_id": "2101.02388",
+   "doi": "10.48550/arXiv.2101.02388",
+   "title": "Knowledge Distillation in Iterative Generative Models for Improved Sampling Speed",
+   "year": 2021,
+   "citations": 435
+  },
+  {
+   "s2_id": "7d1cd398a9a035ccc2cba2cf79ea79943a758889",
+   "arxiv_id": "2101.02046",
+   "doi": "10.18653/v1/2021.acl-demo.4",
+   "title": "TextBox: A Unified, Modularized, and Extensible Framework for Text Generation",
+   "year": 2021,
+   "citations": 30
+  },
+  {
+   "s2_id": "75400de0e514abd0e98663513d348562772db36d",
+   "arxiv_id": "2012.09841",
+   "doi": "10.1109/CVPR46437.2021.01268",
+   "title": "Taming Transformers for High-Resolution Image Synthesis",
+   "year": 2020,
+   "citations": 4972
+  },
+  {
+   "s2_id": "90695f261c12265fb2694fe89cf390aad029a7dc",
+   "arxiv_id": "2012.08125",
+   "doi": "10.48550/arXiv.2012.08125",
+   "title": "Learning Energy-Based Models by Diffusion Recovery Likelihood",
+   "year": 2020,
+   "citations": 158
+  },
+  {
+   "s2_id": "633e2fbfc0b21e959a244100937c5853afca4853",
+   "arxiv_id": "2011.13456",
+   "doi": "10.48550/arXiv.2011.13456",
+   "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+   "year": 2020,
+   "citations": 13439
+  },
+  {
+   "s2_id": "3e577c9bdc82cb7fed337a74f90bbc4505fdfb69",
+   "arxiv_id": "2011.10650",
+   "doi": "10.48550/arXiv.2011.10650",
+   "title": "Very Deep VAEs Generalize Autoregressive Models and Can Outperform Them on Images",
+   "year": 2020,
+   "citations": 418
+  },
+  {
+   "s2_id": "3443efc855cebd17d1512d1a703b6e9ee2e4da8b",
+   "arxiv_id": "2011.02260",
+   "doi": "10.1145/3535101",
+   "title": "Graph Neural Networks in Recommender Systems: A Survey",
+   "year": 2020,
+   "citations": 2022
+  },
+  {
+   "s2_id": "1f30957b8d4b0b1d45c21c3dbf21e61339a6c354",
+   "arxiv_id": "2010.12810",
+   "doi": "10.48550/arXiv.2010.12810",
+   "title": "Autoregressive Score Matching",
+   "year": 2020,
+   "citations": 17
+  },
+  {
+   "s2_id": "f79ac81de3dd81ea0b5504d13391caaac5e68a85",
+   "arxiv_id": "2010.02502",
+   "doi": "10.48550/arXiv.2010.02502",
+   "title": "Denoising Diffusion Implicit Models",
+   "year": 2020,
+   "citations": 14915
+  },
+  {
+   "s2_id": "34bf13e58c7226d615afead0c0f679432502940e",
+   "arxiv_id": "2009.09761",
+   "doi": "10.48550/arXiv.2009.09761",
+   "title": "DiffWave: A Versatile Diffusion Model for Audio Synthesis",
+   "year": 2020,
+   "citations": 2192
+  },
+  {
+   "s2_id": "44ffbc35b36e7cedcacb4f41fc613cc2eeabdb63",
+   "arxiv_id": "2009.06367",
+   "doi": "10.48550/arXiv.2009.06367",
+   "title": "GeDi: Generative Discriminator Guided Sequence Generation",
+   "year": 2020,
+   "citations": 610
+  },
+  {
+   "s2_id": "bce42bc2e230a63fbe4e12b65ef478a8e896bcd1",
+   "arxiv_id": "2009.05475",
+   "doi": "10.48550/arXiv.2009.05475",
+   "title": "Adversarial score matching and improved sampling for image generation",
+   "year": 2020,
+   "citations": 140
+  },
+  {
+   "s2_id": "a25b9904556e347cc133cf20e4b4c45ba4e4343d",
+   "arxiv_id": "2009.00713",
+   "doi": "10.48550/arXiv.2009.00713",
+   "title": "WaveGrad: Estimating Gradients for Waveform Generation",
+   "year": 2020,
+   "citations": 999
+  },
+  {
+   "s2_id": "e9675f461418a9c591486e5d4cecd4b42addfd75",
+   "arxiv_id": "2008.06520",
+   "doi": "10.48550/arXiv.2008.06520",
+   "title": "Learning Gradient Fields for Shape Generation",
+   "year": 2020,
+   "citations": 360
+  },
+  {
+   "s2_id": "579ad7dc135cb6957707581b0dfbdd5f412ff848",
+   "arxiv_id": "2007.13640",
+   "doi": "10.48550/arXiv.2007.13640",
+   "title": "Solving Linear Inverse Problems Using the Prior Implicit in a Denoiser",
+   "year": 2020,
+   "citations": 109
+  },
+  {
+   "s2_id": "f6d32ed0eee5fb3f6ac518f3aebc8ceff2aae397",
+   "arxiv_id": "2007.03898",
+   "doi": "10.48550/arXiv.2007.03898",
+   "title": "NVAE: A Deep Hierarchical Variational Autoencoder",
+   "year": 2020,
+   "citations": 1162
+  },
+  {
+   "s2_id": "937ad45f3a4533957d584904e72aeb4f4ade1fac",
+   "arxiv_id": "2006.12204",
+   "doi": "10.48550/arXiv.2006.12204",
+   "title": "Telescoping Density-Ratio Estimation",
+   "year": 2020,
+   "citations": 163
+  },
+  {
+   "s2_id": "5c126ae3421f05768d8edd97ecd44b1364e2c99a",
+   "arxiv_id": "2006.11239",
+   "doi": "10.48550/arXiv.2006.11239",
+   "title": "Denoising Diffusion Probabilistic Models",
+   "year": 2020,
+   "citations": 38909
+  },
+  {
+   "s2_id": "3187be0c7603619a4bd056494147afd7c947327b",
+   "arxiv_id": "2006.10605",
+   "doi": "10.48550/arXiv.2006.10605",
+   "title": "Riemannian Continuous Normalizing Flows",
+   "year": 2020,
+   "citations": 207
+  },
+  {
+   "s2_id": "26652f1c61ef387731fc909baacb393e418ed16b",
+   "arxiv_id": "2006.10254",
+   "doi": "10.48550/arXiv.2006.10254",
+   "title": "Neural Manifold Ordinary Differential Equations",
+   "year": 2020,
+   "citations": 132
+  },
+  {
+   "s2_id": "90fce7c2f2d4f18a7ef629275b7d230f10f59742",
+   "arxiv_id": "2006.09011",
+   "doi": "10.48550/arXiv.2006.09011",
+   "title": "Improved Techniques for Training Score-Based Generative Models",
+   "year": 2020,
+   "citations": 1566
+  },
+  {
+   "s2_id": "4bf76588122827157c43a59e656dccc6b6a22e90",
+   "arxiv_id": "2006.04131",
+   "doi": "10.48550/arXiv.2006.04131",
+   "title": "Deep Graph Contrastive Representation Learning",
+   "year": 2020,
+   "citations": 1220
+  },
+  {
+   "s2_id": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+   "arxiv_id": "2005.14165",
+   "doi": "10.48550/arXiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "citations": 67799
+  },
+  {
+   "s2_id": "120cc7cdc52992b9769c738c3470d9e1cd8e99be",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Unbiased Contrastive Divergence Algorithm for Training Energy-Based Latent Variable Models",
+   "year": 2020,
+   "citations": 28
+  },
+  {
+   "s2_id": "6708c62e1234aa1de38b52dddef51198f1c718fa",
+   "arxiv_id": "2004.04467",
+   "doi": "10.48550/arXiv.2004.04467",
+   "title": "Adversarial Latent Autoencoders",
+   "year": 2020,
+   "citations": 298
+  },
+  {
+   "s2_id": "29c3ed6c15fdfab4109f8c8a4347f458c5dac69d",
+   "arxiv_id": null,
+   "doi": "10.1016/j.jksuci.2020.04.001",
+   "title": "The survey: Text generation models in deep learning",
+   "year": 2020,
+   "citations": 227
+  },
+  {
+   "s2_id": "1c7a71d415710599c0c94161e6de846346d3ab5e",
+   "arxiv_id": "2003.14247",
+   "doi": "10.48550/arXiv.2003.14247",
+   "title": "DPGN: Distribution Propagation Graph Network for Few-Shot Learning",
+   "year": 2020,
+   "citations": 242
+  },
+  {
+   "s2_id": "d4e11246175a7430b20bad0a1fd922a393223836",
+   "arxiv_id": "2003.06060",
+   "doi": "10.48550/arXiv.2003.06060",
+   "title": "Your GAN is Secretly an Energy-based Model and You Should use Discriminator Driven Latent Sampling",
+   "year": 2020,
+   "citations": 129
+  },
+  {
+   "s2_id": "b16492ec402d3d38b2d61de9c4ad37f03966ab9f",
+   "arxiv_id": "2003.00638",
+   "doi": "10.48550/arXiv.2003.00638",
+   "title": "Permutation Invariant Graph Generation via Score-Based Generative Modeling",
+   "year": 2020,
+   "citations": 429
+  },
+  {
+   "s2_id": "5f27443ea5e03d1e876426df613268e68ce58891",
+   "arxiv_id": "2002.06707",
+   "doi": "10.48550/arXiv.2002.06707",
+   "title": "Stochastic Normalizing Flows",
+   "year": 2020,
+   "citations": 247
+  },
+  {
+   "s2_id": "be2a43bfd092781058e2a1597335061d3dc5d5ce",
+   "arxiv_id": "2002.06103",
+   "doi": "10.48550/arXiv.2002.06103",
+   "title": "Multi-variate Probabilistic Time Series Forecasting via Conditioned Normalizing Flows",
+   "year": 2020,
+   "citations": 255
+  },
+  {
+   "s2_id": "5d10d21718475fb2523b232dc7e9e9966ed5d8b4",
+   "arxiv_id": "2002.05616",
+   "doi": "10.48550/arXiv.2002.05616",
+   "title": "Cutting out the Middle-Man: Training and Evaluating Energy-Based Models without Sampling",
+   "year": 2020,
+   "citations": 14
+  },
+  {
+   "s2_id": "036d743c7ca1e513adf0a91594fc8111e03dc30c",
+   "arxiv_id": "2001.09382",
+   "doi": "10.48550/arXiv.2001.09382",
+   "title": "GraphAF: a Flow-based Autoregressive Model for Molecular Graph Generation",
+   "year": 2020,
+   "citations": 601
+  },
+  {
+   "s2_id": "fbc5486a1ffb9039dbb5046b84f0eb32e4ce8eea",
+   "arxiv_id": "2001.06937",
+   "doi": "10.1109/TKDE.2021.3130191",
+   "title": "A Review on Generative Adversarial Networks: Algorithms, Theory, and Applications",
+   "year": 2020,
+   "citations": 1222
+  },
+  {
+   "s2_id": "98a45cd6faf30fa0b3987d4b993885beec172afd",
+   "arxiv_id": "1912.07414",
+   "doi": "10.48550/arXiv.1912.07414",
+   "title": "Learning Canonical Representations for Scene Graph to Image Generation",
+   "year": 2019,
+   "citations": 122
+  },
+  {
+   "s2_id": "9e950f0d2a5edf389788379544c84c7df7fbd574",
+   "arxiv_id": "1912.03263",
+   "doi": "10.48550/arXiv.1912.03263",
+   "title": "Your Classifier is Secretly an Energy Based Model and You Should Treat it Like One",
+   "year": 2019,
+   "citations": 756
+  },
+  {
+   "s2_id": "501c02c7caa7fc2c7077405299b4cbe7d294b170",
+   "arxiv_id": "1912.02762",
+   "doi": "10.48550/arXiv.1912.02762",
+   "title": "Normalizing Flows for Probabilistic Modeling and Inference",
+   "year": 2019,
+   "citations": 2947
+  },
+  {
+   "s2_id": "1a98549aa8ab011480f0be5fe074fbe6b2acc2dd",
+   "arxiv_id": "1912.00589",
+   "doi": "10.48550/arXiv.1912.00589",
+   "title": "Flow Contrastive Estimation of Energy-Based Models",
+   "year": 2019,
+   "citations": 134
+  },
+  {
+   "s2_id": "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+   "arxiv_id": "1910.10683",
+   "doi": "10.48550/arXiv.1910.10683",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "year": 2019,
+   "citations": 28776
+  },
+  {
+   "s2_id": "002e7ffbee5539486fb607ac11301819959e47a5",
+   "arxiv_id": "1910.03002",
+   "doi": "10.48550/arXiv.1910.03002",
+   "title": "High-Dimensional Multivariate Forecasting with Low-Rank Gaussian Copula Processes",
+   "year": 2019,
+   "citations": 300
+  },
+  {
+   "s2_id": "828ef1369814c540e2cbe04babeb9e4485093683",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Relaxing Bijectivity Constraints with Continuously Indexed Normalising Flows",
+   "year": 2019,
+   "citations": 155
+  },
+  {
+   "s2_id": "e04a80263d252a3d8a382ba37a249b9345620570",
+   "arxiv_id": "1912.02164",
+   "doi": "10.48550/arXiv.1912.02164",
+   "title": "Plug and Play Language Models: A Simple Approach to Controlled Text Generation",
+   "year": 2019,
+   "citations": 1381
+  },
+  {
+   "s2_id": "7cc106cc903926a975653349c9b2bfb60d475890",
+   "arxiv_id": null,
+   "doi": "10.21437/INTERSPEECH.2019-2848",
+   "title": "Conditional Variational Auto-Encoder for Text-Driven Expressive AudioVisual Speech Synthesis",
+   "year": 2019,
+   "citations": 29
+  },
+  {
+   "s2_id": "75acc731bdd2b626edc74672a30da3bc51010ae8",
+   "arxiv_id": "1909.05858",
+   "doi": "10.48550/arXiv.1909.05858",
+   "title": "CTRL: A Conditional Transformer Language Model for Controllable Generation",
+   "year": 2019,
+   "citations": 1580
+  },
+  {
+   "s2_id": "965359b3008ab50dd04e171551220ec0e7f83aba",
+   "arxiv_id": "1907.05600",
+   "doi": "10.48550/arXiv.1907.05600",
+   "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
+   "year": 2019,
+   "citations": 6315
+  },
+  {
+   "s2_id": "820b8c5e2630e663c191467a7654a377a83cdc55",
+   "arxiv_id": "1907.04155",
+   "doi": null,
+   "title": "GP-VAE: Deep Probabilistic Time Series Imputation",
+   "year": 2019,
+   "citations": 459
+  },
+  {
+   "s2_id": "36e30516683032634975c53e60f3737b6e35ff80",
+   "arxiv_id": "1907.00235",
+   "doi": "10.48550/arXiv.1907.00235",
+   "title": "Enhancing the Locality and Breaking the Memory Bottleneck of Transformer on Time Series Forecasting",
+   "year": 2019,
+   "citations": 2139
+  },
+  {
+   "s2_id": "329b84a919bfd1771be5bd14fa81e7b3f74cc961",
+   "arxiv_id": "1906.02691",
+   "doi": "10.1561/2200000056",
+   "title": "An Introduction to Variational Autoencoders",
+   "year": 2019,
+   "citations": 3362
+  },
+  {
+   "s2_id": "13c185b8c461034af2634f25dd8a85889e8ee135",
+   "arxiv_id": "1905.10437",
+   "doi": "10.48550/arXiv.1905.10437",
+   "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+   "year": 2019,
+   "citations": 1978
+  },
+  {
+   "s2_id": "81664382e5db10bc6598db0b8814a8e765d30576",
+   "arxiv_id": "1905.07088",
+   "doi": "10.48550/arXiv.1905.07088",
+   "title": "Sliced Score Matching: A Scalable Approach to Density and Score Estimation",
+   "year": 2019,
+   "citations": 564
+  },
+  {
+   "s2_id": "d52961a91f03061c6732a69e292bd1e403e7f8b8",
+   "arxiv_id": "1905.04943",
+   "doi": "10.48550/arXiv.1905.04943",
+   "title": "Universal Invariant and Equivariant Graph Neural Networks",
+   "year": 2019,
+   "citations": 343
+  },
+  {
+   "s2_id": "b158b038fd34bc1cddd2711d6cd719a22b244b2e",
+   "arxiv_id": "1905.01608",
+   "doi": "10.48550/arXiv.1905.01608",
+   "title": "PasteGAN: A Semi-Parametric Method to Generate Image from Scene Graph",
+   "year": 2019,
+   "citations": 113
+  },
+  {
+   "s2_id": "21da617a0f79aabf94272107184606cefe90ab75",
+   "arxiv_id": "1904.10509",
+   "doi": "10.48550/arXiv.1904.10509",
+   "title": "Generating Long Sequences with Sparse Transformers",
+   "year": 2019,
+   "citations": 2841
+  },
+  {
+   "s2_id": "fc95af32cdb2eedf07a557c5f7bed5aceb5ef29d",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.1904.09770",
+   "title": "On Learning Non-Convergent Short-Run MCMC Toward Energy-Based Model",
+   "year": 2019,
+   "citations": 29
+  },
+  {
+   "s2_id": "daa69245c8e956c12583d64acd718210c57c32ba",
+   "arxiv_id": "1903.12370",
+   "doi": "10.48550/arXiv.1903.12370",
+   "title": "On the Anatomy of MCMC-based Maximum Likelihood Learning of Energy-Based Models",
+   "year": 2019,
+   "citations": 201
+  },
+  {
+   "s2_id": "4691bf35efa3d50bfb87492e8cff8ec60580b143",
+   "arxiv_id": "1903.07714",
+   "doi": "10.48550/arXiv.1903.07714",
+   "title": "A RAD approach to deep mixture models",
+   "year": 2019,
+   "citations": 47
+  },
+  {
+   "s2_id": "26bf9f0e39fc020633c95cbe18d1076c19714bec",
+   "arxiv_id": "1901.08508",
+   "doi": "10.48550/arXiv.1901.08508",
+   "title": "Maximum Entropy Generators for Energy-Based Models",
+   "year": 2019,
+   "citations": 120
+  },
+  {
+   "s2_id": "5239f449210b089b75ab335fc74720dbf2e02b58",
+   "arxiv_id": "1901.01588",
+   "doi": "10.48550/arXiv.1901.01588",
+   "title": "PyOD: A Python Toolbox for Scalable Outlier Detection",
+   "year": 2019,
+   "citations": 1009
+  },
+  {
+   "s2_id": "ea5dd6a3d8f210d05e53a7b6fa5e16f1b115f693",
+   "arxiv_id": "1812.08434",
+   "doi": "10.48550/arXiv.1812.08434",
+   "title": "Graph Neural Networks: A Review of Methods and Applications",
+   "year": 2018,
+   "citations": 7758
+  },
+  {
+   "s2_id": "ceb2ebef0b41e31c1a21b28c2734123900c005e2",
+   "arxiv_id": "1812.04948",
+   "doi": "10.1109/CVPR.2019.00453",
+   "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+   "year": 2018,
+   "citations": 14213
+  },
+  {
+   "s2_id": "21b786b3f870fc7fa247c143aa41de88b1fc6141",
+   "arxiv_id": "1807.03039",
+   "doi": "10.48550/arXiv.1807.03039",
+   "title": "Glow: Generative Flow with Invertible 1x1 Convolutions",
+   "year": 2018,
+   "citations": 3967
+  },
+  {
+   "s2_id": "c292e473b3825eeb9db03c70b2e1c033aea190d5",
+   "arxiv_id": null,
+   "doi": "10.1038/s41586-018-0337-2",
+   "title": "Machine learning for molecular and materials science",
+   "year": 2018,
+   "citations": 4686
+  },
+  {
+   "s2_id": "449310e3538b08b43227d660227dfd2875c3c3c1",
+   "arxiv_id": "1806.07366",
+   "doi": "10.48550/arXiv.1806.07366",
+   "title": "Neural Ordinary Differential Equations",
+   "year": 2018,
+   "citations": 8636
+  },
+  {
+   "s2_id": "33cb7b4d3b1e849748f4163cee821bf1306a118b",
+   "arxiv_id": "1805.10572",
+   "doi": "10.48550/arXiv.1805.10572",
+   "title": "BRITS: Bidirectional Recurrent Imputation for Time Series",
+   "year": 2018,
+   "citations": 1101
+  },
+  {
+   "s2_id": "46b5d408d950287637dd21ce04772d9b2bacfd14",
+   "arxiv_id": "1804.01622",
+   "doi": "10.48550/arXiv.1804.01622",
+   "title": "Image Generation from Scene Graphs",
+   "year": 2018,
+   "citations": 951
+  },
+  {
+   "s2_id": "f2c882fd290d616ff96c1c5d6af4578682e26556",
+   "arxiv_id": "1802.08435",
+   "doi": "10.48550/arXiv.1802.08435",
+   "title": "Efficient Neural Audio Synthesis",
+   "year": 2018,
+   "citations": 954
+  },
+  {
+   "s2_id": "fd17bd9a5dc24a081ad9743570f50dd6750f54b2",
+   "arxiv_id": "1802.04364",
+   "doi": "10.48550/arXiv.1802.04364",
+   "title": "Junction Tree Variational Autoencoder for Molecular Graph Generation",
+   "year": 2018,
+   "citations": 1821
+  },
+  {
+   "s2_id": "9723066a5587e6267d8abfd7feefd0637a5a211c",
+   "arxiv_id": "1801.01401",
+   "doi": "10.48550/arXiv.1801.01401",
+   "title": "Demystifying MMD GANs",
+   "year": 2018,
+   "citations": 2426
+  },
+  {
+   "s2_id": "21ae4ed57d395aba2158a4f86e93935be66dea20",
+   "arxiv_id": "1711.08875",
+   "doi": "10.48550/arXiv.1711.08875",
+   "title": "Wasserstein Introspective Neural Networks",
+   "year": 2017,
+   "citations": 62
+  },
+  {
+   "s2_id": "99c81b2dc2a5def38f62db269bba7765cff129e0",
+   "arxiv_id": "1711.02282",
+   "doi": "10.48550/arXiv.1711.02282",
+   "title": "Variational Walkback: Learning a Transition Operator as a Stochastic Recurrent Net",
+   "year": 2017,
+   "citations": 56
+  },
+  {
+   "s2_id": "e83291498a3bc6b0efe8f9571e9c9ca1811707bd",
+   "arxiv_id": "1710.10766",
+   "doi": "10.48550/arXiv.1710.10766",
+   "title": "PixelDefend: Leveraging Generative Models to Understand and Defend against Adversarial Examples",
+   "year": 2017,
+   "citations": 896
+  },
+  {
+   "s2_id": "6e36fc1485ee735796a6ac39ff8155bb2c4f7017",
+   "arxiv_id": "1710.07035",
+   "doi": "10.1109/MSP.2017.2765202",
+   "title": "Generative Adversarial Networks: An Overview",
+   "year": 2017,
+   "citations": 4002
+  },
+  {
+   "s2_id": "f792f75f6d2bf265569d4e63dd139c4d04ec7fdb",
+   "arxiv_id": null,
+   "doi": "10.1109/ICCV.2017.302",
+   "title": "Introspective Neural Networks for Generative Modeling",
+   "year": 2017,
+   "citations": 67
+  },
+  {
+   "s2_id": "c62e11dee8c687a226cfb398285246e8f938391b",
+   "arxiv_id": "1709.08868",
+   "doi": "10.1109/CVPR.2018.00954",
+   "title": "Learning Generative ConvNets via Multi-grid Modeling and Sampling",
+   "year": 2017,
+   "citations": 82
+  },
+  {
+   "s2_id": "ecf6c42d84351f34e1625a6a2e4cc6526da45c74",
+   "arxiv_id": "1709.05584",
+   "doi": "10.48550/arXiv.1709.05584",
+   "title": "Representation Learning on Graphs: Methods and Applications",
+   "year": 2017,
+   "citations": 2219
+  },
+  {
+   "s2_id": "7cfa5c97164129ce3630511f639040d28db1d4b7",
+   "arxiv_id": "1709.07871",
+   "doi": "10.48550/arXiv.1709.07871",
+   "title": "FiLM: Visual Reasoning with a General Conditioning Layer",
+   "year": 2017,
+   "citations": 5809
+  },
+  {
+   "s2_id": "58c6f890a1ae372958b7decf56132fe258152722",
+   "arxiv_id": "1708.02182",
+   "doi": "10.48550/arXiv.1708.02182",
+   "title": "Regularizing and Optimizing LSTM Language Models",
+   "year": 2017,
+   "citations": 1195
+  },
+  {
+   "s2_id": "2397ce306e5d7f3d0492276e357fb1833536b5d8",
+   "arxiv_id": "1707.05589",
+   "doi": "10.48550/arXiv.1707.05589",
+   "title": "On the State of the Art of Evaluation in Neural Language Models",
+   "year": 2017,
+   "citations": 595
+  },
+  {
+   "s2_id": "7aa38b85fa8cba64d6a4010543f6695dbf5f1386",
+   "arxiv_id": "1706.06083",
+   "doi": "10.48550/arXiv.1706.06083",
+   "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+   "year": 2017,
+   "citations": 16507
+  },
+  {
+   "s2_id": "6b7d6e6416343b2a122f8416e69059ce919026ef",
+   "arxiv_id": "1706.02216",
+   "doi": "10.48550/arXiv.1706.02216",
+   "title": "Inductive Representation Learning on Large Graphs",
+   "year": 2017,
+   "citations": 22609
+  },
+  {
+   "s2_id": "3c57a1aa483d8bffe1339914b80d2913f2dc8376",
+   "arxiv_id": "1705.09783",
+   "doi": "10.48550/arXiv.1705.09783",
+   "title": "Good Semi-supervised Learning That Requires a Bad GAN",
+   "year": 2017,
+   "citations": 514
+  },
+  {
+   "s2_id": "62619f2e7289bf8af020ea4af1f6ea9f031616bb",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Introspective Classification with Convolutional Nets",
+   "year": 2017,
+   "citations": 61
+  },
+  {
+   "s2_id": "4eebe0d12aefeedf3ca85256bc8aa3b4292d47d9",
+   "arxiv_id": "1704.04110",
+   "doi": "10.48550/arXiv.1704.04110",
+   "title": "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks",
+   "year": 2017,
+   "citations": 3550
+  },
+  {
+   "s2_id": "e24cdf73b3e7e590c2fe5ecac9ae8aa983801367",
+   "arxiv_id": "1704.01212",
+   "doi": "10.48550/arXiv.1704.01212",
+   "title": "Neural Message Passing for Quantum Chemistry",
+   "year": 2017,
+   "citations": 10200
+  },
+  {
+   "s2_id": "e163a2e89c136cb4442e34c72f7173a0ff46dc79",
+   "arxiv_id": "1703.05921",
+   "doi": "10.48550/arXiv.1703.05921",
+   "title": "Unsupervised Anomaly Detection with Generative Adversarial Networks to Guide Marker Discovery",
+   "year": 2017,
+   "citations": 2620
+  },
+  {
+   "s2_id": "12f67fb182bc934fc95ce97acff553d83e2ca72e",
+   "arxiv_id": "1703.01310",
+   "doi": "10.48550/arXiv.1703.01310",
+   "title": "Count-Based Exploration with Neural Density Models",
+   "year": 2017,
+   "citations": 712
+  },
+  {
+   "s2_id": "8acbe90d5b852dadea7810345451a99608ee54c7",
+   "arxiv_id": "1611.07004",
+   "doi": "10.1109/CVPR.2017.632",
+   "title": "Image-to-Image Translation with Conditional Adversarial Networks",
+   "year": 2016,
+   "citations": 23983
+  },
+  {
+   "s2_id": "a31d0e5668b311b1ec74c5607a9f96c35b395fa8",
+   "arxiv_id": "1611.03852",
+   "doi": "10.48550/arXiv.1611.03852",
+   "title": "A Connection between Generative Adversarial Networks, Inverse Reinforcement Learning, and Energy-Based Models",
+   "year": 2016,
+   "citations": 391
+  },
+  {
+   "s2_id": "b220e0e2bab04132b2e1c160dc8a546a87dfd922",
+   "arxiv_id": null,
+   "doi": "10.1109/ICITSI.2016.7858189",
+   "title": "A review of missing values handling methods on time-series data",
+   "year": 2016,
+   "citations": 155
+  },
+  {
+   "s2_id": "df0402517a7338ae28bc54acaac400de6b456a46",
+   "arxiv_id": "1609.03499",
+   "doi": "10.48550/arXiv.1609.03499",
+   "title": "WaveNet: A Generative Model for Raw Audio",
+   "year": 2016,
+   "citations": 8792
+  },
+  {
+   "s2_id": "2ba23d9b46027e47b4483243871760e315213ffe",
+   "arxiv_id": "1609.03126",
+   "doi": "10.48550/arXiv.1609.03126",
+   "title": "Energy-based Generative Adversarial Network",
+   "year": 2016,
+   "citations": 1170
+  },
+  {
+   "s2_id": "0c413d8af5e31ae3f210b509087148c7abd58dbf",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "ST-MVL: Filling Missing Values in Geo-Sensory Time Series Data",
+   "year": 2016,
+   "citations": 236
+  },
+  {
+   "s2_id": "2932c27534879345a1ff9c753c95ac60f8469179",
+   "arxiv_id": "1606.05908",
+   "doi": "10.48550/arXiv.1606.05908",
+   "title": "Tutorial on Variational Autoencoders",
+   "year": 2016,
+   "citations": 2095
+  },
+  {
+   "s2_id": "4ab53de69372ec2cd2d90c126b6a100165dc8ed1",
+   "arxiv_id": "1606.03476",
+   "doi": "10.48550/arXiv.1606.03476",
+   "title": "Generative Adversarial Imitation Learning",
+   "year": 2016,
+   "citations": 3929
+  },
+  {
+   "s2_id": "bd723bc768baa78b7bd3e6f28a401d6d5cfe87f8",
+   "arxiv_id": "1606.01865",
+   "doi": "10.1038/s41598-018-24271-9",
+   "title": "Recurrent Neural Networks for Multivariate Time Series with Missing Values",
+   "year": 2016,
+   "citations": 2832
+  },
+  {
+   "s2_id": "09879f7956dddc2a9328f5c1472feeb8402bcbcf",
+   "arxiv_id": "1605.08803",
+   "doi": "10.48550/arXiv.1605.08803",
+   "title": "Density estimation using Real NVP",
+   "year": 2016,
+   "citations": 5292
+  },
+  {
+   "s2_id": "92e2f30ab8c0010b7ba8c296d6964a3088c700f4",
+   "arxiv_id": "1606.03439",
+   "doi": "10.48550/arXiv.1606.03439",
+   "title": "Deep Directed Generative Models with Energy-Based Probability Estimation",
+   "year": 2016,
+   "citations": 145
+  },
+  {
+   "s2_id": "2da0ccacb4931f1e89cf7febdafd23a3cff079a4",
+   "arxiv_id": "1602.03264",
+   "doi": "10.48550/arXiv.1602.03264",
+   "title": "A Theory of Generative ConvNet",
+   "year": 2016,
+   "citations": 359
+  },
+  {
+   "s2_id": "41f1d50c85d3180476c4c7b3eea121278b0d8474",
+   "arxiv_id": "1601.06759",
+   "doi": "10.48550/arXiv.1601.06759",
+   "title": "Pixel Recurrent Neural Networks",
+   "year": 2016,
+   "citations": 3133
+  },
+  {
+   "s2_id": "39e0c341351f8f4a39ac890b96217c7f4bde5369",
+   "arxiv_id": "1511.01844",
+   "doi": "10.48550/arXiv.1511.01844",
+   "title": "A note on the evaluation of generative models",
+   "year": 2015,
+   "citations": 1363
+  },
+  {
+   "s2_id": "5d1bfeed240709725c78bc72ea40e55410b373dc",
+   "arxiv_id": "1509.09292",
+   "doi": "10.48550/arXiv.1509.09292",
+   "title": "Convolutional Networks on Graphs for Learning Molecular Fingerprints",
+   "year": 2015,
+   "citations": 3825
+  },
+  {
+   "s2_id": "0f899b92b7fb03b609fee887e4b6f3b633eaf30d",
+   "arxiv_id": "1505.05770",
+   "doi": "10.48550/arXiv.1505.05770",
+   "title": "Variational Inference with Normalizing Flows",
+   "year": 2015,
+   "citations": 5825
+  },
+  {
+   "s2_id": "97ad70a9fa3f99adf18030e5e38ebe3d90daa2db",
+   "arxiv_id": "1505.00468",
+   "doi": "10.1007/s11263-016-0966-6",
+   "title": "VQA: Visual Question Answering",
+   "year": 2015,
+   "citations": 7111
+  },
+  {
+   "s2_id": "94618b949f8f18a18f7289dc742162996d376433",
+   "arxiv_id": "1503.05571",
+   "doi": "10.48550/arXiv.1503.05571",
+   "title": "GSNs : Generative Stochastic Networks",
+   "year": 2015,
+   "citations": 51
+  },
+  {
+   "s2_id": "2dcef55a07f8607a819c21fe84131ea269cc2e3c",
+   "arxiv_id": "1503.03585",
+   "doi": "10.48550/arXiv.1503.03585",
+   "title": "Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
+   "year": 2015,
+   "citations": 11457
+  },
+  {
+   "s2_id": "dc8301b67f98accbb331190dd7bd987952a692af",
+   "arxiv_id": "1410.8516",
+   "doi": "10.48550/arXiv.1410.8516",
+   "title": "NICE: Non-linear Independent Components Estimation",
+   "year": 2014,
+   "citations": 2999
+  },
+  {
+   "s2_id": "66ad2fbc8b73242a889699868611fcf239e3435d",
+   "arxiv_id": "1406.5298",
+   "doi": "10.48550/arXiv.1406.5298",
+   "title": "Semi-supervised Learning with Deep Generative Models",
+   "year": 2014,
+   "citations": 3078
+  },
+  {
+   "s2_id": "484ad17c926292fbe0d5211540832a8c8a8e958b",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models",
+   "year": 2014,
+   "citations": 6531
+  },
+  {
+   "s2_id": "5f5dc5b9a2ba710937e2c413b37b053cd673df02",
+   "arxiv_id": "1312.6114",
+   "doi": "10.48550/arXiv.1312.6114",
+   "title": "Auto-Encoding Variational Bayes",
+   "year": 2013,
+   "citations": 18995
+  },
+  {
+   "s2_id": "5d833331b0e22ff359db05c62a8bca18c4f04b68",
+   "arxiv_id": "1312.3005",
+   "doi": "10.21437/Interspeech.2014-564",
+   "title": "One billion word benchmark for measuring progress in statistical language modeling",
+   "year": 2013,
+   "citations": 1252
+  },
+  {
+   "s2_id": "857036a25401c19e484cc32d974c90cd9a46cd66",
+   "arxiv_id": null,
+   "doi": "10.1109/Allerton.2013.6736623",
+   "title": "Characterization and computation of local Nash equilibria in continuous games",
+   "year": 2013,
+   "citations": 241
+  },
+  {
+   "s2_id": "bb1847fbde3d4809a6998c435fad81c782a38a39",
+   "arxiv_id": "1310.0425",
+   "doi": "10.1090/JAMS/852",
+   "title": "Testing the Manifold Hypothesis",
+   "year": 2013,
+   "citations": 825
+  },
+  {
+   "s2_id": "6471fd1cbc081fb3b7b5b14d6ab9eaaba02b5c17",
+   "arxiv_id": "1308.0850",
+   "doi": "10.48550/arXiv.1308.0850",
+   "title": "Generating Sequences With Recurrent Neural Networks",
+   "year": 2013,
+   "citations": 4436
+  },
+  {
+   "s2_id": "6609f2a04229c01f939151e6398c28c86b9ca989",
+   "arxiv_id": "1308.0215",
+   "doi": "10.3934/DCDS.2014.34.1533",
+   "title": "A survey of the Schr\\\"odinger problem and some of its connections with optimal transport",
+   "year": 2013,
+   "citations": 868
+  },
+  {
+   "s2_id": "638f454d6ccb6fb3e5cea263dafdd5ec51aaa536",
+   "arxiv_id": "1302.5125",
+   "doi": "10.48550/arXiv.1302.5125",
+   "title": "High-Dimensional Probability Estimation with Deep Density Models",
+   "year": 2013,
+   "citations": 227
+  },
+  {
+   "s2_id": "ed8235bff4cc8a1943f665f68158e30a8c3a72f7",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Predicting In-Hospital Mortality of ICU Patients: The PhysioNet/Computing in Cardiology Challenge 2012",
+   "year": 2012,
+   "citations": 480
+  },
+  {
+   "s2_id": "2c00d89a098bccb41f05df742a61f614c921a9a7",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "On Tracking The Partition Function",
+   "year": 2011,
+   "citations": 28
+  },
+  {
+   "s2_id": "872bae24c109f7c30e052ac218b17a8b028d08a0",
+   "arxiv_id": null,
+   "doi": "10.1162/NECO_a_00142",
+   "title": "A Connection Between Score Matching and Denoising Autoencoders",
+   "year": 2011,
+   "citations": 2523
+  },
+  {
+   "s2_id": "b68c34c55925a75804f97491b745de66b1ffc4be",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Learning Deep Energy Models",
+   "year": 2011,
+   "citations": 210
+  },
+  {
+   "s2_id": "fc7252912614c8c2e8d5e74b3580c648176c2a44",
+   "arxiv_id": null,
+   "doi": "10.1162/NECO_a_00076",
+   "title": "Least Squares Estimation Without Priors or Supervision",
+   "year": 2011,
+   "citations": 116
+  },
+  {
+   "s2_id": "fecdca829c0d0e2a21ab9700c28ce87354137051",
+   "arxiv_id": "0910.5260",
+   "doi": "10.1016/j.trc.2012.12.007",
+   "title": "A Gradient Descent Algorithm on the Grassman Manifold for Matrix Completion",
+   "year": 2009,
+   "citations": 416
+  },
+  {
+   "s2_id": "36eb6fea39ce06e2807f074fa3d5e79ed0f2bcef",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Probabilistic Graphical Models: Principles and Techniques - Adaptive Computation and Machine Learning",
+   "year": 2009,
+   "citations": 7952
+  },
+  {
+   "s2_id": "d2c733e34d48784a37d717fe43d9e93277a8c53e",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPR.2009.5206848",
+   "title": "ImageNet: A large-scale hierarchical image database",
+   "year": 2009,
+   "citations": 79579
+  },
+  {
+   "s2_id": "843959ffdccf31c6694d135fad07425924f785b1",
+   "arxiv_id": null,
+   "doi": "10.1145/1390156.1390294",
+   "title": "Extracting and composing robust features with denoising autoencoders",
+   "year": 2008,
+   "citations": 8578
+  },
+  {
+   "s2_id": "e7b18110c70ccb71305dda7a973f89630ffd9879",
+   "arxiv_id": null,
+   "doi": "10.1007/S00365-006-0663-2",
+   "title": "On Early Stopping in Gradient Descent Learning",
+   "year": 2007,
+   "citations": 1190
+  },
+  {
+   "s2_id": "e17569de21dfb06a86fb1ee599a057eb91958c1a",
+   "arxiv_id": null,
+   "doi": "10.7551/mitpress/7503.003.0148",
+   "title": "Learning to be Bayesian without Supervision",
+   "year": 2006,
+   "citations": 74
+  },
+  {
+   "s2_id": "e12c07178f0dc2fcccee21c96ed26f142dc1e08f",
+   "arxiv_id": null,
+   "doi": "10.1109/IJCNN.2005.1555942",
+   "title": "A new model for learning in graph domains",
+   "year": 2005,
+   "citations": 2255
+  },
+  {
+   "s2_id": "9966e890f2eedb4577e11b9d5a66380a4d9341fe",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Estimation of Non-Normalized Statistical Models by Score Matching",
+   "year": 2005,
+   "citations": 2321
+  },
+  {
+   "s2_id": "6c2b28f9354f667cd5bd07afc0471d8334430da7",
+   "arxiv_id": null,
+   "doi": "10.1162/153244303322533223",
+   "title": "A Neural Probabilistic Language Model",
+   "year": 2003,
+   "citations": 8310
+  },
+  {
+   "s2_id": "12d8ecf781a13d8d33262ccdfe831c58f75ca4b4",
+   "arxiv_id": null,
+   "doi": "10.1109/72.846725",
+   "title": "Taking on the curse of dimensionality in joint distributions using neural networks",
+   "year": 2000,
+   "citations": 122
+  },
+  {
+   "s2_id": "6a4270fec5e31a93abf3c804bec612e45d5aa334",
+   "arxiv_id": null,
+   "doi": "10.1137/1.9781611971392",
+   "title": "Computer methods for ordinary differential equations and differential-algebraic equations",
+   "year": 1998,
+   "citations": 2709
+  },
+  {
+   "s2_id": "1a8bddd2b1666f3a862d7e2bdbcd89e3037ba172",
+   "arxiv_id": null,
+   "doi": "10.1111/J.2517-6161.1994.TB02000.X",
+   "title": "REPRESENTATIONS OF KNOWLEDGE IN COMPLEX SYSTEMS",
+   "year": 1994,
+   "citations": 838
+  },
+  {
+   "s2_id": "8fe2ea0a67954f1380b3387e3262f1cdb9f9b3e5",
+   "arxiv_id": null,
+   "doi": "10.1109/5.18626",
+   "title": "A tutorial on hidden Markov models and selected applications in speech recognition",
+   "year": 1989,
+   "citations": 20110
+  },
+  {
+   "s2_id": "c7a5128b45edb4db9105ec5167210b887617ddf2",
+   "arxiv_id": null,
+   "doi": "10.1016/0304-4149(82)90051-5",
+   "title": "Reverse-time diffusion equation models",
+   "year": 1982,
+   "citations": 1539
+  },
+  {
+   "s2_id": "68d69386151f50b8374d9d5793ca6fc8e17548cf",
+   "arxiv_id": null,
+   "doi": "10.1080/01621459.1949.10483310",
+   "title": "The Monte Carlo method.",
+   "year": 1949,
+   "citations": 3849
+  },
+  {
+   "s2_id": "13fd50a1d3455501703176c7aec614886a2dfb42",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Learning Diffusion Bridges on Constrained Domains",
+   "year": 2023,
+   "citations": 57
+  },
+  {
+   "s2_id": "11f42721f56f36a64638677ccde7784040829656",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Uni-Mol: A Universal 3D Molecular Representation Learning Framework",
+   "year": 2023,
+   "citations": 780
+  },
+  {
+   "s2_id": "af3dfcecbf4d35820d039cfc31c80477374f49b2",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2205.09928",
+   "title": "Cross Reconstruction Transformer for Self-Supervised Time Series Representation Learning",
+   "year": 2022,
+   "citations": 11
+  },
+  {
+   "s2_id": "23070cb7b4e282f784237c2e475b518238ff7e44",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2206.07771",
+   "title": "Discrete Contrastive Diffusion for Cross-Modal and Conditional Generation",
+   "year": 2022,
+   "citations": 30
+  },
+  {
+   "s2_id": "1f2e53db34c120290f8d36863399e674fbdfbdb6",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2208.09591",
+   "title": "TopoDiff: A Performance and Constraint-Guided Diffusion Model for Topology Optimization",
+   "year": 2022,
+   "citations": 12
+  },
+  {
+   "s2_id": "425bd431cd48ae4dbe15d83bd433b11b4ba84c79",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Neural Markov Controlled SDE: Stochastic Optimization for Continuous-Time Data",
+   "year": 2022,
+   "citations": 36
+  },
+  {
+   "s2_id": "8eb00104fbc6f9bed30d0d01d8b29a5a10004766",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2210.09477",
+   "title": "UniTune: Text-Driven Image Editing by Fine Tuning an Image Generation Model on a Single Image",
+   "year": 2022,
+   "citations": 106
+  },
+  {
+   "s2_id": "7db7fb25a8753c9efc6b3722d178f94fcc1f82d3",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2206.10265",
+   "title": "KnowDA: All-in-One Knowledge Mixture Model for Data Augmentation in Few-Shot NLP",
+   "year": 2022,
+   "citations": 5
+  },
+  {
+   "s2_id": "6b9328e602f9a5ae16a0921ea063a644fcfd45a2",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Unsupervised Medical Image Translation with Adversarial Diffusion Models",
+   "year": 2022,
+   "citations": 32
+  },
+  {
+   "s2_id": "4d2a05140dd9bafaf035a846e7bda05f956304d2",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2102.05379",
+   "title": "Argmax Flows and Multinomial Diffusion: Towards Non-Autoregressive Language Models",
+   "year": 2021,
+   "citations": 80
+  },
+  {
+   "s2_id": "44e3ff3200676d7566def609cc415529ebd94816",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Predicting Molecular Conformation via Dynamic Graph Score Matching",
+   "year": 2021,
+   "citations": 124
+  },
+  {
+   "s2_id": "58d3278e45284e2910d5d972b2ec2c7ce6e34c4f",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2102.06514",
+   "title": "Bootstrapped Representation Learning on Graphs",
+   "year": 2021,
+   "citations": 341
+  },
+  {
+   "s2_id": "059fb28b8a61093c696fa63fea848a562baf9b23",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2112.05149",
+   "title": "DiffuseMorph: Unsupervised Deformable Image Registration Along Continuous Trajectory Using Diffusion Models",
+   "year": 2021,
+   "citations": 21
+  },
+  {
+   "s2_id": "08d350a25720d865a52c00f3af6cb80e7af52d58",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Time-series Generative Adversarial Networks",
+   "year": 2019,
+   "citations": 1716
+  },
+  {
+   "s2_id": "81a4fd3004df0eb05d6c1cef96ad33d5407820df",
+   "arxiv_id": "1901.00596",
+   "doi": "10.1109/TNNLS.2020.2978386",
+   "title": "A Comprehensive Survey on Graph Neural Networks",
+   "year": 2019,
+   "citations": 12867
+  },
+  {
+   "s2_id": "9405cc0d6169988371b2755e573cc28650d14dfe",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Language Models are Unsupervised Multitask Learners",
+   "year": 2019,
+   "citations": 31859
+  },
+  {
+   "s2_id": "9c32203d79e469ca77cee36468fad608143d71c8",
+   "arxiv_id": null,
+   "doi": "10.1109/mci.2011.2177028",
+   "title": "IEEE Transactions on Neural Networks and Learning Systems",
+   "year": 2019,
+   "citations": 954
+  },
+  {
+   "s2_id": "c68796f833a7151f0a63d1d1608dc902b4fdc9b6",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "GENERATIVE ADVERSARIAL NETS",
+   "year": 2018,
+   "citations": 48615
+  },
+  {
+   "s2_id": "a0d540e15e4377e20e8490758eace078e92a6a1b",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Implicit Generation and Generalization with Energy Based Models",
+   "year": 2018,
+   "citations": 316
+  },
+  {
+   "s2_id": "0e984ccc4fbfc748836b2dde6fb1bdb5f9bf071a",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Multivariate Time Series Imputation with Generative Adversarial Networks",
+   "year": 2018,
+   "citations": 568
+  },
+  {
+   "s2_id": "1ed1b8fa1a57b860701071300dc6a9c441db6866",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Scalable Reversible Generative Models with Free-form Continuous Dynamics",
+   "year": 2018,
+   "citations": 194
+  },
+  {
+   "s2_id": "cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Improving Language Understanding by Generative Pre-Training",
+   "year": 2018,
+   "citations": 15902
+  },
+  {
+   "s2_id": "b893e7053c9c7e266a23fb13a42261a88f650210",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "The Neural Autoregressive Distribution Estimator",
+   "year": 2011,
+   "citations": 612
+  },
+  {
+   "s2_id": "5d90f06bb70a0a3dced62413346235c02b1aa086",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Learning Multiple Layers of Features from Tiny Images",
+   "year": 2009,
+   "citations": 46423
+  },
+  {
+   "s2_id": "3efd851140aa28e95221b55fcc5659eea97b172d",
+   "arxiv_id": null,
+   "doi": "10.1109/TNN.2008.2005605",
+   "title": "The Graph Neural Network Model",
+   "year": 2009,
+   "citations": 10284
+  },
+  {
+   "s2_id": "7fc604e1a3e45cd2d2742f96d62741930a363efa",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "A Tutorial on Energy-Based Learning",
+   "year": 2006,
+   "citations": 2031
+  },
+  {
+   "s2_id": "9b13e4862e7e914bdaf4928b3fe1e6dcecbc0155",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "The Monte-Carlo Method",
+   "year": 2006,
+   "citations": 3422
+  },
+  {
+   "s2_id": "9ecae668ad78e5ab6ef099808fea219f815cf5c4",
+   "arxiv_id": null,
+   "doi": "10.1198/tech.2004.s754",
+   "title": "An Introduction to Multivariate Statistical Analysis",
+   "year": 2004,
+   "citations": 5089
+  },
+  {
+   "s2_id": "c26a960eb8bb7d1c2007fe8a200afc4ed6809188",
+   "arxiv_id": null,
+   "doi": "10.1007/978-1-4757-3220-7_6",
+   "title": "CHAPTER 101 Stochastic Optimization",
+   "year": 2000,
+   "citations": 469
+  },
+  {
+   "s2_id": "548fe25043edbe4539c68550383875466ed0d777",
+   "arxiv_id": null,
+   "doi": "10.1093/NAR/28.1.235",
+   "title": "The Protein Data Bank",
+   "year": 2000,
+   "citations": 11335
+  },
+  {
+   "s2_id": "5537987153925c5968038dc3ed8e195a72c99d5f",
+   "arxiv_id": null,
+   "doi": "10.1080/03610919008812866",
+   "title": "A stochastic estimator of the trace of the influence matrix for laplacian smoothing splines",
+   "year": 1989,
+   "citations": 1428
+  },
+  {
+   "s2_id": "3e9229dd827dda0d462dffbdec7fdf50b724d587",
+   "arxiv_id": null,
+   "doi": "10.1007/978-94-015-7860-8_48",
+   "title": "The Eigenvalues of Mega-dimensional Matrices",
+   "year": 1989,
+   "citations": 114
+  }
+ ],
+ "canonical": [
+  {
+   "s2_id": "d2c733e34d48784a37d717fe43d9e93277a8c53e",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPR.2009.5206848",
+   "title": "ImageNet: A large-scale hierarchical image database",
+   "year": 2009,
+   "citations": 79579
+  },
+  {
+   "s2_id": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+   "arxiv_id": "2005.14165",
+   "doi": "10.48550/arXiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "citations": 67799
+  },
+  {
+   "s2_id": "6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4",
+   "arxiv_id": "2103.00020",
+   "doi": "10.48550/arXiv.2103.00020",
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "year": 2021,
+   "citations": 62177
+  },
+  {
+   "s2_id": "c68796f833a7151f0a63d1d1608dc902b4fdc9b6",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "GENERATIVE ADVERSARIAL NETS",
+   "year": 2018,
+   "citations": 48615
+  },
+  {
+   "s2_id": "5d90f06bb70a0a3dced62413346235c02b1aa086",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Learning Multiple Layers of Features from Tiny Images",
+   "year": 2009,
+   "citations": 46423
+  },
+  {
+   "s2_id": "dc32a984b651256a8ec282be52310e6bd33d9815",
+   "arxiv_id": null,
+   "doi": "10.1038/s41586-021-03819-2",
+   "title": "Highly accurate protein structure prediction with AlphaFold",
+   "year": 2021,
+   "citations": 41857
+  },
+  {
+   "s2_id": "5c126ae3421f05768d8edd97ecd44b1364e2c99a",
+   "arxiv_id": "2006.11239",
+   "doi": "10.48550/arXiv.2006.11239",
+   "title": "Denoising Diffusion Probabilistic Models",
+   "year": 2020,
+   "citations": 38909
+  },
+  {
+   "s2_id": "9405cc0d6169988371b2755e573cc28650d14dfe",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Language Models are Unsupervised Multitask Learners",
+   "year": 2019,
+   "citations": 31859
+  },
+  {
+   "s2_id": "f58acfeb022ba15282ec5fc047c98010311fa9da",
+   "arxiv_id": "2112.10752",
+   "doi": "10.1109/CVPR52688.2022.01042",
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "year": 2021,
+   "citations": 29874
+  },
+  {
+   "s2_id": "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+   "arxiv_id": "1910.10683",
+   "doi": "10.48550/arXiv.1910.10683",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "year": 2019,
+   "citations": 28776
+  },
+  {
+   "s2_id": "6296aa7cab06eaf058f7291040b320b5a83c0091",
+   "arxiv_id": "2203.00667",
+   "doi": "10.1109/ICCCNT56998.2023.10306417",
+   "title": "Generative Adversarial Networks",
+   "year": 2021,
+   "citations": 28342
+  },
+  {
+   "s2_id": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+   "arxiv_id": "2203.02155",
+   "doi": "10.52202/068431-2011",
+   "title": "Training language models to follow instructions with human feedback",
+   "year": 2022,
+   "citations": 26553
+  },
+  {
+   "s2_id": "8acbe90d5b852dadea7810345451a99608ee54c7",
+   "arxiv_id": "1611.07004",
+   "doi": "10.1109/CVPR.2017.632",
+   "title": "Image-to-Image Translation with Conditional Adversarial Networks",
+   "year": 2016,
+   "citations": 23983
+  },
+  {
+   "s2_id": "57e849d0de13ed5f91d086936296721d4ff75a75",
+   "arxiv_id": "2302.13971",
+   "doi": null,
+   "title": "LLaMA: Open and Efficient Foundation Language Models",
+   "year": 2023,
+   "citations": 22987
+  },
+  {
+   "s2_id": "6b7d6e6416343b2a122f8416e69059ce919026ef",
+   "arxiv_id": "1706.02216",
+   "doi": "10.48550/arXiv.1706.02216",
+   "title": "Inductive Representation Learning on Large Graphs",
+   "year": 2017,
+   "citations": 22609
+  },
+  {
+   "s2_id": "8fe2ea0a67954f1380b3387e3262f1cdb9f9b3e5",
+   "arxiv_id": null,
+   "doi": "10.1109/5.18626",
+   "title": "A tutorial on hidden Markov models and selected applications in speech recognition",
+   "year": 1989,
+   "citations": 20110
+  },
+  {
+   "s2_id": "5f5dc5b9a2ba710937e2c413b37b053cd673df02",
+   "arxiv_id": "1312.6114",
+   "doi": "10.48550/arXiv.1312.6114",
+   "title": "Auto-Encoding Variational Bayes",
+   "year": 2013,
+   "citations": 18995
+  },
+  {
+   "s2_id": "7aa38b85fa8cba64d6a4010543f6695dbf5f1386",
+   "arxiv_id": "1706.06083",
+   "doi": "10.48550/arXiv.1706.06083",
+   "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+   "year": 2017,
+   "citations": 16507
+  },
+  {
+   "s2_id": "cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Improving Language Understanding by Generative Pre-Training",
+   "year": 2018,
+   "citations": 15902
+  },
+  {
+   "s2_id": "f79ac81de3dd81ea0b5504d13391caaac5e68a85",
+   "arxiv_id": "2010.02502",
+   "doi": "10.48550/arXiv.2010.02502",
+   "title": "Denoising Diffusion Implicit Models",
+   "year": 2020,
+   "citations": 14915
+  },
+  {
+   "s2_id": "ceb2ebef0b41e31c1a21b28c2734123900c005e2",
+   "arxiv_id": "1812.04948",
+   "doi": "10.1109/CVPR.2019.00453",
+   "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+   "year": 2018,
+   "citations": 14213
+  },
+  {
+   "s2_id": "64ea8f180d0682e6c18d1eb688afdb2027c02794",
+   "arxiv_id": "2105.05233",
+   "doi": "10.48550/arXiv.2105.05233",
+   "title": "Diffusion Models Beat GANs on Image Synthesis",
+   "year": 2021,
+   "citations": 14096
+  },
+  {
+   "s2_id": "633e2fbfc0b21e959a244100937c5853afca4853",
+   "arxiv_id": "2011.13456",
+   "doi": "10.48550/arXiv.2011.13456",
+   "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+   "year": 2020,
+   "citations": 13439
+  },
+  {
+   "s2_id": "81a4fd3004df0eb05d6c1cef96ad33d5407820df",
+   "arxiv_id": "1901.00596",
+   "doi": "10.1109/TNNLS.2020.2978386",
+   "title": "A Comprehensive Survey on Graph Neural Networks",
+   "year": 2019,
+   "citations": 12867
+  },
+  {
+   "s2_id": "2dcef55a07f8607a819c21fe84131ea269cc2e3c",
+   "arxiv_id": "1503.03585",
+   "doi": "10.48550/arXiv.1503.03585",
+   "title": "Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
+   "year": 2015,
+   "citations": 11457
+  },
+  {
+   "s2_id": "548fe25043edbe4539c68550383875466ed0d777",
+   "arxiv_id": null,
+   "doi": "10.1093/NAR/28.1.235",
+   "title": "The Protein Data Bank",
+   "year": 2000,
+   "citations": 11335
+  },
+  {
+   "s2_id": "3efd851140aa28e95221b55fcc5659eea97b172d",
+   "arxiv_id": null,
+   "doi": "10.1109/TNN.2008.2005605",
+   "title": "The Graph Neural Network Model",
+   "year": 2009,
+   "citations": 10284
+  },
+  {
+   "s2_id": "e24cdf73b3e7e590c2fe5ecac9ae8aa983801367",
+   "arxiv_id": "1704.01212",
+   "doi": "10.48550/arXiv.1704.01212",
+   "title": "Neural Message Passing for Quantum Chemistry",
+   "year": 2017,
+   "citations": 10200
+  },
+  {
+   "s2_id": "c57293882b2561e1ba03017902df9fc2f289dea2",
+   "arxiv_id": "2204.06125",
+   "doi": "10.48550/arXiv.2204.06125",
+   "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+   "year": 2022,
+   "citations": 9827
+  },
+  {
+   "s2_id": "9695824d7a01fad57ba9c01d7d76a519d78d65e7",
+   "arxiv_id": "2205.11487",
+   "doi": "10.48550/arXiv.2205.11487",
+   "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+   "year": 2022,
+   "citations": 9408
+  }
+ ],
+ "built_at": "2026-12-05T12:05:23+00:00"
+}

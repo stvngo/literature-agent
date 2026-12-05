@@ -1,0 +1,2267 @@
+{
+ "id": "recsys",
+ "prompt": "Map the literature on deep learning based recommender systems",
+ "mode": "broad_survey",
+ "survey": {
+  "s2_id": "0b6f172def2f4b37ea85969b4d99e789c647726b",
+  "arxiv_id": "1707.07435",
+  "doi": "10.1145/3285029",
+  "title": "Deep Learning Based Recommender System",
+  "year": 2017
+ },
+ "cutoff_year": 2020,
+ "reference_ids": [
+  "3e635be00d02405c6332afd81a4ddb6d8645b842",
+  "dd65b918ba7ce2728c2c8f10168814e0d66d7d86",
+  "b5c3c7893cf503bff7ef4f962056d7055f19c0f5",
+  "58f58ebba19fb6cea3136d2ec783a8e61688e91c",
+  "0cfac458b176a1e81879aff4344c5278114cc171",
+  "7f01c6fe27f57ee6191b51efa18b9199baf7b82a",
+  "dc33a717d943aeae8c512069869b197b2d17aadb",
+  "fd3f489fc0438e500c0473af40dfebe4705df6d2",
+  "2610b45131f31a7c58b0cd6a8fce21c02ba014be",
+  "34b9db533a1fa933a2d57e46dcc032e3d1f03ee8",
+  "715f1cbfaa4d2c6999c1b16203189ba26b1dc08f",
+  "34d1a65bdef695380900d92da531fa10b6fbf0de",
+  "defd9cbada8c8c6eafaf47148ea3e9445e30729a",
+  "dab261b25ff8ccd2c9144a5cb3a46b39ac0ac4bd",
+  "fe14961357ef37735ed95be0ffb30767a468e14f",
+  "0b42168f22713c48d8b0ce3bc8f680d347184d88",
+  "9cbf32e778128e1e07e309ec644e1654de9fa98b",
+  "97cefa2f54d30bf40b2bf71a9297949ed5a327ee",
+  "6c96c2d4a3fbd572fef2d59cb856521ee1746789",
+  "b959b2314927973f74de996c00ca987bddc4b53b",
+  "ebfdf5fca3cf70c3f59bf67c178c945beb8f4d20",
+  "5956c34032126185d8ad19695e4a1a191c08b5a1",
+  "1596d6487012696ba400fb69904a2c372a08a2be",
+  "fa54b47df8641dff1579b5e8e0f18f057de68e73",
+  "d2e732139ddf31b800a25933bc485ef346522ae8",
+  "7ea0c238d160a6a64611db97429e2b022b552983",
+  "3448e6a5039417dc1ae890efeca3bef5390ace7c",
+  "4205283eb9524157df29542a5bdf1002f551c258",
+  "6ad092c3dc7c08631a2220ba08b09c680750d504",
+  "ef08ad10d257fcf5043d27d7225d6ec14a677a84",
+  "23f5854b38a15c2ae201e751311665f7995b5e10",
+  "289fb3709475f5c87df8d97f129af54029d27fee",
+  "608e4bbe7a2d6f04d68b5747d9d0778d5fce47df",
+  "75a927501749c2cbc0e19a58f798f04de59df64a",
+  "57582fd607c8aad7245b497a6a68bc3a1901ef08",
+  "c03839579d29c63cdc2ae411680418624ec86470",
+  "68eb795891d5c814d2795a82ade1bb8bb211a821",
+  "50f9c36cca2cf8f4fab4776c92fa1521ddbf68b1",
+  "182a48ae7deb6e78bcb206414b56be6a52609c42",
+  "063598cdaff79852c3647d074506120889c5c17b",
+  "a219430bf01338fe490025b221475c7024a28404",
+  "01e758749cff90cbfb025181110b4b34b76fb727",
+  "cd7f63705b45ef2f66e9b41462a36901450c9d51",
+  "68f0901176ab82b29eb79276b74cb4bf601e196e",
+  "4bcf8287cc3d8d0b513268a42e4b0b8cf2ffa941",
+  "665a99a77b3d07859d56dd78ceda17c2ce226195",
+  "4ab5a2b7eab033c2c2059b6e1e3e6f3e89ebd95f",
+  "376953b2d70b30cfa9d56ae841b8c16f059e0867",
+  "f4e8a50e9a43f487b810ec89a49c642c250c8621",
+  "3d1f9a530e710fdd4e2313bda4c8a1f574e60ab6",
+  "a191c41607ce88e731fe8fc08faf6677c1f47903",
+  "1ed9721b58c6a6c9bcee61f6a8061b222ae453d3",
+  "aadb41cb47c63ef376f5a54238c6a871a75986e4",
+  "43c0ff1070def3d98f548b7cbf523fdd4a83827a",
+  "fb641dbada6a27b009cb28a629e7f02fbeec6e10",
+  "55905e637d4c06cd16e331ac9417d93d896472fd",
+  "47527f35481e3b16c64e3a27d46499f5efeca096",
+  "e7c24a19e92516a51492ea14c8d0641bb9a5ab3c",
+  "49bef668aff3cc3d470339479dd3cee0b4c9cf4f",
+  "d00f6ec074bbe777ba2e419b39729283a28101c5",
+  "f0af0029293dc8f242894f113baf15d68228ec4d",
+  "23b0a959d07a744a80734119e94262f14f2d83e1",
+  "66fe86387291fdef89ef02bf7a89995ac2f712ea",
+  "74de529683a5cae15ee7e6fb30611165bcd78c60",
+  "906a43f228fd5609ce3310f282bb2fded91c072b",
+  "cb57001315188582bbb79e548dfdb354592fa80e",
+  "d98aa6124ced322685b0d53074685e21d2afcca9",
+  "1dd7038128e3a1ba49f0224ac711166c8dc36d3d",
+  "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+  "d2941a495900c7b8cc46fcb357c0d2c5d7d086e1",
+  "007112213ece771be72cbecfd59f048209facabd",
+  "fe5a12280720896d10cc9fd062ccadd6404df784",
+  "bead8973ff87831f7ee41c5adda777f6021cdcea",
+  "4a1a5a9d130c2c05d8f68f43a5ab6769c134c581",
+  "df37e2fa58670e917c22a4b7de6686afca99d348",
+  "1ab4f6fc570b21756793cb286e8cdeb37736f858",
+  "c7516cc8c20037bbc0bef6fbdf9a2973d36e15a0",
+  "191543c7cb084d3af6a48ae771ca3dfd0588ab22",
+  "99675f860615cbe8c2df0b537473371ce3cb35ea",
+  "61a9f78bd184c0f95ffcbc10997d6b88a50be2c3",
+  "adde56ae2edaf73fbfb31ed82ce7f044b6a45019",
+  "ad42c33c299ef1c53dfd4697e3f7f98ed0ca31dd",
+  "c12fce70f6fff4ecbe17c689fe910b41c617f31a",
+  "10e1fb949e10d5fe99d5f1b32bb48d625149bce8",
+  "1510f6433e591b398769b5a76dee0a5d1515f18f",
+  "13e7f8800e0ca23150a70c58dd08646b73461f42",
+  "f47c16a13347664c278e384292b100467e3bfd75",
+  "1d122a074c936fcfd95faf44608e377a9d1799c8",
+  "d192be03cbc91b3222bea84fd72b2d18fcf08de3",
+  "9d52b8098c160f1fff6c65983d05dd7efc783431",
+  "91297e4ec0446bbfd9205e64e6ee6e45fb171324",
+  "975f29dfa2d4cccae03851b73bda9624b34a9475",
+  "1b1ad82c3e13d09889d391af095e477d7fcb4be9",
+  "d3b832f3c4e8b6d81eac24d6e070f756b9e8a7a1",
+  "119868d3a5862c514e64d7855b41ff9927c311d4",
+  "f7c39a99838d3d60776b28f444b6500d1423dca3",
+  "18fb605aff0296c2bc7515fdc258a634e53a3024",
+  "3eef4d23b7b73129bed1b479ef3fdc3b64c63659",
+  "68a36e7c5cf68bf1639b21a07a6d82664b87603e",
+  "0c241726d5da684681b0279ddc556089bcc0955a",
+  "60f8091e65c1e9d6b1473ecf9842d57478836773",
+  "8e8d7821d12d1d97cc31eae332b04125ddc91f5e",
+  "82e8abff82fc4cdbe0b6961e5033249624bb2a4a",
+  "0087d3ee3e66498483dbc9e799f2744f562a75b7",
+  "faca0a60062c34a51dc1a486be78f68d7133305a",
+  "e978d832a4d86571e1b52aa1685dc32ccb250f50",
+  "b14b727d56b99f1b33e96efdb6fed16f5048efc8",
+  "39afbfe64d83b17368948c6cb3567431580b2a29",
+  "f557e019e3074dd0bad92b54892fc4bb2a7b1807",
+  "432dfc7430a0c2b48b713830982917a0df1fdf90",
+  "c7dbb094aa571266f9dd0b7c05c6f77300493ad8",
+  "4cea60c30d404abfd4044a6367d436fa6f67bb89",
+  "cd7911bd866f176ed86934152f5fec3335683b51",
+  "5662100c211c7b03b42f7229ebbae49673d956cb",
+  "8b79a3cf6499757a477683643eadf5f4597f4f2c",
+  "36eff562f65125511b5dfab68ce7f7a943c27478",
+  "8bfb2a89a2313619c3edac2e5205d0bca19bcf08",
+  "5e383584ccbc8b920eaf3cfce3869da646ff5550",
+  "af9c4dda90e807246a2f6fa0a922bbf8029767cf",
+  "8c5442756d8e7110b3cfec0f366f502d82bfe835",
+  "763caad351b26a0c18cc2a363e67c738ad4071fc",
+  "442e5feb7e7f70f1b70944ec70787fba8d6e27d4",
+  "2bef60fb284440a7b28b2bbf48aca9ddf136dac6",
+  "5694e46284460a648fe29117cbc55f6c9be3fa3c",
+  "bacc54a3522e745ccb6f592a433d01ed17bec0ef",
+  "7e5a550cdcb59464a73bfdc54f541fc5e5636ea3",
+  "a83c778e918539941cba9dcaa6ec881b3ae7a29a",
+  "c1d4051c119d2a68c006638bb2fde92e3fc9e287",
+  "591372268b2b185403736c70d02755d75e20258e",
+  "bd7f01f45fe26fc36b7ed9c13a21aad9d3b3ac48",
+  "267efba3e61afc3010021a44b93da3e44170a737",
+  "ae12dd1f5fb92fe583d717ebea5a9909c6d03fb9",
+  "148c0cdd50db4033611d9531317179ac0c7c4c34",
+  "908e33baf3eacc2e50c7dede52af96cf9cf5ac59",
+  "d60356fe0066e7579852d01dc6cc2c4f414da5ba",
+  "3d40382b4b1d9529d203661153ebb62ab18f7b55",
+  "657fbf29ea0b4904a3e98d1556f9acf38dddae5f",
+  "f5e63fb54e1e338c246b20aacf1b3d629b8baf3d",
+  "3cccc93064dae265eeb7bc76d02cdc67c942f0a5",
+  "39a4dba0230ed0dfb60f03db59a808dd4f5bbd42",
+  "54b17c13031b138912e74b6c77cf6772d61a7ab4",
+  "5463056ef756ac32ddab0a1e8f02285919a87581",
+  "900bdd3fc700ebf9417c58df15a05eed8c52a90d",
+  "ade8456577f5af2830720461feb89927191cc972",
+  "7656cddac460af91919558175063938acfdd813b",
+  "36f652172792f8aab1cf3c4441a72a1bf79d17c8",
+  "821ff66b8f24845f8f22c3384cf90dc35d4f9275",
+  "e9dd899f0e599eafb4fe47696c83d07d971c0088",
+  "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+  "8860a83c665983dc59455f5dcfb470d492f736db",
+  "e0021d61c2ab1334bc725852edd44597f4c65dff",
+  "fb4f14ebdba633fdd99b48b16495a5c07dc2e08a",
+  "870fa842fd9a11b22780f7309b52823483b591e4",
+  "ece016d98b66d21489169cc4c7bbb5973d658e79",
+  "bbb4a5e24d8b227e553b9efd6f1d62a56b7fba92",
+  "b24261bb6aaf9ad72b3561fe76675d7abb3044cf",
+  "93499a7c7f699b6630a86fad964536f9423bb6d0",
+  "b624504240fa52ab76167acfe3156150ca01cf3b",
+  "fab4d19ed77dad7c437d885eceb8aa65fae5a783",
+  "1d5972b32a9b5a455a6eef389de5b7fca25771ad",
+  "7f0e32170ebd1c338442049c0ef8606ab482af5e",
+  "9844d9bad8d499cf1e6ebcb95744f424e03418db",
+  "340f48901f72278f6bf78a04ee5b01df208cc508",
+  "1e4709c0b8fe3bf759cd64dc1ede695d6e5316f0",
+  "c48f824497f9f2eda15ff7bf81c8828b243073d3",
+  "8f6437c8ee476aa750cef0e74088e231c2679d92",
+  "e5aa3cf6d6521ca67a49cb7c7e13cbd914f83bf8",
+  "994afdf0db0cb0456f4f76468380822c2f532726",
+  "7845f1d3e796b5704d4bd37a945e0cf3fb8bbf1f",
+  "47d2dc34e1d02a8109f5c04bb6939725de23716d",
+  "a4b77369366bfa2a0b7743eb684988e75439eba9",
+  "b2e92ac358cda4a17f72e23711b9bbc1a044729e",
+  "3eaf79589dbb9bce5a502e867a8f03917e52de26",
+  "f58ea68448a584b8c8540c86bb9965d746b767a9",
+  "13bc4e683075bdd6a3f0155241c276a772d4aa06",
+  "41245aa31780116ae14cab0290841070779bf4a5",
+  "eeff60867041d2ea92d1b38a20c2031d240d8872",
+  "5a0212317ee78a0c0c1af17ba72a4cdc1ce53978",
+  "fdb813d8b927bdd21ae1858cafa6c34b66a36268",
+  "dc567a91cdcf64d23862fbfbcc88121b8f11e1f8",
+  "8db26a22942404bd435909a16bb3a50cd67b4318",
+  "9fdb13b1da665e3041d725a8d5ef62b78861c0ea",
+  "195d0a8233a7a46329c742eaff56c276f847fadc",
+  "df93596d4ed71d2863532c063c4c693711216abf",
+  "ae784bdb15c1a0c066d9b188c48746d31f7f2358",
+  "766702f78726d49d1b2ab632291fbcb1349e102a",
+  "e7d53f538f5239739d1f943c81d17e4a167c65c6",
+  "16c029e8f4bc3b662b0ad89d15dd57ff567f3726",
+  "cbe9c99e78ee717495ac83cff71e117e118342d8",
+  "a39cda97afc8fd90efdd3319df893d94eb252278",
+  "ec0072bc37f83f1a81459df43289613e04cc61e1",
+  "d4bbcc842f22547eaf5884251eaa68251895dccb",
+  "db16e908246f32b60a6e0a8e27093aa145fbb1ed",
+  "184b7281a87ee16228b24716ca02b29519d52eb5",
+  "cf6f83fcce274606bf0264c59d1c78a30c9c9d18",
+  "57458bc1cffe5caa45a885af986d70f723f406b4",
+  "e19971e7d100386b9b4cf4ea1a0782b62fe036e5",
+  "e1e3012d78f491f2c085ae594eedca9d7df64d3a",
+  "1626c940a64ad96a7ed53d7d6c0df63c6696956b",
+  "e84e9f82f49eb5a21cdf2306e42478773ff9e82a",
+  "a51b7816d47a3985328531fdac8ca8a902fc6fb5",
+  "6ac23fe48b2caae908c63fc58bd48be1400a92b4",
+  "d35f1e533b72370683d8fa2dabff5f0fc16490cc",
+  "f22f6972e66bdd2e769fa64b0df0a13063c0c101",
+  "2cdacdc6231cb5b976a63e3d076bdcd75686a130",
+  "fdc708aaa0d18c791f878ff2214201410fa52439",
+  "494689f4522619b887e515aea2b205490b0eb5cd",
+  "ba21486b2bf93174ad75b15846d9faea9b9e8e07",
+  "07570594ec7c5f4553af772113a40cc39240e969",
+  "0f06d328f6deb44e5e67408e0c16a8c7356330d1",
+  "8bdbcce242fd63013dc82ad6341a58474119a225",
+  "4b3decb4f9fbaeda2c02b1afed0871eb8556fb16",
+  "047bce4f103e27aab523fc32bd8bfb58d355c991",
+  "e767cb5a9784b43eeb83d52073e64784f279be71",
+  "6e06a1796bf36b2f0896a3e350a972e3160c7d66",
+  "1e7cf9047604f39e517951d129b2b3eecf9e1cfb",
+  "a98014f32fd66a55bd2c851694718a656eed35a4",
+  "b893e7053c9c7e266a23fb13a42261a88f650210",
+  "ffdefb57372320d25f7e6a692cc7aee9b9da3354",
+  "69611fa98632755039eedae30fabfb2929f0aed0",
+  "2240f9231920ebfaee305537281d9fe0643779b8",
+  "dad5322b745cebbe585152d47cc529110711658b",
+  "b3e2f5aad7a49dbfd69dab0e6ee46444d6d8213e"
+ ],
+ "references": [
+  {
+   "s2_id": "3e635be00d02405c6332afd81a4ddb6d8645b842",
+   "arxiv_id": null,
+   "doi": "10.1109/TSC.2017.2681666",
+   "title": "DLTSR: A Deep Learning Framework for Recommendations of Long-Tail Web Services",
+   "year": 2020,
+   "citations": 109
+  },
+  {
+   "s2_id": "dd65b918ba7ce2728c2c8f10168814e0d66d7d86",
+   "arxiv_id": null,
+   "doi": "10.1145/3234944.3234956",
+   "title": "Attentive Contextual Denoising Autoencoder for Recommendation",
+   "year": 2018,
+   "citations": 49
+  },
+  {
+   "s2_id": "b5c3c7893cf503bff7ef4f962056d7055f19c0f5",
+   "arxiv_id": "1808.06414",
+   "doi": "10.48550/arXiv.1808.06414",
+   "title": "Next Item Recommendation with Self-Attention",
+   "year": 2018,
+   "citations": 138
+  },
+  {
+   "s2_id": "58f58ebba19fb6cea3136d2ec783a8e61688e91c",
+   "arxiv_id": "1808.04957",
+   "doi": "10.1145/3269206.3271715",
+   "title": "Neural Collaborative Ranking",
+   "year": 2018,
+   "citations": 52
+  },
+  {
+   "s2_id": "0cfac458b176a1e81879aff4344c5278114cc171",
+   "arxiv_id": null,
+   "doi": "10.1145/3219819.3219965",
+   "title": "Leveraging Meta-path based Context for Top- N Recommendation with A Neural Co-Attention Model",
+   "year": 2018,
+   "citations": 745
+  },
+  {
+   "s2_id": "7f01c6fe27f57ee6191b51efa18b9199baf7b82a",
+   "arxiv_id": "1809.07428",
+   "doi": "10.1145/3219819.3220021",
+   "title": "Ranking Distillation: Learning Compact Ranking Models With High Performance for Recommender System",
+   "year": 2018,
+   "citations": 271
+  },
+  {
+   "s2_id": "dc33a717d943aeae8c512069869b197b2d17aadb",
+   "arxiv_id": null,
+   "doi": "10.1145/3219819.3220122",
+   "title": "Stabilizing Reinforcement Learning in Dynamic Environment with Application to Online Recommendation",
+   "year": 2018,
+   "citations": 143
+  },
+  {
+   "s2_id": "fd3f489fc0438e500c0473af40dfebe4705df6d2",
+   "arxiv_id": null,
+   "doi": "10.1145/3219819.3219950",
+   "title": "STAMP: Short-Term Attention/Memory Priority Model for Session-based Recommendation",
+   "year": 2018,
+   "citations": 1096
+  },
+  {
+   "s2_id": "2610b45131f31a7c58b0cd6a8fce21c02ba014be",
+   "arxiv_id": null,
+   "doi": "10.1145/3219819.3219894",
+   "title": "Q&R: A Two-Stage Approach toward Interactive Recommendation",
+   "year": 2018,
+   "citations": 148
+  },
+  {
+   "s2_id": "34b9db533a1fa933a2d57e46dcc032e3d1f03ee8",
+   "arxiv_id": null,
+   "doi": "10.1145/3219819.3220004",
+   "title": "Neural Memory Streaming Recommender Networks with Adversarial Training",
+   "year": 2018,
+   "citations": 159
+  },
+  {
+   "s2_id": "715f1cbfaa4d2c6999c1b16203189ba26b1dc08f",
+   "arxiv_id": null,
+   "doi": "10.1145/3219819.3219856",
+   "title": "Collaborative Deep Metric Learning for Video Understanding",
+   "year": 2018,
+   "citations": 86
+  },
+  {
+   "s2_id": "34d1a65bdef695380900d92da531fa10b6fbf0de",
+   "arxiv_id": "1808.01075",
+   "doi": "10.1145/3219819.3220014",
+   "title": "Learning from History and Present: Next-item Recommendation via Discriminatively Exploiting User Behaviors",
+   "year": 2018,
+   "citations": 220
+  },
+  {
+   "s2_id": "defd9cbada8c8c6eafaf47148ea3e9445e30729a",
+   "arxiv_id": "1807.05730",
+   "doi": "10.1145/3270323.3270326",
+   "title": "A Collective Variational Autoencoder for Top-N Recommendation with Side Information",
+   "year": 2018,
+   "citations": 91
+  },
+  {
+   "s2_id": "dab261b25ff8ccd2c9144a5cb3a46b39ac0ac4bd",
+   "arxiv_id": "1807.03341",
+   "doi": "10.1145/3317287.3328534",
+   "title": "Troubling Trends in Machine Learning Scholarship",
+   "year": 2018,
+   "citations": 411
+  },
+  {
+   "s2_id": "fe14961357ef37735ed95be0ffb30767a468e14f",
+   "arxiv_id": "1807.01473",
+   "doi": "10.1145/3219819.3219961",
+   "title": "Supervised Reinforcement Learning with Recurrent Neural Network for Dynamic Treatment Recommendation",
+   "year": 2018,
+   "citations": 301
+  },
+  {
+   "s2_id": "0b42168f22713c48d8b0ce3bc8f680d347184d88",
+   "arxiv_id": null,
+   "doi": "10.24963/ijcai.2018/546",
+   "title": "Sequential Recommender System based on Hierarchical Attention Networks",
+   "year": 2018,
+   "citations": 433
+  },
+  {
+   "s2_id": "9cbf32e778128e1e07e309ec644e1654de9fa98b",
+   "arxiv_id": "1808.03912",
+   "doi": "10.24963/ijcai.2018/308",
+   "title": "Outer Product-based Neural Collaborative Filtering",
+   "year": 2018,
+   "citations": 374
+  },
+  {
+   "s2_id": "97cefa2f54d30bf40b2bf71a9297949ed5a327ee",
+   "arxiv_id": "1808.03908",
+   "doi": "10.1145/3209978.3209981",
+   "title": "Adversarial Personalized Ranking for Recommendation",
+   "year": 2018,
+   "citations": 443
+  },
+  {
+   "s2_id": "6c96c2d4a3fbd572fef2d59cb856521ee1746789",
+   "arxiv_id": "1806.01973",
+   "doi": "10.1145/3219819.3219890",
+   "title": "Graph Convolutional Neural Networks for Web-Scale Recommender Systems",
+   "year": 2018,
+   "citations": 4415
+  },
+  {
+   "s2_id": "b959b2314927973f74de996c00ca987bddc4b53b",
+   "arxiv_id": "1805.07037",
+   "doi": "10.1109/dsaa.2019.00015",
+   "title": "MARS: Memory Attention-Aware Recommender System",
+   "year": 2018,
+   "citations": 33
+  },
+  {
+   "s2_id": "ebfdf5fca3cf70c3f59bf67c178c945beb8f4d20",
+   "arxiv_id": "1805.03002",
+   "doi": "10.48550/arXiv.1805.03002",
+   "title": "NeuRec: On Nonlinear Transformation for Personalized Ranking",
+   "year": 2018,
+   "citations": 59
+  },
+  {
+   "s2_id": "5956c34032126185d8ad19695e4a1a191c08b5a1",
+   "arxiv_id": "1805.02343",
+   "doi": "10.1145/3240323.3240374",
+   "title": "Deep reinforcement learning for page-wise recommendations",
+   "year": 2018,
+   "citations": 467
+  },
+  {
+   "s2_id": "1596d6487012696ba400fb69904a2c372a08a2be",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v32i1.12037",
+   "title": "Generative Adversarial Network Based Heterogeneous Bibliographic Network Representation for Personalized Citation Recommendation",
+   "year": 2018,
+   "citations": 94
+  },
+  {
+   "s2_id": "fa54b47df8641dff1579b5e8e0f18f057de68e73",
+   "arxiv_id": null,
+   "doi": "10.1145/3178876.3185994",
+   "title": "DRN: A Deep Reinforcement Learning Framework for News Recommendation",
+   "year": 2018,
+   "citations": 771
+  },
+  {
+   "s2_id": "d2e732139ddf31b800a25933bc485ef346522ae8",
+   "arxiv_id": "1809.05822",
+   "doi": "10.1145/3178876.3186146",
+   "title": "Aesthetic-based Clothing Recommendation",
+   "year": 2018,
+   "citations": 209
+  },
+  {
+   "s2_id": "7ea0c238d160a6a64611db97429e2b022b552983",
+   "arxiv_id": "1803.09587",
+   "doi": "10.1007/s11257-018-9209-6",
+   "title": "Evaluation of session-based recommendation algorithms",
+   "year": 2018,
+   "citations": 346
+  },
+  {
+   "s2_id": "3448e6a5039417dc1ae890efeca3bef5390ace7c",
+   "arxiv_id": "1803.05170",
+   "doi": "10.1145/3219819.3220023",
+   "title": "xDeepFM: Combining Explicit and Implicit Feature Interactions for Recommender Systems",
+   "year": 2018,
+   "citations": 1312
+  },
+  {
+   "s2_id": "4205283eb9524157df29542a5bdf1002f551c258",
+   "arxiv_id": null,
+   "doi": "10.1109/ICOIACT.2018.8350761",
+   "title": "Deep reinforcement learning for recommender systems",
+   "year": 2018,
+   "citations": 43
+  },
+  {
+   "s2_id": "6ad092c3dc7c08631a2220ba08b09c680750d504",
+   "arxiv_id": "1802.08452",
+   "doi": "10.1145/3190616",
+   "title": "Sequence-Aware Recommender Systems",
+   "year": 2018,
+   "citations": 603
+  },
+  {
+   "s2_id": "ef08ad10d257fcf5043d27d7225d6ec14a677a84",
+   "arxiv_id": "1802.06501",
+   "doi": "10.1145/3219819.3219886",
+   "title": "Recommendations with Negative Feedback via Pairwise Deep Reinforcement Learning",
+   "year": 2018,
+   "citations": 403
+  },
+  {
+   "s2_id": "23f5854b38a15c2ae201e751311665f7995b5e10",
+   "arxiv_id": "1802.05814",
+   "doi": "10.1145/3178876.3186150",
+   "title": "Variational Autoencoders for Collaborative Filtering",
+   "year": 2018,
+   "citations": 1675
+  },
+  {
+   "s2_id": "289fb3709475f5c87df8d97f129af54029d27fee",
+   "arxiv_id": "1803.03067",
+   "doi": "10.48550/arXiv.1803.03067",
+   "title": "Compositional Attention Networks for Machine Reasoning",
+   "year": 2018,
+   "citations": 634
+  },
+  {
+   "s2_id": "608e4bbe7a2d6f04d68b5747d9d0778d5fce47df",
+   "arxiv_id": "1803.00144",
+   "doi": "10.48550/arXiv.1803.00144",
+   "title": "Learning Longer-term Dependencies in RNNs with Auxiliary Losses",
+   "year": 2018,
+   "citations": 203
+  },
+  {
+   "s2_id": "75a927501749c2cbc0e19a58f798f04de59df64a",
+   "arxiv_id": "1809.07426",
+   "doi": "10.1145/3159652.3159656",
+   "title": "Personalized Top-N Sequential Recommendation via Convolutional Sequence Embedding",
+   "year": 2018,
+   "citations": 2485
+  },
+  {
+   "s2_id": "57582fd607c8aad7245b497a6a68bc3a1901ef08",
+   "arxiv_id": null,
+   "doi": "10.1145/3159652.3159728",
+   "title": "Neural Personalized Ranking for Image Recommendation",
+   "year": 2018,
+   "citations": 112
+  },
+  {
+   "s2_id": "c03839579d29c63cdc2ae411680418624ec86470",
+   "arxiv_id": "1801.10288",
+   "doi": "10.48550/arXiv.1801.10288",
+   "title": "Visually Explainable Recommendation",
+   "year": 2018,
+   "citations": 57
+  },
+  {
+   "s2_id": "68eb795891d5c814d2795a82ade1bb8bb211a821",
+   "arxiv_id": "1801.09251",
+   "doi": "10.1145/3219819.3220086",
+   "title": "Multi-Pointer Co-Attention Networks for Recommendation",
+   "year": 2018,
+   "citations": 319
+  },
+  {
+   "s2_id": "50f9c36cca2cf8f4fab4776c92fa1521ddbf68b1",
+   "arxiv_id": "1801.05532",
+   "doi": "10.48550/arXiv.1801.05532",
+   "title": "Reinforcement Learning based Recommender System using Biclustering Technique",
+   "year": 2018,
+   "citations": 77
+  },
+  {
+   "s2_id": "182a48ae7deb6e78bcb206414b56be6a52609c42",
+   "arxiv_id": null,
+   "doi": "10.1145/3132847.3132892",
+   "title": "Joint Representation Learning for Top-N Recommendation with Heterogeneous Information Sources",
+   "year": 2017,
+   "citations": 343
+  },
+  {
+   "s2_id": "063598cdaff79852c3647d074506120889c5c17b",
+   "arxiv_id": "1711.06632",
+   "doi": "10.48550/arXiv.1711.06632",
+   "title": "ATRank: An Attention-Based User Behavior Modeling Framework for Recommendation",
+   "year": 2017,
+   "citations": 342
+  },
+  {
+   "s2_id": "a219430bf01338fe490025b221475c7024a28404",
+   "arxiv_id": null,
+   "doi": "10.1007/s11280-017-0437-1",
+   "title": "A hybrid recommendation system considering visual information for predicting favorite restaurants",
+   "year": 2017,
+   "citations": 124
+  },
+  {
+   "s2_id": "01e758749cff90cbfb025181110b4b34b76fb727",
+   "arxiv_id": null,
+   "doi": "10.1016/j.ins.2017.06.026",
+   "title": "Deep hybrid recommender systems via exploiting document context and statistics of items",
+   "year": 2017,
+   "citations": 103
+  },
+  {
+   "s2_id": "cd7f63705b45ef2f66e9b41462a36901450c9d51",
+   "arxiv_id": null,
+   "doi": "10.1145/3109859.3109890",
+   "title": "Interpretable Convolutional Neural Networks with Dual Local and Global Attention for Review Rating Prediction",
+   "year": 2017,
+   "citations": 470
+  },
+  {
+   "s2_id": "68f0901176ab82b29eb79276b74cb4bf601e196e",
+   "arxiv_id": null,
+   "doi": "10.1145/3109859.3109900",
+   "title": "3D Convolutional Networks for Session-based Recommendation with Content Features",
+   "year": 2017,
+   "citations": 226
+  },
+  {
+   "s2_id": "4bcf8287cc3d8d0b513268a42e4b0b8cf2ffa941",
+   "arxiv_id": null,
+   "doi": "10.1145/3109859.3109917",
+   "title": "Modeling User Session and Intent with an Attention-based Encoder-Decoder Architecture",
+   "year": 2017,
+   "citations": 70
+  },
+  {
+   "s2_id": "665a99a77b3d07859d56dd78ceda17c2ce226195",
+   "arxiv_id": null,
+   "doi": "10.1145/3109859.3109877",
+   "title": "Sequential User-based Recurrent Neural Network Recommendations",
+   "year": 2017,
+   "citations": 405
+  },
+  {
+   "s2_id": "4ab5a2b7eab033c2c2059b6e1e3e6f3e89ebd95f",
+   "arxiv_id": null,
+   "doi": "10.1145/3109859.3109872",
+   "title": "When Recurrent Neural Networks meet the Neighborhood for Session-Based Recommendation",
+   "year": 2017,
+   "citations": 528
+  },
+  {
+   "s2_id": "376953b2d70b30cfa9d56ae841b8c16f059e0867",
+   "arxiv_id": null,
+   "doi": "10.1145/3097983.3098108",
+   "title": "Embedding-based News Recommendation for Millions of Users",
+   "year": 2017,
+   "citations": 560
+  },
+  {
+   "s2_id": "f4e8a50e9a43f487b810ec89a49c642c250c8621",
+   "arxiv_id": null,
+   "doi": "10.1145/3097983.3098096",
+   "title": "Dynamic Attention Deep Model for Article Recommendation by Learning Human Editors' Demonstration",
+   "year": 2017,
+   "citations": 160
+  },
+  {
+   "s2_id": "3d1f9a530e710fdd4e2313bda4c8a1f574e60ab6",
+   "arxiv_id": "1708.05027",
+   "doi": "10.1145/3077136.3080777",
+   "title": "Neural Factorization Machines for Sparse Predictive Analytics",
+   "year": 2017,
+   "citations": 1487
+  },
+  {
+   "s2_id": "a191c41607ce88e731fe8fc08faf6677c1f47903",
+   "arxiv_id": null,
+   "doi": "10.1145/3077136.3080730",
+   "title": "Neural Citation Network for Context-Aware Citation Recommendation",
+   "year": 2017,
+   "citations": 160
+  },
+  {
+   "s2_id": "1ed9721b58c6a6c9bcee61f6a8061b222ae453d3",
+   "arxiv_id": null,
+   "doi": "10.1145/3077136.3080776",
+   "title": "Personalized Key Frame Recommendation",
+   "year": 2017,
+   "citations": 112
+  },
+  {
+   "s2_id": "aadb41cb47c63ef376f5a54238c6a871a75986e4",
+   "arxiv_id": null,
+   "doi": "10.1145/3077136.3080658",
+   "title": "DeepStyle: Learning User Preferences for Visual Recommendation",
+   "year": 2017,
+   "citations": 203
+  },
+  {
+   "s2_id": "43c0ff1070def3d98f548b7cbf523fdd4a83827a",
+   "arxiv_id": null,
+   "doi": "10.1145/3077136.3080797",
+   "title": "Attentive Collaborative Filtering: Multimedia Recommendation with Item- and Component-Level Attention",
+   "year": 2017,
+   "citations": 1007
+  },
+  {
+   "s2_id": "fb641dbada6a27b009cb28a629e7f02fbeec6e10",
+   "arxiv_id": null,
+   "doi": "10.1145/3097983.3098077",
+   "title": "Collaborative Variational Autoencoder for Recommender Systems",
+   "year": 2017,
+   "citations": 468
+  },
+  {
+   "s2_id": "55905e637d4c06cd16e331ac9417d93d896472fd",
+   "arxiv_id": null,
+   "doi": "10.1145/3097983.3098094",
+   "title": "Bridging Collaborative Filtering and Semi-Supervised Learning: A Neural Approach for POI Recommendation",
+   "year": 2017,
+   "citations": 317
+  },
+  {
+   "s2_id": "47527f35481e3b16c64e3a27d46499f5efeca096",
+   "arxiv_id": "1708.00154",
+   "doi": "10.1145/3077136.3080822",
+   "title": "Neural Rating Regression with Abstractive Tips Generation for Recommendation",
+   "year": 2017,
+   "citations": 380
+  },
+  {
+   "s2_id": "e7c24a19e92516a51492ea14c8d0641bb9a5ab3c",
+   "arxiv_id": null,
+   "doi": "10.24963/ijcai.2017/446",
+   "title": "Tag-Aware Personalized Recommendation Using a Hybrid Deep Model",
+   "year": 2017,
+   "citations": 56
+  },
+  {
+   "s2_id": "49bef668aff3cc3d470339479dd3cee0b4c9cf4f",
+   "arxiv_id": null,
+   "doi": "10.24963/ijcai.2017/447",
+   "title": "Deep Matrix Factorization Models for Recommender Systems",
+   "year": 2017,
+   "citations": 1031
+  },
+  {
+   "s2_id": "d00f6ec074bbe777ba2e419b39729283a28101c5",
+   "arxiv_id": null,
+   "doi": "10.24963/ijcai.2017/478",
+   "title": "Hashtag Recommendation for Multimodal Microblog Using Co-Attention Network",
+   "year": 2017,
+   "citations": 141
+  },
+  {
+   "s2_id": "f0af0029293dc8f242894f113baf15d68228ec4d",
+   "arxiv_id": "1708.04617",
+   "doi": "10.24963/ijcai.2017/435",
+   "title": "Attentional Factorization Machines: Learning the Weight of Feature Interactions via Attention Networks",
+   "year": 2017,
+   "citations": 1048
+  },
+  {
+   "s2_id": "23b0a959d07a744a80734119e94262f14f2d83e1",
+   "arxiv_id": "1707.05176",
+   "doi": "10.1145/3178876.3186154",
+   "title": "Latent Relational Metric Learning via Memory-based Attention for Collaborative Ranking",
+   "year": 2017,
+   "citations": 327
+  },
+  {
+   "s2_id": "66fe86387291fdef89ef02bf7a89995ac2f712ea",
+   "arxiv_id": null,
+   "doi": "10.1145/3079628.3079684",
+   "title": "A Deep Architecture for Content-based Recommendations Exploiting Recurrent Neural Networks",
+   "year": 2017,
+   "citations": 55
+  },
+  {
+   "s2_id": "74de529683a5cae15ee7e6fb30611165bcd78c60",
+   "arxiv_id": null,
+   "doi": "10.1145/3073565",
+   "title": "Cross Domain Recommender Systems",
+   "year": 2017,
+   "citations": 94
+  },
+  {
+   "s2_id": "906a43f228fd5609ce3310f282bb2fded91c072b",
+   "arxiv_id": "1706.07684",
+   "doi": "10.1145/3125486.3125488",
+   "title": "Contextual Sequence Modeling for Recommendation with Recurrent Neural Networks",
+   "year": 2017,
+   "citations": 174
+  },
+  {
+   "s2_id": "cb57001315188582bbb79e548dfdb354592fa80e",
+   "arxiv_id": "1706.04148",
+   "doi": "10.1145/3109859.3109896",
+   "title": "Personalizing Session-based Recommendations with Hierarchical Recurrent Neural Networks",
+   "year": 2017,
+   "citations": 735
+  },
+  {
+   "s2_id": "d98aa6124ced322685b0d53074685e21d2afcca9",
+   "arxiv_id": "1706.03993",
+   "doi": "10.1145/3109859.3109876",
+   "title": "Getting Deep Recommenders Fit: Bloom Embeddings for Sparse Binary Input/Output Networks",
+   "year": 2017,
+   "citations": 57
+  },
+  {
+   "s2_id": "1dd7038128e3a1ba49f0224ac711166c8dc36d3d",
+   "arxiv_id": "1706.03847",
+   "doi": "10.1145/3269206.3271761",
+   "title": "Recurrent Neural Networks with Top-k Gains for Session-based Recommendations",
+   "year": 2017,
+   "citations": 1022
+  },
+  {
+   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "arxiv_id": "1706.03762",
+   "doi": "10.48550/arXiv.1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "citations": 207258
+  },
+  {
+   "s2_id": "d2941a495900c7b8cc46fcb357c0d2c5d7d086e1",
+   "arxiv_id": "1706.03205",
+   "doi": "10.1145/3077136.3080771",
+   "title": "Item Silk Road: Recommending Items from Information Domains to Social Users",
+   "year": 2017,
+   "citations": 287
+  },
+  {
+   "s2_id": "007112213ece771be72cbecfd59f048209facabd",
+   "arxiv_id": "1706.01427",
+   "doi": "10.48550/arXiv.1706.01427",
+   "title": "A simple neural network module for relational reasoning",
+   "year": 2017,
+   "citations": 1749
+  },
+  {
+   "s2_id": "fe5a12280720896d10cc9fd062ccadd6404df784",
+   "arxiv_id": null,
+   "doi": "10.1016/j.neunet.2017.03.009",
+   "title": "Representation learning via Dual-Autoencoder for recommendation",
+   "year": 2017,
+   "citations": 109
+  },
+  {
+   "s2_id": "bead8973ff87831f7ee41c5adda777f6021cdcea",
+   "arxiv_id": "1705.10513",
+   "doi": "10.1145/3077136.3080786",
+   "title": "IRGAN: A Minimax Game for Unifying Generative and Discriminative Information Retrieval Models",
+   "year": 2017,
+   "citations": 716
+  },
+  {
+   "s2_id": "4a1a5a9d130c2c05d8f68f43a5ab6769c134c581",
+   "arxiv_id": null,
+   "doi": "10.1109/ICIS.2017.7960088",
+   "title": "Online news recommender based on stacked auto-encoder",
+   "year": 2017,
+   "citations": 37
+  },
+  {
+   "s2_id": "df37e2fa58670e917c22a4b7de6686afca99d348",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-57454-7_15",
+   "title": "Personalized Deep Learning for Tag Recommendation",
+   "year": 2017,
+   "citations": 66
+  },
+  {
+   "s2_id": "1ab4f6fc570b21756793cb286e8cdeb37736f858",
+   "arxiv_id": null,
+   "doi": "10.1109/TNNLS.2016.2514368",
+   "title": "On Deep Learning for Trust-Aware Recommendations in Social Networks",
+   "year": 2017,
+   "citations": 302
+  },
+  {
+   "s2_id": "c7516cc8c20037bbc0bef6fbdf9a2973d36e15a0",
+   "arxiv_id": null,
+   "doi": "10.1109/MIC.2017.72",
+   "title": "Two Decades of Recommender Systems at Amazon.com",
+   "year": 2017,
+   "citations": 269
+  },
+  {
+   "s2_id": "191543c7cb084d3af6a48ae771ca3dfd0588ab22",
+   "arxiv_id": "1704.02298",
+   "doi": "10.1145/3109859.3109878",
+   "title": "TransNets: Learning to Transform for Recommendation",
+   "year": 2017,
+   "citations": 297
+  },
+  {
+   "s2_id": "99675f860615cbe8c2df0b537473371ce3cb35ea",
+   "arxiv_id": null,
+   "doi": "10.1145/3041021.3054207",
+   "title": "CCCFNet: A Content-Boosted Collaborative Filtering Neural Network for Cross Domain Recommender Systems",
+   "year": 2017,
+   "citations": 144
+  },
+  {
+   "s2_id": "61a9f78bd184c0f95ffcbc10997d6b88a50be2c3",
+   "arxiv_id": null,
+   "doi": "10.1145/3038912.3052639",
+   "title": "Collaborative Metric Learning",
+   "year": 2017,
+   "citations": 558
+  },
+  {
+   "s2_id": "adde56ae2edaf73fbfb31ed82ce7f044b6a45019",
+   "arxiv_id": null,
+   "doi": "10.1145/3041021.3054227",
+   "title": "Locally Connected Deep Learning Framework for Industrial-scale Recommender Systems",
+   "year": 2017,
+   "citations": 28
+  },
+  {
+   "s2_id": "ad42c33c299ef1c53dfd4697e3f7f98ed0ca31dd",
+   "arxiv_id": "1708.05031",
+   "doi": "10.1145/3038912.3052569",
+   "title": "Neural Collaborative Filtering",
+   "year": 2017,
+   "citations": 7679
+  },
+  {
+   "s2_id": "c12fce70f6fff4ecbe17c689fe910b41c617f31a",
+   "arxiv_id": "1704.00551",
+   "doi": "10.1145/3077136.3080689",
+   "title": "AutoSVD++: An Efficient Hybrid Collaborative Filtering Model via Contractive Auto-encoders",
+   "year": 2017,
+   "citations": 181
+  },
+  {
+   "s2_id": "10e1fb949e10d5fe99d5f1b32bb48d625149bce8",
+   "arxiv_id": null,
+   "doi": "10.1145/3038912.3052638",
+   "title": "What Your Images Reveal: Exploiting Visual Contents for Point-of-Interest Recommendation",
+   "year": 2017,
+   "citations": 260
+  },
+  {
+   "s2_id": "1510f6433e591b398769b5a76dee0a5d1515f18f",
+   "arxiv_id": null,
+   "doi": "10.1007/978-981-10-4154-9_52",
+   "title": "Deep Learning Based Recommendation: A Survey",
+   "year": 2017,
+   "citations": 51
+  },
+  {
+   "s2_id": "13e7f8800e0ca23150a70c58dd08646b73461f42",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Deep Learning Methods on Recommender System: A Survey of State-of-the-art",
+   "year": 2017,
+   "citations": 69
+  },
+  {
+   "s2_id": "f47c16a13347664c278e384292b100467e3bfd75",
+   "arxiv_id": null,
+   "doi": "10.5120/ijca2017913356",
+   "title": "An Overview on Cluster Head Election Techniques in Mobile Ad-Hoc Networks",
+   "year": 2017,
+   "citations": 3
+  },
+  {
+   "s2_id": "1d122a074c936fcfd95faf44608e377a9d1799c8",
+   "arxiv_id": "1703.04247",
+   "doi": "10.24963/ijcai.2017/239",
+   "title": "DeepFM: A Factorization-Machine based Neural Network for CTR Prediction",
+   "year": 2017,
+   "citations": 3367
+  },
+  {
+   "s2_id": "d192be03cbc91b3222bea84fd72b2d18fcf08de3",
+   "arxiv_id": null,
+   "doi": "10.1145/3025171.3025207",
+   "title": "Deep Sequential Recommendation for Personalized Adaptive User Interfaces",
+   "year": 2017,
+   "citations": 61
+  },
+  {
+   "s2_id": "9d52b8098c160f1fff6c65983d05dd7efc783431",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Trust-aware Collaborative Denoising Auto-Encoder for Top-N Recommendation",
+   "year": 2017,
+   "citations": 21
+  },
+  {
+   "s2_id": "91297e4ec0446bbfd9205e64e6ee6e45fb171324",
+   "arxiv_id": null,
+   "doi": "10.1109/WAINA.2017.72",
+   "title": "Stacked Denoising Autoencoder-Based Deep Collaborative Filtering Using the Change of Similarity",
+   "year": 2017,
+   "citations": 23
+  },
+  {
+   "s2_id": "975f29dfa2d4cccae03851b73bda9624b34a9475",
+   "arxiv_id": null,
+   "doi": "10.1016/J.ESWA.2016.09.040",
+   "title": "Collaborative filtering and deep learning based recommendation system for cold start items",
+   "year": 2017,
+   "citations": 718
+  },
+  {
+   "s2_id": "1b1ad82c3e13d09889d391af095e477d7fcb4be9",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v31i1.10747",
+   "title": "A Hybrid Collaborative Filtering Model with Deep Structure for Recommender Systems",
+   "year": 2017,
+   "citations": 304
+  },
+  {
+   "s2_id": "d3b832f3c4e8b6d81eac24d6e070f756b9e8a7a1",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v31i1.10626",
+   "title": "Examples-Rules Guided Deep Neural Network for Makeup Recommendation",
+   "year": 2017,
+   "citations": 121
+  },
+  {
+   "s2_id": "119868d3a5862c514e64d7855b41ff9927c311d4",
+   "arxiv_id": null,
+   "doi": "10.1145/3018661.3018689",
+   "title": "Recurrent Recommender Networks",
+   "year": 2017,
+   "citations": 777
+  },
+  {
+   "s2_id": "f7c39a99838d3d60776b28f444b6500d1423dca3",
+   "arxiv_id": null,
+   "doi": "10.1145/3018661.3018720",
+   "title": "Representation Learning with Pair-wise Constraints for Collaborative Ranking",
+   "year": 2017,
+   "citations": 32
+  },
+  {
+   "s2_id": "18fb605aff0296c2bc7515fdc258a634e53a3024",
+   "arxiv_id": null,
+   "doi": "10.1145/3018661.3018719",
+   "title": "Neural Survival Recommender",
+   "year": 2017,
+   "citations": 169
+  },
+  {
+   "s2_id": "3eef4d23b7b73129bed1b479ef3fdc3b64c63659",
+   "arxiv_id": null,
+   "doi": "10.1109/ACCESS.2017.2655150",
+   "title": "Location-Aware Personalized News Recommendation With Deep Semantic Analysis",
+   "year": 2017,
+   "citations": 56
+  },
+  {
+   "s2_id": "68a36e7c5cf68bf1639b21a07a6d82664b87603e",
+   "arxiv_id": "1701.04783",
+   "doi": "10.1145/3018661.3018665",
+   "title": "Joint Deep Modeling of Users and Items Using Reviews for Recommendation",
+   "year": 2017,
+   "citations": 1171
+  },
+  {
+   "s2_id": "0c241726d5da684681b0279ddc556089bcc0955a",
+   "arxiv_id": "1612.04609",
+   "doi": "10.48550/arXiv.1612.04609",
+   "title": "Neural Emoji Recommendation in Dialogue Systems",
+   "year": 2016,
+   "citations": 33
+  },
+  {
+   "s2_id": "60f8091e65c1e9d6b1473ecf9842d57478836773",
+   "arxiv_id": "1612.07146",
+   "doi": "10.48550/arXiv.1612.07146",
+   "title": "Collaborative Filtering with User-Item Co-Autoregressive Models",
+   "year": 2016,
+   "citations": 35
+  },
+  {
+   "s2_id": "8e8d7821d12d1d97cc31eae332b04125ddc91f5e",
+   "arxiv_id": null,
+   "doi": "10.1109/iThings-GreenCom-CPSCom-SmartData.2016.120",
+   "title": "Visual Background Recommendation for Dance Performances Using Dancer-Shared Images",
+   "year": 2016,
+   "citations": 24
+  },
+  {
+   "s2_id": "82e8abff82fc4cdbe0b6961e5033249624bb2a4a",
+   "arxiv_id": null,
+   "doi": "10.1109/iThings-GreenCom-CPSCom-SmartData.2016.109",
+   "title": "User Occupation Aware Conditional Restricted Boltzmann Machine Based Recommendation",
+   "year": 2016,
+   "citations": 16
+  },
+  {
+   "s2_id": "0087d3ee3e66498483dbc9e799f2744f562a75b7",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Hashtag Recommendation with Topical Attention-Based LSTM",
+   "year": 2016,
+   "citations": 80
+  },
+  {
+   "s2_id": "faca0a60062c34a51dc1a486be78f68d7133305a",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Collaborative Recurrent Neural Networks for Dynamic Recommender Systems",
+   "year": 2016,
+   "citations": 55
+  },
+  {
+   "s2_id": "e978d832a4d86571e1b52aa1685dc32ccb250f50",
+   "arxiv_id": "1611.01604",
+   "doi": "10.48550/arXiv.1611.01604",
+   "title": "Dynamic Coattention Networks For Question Answering",
+   "year": 2016,
+   "citations": 837
+  },
+  {
+   "s2_id": "b14b727d56b99f1b33e96efdb6fed16f5048efc8",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Joint Training of Ratings and Reviews with Recurrent Recommender Networks",
+   "year": 2016,
+   "citations": 43
+  },
+  {
+   "s2_id": "39afbfe64d83b17368948c6cb3567431580b2a29",
+   "arxiv_id": "1611.00454",
+   "doi": "10.48550/arXiv.1611.00454",
+   "title": "Collaborative Recurrent Autoencoder: Recommend while Learning to Fill in the Blanks",
+   "year": 2016,
+   "citations": 109
+  },
+  {
+   "s2_id": "f557e019e3074dd0bad92b54892fc4bb2a7b1807",
+   "arxiv_id": null,
+   "doi": "10.1145/2983323.2983874",
+   "title": "Tag-Aware Personalized Recommendation Using a Deep-Semantic Similarity Model with Negative Sampling",
+   "year": 2016,
+   "citations": 86
+  },
+  {
+   "s2_id": "432dfc7430a0c2b48b713830982917a0df1fdf90",
+   "arxiv_id": null,
+   "doi": "10.1145/2983323.2983788",
+   "title": "A Neural Network Approach to Quote Recommendation in Writings",
+   "year": 2016,
+   "citations": 32
+  },
+  {
+   "s2_id": "c7dbb094aa571266f9dd0b7c05c6f77300493ad8",
+   "arxiv_id": null,
+   "doi": "10.1109/DASC-PICom-DataCom-CyberSciTec.2016.149",
+   "title": "Collaborative Filtering and Deep Learning Based Hybrid Recommendation for Cold Start Problem",
+   "year": 2016,
+   "citations": 58
+  },
+  {
+   "s2_id": "4cea60c30d404abfd4044a6367d436fa6f67bb89",
+   "arxiv_id": null,
+   "doi": "10.1145/2964284.2984068",
+   "title": "ConTagNet: Exploiting User Context for Image Tag Recommendation",
+   "year": 2016,
+   "citations": 68
+  },
+  {
+   "s2_id": "cd7911bd866f176ed86934152f5fec3335683b51",
+   "arxiv_id": null,
+   "doi": "10.1016/j.knosys.2016.06.028",
+   "title": "Recurrent neural network based recommendation for time heterogeneous feedback",
+   "year": 2016,
+   "citations": 78
+  },
+  {
+   "s2_id": "5662100c211c7b03b42f7229ebbae49673d956cb",
+   "arxiv_id": null,
+   "doi": "10.1145/2988450.2988451",
+   "title": "Recurrent Coevolutionary Latent Feature Processes for Continuous-Time Recommendation",
+   "year": 2016,
+   "citations": 48
+  },
+  {
+   "s2_id": "8b79a3cf6499757a477683643eadf5f4597f4f2c",
+   "arxiv_id": "1609.03675",
+   "doi": null,
+   "title": "Deep Coevolutionary Network: Embedding User and Item Features for Recommendation",
+   "year": 2016,
+   "citations": 118
+  },
+  {
+   "s2_id": "36eff562f65125511b5dfab68ce7f7a943c27478",
+   "arxiv_id": "1609.02907",
+   "doi": "10.48550/arXiv.1609.02907",
+   "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+   "year": 2016,
+   "citations": 39358
+  },
+  {
+   "s2_id": "8bfb2a89a2313619c3edac2e5205d0bca19bcf08",
+   "arxiv_id": "1609.02116",
+   "doi": "10.1145/2959100.2959180",
+   "title": "Ask the GRU: Multi-task Learning for Deep Text Recommendations",
+   "year": 2016,
+   "citations": 326
+  },
+  {
+   "s2_id": "5e383584ccbc8b920eaf3cfce3869da646ff5550",
+   "arxiv_id": null,
+   "doi": "10.1145/2959100.2959190",
+   "title": "Deep Neural Networks for YouTube Recommendations",
+   "year": 2016,
+   "citations": 4370
+  },
+  {
+   "s2_id": "af9c4dda90e807246a2f6fa0a922bbf8029767cf",
+   "arxiv_id": null,
+   "doi": "10.1145/2959100.2959165",
+   "title": "Convolutional Matrix Factorization for Document Context-Aware Recommendation",
+   "year": 2016,
+   "citations": 799
+  },
+  {
+   "s2_id": "8c5442756d8e7110b3cfec0f366f502d82bfe835",
+   "arxiv_id": null,
+   "doi": "10.1145/2959100.2959167",
+   "title": "Parallel Recurrent Neural Network Architectures for Feature-rich Session-based Recommendations",
+   "year": 2016,
+   "citations": 556
+  },
+  {
+   "s2_id": "763caad351b26a0c18cc2a363e67c738ad4071fc",
+   "arxiv_id": null,
+   "doi": "10.1145/2959100.2959162",
+   "title": "Modelling Contextual Information in Session-Aware Recommender Systems with Neural Networks",
+   "year": 2016,
+   "citations": 118
+  },
+  {
+   "s2_id": "442e5feb7e7f70f1b70944ec70787fba8d6e27d4",
+   "arxiv_id": null,
+   "doi": "10.1016/j.neucom.2015.10.134",
+   "title": "Tag-aware recommender systems based on deep neural networks",
+   "year": 2016,
+   "citations": 123
+  },
+  {
+   "s2_id": "2bef60fb284440a7b28b2bbf48aca9ddf136dac6",
+   "arxiv_id": "1608.07400",
+   "doi": "10.48550/arXiv.1608.07400",
+   "title": "Collaborative Filtering with Recurrent Neural Networks",
+   "year": 2016,
+   "citations": 91
+  },
+  {
+   "s2_id": "5694e46284460a648fe29117cbc55f6c9be3fa3c",
+   "arxiv_id": "1608.06993",
+   "doi": "10.48550/arXiv.1608.06993",
+   "title": "Densely Connected Convolutional Networks",
+   "year": 2016,
+   "citations": 46831
+  },
+  {
+   "s2_id": "bacc54a3522e745ccb6f592a433d01ed17bec0ef",
+   "arxiv_id": null,
+   "doi": "10.1109/ASONAM.2016.7752265",
+   "title": "Collaborative restricted Boltzmann machine for social event recommendation",
+   "year": 2016,
+   "citations": 22
+  },
+  {
+   "s2_id": "7e5a550cdcb59464a73bfdc54f541fc5e5636ea3",
+   "arxiv_id": null,
+   "doi": "10.1145/2939672.2939673",
+   "title": "Collaborative Knowledge Base Embedding for Recommender Systems",
+   "year": 2016,
+   "citations": 1879
+  },
+  {
+   "s2_id": "a83c778e918539941cba9dcaa6ec881b3ae7a29a",
+   "arxiv_id": null,
+   "doi": "10.1145/2939672.2939704",
+   "title": "Deep Crossing: Web-Scale Modeling without Manually Crafted Combinatorial Features",
+   "year": 2016,
+   "citations": 466
+  },
+  {
+   "s2_id": "c1d4051c119d2a68c006638bb2fde92e3fc9e287",
+   "arxiv_id": "1608.00276",
+   "doi": "10.1145/2988450.2988457",
+   "title": "Exploring Deep Space: Learning Personalized Ranking in a Semantic Space",
+   "year": 2016,
+   "citations": 30
+  },
+  {
+   "s2_id": "591372268b2b185403736c70d02755d75e20258e",
+   "arxiv_id": null,
+   "doi": "10.1109/ISET.2016.12",
+   "title": "Automatic Recommendation Technology for Learning Resources with Convolutional Neural Network",
+   "year": 2016,
+   "citations": 50
+  },
+  {
+   "s2_id": "bd7f01f45fe26fc36b7ed9c13a21aad9d3b3ac48",
+   "arxiv_id": null,
+   "doi": "10.1016/j.knosys.2016.04.020",
+   "title": "Towards latent context-aware recommendation systems",
+   "year": 2016,
+   "citations": 113
+  },
+  {
+   "s2_id": "267efba3e61afc3010021a44b93da3e44170a737",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Hashtag Recommendation Using Attention-Based Convolutional Neural Network",
+   "year": 2016,
+   "citations": 225
+  },
+  {
+   "s2_id": "ae12dd1f5fb92fe583d717ebea5a9909c6d03fb9",
+   "arxiv_id": null,
+   "doi": "10.1145/2911451.2914726",
+   "title": "Multi-Rate Deep Learning for Temporal Recommendation",
+   "year": 2016,
+   "citations": 175
+  },
+  {
+   "s2_id": "148c0cdd50db4033611d9531317179ac0c7c4c34",
+   "arxiv_id": null,
+   "doi": "10.1145/2911451.2914734",
+   "title": "Quote Recommendation in Dialogue using Deep Neural Network",
+   "year": 2016,
+   "citations": 54
+  },
+  {
+   "s2_id": "908e33baf3eacc2e50c7dede52af96cf9cf5ac59",
+   "arxiv_id": "1606.08117",
+   "doi": "10.1145/2988450.2988452",
+   "title": "Improved Recurrent Neural Networks for Session-based Recommendations",
+   "year": 2016,
+   "citations": 881
+  },
+  {
+   "s2_id": "d60356fe0066e7579852d01dc6cc2c4f414da5ba",
+   "arxiv_id": "1606.07659",
+   "doi": "10.1145/2988450.2988456",
+   "title": "Hybrid Recommender System based on Autoencoders",
+   "year": 2016,
+   "citations": 232
+  },
+  {
+   "s2_id": "3d40382b4b1d9529d203661153ebb62ab18f7b55",
+   "arxiv_id": "1606.07674",
+   "doi": "10.1145/2988450.2988453",
+   "title": "Neural Autoregressive Collaborative Filtering for Implicit Feedback",
+   "year": 2016,
+   "citations": 66
+  },
+  {
+   "s2_id": "657fbf29ea0b4904a3e98d1556f9acf38dddae5f",
+   "arxiv_id": "1606.07792",
+   "doi": "10.1145/2988450.2988454",
+   "title": "Wide & Deep Learning for Recommender Systems",
+   "year": 2016,
+   "citations": 4453
+  },
+  {
+   "s2_id": "f5e63fb54e1e338c246b20aacf1b3d629b8baf3d",
+   "arxiv_id": "1605.09477",
+   "doi": "10.48550/arXiv.1605.09477",
+   "title": "A Neural Autoregressive Approach to Collaborative Filtering",
+   "year": 2016,
+   "citations": 231
+  },
+  {
+   "s2_id": "3cccc93064dae265eeb7bc76d02cdc67c942f0a5",
+   "arxiv_id": "1605.02226",
+   "doi": "10.48550/arXiv.1605.02226",
+   "title": "Neural Autoregressive Distribution Estimation",
+   "year": 2016,
+   "citations": 368
+  },
+  {
+   "s2_id": "39a4dba0230ed0dfb60f03db59a808dd4f5bbd42",
+   "arxiv_id": null,
+   "doi": "10.1109/ICDE.2016.7498326",
+   "title": "Personal recommendation using deep recurrent neural networks in NetEase",
+   "year": 2016,
+   "citations": 139
+  },
+  {
+   "s2_id": "54b17c13031b138912e74b6c77cf6772d61a7ab4",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-31750-2_44",
+   "title": "Collaborative Deep Ranking: A Hybrid Pair-Wise Recommendation Algorithm with Implicit Feedback",
+   "year": 2016,
+   "citations": 75
+  },
+  {
+   "s2_id": "5463056ef756ac32ddab0a1e8f02285919a87581",
+   "arxiv_id": null,
+   "doi": "10.1145/2872427.2883006",
+   "title": "Immersive Recommendation: News and Event Recommendations Using Personal Digital Traces",
+   "year": 2016,
+   "citations": 72
+  },
+  {
+   "s2_id": "900bdd3fc700ebf9417c58df15a05eed8c52a90d",
+   "arxiv_id": "1604.01252",
+   "doi": "10.1109/CVPR.2016.279",
+   "title": "Comparative Deep Learning of Hybrid Representations for Image Recommendations",
+   "year": 2016,
+   "citations": 118
+  },
+  {
+   "s2_id": "ade8456577f5af2830720461feb89927191cc972",
+   "arxiv_id": null,
+   "doi": "10.1145/2837024",
+   "title": "Things of Interest Recommendation by Leveraging Heterogeneous Relations in the Internet of Things",
+   "year": 2016,
+   "citations": 101
+  },
+  {
+   "s2_id": "7656cddac460af91919558175063938acfdd813b",
+   "arxiv_id": null,
+   "doi": "10.1145/2835776.2835837",
+   "title": "Collaborative Denoising Auto-Encoders for Top-N Recommender Systems",
+   "year": 2016,
+   "citations": 1112
+  },
+  {
+   "s2_id": "36f652172792f8aab1cf3c4441a72a1bf79d17c8",
+   "arxiv_id": "1602.01585",
+   "doi": "10.1145/2872427.2883037",
+   "title": "Ups and Downs: Modeling the Visual Evolution of Fashion Trends with One-Class Collaborative Filtering",
+   "year": 2016,
+   "citations": 2492
+  },
+  {
+   "s2_id": "821ff66b8f24845f8f22c3384cf90dc35d4f9275",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-27674-8_34",
+   "title": "Applying Visual User Interest Profiles for Recommendation and Personalisation",
+   "year": 2016,
+   "citations": 18
+  },
+  {
+   "s2_id": "e9dd899f0e599eafb4fe47696c83d07d971c0088",
+   "arxiv_id": null,
+   "doi": "10.1145/2843948",
+   "title": "The Netflix Recommender System",
+   "year": 2015,
+   "citations": 972
+  },
+  {
+   "s2_id": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+   "arxiv_id": "1512.03385",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2015,
+   "citations": 250715
+  },
+  {
+   "s2_id": "8860a83c665983dc59455f5dcfb470d492f736db",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Collaborative Filtering with Stacked Denoising AutoEncoders and Sparse Inputs",
+   "year": 2015,
+   "citations": 174
+  },
+  {
+   "s2_id": "e0021d61c2ab1334bc725852edd44597f4c65dff",
+   "arxiv_id": "1511.06939",
+   "doi": "10.48550/arXiv.1511.06939",
+   "title": "Session-based Recommendations with Recurrent Neural Networks",
+   "year": 2015,
+   "citations": 3503
+  },
+  {
+   "s2_id": "fb4f14ebdba633fdd99b48b16495a5c07dc2e08a",
+   "arxiv_id": "1511.06443",
+   "doi": "10.48550/arXiv.1511.06443",
+   "title": "Neural Network Matrix Factorization",
+   "year": 2015,
+   "citations": 191
+  },
+  {
+   "s2_id": "870fa842fd9a11b22780f7309b52823483b591e4",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-26535-3_69",
+   "title": "Item Category Aware Conditional Restricted Boltzmann Machine Based Recommendation",
+   "year": 2015,
+   "citations": 27
+  },
+  {
+   "s2_id": "ece016d98b66d21489169cc4c7bbb5973d658e79",
+   "arxiv_id": null,
+   "doi": "10.1145/2806416.2806527",
+   "title": "Deep Collaborative Filtering via Marginalized Denoising Auto-encoder",
+   "year": 2015,
+   "citations": 490
+  },
+  {
+   "s2_id": "bbb4a5e24d8b227e553b9efd6f1d62a56b7fba92",
+   "arxiv_id": "1510.01784",
+   "doi": "10.1609/aaai.v30i1.9973",
+   "title": "VBPR: Visual Bayesian Personalized Ranking from Implicit Feedback",
+   "year": 2015,
+   "citations": 1392
+  },
+  {
+   "s2_id": "b24261bb6aaf9ad72b3561fe76675d7abb3044cf",
+   "arxiv_id": null,
+   "doi": "10.1145/2792838.2796546",
+   "title": "Latent Context-Aware Recommender Systems",
+   "year": 2015,
+   "citations": 23
+  },
+  {
+   "s2_id": "93499a7c7f699b6630a86fad964536f9423bb6d0",
+   "arxiv_id": "1508.04025",
+   "doi": "10.18653/v1/D15-1166",
+   "title": "Effective Approaches to Attention-based Neural Machine Translation",
+   "year": 2015,
+   "citations": 8674
+  },
+  {
+   "s2_id": "b624504240fa52ab76167acfe3156150ca01cf3b",
+   "arxiv_id": "1506.07503",
+   "doi": "10.48550/arXiv.1506.07503",
+   "title": "Attention-Based Models for Speech Recognition",
+   "year": 2015,
+   "citations": 2817
+  },
+  {
+   "s2_id": "fab4d19ed77dad7c437d885eceb8aa65fae5a783",
+   "arxiv_id": "1506.04757",
+   "doi": "10.1145/2766462.2767755",
+   "title": "Image-Based Recommendations on Styles and Substitutes",
+   "year": 2015,
+   "citations": 3306
+  },
+  {
+   "s2_id": "1d5972b32a9b5a455a6eef389de5b7fca25771ad",
+   "arxiv_id": "1505.07818",
+   "doi": "10.1007/978-3-319-58347-1_10",
+   "title": "Domain-Adversarial Training of Neural Networks",
+   "year": 2015,
+   "citations": 13029
+  },
+  {
+   "s2_id": "7f0e32170ebd1c338442049c0ef8606ab482af5e",
+   "arxiv_id": null,
+   "doi": "10.1145/2740908.2742726",
+   "title": "AutoRec: Autoencoders Meet Collaborative Filtering",
+   "year": 2015,
+   "citations": 1312
+  },
+  {
+   "s2_id": "9844d9bad8d499cf1e6ebcb95744f424e03418db",
+   "arxiv_id": null,
+   "doi": "10.1145/2736277.2741667",
+   "title": "A Multi-View Deep Learning Approach for Cross Domain User Modeling in Recommendation Systems",
+   "year": 2015,
+   "citations": 747
+  },
+  {
+   "s2_id": "340f48901f72278f6bf78a04ee5b01df208cc508",
+   "arxiv_id": null,
+   "doi": "10.1038/nature14236",
+   "title": "Human-level control through deep reinforcement learning",
+   "year": 2015,
+   "citations": 34799
+  },
+  {
+   "s2_id": "1e4709c0b8fe3bf759cd64dc1ede695d6e5316f0",
+   "arxiv_id": null,
+   "doi": "10.1186/s40537-014-0007-7",
+   "title": "Deep learning applications and challenges in big data analytics",
+   "year": 2015,
+   "citations": 2431
+  },
+  {
+   "s2_id": "c48f824497f9f2eda15ff7bf81c8828b243073d3",
+   "arxiv_id": null,
+   "doi": "10.1145/2684822.2697044",
+   "title": "New Directions in Recommender Systems",
+   "year": 2015,
+   "citations": 9
+  },
+  {
+   "s2_id": "8f6437c8ee476aa750cef0e74088e231c2679d92",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v29i1.9548",
+   "title": "Relational Stacked Denoising Autoencoder for Tag Recommendation",
+   "year": 2015,
+   "citations": 146
+  },
+  {
+   "s2_id": "e5aa3cf6d6521ca67a49cb7c7e13cbd914f83bf8",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v29i1.9528",
+   "title": "A Neural Probabilistic Model for Context Based Citation Recommendation",
+   "year": 2015,
+   "citations": 192
+  },
+  {
+   "s2_id": "994afdf0db0cb0456f4f76468380822c2f532726",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v29i1.9491",
+   "title": "Learning Entity and Relation Embeddings for Knowledge Graph Completion",
+   "year": 2015,
+   "citations": 4122
+  },
+  {
+   "s2_id": "7845f1d3e796b5704d4bd37a945e0cf3fb8bbf1f",
+   "arxiv_id": "1412.7755",
+   "doi": "10.48550/arXiv.1412.7755",
+   "title": "Multiple Object Recognition with Visual Attention",
+   "year": 2014,
+   "citations": 973
+  },
+  {
+   "s2_id": "47d2dc34e1d02a8109f5c04bb6939725de23716d",
+   "arxiv_id": "1412.1602",
+   "doi": "10.48550/arXiv.1412.1602",
+   "title": "End-to-end Continuous Speech Recognition using Attention-based Recurrent NN: First Results",
+   "year": 2014,
+   "citations": 498
+  },
+  {
+   "s2_id": "a4b77369366bfa2a0b7743eb684988e75439eba9",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-12643-2_35",
+   "title": "Autoencoder-Based Collaborative Filtering",
+   "year": 2014,
+   "citations": 106
+  },
+  {
+   "s2_id": "b2e92ac358cda4a17f72e23711b9bbc1a044729e",
+   "arxiv_id": null,
+   "doi": "10.1145/2647868.2654940",
+   "title": "Improving Content-based and Hybrid Music Recommendation using Deep Learning",
+   "year": 2014,
+   "citations": 390
+  },
+  {
+   "s2_id": "3eaf79589dbb9bce5a502e867a8f03917e52de26",
+   "arxiv_id": "1409.2944",
+   "doi": "10.1145/2783258.2783273",
+   "title": "Collaborative Deep Learning for Recommender Systems",
+   "year": 2014,
+   "citations": 1778
+  },
+  {
+   "s2_id": "f58ea68448a584b8c8540c86bb9965d746b767a9",
+   "arxiv_id": null,
+   "doi": "10.1561/2000000039",
+   "title": "Deep Learning: Methods and Applications",
+   "year": 2014,
+   "citations": 4003
+  },
+  {
+   "s2_id": "13bc4e683075bdd6a3f0155241c276a772d4aa06",
+   "arxiv_id": "1406.2661",
+   "doi": "10.1145/3422622",
+   "title": "Generative adversarial networks",
+   "year": 2014,
+   "citations": 7793
+  },
+  {
+   "s2_id": "41245aa31780116ae14cab0290841070779bf4a5",
+   "arxiv_id": null,
+   "doi": "10.1145/2556270",
+   "title": "Collaborative Filtering beyond the User-Item Matrix",
+   "year": 2014,
+   "citations": 882
+  },
+  {
+   "s2_id": "eeff60867041d2ea92d1b38a20c2031d240d8872",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Deep content-based music recommendation",
+   "year": 2013,
+   "citations": 1294
+  },
+  {
+   "s2_id": "5a0212317ee78a0c0c1af17ba72a4cdc1ce53978",
+   "arxiv_id": "1311.6355",
+   "doi": "10.1145/2623372",
+   "title": "Exploration in Interactive Personalized Music Recommendation: A Reinforcement Learning Approach",
+   "year": 2013,
+   "citations": 123
+  },
+  {
+   "s2_id": "fdb813d8b927bdd21ae1858cafa6c34b66a36268",
+   "arxiv_id": null,
+   "doi": "10.1145/2505515.2505665",
+   "title": "Learning deep structured semantic models for web search using clickthrough data",
+   "year": 2013,
+   "citations": 2563
+  },
+  {
+   "s2_id": "dc567a91cdcf64d23862fbfbcc88121b8f11e1f8",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "A non-IID Framework for Collaborative Filtering with Restricted Boltzmann Machines",
+   "year": 2013,
+   "citations": 164
+  },
+  {
+   "s2_id": "8db26a22942404bd435909a16bb3a50cd67b4318",
+   "arxiv_id": "1206.4683",
+   "doi": "10.48550/arXiv.1206.4683",
+   "title": "Marginalized Denoising Autoencoders for Domain Adaptation",
+   "year": 2012,
+   "citations": 886
+  },
+  {
+   "s2_id": "9fdb13b1da665e3041d725a8d5ef62b78861c0ea",
+   "arxiv_id": null,
+   "doi": "10.1145/2043932.2043955",
+   "title": "Rank and relevance in novelty and diversity metrics for recommender systems",
+   "year": 2011,
+   "citations": 785
+  },
+  {
+   "s2_id": "195d0a8233a7a46329c742eaff56c276f847fadc",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Contractive Auto-Encoders: Explicit Invariance During Feature Extraction",
+   "year": 2011,
+   "citations": 1625
+  },
+  {
+   "s2_id": "df93596d4ed71d2863532c063c4c693711216abf",
+   "arxiv_id": null,
+   "doi": "10.1109/ICDM.2010.127",
+   "title": "Factorization Machines",
+   "year": 2010,
+   "citations": 3221
+  },
+  {
+   "s2_id": "ae784bdb15c1a0c066d9b188c48746d31f7f2358",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Multi-task learning for recommender systems",
+   "year": 2010,
+   "citations": 17
+  },
+  {
+   "s2_id": "766702f78726d49d1b2ab632291fbcb1349e102a",
+   "arxiv_id": null,
+   "doi": "10.1017/CBO9780511763113.003",
+   "title": "Recommender Systems: Introduction",
+   "year": 2010,
+   "citations": 1491
+  },
+  {
+   "s2_id": "e7d53f538f5239739d1f943c81d17e4a167c65c6",
+   "arxiv_id": null,
+   "doi": "10.1145/1864708.1864770",
+   "title": "The YouTube video recommendation system",
+   "year": 2010,
+   "citations": 1310
+  },
+  {
+   "s2_id": "16c029e8f4bc3b662b0ad89d15dd57ff567f3726",
+   "arxiv_id": null,
+   "doi": "10.1145/1864708.1864761",
+   "title": "Beyond accuracy: evaluating recommender systems by coverage and serendipity",
+   "year": 2010,
+   "citations": 806
+  },
+  {
+   "s2_id": "cbe9c99e78ee717495ac83cff71e117e118342d8",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v24i1.7578",
+   "title": "Transfer Learning in Collaborative Filtering for Sparsity Reduction",
+   "year": 2010,
+   "citations": 419
+  },
+  {
+   "s2_id": "a39cda97afc8fd90efdd3319df893d94eb252278",
+   "arxiv_id": null,
+   "doi": "10.1145/1721654.1721677",
+   "title": "Collaborative filtering with temporal dynamics",
+   "year": 2010,
+   "citations": 422
+  },
+  {
+   "s2_id": "ec0072bc37f83f1a81459df43289613e04cc61e1",
+   "arxiv_id": "1003.0146",
+   "doi": "10.1145/1772690.1772758",
+   "title": "A contextual-bandit approach to personalized news article recommendation",
+   "year": 2010,
+   "citations": 3750
+  },
+  {
+   "s2_id": "d4bbcc842f22547eaf5884251eaa68251895dccb",
+   "arxiv_id": null,
+   "doi": "10.1109/MC.2009.263",
+   "title": "Matrix Factorization Techniques for Recommender Systems",
+   "year": 2009,
+   "citations": 11584
+  },
+  {
+   "s2_id": "db16e908246f32b60a6e0a8e27093aa145fbb1ed",
+   "arxiv_id": "1205.2618",
+   "doi": "10.48550/arXiv.1205.2618",
+   "title": "BPR: Bayesian Personalized Ranking from Implicit Feedback",
+   "year": 2009,
+   "citations": 7193
+  },
+  {
+   "s2_id": "184b7281a87ee16228b24716ca02b29519d52eb5",
+   "arxiv_id": null,
+   "doi": "10.1109/ICDM.2008.22",
+   "title": "Collaborative Filtering for Implicit Feedback Datasets",
+   "year": 2008,
+   "citations": 3676
+  },
+  {
+   "s2_id": "cf6f83fcce274606bf0264c59d1c78a30c9c9d18",
+   "arxiv_id": null,
+   "doi": "10.1145/1401890.1401944",
+   "title": "Factorization meets the neighborhood: a multifaceted collaborative filtering model",
+   "year": 2008,
+   "citations": 4423
+  },
+  {
+   "s2_id": "57458bc1cffe5caa45a885af986d70f723f406b4",
+   "arxiv_id": null,
+   "doi": "10.1145/1390156.1390177",
+   "title": "A unified architecture for natural language processing: deep neural networks with multitask learning",
+   "year": 2008,
+   "citations": 6237
+  },
+  {
+   "s2_id": "e19971e7d100386b9b4cf4ea1a0782b62fe036e5",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Probabilistic Matrix Factorization",
+   "year": 2007,
+   "citations": 4995
+  },
+  {
+   "s2_id": "e1e3012d78f491f2c085ae594eedca9d7df64d3a",
+   "arxiv_id": null,
+   "doi": "10.1145/1278366.1278372",
+   "title": "Toward trustworthy recommender systems: An analysis of attack models and algorithm robustness",
+   "year": 2007,
+   "citations": 524
+  },
+  {
+   "s2_id": "1626c940a64ad96a7ed53d7d6c0df63c6696956b",
+   "arxiv_id": null,
+   "doi": "10.1145/1273496.1273596",
+   "title": "Restricted Boltzmann machines for collaborative filtering",
+   "year": 2007,
+   "citations": 2117
+  },
+  {
+   "s2_id": "e84e9f82f49eb5a21cdf2306e42478773ff9e82a",
+   "arxiv_id": null,
+   "doi": "10.1145/1125451.1125659",
+   "title": "Being accurate is not enough: how accuracy metrics have hurt recommender systems",
+   "year": 2006,
+   "citations": 1275
+  },
+  {
+   "s2_id": "a51b7816d47a3985328531fdac8ca8a902fc6fb5",
+   "arxiv_id": null,
+   "doi": "10.1109/TKDE.2005.99",
+   "title": "Toward the next generation of recommender systems: a survey of the state-of-the-art and possible extensions",
+   "year": 2005,
+   "citations": 11011
+  },
+  {
+   "s2_id": "6ac23fe48b2caae908c63fc58bd48be1400a92b4",
+   "arxiv_id": null,
+   "doi": "10.1023/A:1021240730564",
+   "title": "Hybrid Recommender Systems: Survey and Experiments",
+   "year": 2002,
+   "citations": 4577
+  },
+  {
+   "s2_id": "d35f1e533b72370683d8fa2dabff5f0fc16490cc",
+   "arxiv_id": null,
+   "doi": "10.1016/0893-6080(91)90009-T",
+   "title": "Approximation capabilities of multilayer feedforward networks",
+   "year": 1991,
+   "citations": 6739
+  },
+  {
+   "s2_id": "f22f6972e66bdd2e769fa64b0df0a13063c0c101",
+   "arxiv_id": null,
+   "doi": "10.1016/0893-6080(89)90020-8",
+   "title": "Multilayer feedforward networks are universal approximators",
+   "year": 1989,
+   "citations": 25438
+  },
+  {
+   "s2_id": "2cdacdc6231cb5b976a63e3d076bdcd75686a130",
+   "arxiv_id": null,
+   "doi": "10.1177/002205740405901402",
+   "title": "Robin",
+   "year": 1904,
+   "citations": 317
+  },
+  {
+   "s2_id": "fdc708aaa0d18c791f878ff2214201410fa52439",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "UvA-DARE ( Digital Academic Repository ) Graph Convolutional Matrix Completion",
+   "year": 2017,
+   "citations": 1381
+  },
+  {
+   "s2_id": "494689f4522619b887e515aea2b205490b0eb5cd",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Representation Learning of Users and Items for Review Rating Prediction Using Attention-based Convolutional Neural Network",
+   "year": 2017,
+   "citations": 59
+  },
+  {
+   "s2_id": "ba21486b2bf93174ad75b15846d9faea9b9e8e07",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "DropoutNet: Addressing Cold Start in Recommender Systems",
+   "year": 2017,
+   "citations": 426
+  },
+  {
+   "s2_id": "07570594ec7c5f4553af772113a40cc39240e969",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "A Meta-Learning Perspective on Cold-Start Recommendations for Items",
+   "year": 2017,
+   "citations": 244
+  },
+  {
+   "s2_id": "0f06d328f6deb44e5e67408e0c16a8c7356330d1",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Two Decades of Recommender Systems at Amazon.com",
+   "year": 2017,
+   "citations": 424
+  },
+  {
+   "s2_id": "8bdbcce242fd63013dc82ad6341a58474119a225",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Ask Me Any Rating: A Content-based Recommender System based on Recurrent Neural Networks",
+   "year": 2016,
+   "citations": 14
+  },
+  {
+   "s2_id": "4b3decb4f9fbaeda2c02b1afed0871eb8556fb16",
+   "arxiv_id": null,
+   "doi": "10.1109/SKIMA.2016.7916236",
+   "title": "Expanded autoencoder recommendation framework and its application in movie recommendation",
+   "year": 2016,
+   "citations": 19
+  },
+  {
+   "s2_id": "047bce4f103e27aab523fc32bd8bfb58d355c991",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Coevolutionary Latent Feature Processes for Continuous-Time User-Item Interactions",
+   "year": 2016,
+   "citations": 62
+  },
+  {
+   "s2_id": "e767cb5a9784b43eeb83d52073e64784f279be71",
+   "arxiv_id": null,
+   "doi": "10.1007/978-1-4899-7637-6_1",
+   "title": "Recommender Systems: Introduction and Challenges",
+   "year": 2015,
+   "citations": 914
+  },
+  {
+   "s2_id": "6e06a1796bf36b2f0896a3e350a972e3160c7d66",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Content-Aware Collaborative Music Recommendation Using Pre-trained Neural Networks",
+   "year": 2015,
+   "citations": 74
+  },
+  {
+   "s2_id": "1e7cf9047604f39e517951d129b2b3eecf9e1cfb",
+   "arxiv_id": null,
+   "doi": "10.3115/v1/D14-1002",
+   "title": "Modeling Interestingness with Deep Neural Networks",
+   "year": 2014,
+   "citations": 185
+  },
+  {
+   "s2_id": "a98014f32fd66a55bd2c851694718a656eed35a4",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Cross-domain recommender systems : A survey of the State of the Art",
+   "year": 2012,
+   "citations": 155
+  },
+  {
+   "s2_id": "b893e7053c9c7e266a23fb13a42261a88f650210",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "The Neural Autoregressive Distribution Estimator",
+   "year": 2011,
+   "citations": 612
+  },
+  {
+   "s2_id": "ffdefb57372320d25f7e6a692cc7aee9b9da3354",
+   "arxiv_id": null,
+   "doi": "10.1007/978-0-387-85820-3_3",
+   "title": "Content-based Recommender Systems: State of the Art and Trends",
+   "year": 2011,
+   "citations": 2100
+  },
+  {
+   "s2_id": "69611fa98632755039eedae30fabfb2929f0aed0",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Multi-task Learning for Recommender System",
+   "year": 2010,
+   "citations": 56
+  },
+  {
+   "s2_id": "2240f9231920ebfaee305537281d9fe0643779b8",
+   "arxiv_id": null,
+   "doi": "10.1155/2009/421425",
+   "title": "A Survey of Collaborative Filtering Techniques",
+   "year": 2009,
+   "citations": 4119
+  },
+  {
+   "s2_id": "dad5322b745cebbe585152d47cc529110711658b",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Ieee Transactions on Knowledge and Data Engineering 1 towards Bayesian Deep Learning: a Framework and Some Existing Methods",
+   "year": null,
+   "citations": 267
+  },
+  {
+   "s2_id": "b3e2f5aad7a49dbfd69dab0e6ee46444d6d8213e",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "2015 Ieee International Conference on Big Data (big Data) Multi-modal Learning for Video Recommendation Based on Mobile Application Usage",
+   "year": null,
+   "citations": 24
+  }
+ ],
+ "canonical": [
+  {
+   "s2_id": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+   "arxiv_id": "1512.03385",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2015,
+   "citations": 250715
+  },
+  {
+   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "arxiv_id": "1706.03762",
+   "doi": "10.48550/arXiv.1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "citations": 207258
+  },
+  {
+   "s2_id": "5694e46284460a648fe29117cbc55f6c9be3fa3c",
+   "arxiv_id": "1608.06993",
+   "doi": "10.48550/arXiv.1608.06993",
+   "title": "Densely Connected Convolutional Networks",
+   "year": 2016,
+   "citations": 46831
+  },
+  {
+   "s2_id": "36eff562f65125511b5dfab68ce7f7a943c27478",
+   "arxiv_id": "1609.02907",
+   "doi": "10.48550/arXiv.1609.02907",
+   "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+   "year": 2016,
+   "citations": 39358
+  },
+  {
+   "s2_id": "340f48901f72278f6bf78a04ee5b01df208cc508",
+   "arxiv_id": null,
+   "doi": "10.1038/nature14236",
+   "title": "Human-level control through deep reinforcement learning",
+   "year": 2015,
+   "citations": 34799
+  },
+  {
+   "s2_id": "f22f6972e66bdd2e769fa64b0df0a13063c0c101",
+   "arxiv_id": null,
+   "doi": "10.1016/0893-6080(89)90020-8",
+   "title": "Multilayer feedforward networks are universal approximators",
+   "year": 1989,
+   "citations": 25438
+  },
+  {
+   "s2_id": "1d5972b32a9b5a455a6eef389de5b7fca25771ad",
+   "arxiv_id": "1505.07818",
+   "doi": "10.1007/978-3-319-58347-1_10",
+   "title": "Domain-Adversarial Training of Neural Networks",
+   "year": 2015,
+   "citations": 13029
+  },
+  {
+   "s2_id": "d4bbcc842f22547eaf5884251eaa68251895dccb",
+   "arxiv_id": null,
+   "doi": "10.1109/MC.2009.263",
+   "title": "Matrix Factorization Techniques for Recommender Systems",
+   "year": 2009,
+   "citations": 11584
+  },
+  {
+   "s2_id": "a51b7816d47a3985328531fdac8ca8a902fc6fb5",
+   "arxiv_id": null,
+   "doi": "10.1109/TKDE.2005.99",
+   "title": "Toward the next generation of recommender systems: a survey of the state-of-the-art and possible extensions",
+   "year": 2005,
+   "citations": 11011
+  },
+  {
+   "s2_id": "93499a7c7f699b6630a86fad964536f9423bb6d0",
+   "arxiv_id": "1508.04025",
+   "doi": "10.18653/v1/D15-1166",
+   "title": "Effective Approaches to Attention-based Neural Machine Translation",
+   "year": 2015,
+   "citations": 8674
+  },
+  {
+   "s2_id": "13bc4e683075bdd6a3f0155241c276a772d4aa06",
+   "arxiv_id": "1406.2661",
+   "doi": "10.1145/3422622",
+   "title": "Generative adversarial networks",
+   "year": 2014,
+   "citations": 7793
+  },
+  {
+   "s2_id": "ad42c33c299ef1c53dfd4697e3f7f98ed0ca31dd",
+   "arxiv_id": "1708.05031",
+   "doi": "10.1145/3038912.3052569",
+   "title": "Neural Collaborative Filtering",
+   "year": 2017,
+   "citations": 7679
+  },
+  {
+   "s2_id": "db16e908246f32b60a6e0a8e27093aa145fbb1ed",
+   "arxiv_id": "1205.2618",
+   "doi": "10.48550/arXiv.1205.2618",
+   "title": "BPR: Bayesian Personalized Ranking from Implicit Feedback",
+   "year": 2009,
+   "citations": 7193
+  },
+  {
+   "s2_id": "d35f1e533b72370683d8fa2dabff5f0fc16490cc",
+   "arxiv_id": null,
+   "doi": "10.1016/0893-6080(91)90009-T",
+   "title": "Approximation capabilities of multilayer feedforward networks",
+   "year": 1991,
+   "citations": 6739
+  },
+  {
+   "s2_id": "57458bc1cffe5caa45a885af986d70f723f406b4",
+   "arxiv_id": null,
+   "doi": "10.1145/1390156.1390177",
+   "title": "A unified architecture for natural language processing: deep neural networks with multitask learning",
+   "year": 2008,
+   "citations": 6237
+  },
+  {
+   "s2_id": "e19971e7d100386b9b4cf4ea1a0782b62fe036e5",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Probabilistic Matrix Factorization",
+   "year": 2007,
+   "citations": 4995
+  },
+  {
+   "s2_id": "6ac23fe48b2caae908c63fc58bd48be1400a92b4",
+   "arxiv_id": null,
+   "doi": "10.1023/A:1021240730564",
+   "title": "Hybrid Recommender Systems: Survey and Experiments",
+   "year": 2002,
+   "citations": 4577
+  },
+  {
+   "s2_id": "657fbf29ea0b4904a3e98d1556f9acf38dddae5f",
+   "arxiv_id": "1606.07792",
+   "doi": "10.1145/2988450.2988454",
+   "title": "Wide & Deep Learning for Recommender Systems",
+   "year": 2016,
+   "citations": 4453
+  },
+  {
+   "s2_id": "cf6f83fcce274606bf0264c59d1c78a30c9c9d18",
+   "arxiv_id": null,
+   "doi": "10.1145/1401890.1401944",
+   "title": "Factorization meets the neighborhood: a multifaceted collaborative filtering model",
+   "year": 2008,
+   "citations": 4423
+  },
+  {
+   "s2_id": "6c96c2d4a3fbd572fef2d59cb856521ee1746789",
+   "arxiv_id": "1806.01973",
+   "doi": "10.1145/3219819.3219890",
+   "title": "Graph Convolutional Neural Networks for Web-Scale Recommender Systems",
+   "year": 2018,
+   "citations": 4415
+  },
+  {
+   "s2_id": "5e383584ccbc8b920eaf3cfce3869da646ff5550",
+   "arxiv_id": null,
+   "doi": "10.1145/2959100.2959190",
+   "title": "Deep Neural Networks for YouTube Recommendations",
+   "year": 2016,
+   "citations": 4370
+  },
+  {
+   "s2_id": "994afdf0db0cb0456f4f76468380822c2f532726",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v29i1.9491",
+   "title": "Learning Entity and Relation Embeddings for Knowledge Graph Completion",
+   "year": 2015,
+   "citations": 4122
+  },
+  {
+   "s2_id": "2240f9231920ebfaee305537281d9fe0643779b8",
+   "arxiv_id": null,
+   "doi": "10.1155/2009/421425",
+   "title": "A Survey of Collaborative Filtering Techniques",
+   "year": 2009,
+   "citations": 4119
+  },
+  {
+   "s2_id": "f58ea68448a584b8c8540c86bb9965d746b767a9",
+   "arxiv_id": null,
+   "doi": "10.1561/2000000039",
+   "title": "Deep Learning: Methods and Applications",
+   "year": 2014,
+   "citations": 4003
+  },
+  {
+   "s2_id": "ec0072bc37f83f1a81459df43289613e04cc61e1",
+   "arxiv_id": "1003.0146",
+   "doi": "10.1145/1772690.1772758",
+   "title": "A contextual-bandit approach to personalized news article recommendation",
+   "year": 2010,
+   "citations": 3750
+  },
+  {
+   "s2_id": "184b7281a87ee16228b24716ca02b29519d52eb5",
+   "arxiv_id": null,
+   "doi": "10.1109/ICDM.2008.22",
+   "title": "Collaborative Filtering for Implicit Feedback Datasets",
+   "year": 2008,
+   "citations": 3676
+  },
+  {
+   "s2_id": "e0021d61c2ab1334bc725852edd44597f4c65dff",
+   "arxiv_id": "1511.06939",
+   "doi": "10.48550/arXiv.1511.06939",
+   "title": "Session-based Recommendations with Recurrent Neural Networks",
+   "year": 2015,
+   "citations": 3503
+  },
+  {
+   "s2_id": "1d122a074c936fcfd95faf44608e377a9d1799c8",
+   "arxiv_id": "1703.04247",
+   "doi": "10.24963/ijcai.2017/239",
+   "title": "DeepFM: A Factorization-Machine based Neural Network for CTR Prediction",
+   "year": 2017,
+   "citations": 3367
+  },
+  {
+   "s2_id": "fab4d19ed77dad7c437d885eceb8aa65fae5a783",
+   "arxiv_id": "1506.04757",
+   "doi": "10.1145/2766462.2767755",
+   "title": "Image-Based Recommendations on Styles and Substitutes",
+   "year": 2015,
+   "citations": 3306
+  },
+  {
+   "s2_id": "df93596d4ed71d2863532c063c4c693711216abf",
+   "arxiv_id": null,
+   "doi": "10.1109/ICDM.2010.127",
+   "title": "Factorization Machines",
+   "year": 2010,
+   "citations": 3221
+  }
+ ],
+ "built_at": "2026-12-05T12:05:30+00:00"
+}

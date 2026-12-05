@@ -1,0 +1,4022 @@
+{
+ "id": "xai",
+ "prompt": "Map the literature on explainable artificial intelligence",
+ "mode": "broad_survey",
+ "survey": {
+  "s2_id": "530a059cb48477ad1e3d4f8f4b153274c8997332",
+  "arxiv_id": "1910.10045",
+  "doi": "10.48550/arXiv.1910.10045",
+  "title": "Explainable Artificial Intelligence (XAI): Concepts, Taxonomies, Opportunities and Challenges toward Responsible AI",
+  "year": 2019
+ },
+ "cutoff_year": 2022,
+ "reference_ids": [
+  "e1d2f2a717aa03280126f87c8e5fad695f52bf7c",
+  "1b32b77718be22ca31c2a0dba709c815e19d4672",
+  "58bb24b72fea6d0ce172bdaf9c2f16c2bd7649e9",
+  "064136131d79ea011e07b6a7766f1634ac1a5a34",
+  "d5f47c2b4b729dd067706159e9c4857a41f8ef98",
+  "0030923414ff02a4180bc29809003d503be213e5",
+  "23b80b4af1e1045b6bccadcb894450988e0299ee",
+  "a0b0aff4e321bcf767f325562df7cc0ae84d0bb8",
+  "be3ec164145be75248950558918661e8babd32b2",
+  "827d8e365604cb454258df7f69f259f10de51efd",
+  "0ef957a487251f893670421ae456a2d59e037138",
+  "d6b0138c42c2736a33a6caaee41a3bebfb0cd6a8",
+  "8926fe3197a53ec0e08ee4e50b655b4e46c13ccb",
+  "744895b532881e4dd7591d9c280929d7839ae855",
+  "b24707cd4cc470232d7e2b06ac3b92ec28d33536",
+  "f855b3115c8373c94288942a98ee822768ee3da7",
+  "39cfc0e2fd817c6c69b594b38d6093b611b6ec28",
+  "d0086b86103a620a86bc918746df0aa642e2a8a3",
+  "c1992c7750c97413f550624ab0298f0b810c610b",
+  "cccd2cc52b088b930a2dc5829c59c9ae6124cb20",
+  "38f23fe236b152cd4983c8f30d305a568afd0d3e",
+  "09241a07ddf6aed5070999f5e41e25e7953c093a",
+  "ed4fb14b9fbcd824a982bda16b5c81bc680c39fb",
+  "d74e6f7e7449d2d99c001297dd05e1d96dd122da",
+  "66605b6ceae9847156526e46ca9fe467804fca54",
+  "97b446e2ec3b402ea104421dab5eb4b99a21e42a",
+  "cb2d9b2f171da67f7b47ac3e0eb935a0de223354",
+  "e4acba889d1fcd7bcf82d4593a9044b9dc119de0",
+  "c787c68a241b42786915a01f476089f1e92006fd",
+  "6ce1e0c2e75aa1631c9d19efc2c3e89e92d74c95",
+  "7fe7a59cb317d9c0b1f3bbbab5fc92fe3e261cf4",
+  "888079c95af35767023127083be2465d76af9788",
+  "833c4ac0599f4b8c5f1ee6ea948ec675fbe56b15",
+  "f6e6c948a2074e38e0a4e9099c0f63773c6013dd",
+  "0fba409648eb6087a1e7d741655967815b9f0377",
+  "5c3a72f47ed8d58c0554210828af1ce4bbf2dbcd",
+  "90c4ddaa3cbee82896d58af2351f66e3dddd9fdc",
+  "c26fc9a1ccc05d8e1a025a8866a14f29ef595b8c",
+  "6867458654058f9a401b5871d666227cd5135360",
+  "346b0a7d642b4d86f17388d5a4965520b818bb1b",
+  "be711f681580d3a02c8bc4c4dab0c7a043f4e1d2",
+  "c4a948952c68cd6ae0024bc60bc12c642fb44fc3",
+  "df5d893638a668dda246e6bad9a5387f86f74bb6",
+  "bc00ff34ec7772080c7039b17f7069a2f7df0889",
+  "caa23302315fdf0467cb47ecfa5489c55aff5da6",
+  "8dc8f3e0127adc6985d4695e9b69d04717b2fde8",
+  "7365f887c938ca21a6adbef08b5a520ebbd4638f",
+  "5c51cb632acc521ea73c54a5fdf40414d0a989dc",
+  "4d8dc7cdddf111a455a56804f36f2ffa77abbabc",
+  "21dff47a4142445f83016da0819ffe6dd2947f66",
+  "fb507ada871d1e8c29e376dbf7b7879689aa89f9",
+  "13043f752b0bc446d81a97e1b4e498bf14658811",
+  "4f387e240d9428cb889ef4ccc1858ba2d39920b2",
+  "cec80995235d38e0bc2af8bdf614f2998d78d2df",
+  "4fbc63683b4d79c53488a8f98aa1e397e89426ed",
+  "1bd32735fa93c37577ce25c45ba862ef50d5c3d6",
+  "d9a62ae14d511362998b1645c1398d3d51202af6",
+  "c2ad38a690dfd2bbab16103a08c62d2c0cf74c00",
+  "6cf309cbe92c30e8f3cc1eac70970fb529401be0",
+  "bdf434f475654ee0a99fe11fd63405b038244f69",
+  "90661ea01aa9dc437c99f3c15ca6257540409798",
+  "b4223cc72543656c28b55af1ffdabb1e47a0f2dd",
+  "d7701e78e0bfc92b03a89582e80cfb751ac03f26",
+  "fd44d398b2945b4c20da8ec3cc32becd5e08100e",
+  "36ab504f16b6ac49194da43d03171f5d32b80a9f",
+  "d2d79513f32c4d09b6255b18514d7ad07ebf43fe",
+  "60dc04bbdb4ad6fa91a1e831524fdeb042778470",
+  "554b5fa4706bea1eca14f463ccdb90e3285d37a9",
+  "f6e6fba61b654c5b799a9efe3b5849ce1197aab3",
+  "1d8f4f76ac6534627ef8a1c24b9937d8ab2a5c5f",
+  "8552130c648b340a7c12743f5ea7b162aa3e5b29",
+  "f4798a7dfc1a06469737ed52be124a1e3faf49f9",
+  "7b732a95481c297113b056b36fb0f1e1ea65d048",
+  "0c431c46fb1c1e337eb754c315f2acfb0cb98137",
+  "303b260d5bef9b5c87c868110ec429fe5ea934ad",
+  "b0c5dc3fa19a2bc97606ccb6f55226b913984395",
+  "4ae37fff7f253e901a5c627ad0962ae537aa6c35",
+  "2b50026b7b1054ef8e3643fcd7ef89d7b278a068",
+  "1150bcf52590ddbce8d3be6605df958edb3d278a",
+  "21937ecd9d66567184b83eca3d3e09eb4e6fbd60",
+  "dcec575146174194d9ce4a36ce03a41fc2342b0c",
+  "21af4ed208ea3ecdb20b75aa27cddd0bfe683eec",
+  "32614c3ffebdb97544a4c08b065eafb42c6cc1f5",
+  "e01a77a4292f9b211d67e59cbd90853009f64e2c",
+  "f6a4bf043af1a9ec7f104a7b7ab56806b241ceda",
+  "ef153ece43ee50f8208f6197f0eaf3d324e4475b",
+  "71ff533c8b5001082a3aaade3097eb229864e69e",
+  "861aaf3e9c8af9e23f1990d20815f7602d664619",
+  "f7325d232c7ac7d2daaf6605377058db5b5b83cc",
+  "2c9efa87429f5522b755c868f2a3d29897fe43ea",
+  "c7330852a07170cd0e6990f5fbde5fca12b6ccd6",
+  "ed30592c4915e1c1de30a7ee36fa4a9b06c92637",
+  "e8d02a38080e9119c82770b8bfc0b160dd36f1f5",
+  "c194307b9dda7f53a0c639319d2ec1c23b86e6a6",
+  "640f0a09c026100e51b1937f17e692aed25b1172",
+  "03a507a0876c7e1a26608358b1a9dd39f1eb08e0",
+  "0403275945c0f6d96fb22f69447b70c8967403f1",
+  "682b9d2212258fd5edbfca589c86390c31a956b0",
+  "bbfa39ebb84d40a5e8152546213510bc597dea4d",
+  "a1da80cca297f7f47a36dd2d68a3f16cbd1f6c36",
+  "de01f74a899ecc7e3228cddbc743aaf6faf5e55f",
+  "19930147204c97be4d0964e166e8fe72ac1d6c3d",
+  "e8b9fa6f9e0b606ff335a0557a838dea2696b084",
+  "b57d27ca905e1eeac22119089c0238692573b63f",
+  "1be08b3b92e493d508670d7d36c394b84f5982ce",
+  "9206cca6ced47353cf11f524c68d432d8496e171",
+  "c4c06578f4870e4b126e6837907929f3c900b99f",
+  "752fd6f73c0840e5919180441c3c575da4a41124",
+  "fc0bb15ad4fd2212362bfc25d243735c4c168fdc",
+  "773ca5c76da50cf6f21553b0f8eee391ac65f9c8",
+  "a0ba972791a530641cec11a7b8de18a3dcaa45fb",
+  "906f27ffbe1508f3b3d33dee3dab2d23b69d9505",
+  "5333db28382b58af1d209dd06ea9d987baac6e78",
+  "58e0ca33ae3068fee7005f339bf6c444fc17d55f",
+  "cd7f63705b45ef2f66e9b41462a36901450c9d51",
+  "3f2b8872605231f4da75168db090380a57b8986c",
+  "d295a620fc10a7a656dc693e1b1bf668d1508a8e",
+  "41578296efae9cdb1a54c7ef642465a3f91d8724",
+  "d8eb3e957bc6932549827ad00f6d0a799bc2690e",
+  "a9007cf4c4ec7e4fc956bead7008a3605451de49",
+  "c39ef7d43b994c258f5679d07de642c911eb450d",
+  "a002e71561c90767240672f357b7d9e6d4d95186",
+  "e89dfa306723e8ef031765e9c44e5f6f94fd8fda",
+  "f22ac2e3e45debb13d635fddaccfff7e997e7db9",
+  "cb38e3f2fe39ef689a4f969758719f9ce94e1555",
+  "94b381f6bce1d5c6c7e6d7cca7be05c82a1378cf",
+  "c177ec73504a909d11e1848f16e713ae68f2b6f1",
+  "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+  "f538dca4def5167a32fbc12107b69a05f0c9d832",
+  "007112213ece771be72cbecfd59f048209facabd",
+  "7403e177957cbb51f17018210da02d2ceab88f8a",
+  "89535aa63bc5dac6f3beb60b813abb77aa4309d1",
+  "2592aa0de9955a5b5bfc0039387dacb5874a1107",
+  "caf1a5982b999a1826fed308cefb4dd3c5fa0052",
+  "442e10a3c6640ded9408622005e3c2a8906ce4c2",
+  "7e29b68fcc39b7ae94e4d8b1edea93d058804a92",
+  "ca2ed3e2e0514feb6f613b9875f3d98ade1b1dc1",
+  "6315d7f2619d9ec05846765d1283dee28bce9bad",
+  "81d3ce427e0707b30ce80f6e07f9a8cab79dbb9b",
+  "77d30cf9a34fb6b50979c6a68863099da9a060ad",
+  "744464cd6fa8341633cd3b5d378faab18a3b543a",
+  "7380e343dd4547e21d5118b16daf03d021d98c4e",
+  "1a2118bed729579528deb51e745d58dd3629baf6",
+  "664ec878de4b7170712baae4a7821fc2602bba25",
+  "08ad8fad21f6ec4cda4d56be1ca5e146b7c913a1",
+  "ebfca6a48dde396e2274caa9f15389fdbf08fd12",
+  "7db2afdc5eb5db46cc64185d0a51ed079b0976e8",
+  "f302e136c41db5de1d624412f68c9174cf7ae8be",
+  "267980e417f1d01a897e87fa409f64e2a76b96cd",
+  "92f51aaa6d7a9c39ffb527999fe48e3df198148f",
+  "5c39e37022661f81f79e481240ed9b175dec6513",
+  "3576c0d521ddad0ceacc43dc19300b1facefe2b4",
+  "59b83c823a20cf1ce7a47805857d3c41c94357fe",
+  "e1c8f86668d3e37e430f187b7fd91d1643a0a0ff",
+  "c5f82ef402ffddbab1cb8da2e8b5f4ba1b1906cb",
+  "60a928020cc80b2f320450aa4c03bfd57f8711ff",
+  "bc568d4dd0dfb489b73d718ae4613f8caf4fda77",
+  "50a8dc4c1d40967a95b684eb421edd03415fb7ab",
+  "453e9794aa32f6b548d5211bf440dc38119b3594",
+  "6b4112fbbc565adbce699bd8ccbd3eb5b77277b5",
+  "57b9ec1b2c4ff17baed4ecca932880fd13eb5d19",
+  "a90226c41b79f8b06007609f39f82757073641e2",
+  "8cc19312d64a747651c3c0148af626095de41ae9",
+  "707095416e8d814c08a2f33e7533ddaefdf4f338",
+  "8302db0d7a31aef5c4562481af668f209a074d1c",
+  "cd7482196a8c183cc50138214b6e831392f19297",
+  "37f5d47019f467c74acff22a38ffd4b98bdcb5d4",
+  "da30b11e192db0e29ad73b7c3755c22c248576d3",
+  "7fcb90f68529cbfab49f471b54719ded7528d0ef",
+  "561269a24f2f2a06409109723a8ab93a01696efc",
+  "5582bebed97947a41e3ddd9bd1f284b73f1648c2",
+  "d42b11ce90c9c69a20ed015b73dc33e0e4100a7b",
+  "f7d3f3a23c1b284a17adc93a922c56be38d221df",
+  "06deb11d97639514b9ef569256c8ebf0c7ffd471",
+  "ed46777287b287969571f4e9bffbbf3741ebb769",
+  "c1b8dfb08137c431609c22c237b0b7ffe0cc08f4",
+  "376f23cce537235122fdce5524d084e3a869c403",
+  "a3d93f92c3f3fb4a76a9ce21dd9101926b0c2d81",
+  "f8645f298cc67a7ab751488f3945dc1beaffe8da",
+  "e8e9125704edbcf73999f2f452fe4a701163d6b6",
+  "b12492b3a0026a0ad10408c1cb1449c2a6c8b3d1",
+  "e2870179fc1ce740206d03a30ecb2aeac527599b",
+  "cc5afe344cc7ed7acd68a28b9774ea8023a162dc",
+  "792356125eb36b3d9fdac45c173fe82dec1499ec",
+  "19d344ede4d7af90721cede747900ad504adda38",
+  "f39b6a7271299622a774982955aa5f65e7c9a534",
+  "fdd025e077a36166b10120b448d0c4e4009824a9",
+  "c9e53c04e1cd5d89fdce676aa5e7a61e93a662da",
+  "eb7ee0bc355652654990bcf9f92f124688fde493",
+  "58cb0c24c936b8a14ca7b2d56ba80de733c545b3",
+  "d516daff247f7157fccde6649ace91d969cd1973",
+  "12f7de07f9b00315418e381b2bd797d21f12b419",
+  "8f5537c30582238d012a86426a08d208032a91fd",
+  "dd31d92bc9c73a39fea1119351a2441e8deda8c9",
+  "fb9d253258d6b3beceb9d6cd7bba6e0a29ab875b",
+  "e1ce8d00729f9e61eeb315f3cbd7b5354706adbd",
+  "2cb25b48afe89c34fb6f029a872134a06177b550",
+  "fc05299c68af1dc42a24ad08533268fbb67dd4db",
+  "07925910d45761d96269fc3bdfdc21b1d20d84ad",
+  "b2681fbc27089797cedc1a454b0c1b94c6482abe",
+  "6768ed8d51d1eb0d06f9726a42cef2f17a401f65",
+  "4db4ba1c0bebb91f95c59d0aa22dfab6ca6eddf6",
+  "2ac9995a47f9753041e8e760fb083dfb83998267",
+  "bfb2c95a46149dff6f03e0869393b15d316d2071",
+  "e32dcf5aa3c28e6fbf4da381e03f1bea73e4f1b0",
+  "6c666eefbffba3051f68d14c861acdd629c9f77e",
+  "9ca3af4440eb4aa4fd0a65dfa559685b2c39cd42",
+  "ed1cf09317330a498bdc3b5a566a0d2f2963bdf1",
+  "d1dbf643447405984eeef098b1b320dee0b3b8a7",
+  "c0883f5930a232a9c1ad601c978caede29155979",
+  "98a0ea52ccc31bacbb59c2e26ece9f7389abb00f",
+  "31f9eb39d840821979e5df9f34a6e92dd9c879f2",
+  "2106c9c3ce8456be4c128173041d77b0f949f02c",
+  "056713e422a0753c5eb1733d73e9f8185e2015d4",
+  "364190c228efb2d2c4ac711b6029d3e3f4858257",
+  "12ed146bba4d7654c9603510bd0cae07010b5ff6",
+  "98e0d0e31f44d35116d5685119b9f6f9741d3825",
+  "dc49884e1552d21b129eacf3b0a4c72393556158",
+  "72418c52df44500ca805d0a7461135791986da42",
+  "89e7593359c4e07b34a02644bfd9a2b5dd6c36f6",
+  "215e8fe6749282003f1fdae159266bb19863c3e3",
+  "06b919f865d0a0c3adbc10b3c34cbfc35fb98d43",
+  "c7ce535509141e489a18d90cc2d50270a8b387ab",
+  "aa3ddefacc4ff784f270bf4fac12fd7b99acc53e",
+  "cb030975a3dbcdf52a01cbd1c140711332313e13",
+  "a62acf1ba3d7a2b0102de3c4e9dc68f3760b3a25",
+  "17a273bbd4448083b01b5a9389b3c37f5425aac0",
+  "62786eaf14f64d31aa0a074b58fb3f6f4b5b7e82",
+  "1b5a24639fa80056d1a17b15f6997d10e76cc731",
+  "40be3888daa5c2e5af4d36ae22f690bcc8caf600",
+  "fafa541419b3756968fe5b3156c6f0257cb29c23",
+  "97ad70a9fa3f99adf18030e5e38ebe3d90daa2db",
+  "86ce004214845a1683d59b64c4363a067d342cac",
+  "b3b465d29cc5eb5a38e596e1774a3ef0c373c3ec",
+  "0c908739fbff75f03469d13d4a1a07de3414ee19",
+  "ac27160e2ef229aec82314193e88b488d184244d",
+  "ca5c766b2d31a1f5ce8896a0a42b40a2bff9323a",
+  "bddc714813a5331505eaf308a10a8a6cafe273d4",
+  "33af9298e5399269a12d4b9901492fe406af62b4",
+  "401192b00b650adfa5ac49de59b720e1c81f1410",
+  "bee044c8e8903fb67523c1f8c105ab4718600cdb",
+  "dcb6455d985788c6309dbb61786340d6a32426f6",
+  "4543670c4b2d88a9b67525e0084044adef94ae76",
+  "4d790c8fae40357d24813d085fa74a436847fb49",
+  "7d5fd29a02f7fc50f7c36f1a74563d529620aa66",
+  "f01fc808592ea7c473a69a6e7484040a435f36d9",
+  "081651b38ff7533550a3adfc1c00da333a8fe86c",
+  "5c5b2b96891356a159cb9898a4dd48a76e75b877",
+  "12d9f284bc500481215e460b9eb7d71a3c6efafe",
+  "de8dadc5ee658dfb345a0cf1a80eeb2cfd6597f5",
+  "bfb973f3f79dbcb8a055a5133ec1d3c8f272b12f",
+  "6270baedeba28001cd1b563a199335720d6e0fe0",
+  "35db1c68ac5ac1156ef3df48e5fe7d7ded2689df",
+  "add9930a368c1f281a1428d09ba65751edf06555",
+  "dc6ac3437f0a6e64e4404b1b9d188394f8a3bf71",
+  "d891dc72cbd40ffaeefdc79f2e7afe1e530a23ad",
+  "7d6eaf115722d960f7115fdaeece39313857fc38",
+  "1a2a770d23b4a171fa81de62a78a3deb0588f238",
+  "c46ff777ade986eb56c57ae2e5d9a2039d4847ae",
+  "a90c83628e585ed2b5d88238a772ca71a106e2e1",
+  "033c08ca48aaed2d5ab0a17d668d410538678ed8",
+  "a70dc05e020f08944ee7ec910fdf1d4ac1b812c4",
+  "44b0e81ad611d5c87c6b63ba886236d8253dc867",
+  "5b3791047274b9fb7a89bc28f69c70bbd4c4843e",
+  "ba0a255fc5f3a948d73e69005b6c64f0365b0d17",
+  "16b3c8f6f1dffd31271c59c11e17241e51377d68",
+  "37c3303d173c055592ef923235837e1cbc6bd986",
+  "c4131557b1465f9f72de128a84e883a81f3de6c6",
+  "2cf3ba61f1dc0765f48f784dd9e9df377964730f",
+  "f98d5f3361956787f594ef51b5793e13d25d42a6",
+  "ab9d7b6b120e98be42ff2d7a73233cf7e032db9b",
+  "3fdd37c3a30da1dd0e376889bf2bdddc637b0b34",
+  "4da8f0110c0a0691a40f8457f7e3a9ae8fe5e813",
+  "7d1672b53b7b7d8cc107fa5f80def0be8b3822ca",
+  "86b5493a336cc4e44ba192e7fdc5b5ecf97343ca",
+  "372f740b42ff6340bbf6acbe27f363e6b85db108",
+  "1c61eb26f904b4652c5c6cac5973fd8d137fe60d",
+  "3ac3c11bf6cd8ccc657eb629148d6e346e52c8e0",
+  "d743430cb2329caa5d446c17fc9ec07f5e916ab0",
+  "e5cfd870e9ccea1b7a31e4428043b3ff96bb71f2",
+  "c72419bd1be46de228790bc3a687b940103b99eb",
+  "de03d9438be30501a4d219f50333ac72d3ad4c6d",
+  "3d0bca994cf11e0e4cef6900f4f14072aed3915f",
+  "8c9b1d1125c3bbb233e23af4b16866c137fc638c",
+  "1ac90db1486aa2b6683b0adb240191a9f20c23c4",
+  "a25fbcbbae1e8f79c4360d26aa11a3abf1a11972",
+  "b2a7ac9efca1e7c9f4e61e3163fe71b46539814e",
+  "83dfe3980b875c4e5fe6f2cb1df131cc46d175c8",
+  "b0e5dd88e56d70e841019af0f90fee5590cb9c9a",
+  "7715bb1070691455d1fcfc6346ff458dbca77b2c",
+  "08ae35a335b9086aade38495a2b35e5cab1ea800",
+  "0e55b94930f02093a9ed31462c301990ceefe42c",
+  "4e6238c8613b5b81f81552939bce33296aedfbfe",
+  "deef053fb82df471a6634a4ec86a261726e97c23",
+  "5e8eca2fcecd5e0b508a8a9aaca4686bb47f0dea",
+  "15326c8bcd954e4582642b78d415f8d81eef1cee",
+  "10205ce087b9190ac18ade8be02a660d92a6ea52",
+  "6fc8125515f50074e62b1fb942074355abfe4026",
+  "f39e919772150bb25a33e2d4c74991262821853e",
+  "807f6955c7a3879c53cb4eed67d849876c61a243",
+  "dfa6247a208e31d67281ab3bd4d3516f3c728c35",
+  "1a93d1d8961ec58d4c2a606d57fa746f34486c2c",
+  "7a91fc1f1b407c28d5848e2a9dad78f634ff2c60",
+  "104ddf3dbb59096999ae310eea6771dcd3d7f252",
+  "b14d482c5f86f50ed0bdea1341e1670fc3b85903",
+  "ca05eb439b1b339ff303a77461256ed03fbf82c6",
+  "a82aa0147ca042485ed46a103e34af9321a78721",
+  "35ac2d4689123c13b9441a6305356eb8d8804e69",
+  "27ee9651bb35a35f5b0e3763dc56b84daf9a5ef3",
+  "1dfd68cb8e2508b774a5e3656ea16b5235fccf1d",
+  "77e7b6a3c431f6f28e636607712687c81467c338",
+  "b61c182b7a357e06587215c6d4ddd249eadf640f",
+  "ad51240e5c9a2de87666040de75bd4c7168c7c79",
+  "89bf6eef5bbdaf2c56e88e4018ae72dd4aa0a04c",
+  "5908ee8f095fecc2a675a16a92e05102906e7c8e",
+  "30c9bb327b7f2b9f1d1e5b69b9d0c97b410948d9",
+  "a3770d9252ec10519b0f8abd8116e41542567424",
+  "f7338a1a53f58fa40336fd84d023637fe8e4fdc9",
+  "1d8e1fbc489d691e6d4c133491a508018f12f1c9",
+  "06ba50efe1958c19197c985cbc2a611bde1506fd",
+  "fb1778bbbfd2631e4ad0154e1389b49b1a1f183d",
+  "e6f7ee0bf000ea256686f99231081d123006fa6e",
+  "80e23250fdc83391d1bfa10872207446534e4b8e",
+  "2fb36d792b369afa9d4bbded9259613497b6ce16",
+  "1ff9e71e3896caf5c66973ac03ac105b8be54141",
+  "b7aa96a2409e746bc7180ee332f719a04b478cb7",
+  "c3785192f68164a30a17ccbaec8a8802854d2a2f",
+  "3f8c2a71dd1f399079cc2fa87e15e065b59ebfbe",
+  "0673c89531494371d90f0cff4a9a895f75fea785",
+  "833b347e8f7440739085cfb819ae37a3ce0b6dc8",
+  "506f3ee81219acecfd391e334f9062879ecc491a",
+  "efee5e554716d3f3cd5ecf163506fb01c24ce263",
+  "d0dfaf47df0a58531711a327455071133a140b72",
+  "490ab325ba480f6fb71cdbb5f87ff4cb70918686",
+  "943cbff701efb2fcbc2c7b68f939494f221ccfd9",
+  "0064efdb8008e433c4a18eb6f17c157f12742dc3",
+  "0ab9fb67e222064da645cda397f109cbf0246410",
+  "59fcfb06be1200d1881c2c13db78f595d5938557",
+  "29264bdfd6d785230993bc0422df67b2d406915f",
+  "2a521babaca00d52e298b4eb298735ec7d3a5e26",
+  "21f2aeb5e5d6c47a8e3dd05b3d7be4c15d73c886",
+  "be473ca309b02a02d280de33b8131acfd39612cc",
+  "b031f204e2e5907f78f8d81c3aaf0df62f676166",
+  "d84287d4310a83ecee317ed36914bd72ed7768df",
+  "0c82e094e4d6bfd70aceb5ab0fd4990d433e6e76",
+  "9fff8f7e29ce8b44acf43e74b609f6e5014525b3",
+  "09013a719d464caf77f623f40e380cd62e40572c",
+  "413781a18b5cff233137e90901d6bf4df4f64ec2",
+  "577d19a115f9ef6f002483fcf88adbb3b5479556",
+  "4ed2d2766277538ac6a79aef9d79a87f7ba01d97",
+  "07dea56b5d25c0761cd00c5bccc02b3d8f2a7232",
+  "50060458d8f46ef751b58fad0f23edeac263f468",
+  "096430d3ded329be7bf5ce6397824447ea8920f1",
+  "bc37101dc273c4aa75ccdefc0f3ee439d28212dd",
+  "b12bec15f869d13f97154cd74b92671c69ce9a4f",
+  "e17fd2435f111aa27a7dd1f86b397a0be836d672",
+  "1b62fb583965a134d5fa621d2a01ec06599bc727",
+  "2d1e0a5d5309354d4948fa88b01232e59eee94dc",
+  "72bf7975f43be8445464d5b637f986a9267d8ca9",
+  "5afaaa6547e10c6ca7108539c3e55991f98ebc9b",
+  "a7830bf11ba0758330e8ca5693bf74f0724c2c37",
+  "8c29e19068f9e87a66ec0f791e8534bfb5df2f1a",
+  "9e717a6b761f4bd5e7d57be563d6fa8efe62b186",
+  "ab2af1f206580d49f4eed40e4b61ebf88d93d705",
+  "c66505e1ebd62c4ef312ed7d0b67ea7f787848a3",
+  "b12aa7b8184e09b9b1a6b0323d491ce2373b198c",
+  "936806337a56ddead1e1968479fe4670e7a71236",
+  "ba176454d1ade52e6eec74e3f9eed5f61179761a",
+  "fca0e8bb93a8242c153ef966cefade5e19e5ed21",
+  "2dc4114f697c1bd15b8289bcc09eab9ec57e498b",
+  "a5d691a683ddf08c2f73b22548440636959df9b3",
+  "ea4bdeb0ba42ed22c85290528372941678680755",
+  "ee44540cbffa881162169299e0e79a51dc33ff9c",
+  "7b35afd47433b635ce090e87997cb2dfdc79da5a",
+  "b823846c6c8f1861424256467086ecec3fcd4693",
+  "9a2585a9f985f8f0955a2dd8c1f331f239844b76",
+  "89c4c4057cabfcdd8a9d9c0ef4c343affbcb1d58",
+  "ef4f5a50837a7c1b3e87b9300ffc7ba00d461a0f",
+  "081a43ca6aab5db756f3285117ee281d669df6f4",
+  "781d6c6c2c2e891992e437ac77d8dff75458a08c",
+  "5256e376fa2a019486168bea0356a95698f511a5",
+  "ca68496cb928636b8d735b4b3ad864daad50d386",
+  "8b0a16b2475798ed1b5f5cffed62a47e1ef30c7d",
+  "02e2e79a77d8aabc1af1900ac80ceebac20abde4",
+  "a887ecb6bd5c2423acc3633f8a55442068e702d2",
+  "1d174f0e3c391368d0f3384a144a6c7487f2a143",
+  "4f8549f0859330fd6e46f7579efc19652e5e09ae",
+  "e0837740fefd78c82c6ceabce1301eda0f99d98d",
+  "394526aa2b9a63c3794f440a0151e219b09368bf",
+  "2f96aa1af35d4ab705c6a287ce638b00871f7ec9",
+  "b8368b5dde1af984dd4769d0bbdff11d4d065b5e",
+  "72007430928c7c99111ddf9bc2ad498470aad75b",
+  "e68f050a231e9170e26b9a5c7c0ba52d0ee9e7bc",
+  "ce0b8b6fca7dc089548cc2e9aaac3bae82bb19da",
+  "01373261bfbba42a806d21d5b759d5a27f509892",
+  "20c56c43622ed9abac4f454274ba2a788bf6bcc1",
+  "4a746cb25add8d33690087272331eb35e869ba3b",
+  "a5c27dffa829ec969060f8d3c663209a24a78868",
+  "dd4b2d21148fb84eba73776ae33285cae0e05bb6",
+  "987e9d43778d717c2478d0fa90701d73b8b39fc1",
+  "cbc3f48f918a0228034e0ac4d3d48073db75375a",
+  "f6c15e2b523c40eac8c21084ebe24730a4d7b32e",
+  "6ccb34bf2122304af5cbecf54402ee3d970e43f2",
+  "146a56ccfee399fe99a3d14b3b8ad4e6b4213247",
+  "df29e9889796f733bca627c742f26615cf6f97c1",
+  "013a37ec703b8b0d002c4cb8c9a7d8cbd4fa148c",
+  "352016529407f50858157897fffd0590caf39a47",
+  "d7a977c4373eea728c4e11578ef0da765ddf969d",
+  "b365b8e45b7d81f081de44ac8f9eadf9144f3ca5",
+  "ad54a24f1dc6af474781bb45ae8e081b2539d283",
+  "941d725f31dad60c70523cde1a90bef556f28745",
+  "40e9e7a3cc0880b53c464e0df9502064a27f9956",
+  "c4e2a160c5a4c0de3036935e95cb266d00546762",
+  "36e07bdcb9f8aa618d6d077238d3de2e7818a0f5",
+  "438833b2e3e1857b7ddabbba0bd4c546576aebe4",
+  "378e8a238d156859dfc88cc13489441d47cf661a",
+  "20d117f0cccf4aaaeadfdeb58d7af0fc201f7a9a",
+  "fbd2ff435ec96b707babd5adb01b9e20ec056e30"
+ ],
+ "references": [
+  {
+   "s2_id": "e1d2f2a717aa03280126f87c8e5fad695f52bf7c",
+   "arxiv_id": null,
+   "doi": "10.6017/ital.v41i2.14683",
+   "title": "Explainable Artificial Intelligence (XAI)",
+   "year": 2022,
+   "citations": 1056
+  },
+  {
+   "s2_id": "1b32b77718be22ca31c2a0dba709c815e19d4672",
+   "arxiv_id": null,
+   "doi": "10.1017/9781108936040.022",
+   "title": "Ethics Guidelines for Trustworthy AI",
+   "year": 2021,
+   "citations": 2185
+  },
+  {
+   "s2_id": "58bb24b72fea6d0ce172bdaf9c2f16c2bd7649e9",
+   "arxiv_id": null,
+   "doi": "10.2139/ssrn.3518482",
+   "title": "Principled Artificial Intelligence: Mapping Consensus in Ethical and Rights-Based Approaches to Principles for AI",
+   "year": 2020,
+   "citations": 878
+  },
+  {
+   "s2_id": "064136131d79ea011e07b6a7766f1634ac1a5a34",
+   "arxiv_id": "1912.05440",
+   "doi": "10.48550/arXiv.1912.05440",
+   "title": "Self-Driving Car Steering Angle Prediction Based on Image Recognition",
+   "year": 2019,
+   "citations": 95
+  },
+  {
+   "s2_id": "d5f47c2b4b729dd067706159e9c4857a41f8ef98",
+   "arxiv_id": null,
+   "doi": "10.1016/J.INFFUS.2018.11.007",
+   "title": "Knowledge fusion patterns: A survey",
+   "year": 2019,
+   "citations": 38
+  },
+  {
+   "s2_id": "0030923414ff02a4180bc29809003d503be213e5",
+   "arxiv_id": "1911.11888",
+   "doi": "10.48550/arXiv.1911.11888",
+   "title": "Explaining Models by Propagating Shapley Values of Local Components",
+   "year": 2019,
+   "citations": 150
+  },
+  {
+   "s2_id": "23b80b4af1e1045b6bccadcb894450988e0299ee",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Towards Explainable Neural-Symbolic Visual Reasoning",
+   "year": 2019,
+   "citations": 49
+  },
+  {
+   "s2_id": "a0b0aff4e321bcf767f325562df7cc0ae84d0bb8",
+   "arxiv_id": null,
+   "doi": "10.1016/J.INFFUS.2018.11.002",
+   "title": "Data fusion in cyber-physical-social systems: State-of-the-art and perspectives",
+   "year": 2019,
+   "citations": 112
+  },
+  {
+   "s2_id": "be3ec164145be75248950558918661e8babd32b2",
+   "arxiv_id": null,
+   "doi": "10.1109/IROS40897.2019.8968117",
+   "title": "Towards Explainable Shared Control using Augmented Reality",
+   "year": 2019,
+   "citations": 35
+  },
+  {
+   "s2_id": "827d8e365604cb454258df7f69f259f10de51efd",
+   "arxiv_id": null,
+   "doi": "10.1016/J.INFFUS.2018.12.001",
+   "title": "A survey on data fusion in internet of things: Towards secure and privacy-preserving fusion",
+   "year": 2019,
+   "citations": 209
+  },
+  {
+   "s2_id": "0ef957a487251f893670421ae456a2d59e037138",
+   "arxiv_id": null,
+   "doi": "10.1109/ACCESS.2019.2949286",
+   "title": "Black-Box vs. White-Box: Understanding Their Advantages and Weaknesses From a Practical Point of View",
+   "year": 2019,
+   "citations": 495
+  },
+  {
+   "s2_id": "d6b0138c42c2736a33a6caaee41a3bebfb0cd6a8",
+   "arxiv_id": "1910.02974",
+   "doi": "10.1109/ICRA40945.2020.9196653",
+   "title": "SMArT: Training Shallow Memory-aware Transformers for Robotic Explainability",
+   "year": 2019,
+   "citations": 29
+  },
+  {
+   "s2_id": "8926fe3197a53ec0e08ee4e50b655b4e46c13ccb",
+   "arxiv_id": null,
+   "doi": "10.1016/J.COBEHA.2018.12.010",
+   "title": "Reconciling deep learning with symbolic artificial intelligence: representing objects and relations",
+   "year": 2019,
+   "citations": 252
+  },
+  {
+   "s2_id": "744895b532881e4dd7591d9c280929d7839ae855",
+   "arxiv_id": null,
+   "doi": "10.1016/J.INFFUS.2018.11.019",
+   "title": "Feature selection with multi-view data: A survey",
+   "year": 2019,
+   "citations": 311
+  },
+  {
+   "s2_id": "b24707cd4cc470232d7e2b06ac3b92ec28d33536",
+   "arxiv_id": null,
+   "doi": "10.1016/J.INFFUS.2018.10.005",
+   "title": "Data fusion and machine learning for industrial prognosis: Trends and perspectives towards Industry 4.0",
+   "year": 2019,
+   "citations": 588
+  },
+  {
+   "s2_id": "f855b3115c8373c94288942a98ee822768ee3da7",
+   "arxiv_id": "1909.13584",
+   "doi": "10.48550/arXiv.1909.13584",
+   "title": "Interpretations are useful: penalizing explanations to align neural networks with prior knowledge",
+   "year": 2019,
+   "citations": 272
+  },
+  {
+   "s2_id": "39cfc0e2fd817c6c69b594b38d6093b611b6ec28",
+   "arxiv_id": "1910.02043",
+   "doi": "10.48550/arXiv.1910.02043",
+   "title": "Fair-by-design explainable models for prediction of recidivism",
+   "year": 2019,
+   "citations": 27
+  },
+  {
+   "s2_id": "d0086b86103a620a86bc918746df0aa642e2a8a3",
+   "arxiv_id": "1909.01066",
+   "doi": "10.18653/v1/D19-1250",
+   "title": "Language Models as Knowledge Bases?",
+   "year": 2019,
+   "citations": 3472
+  },
+  {
+   "s2_id": "c1992c7750c97413f550624ab0298f0b810c610b",
+   "arxiv_id": "1908.00176",
+   "doi": "10.1109/TVCG.2019.2934262",
+   "title": "FairSight: Visual Analytics for Fairness in Decision Making",
+   "year": 2019,
+   "citations": 154
+  },
+  {
+   "s2_id": "cccd2cc52b088b930a2dc5829c59c9ae6124cb20",
+   "arxiv_id": null,
+   "doi": "10.24963/IJCAI.2019/876",
+   "title": "Counterfactuals in Explainable Artificial Intelligence (XAI): Evidence from Human Reasoning",
+   "year": 2019,
+   "citations": 352
+  },
+  {
+   "s2_id": "38f23fe236b152cd4983c8f30d305a568afd0d3e",
+   "arxiv_id": "1907.07374",
+   "doi": "10.48550/arXiv.1907.07374",
+   "title": "A Survey on Explainable Artificial Intelligence (XAI): Toward Medical XAI",
+   "year": 2019,
+   "citations": 2514
+  },
+  {
+   "s2_id": "09241a07ddf6aed5070999f5e41e25e7953c093a",
+   "arxiv_id": "1907.05855",
+   "doi": "10.48550/arXiv.1907.05855",
+   "title": "DisCoRL: Continual Reinforcement Learning via Policy Distillation",
+   "year": 2019,
+   "citations": 69
+  },
+  {
+   "s2_id": "ed4fb14b9fbcd824a982bda16b5c81bc680c39fb",
+   "arxiv_id": "1907.03077",
+   "doi": "10.1109/GlobalSIP45357.2019.8969491",
+   "title": "Generative Counterfactual Introspection for Explainable Deep Learning",
+   "year": 2019,
+   "citations": 98
+  },
+  {
+   "s2_id": "d74e6f7e7449d2d99c001297dd05e1d96dd122da",
+   "arxiv_id": "1907.02582",
+   "doi": "10.48550/arXiv.1907.02582",
+   "title": "Explaining Predictions from Tree-based Boosting Ensembles",
+   "year": 2019,
+   "citations": 8
+  },
+  {
+   "s2_id": "66605b6ceae9847156526e46ca9fe467804fca54",
+   "arxiv_id": "1907.00664",
+   "doi": "10.48550/arXiv.1907.00664",
+   "title": "Learning World Graphs to Accelerate Hierarchical Reinforcement Learning",
+   "year": 2019,
+   "citations": 25
+  },
+  {
+   "s2_id": "97b446e2ec3b402ea104421dab5eb4b99a21e42a",
+   "arxiv_id": "1906.05684",
+   "doi": "10.5281/zenodo.3240529",
+   "title": "Understanding artificial intelligence ethics and safety",
+   "year": 2019,
+   "citations": 548
+  },
+  {
+   "s2_id": "cb2d9b2f171da67f7b47ac3e0eb935a0de223354",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPR.2019.01103",
+   "title": "Explainability Methods for Graph Convolutional Neural Networks",
+   "year": 2019,
+   "citations": 618
+  },
+  {
+   "s2_id": "e4acba889d1fcd7bcf82d4593a9044b9dc119de0",
+   "arxiv_id": "1908.02686",
+   "doi": "10.1109/CVPR.2019.00931",
+   "title": "Interpretable and Fine-Grained Visual Explanations for Convolutional Neural Networks",
+   "year": 2019,
+   "citations": 133
+  },
+  {
+   "s2_id": "c787c68a241b42786915a01f476089f1e92006fd",
+   "arxiv_id": "1905.11852",
+   "doi": "10.48550/arXiv.1905.11852",
+   "title": "EDUCE: Explaining model Decisions through Unsupervised Concepts Extraction",
+   "year": 2019,
+   "citations": 26
+  },
+  {
+   "s2_id": "6ce1e0c2e75aa1631c9d19efc2c3e89e92d74c95",
+   "arxiv_id": "1905.08069",
+   "doi": "10.48550/arXiv.1905.08069",
+   "title": "The Twin-System Approach as One Generic Solution for XAI: An Overview of ANN-CBR Twins for Explaining Deep Learning",
+   "year": 2019,
+   "citations": 14
+  },
+  {
+   "s2_id": "7fe7a59cb317d9c0b1f3bbbab5fc92fe3e261cf4",
+   "arxiv_id": "1905.07857",
+   "doi": "10.48550/arXiv.1905.07857",
+   "title": "CERTIFAI: Counterfactual Explanations for Robustness, Transparency, Interpretability, and Fairness of Artificial Intelligence models",
+   "year": 2019,
+   "citations": 106
+  },
+  {
+   "s2_id": "888079c95af35767023127083be2465d76af9788",
+   "arxiv_id": "1905.11933",
+   "doi": "10.1016/j.inffus.2019.05.004",
+   "title": "A survey of data fusion in smart city applications",
+   "year": 2019,
+   "citations": 321
+  },
+  {
+   "s2_id": "833c4ac0599f4b8c5f1ee6ea948ec675fbe56b15",
+   "arxiv_id": "1905.06088",
+   "doi": "10.48550/arXiv.1905.06088",
+   "title": "Neural-Symbolic Computing: An Effective Methodology for Principled Integration of Machine Learning and Reasoning",
+   "year": 2019,
+   "citations": 446
+  },
+  {
+   "s2_id": "f6e6c948a2074e38e0a4e9099c0f63773c6013dd",
+   "arxiv_id": null,
+   "doi": "10.7551/mitpress/11578.003.0012",
+   "title": "Causality",
+   "year": 2019,
+   "citations": 4514
+  },
+  {
+   "s2_id": "0fba409648eb6087a1e7d741655967815b9f0377",
+   "arxiv_id": null,
+   "doi": "10.1109/ACCESS.2019.2905015",
+   "title": "Recent Progress on Generative Adversarial Networks (GANs): A Survey",
+   "year": 2019,
+   "citations": 577
+  },
+  {
+   "s2_id": "5c3a72f47ed8d58c0554210828af1ce4bbf2dbcd",
+   "arxiv_id": "1902.01876",
+   "doi": "10.48550/arXiv.1902.01876",
+   "title": "Explanation in Human-AI Systems: A Literature Meta-Review, Synopsis of Key Ideas and Publications, and Bibliography for Explainable AI",
+   "year": 2019,
+   "citations": 332
+  },
+  {
+   "s2_id": "90c4ddaa3cbee82896d58af2351f66e3dddd9fdc",
+   "arxiv_id": "1901.09749",
+   "doi": "10.48550/arXiv.1901.09749",
+   "title": "Fairwashing: the risk of rationalization",
+   "year": 2019,
+   "citations": 196
+  },
+  {
+   "s2_id": "c26fc9a1ccc05d8e1a025a8866a14f29ef595b8c",
+   "arxiv_id": "1901.05406",
+   "doi": "10.48550/arXiv.1901.05406",
+   "title": "Artificial Intelligence for Social Good",
+   "year": 2019,
+   "citations": 59
+  },
+  {
+   "s2_id": "6867458654058f9a401b5871d666227cd5135360",
+   "arxiv_id": "1901.04195",
+   "doi": "10.48550/arXiv.1901.04195",
+   "title": "Integrating Learning and Reasoning with Deep Logic Models",
+   "year": 2019,
+   "citations": 70
+  },
+  {
+   "s2_id": "346b0a7d642b4d86f17388d5a4965520b818bb1b",
+   "arxiv_id": null,
+   "doi": "10.1109/MCI.2018.2881645",
+   "title": "Evolutionary Fuzzy Systems for Explainable Artificial Intelligence: Why, When, What for, and Where to?",
+   "year": 2019,
+   "citations": 197
+  },
+  {
+   "s2_id": "be711f681580d3a02c8bc4c4dab0c7a043f4e1d2",
+   "arxiv_id": "1812.04608",
+   "doi": "10.48550/arXiv.1812.04608",
+   "title": "Metrics for Explainable AI: Challenges and Prospects",
+   "year": 2018,
+   "citations": 976
+  },
+  {
+   "s2_id": "c4a948952c68cd6ae0024bc60bc12c642fb44fc3",
+   "arxiv_id": "1812.01280",
+   "doi": "10.1109/CVPR.2019.00880",
+   "title": "Learning to Explain With Complemental Examples",
+   "year": 2018,
+   "citations": 44
+  },
+  {
+   "s2_id": "df5d893638a668dda246e6bad9a5387f86f74bb6",
+   "arxiv_id": null,
+   "doi": "10.1145/3387166",
+   "title": "A Multidisciplinary Survey and Framework for Design and Evaluation of Explainable AI Systems",
+   "year": 2018,
+   "citations": 920
+  },
+  {
+   "s2_id": "bc00ff34ec7772080c7039b17f7069a2f7df0889",
+   "arxiv_id": null,
+   "doi": "10.1038/s42256-019-0048-x",
+   "title": "Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead",
+   "year": 2018,
+   "citations": 12027
+  },
+  {
+   "s2_id": "caa23302315fdf0467cb47ecfa5489c55aff5da6",
+   "arxiv_id": "1811.10154",
+   "doi": "10.48550/arXiv.1811.10154",
+   "title": "Please Stop Explaining Black Box Models for High Stakes Decisions",
+   "year": 2018,
+   "citations": 240
+  },
+  {
+   "s2_id": "8dc8f3e0127adc6985d4695e9b69d04717b2fde8",
+   "arxiv_id": "1810.03292",
+   "doi": "10.48550/arXiv.1810.03292",
+   "title": "Sanity Checks for Saliency Maps",
+   "year": 2018,
+   "citations": 3193
+  },
+  {
+   "s2_id": "7365f887c938ca21a6adbef08b5a520ebbd4638f",
+   "arxiv_id": "1810.03993",
+   "doi": "10.1145/3287560.3287596",
+   "title": "Model Cards for Model Reporting",
+   "year": 2018,
+   "citations": 3872
+  },
+  {
+   "s2_id": "5c51cb632acc521ea73c54a5fdf40414d0a989dc",
+   "arxiv_id": "1810.02909",
+   "doi": "10.48550/arXiv.1810.02909",
+   "title": "On the Art and Science of Machine Learning Explanations",
+   "year": 2018,
+   "citations": 36
+  },
+  {
+   "s2_id": "4d8dc7cdddf111a455a56804f36f2ffa77abbabc",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-030-00317-3_9",
+   "title": "Extending Knowledge Graphs with Subjective Influence Networks for Personalized Fashion",
+   "year": 2018,
+   "citations": 13
+  },
+  {
+   "s2_id": "21dff47a4142445f83016da0819ffe6dd2947f66",
+   "arxiv_id": null,
+   "doi": "10.1109/ACCESS.2018.2870052",
+   "title": "Peeking Inside the Black-Box: A Survey on Explainable Artificial Intelligence (XAI)",
+   "year": 2018,
+   "citations": 5817
+  },
+  {
+   "s2_id": "fb507ada871d1e8c29e376dbf7b7879689aa89f9",
+   "arxiv_id": "1809.04281",
+   "doi": null,
+   "title": "Music Transformer: Generating Music with Long-Term Structure",
+   "year": 2018,
+   "citations": 652
+  },
+  {
+   "s2_id": "13043f752b0bc446d81a97e1b4e498bf14658811",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-99740-7_21",
+   "title": "Explainable AI: The New 42?",
+   "year": 2018,
+   "citations": 309
+  },
+  {
+   "s2_id": "4f387e240d9428cb889ef4ccc1858ba2d39920b2",
+   "arxiv_id": null,
+   "doi": "10.1109/CIG.2018.8490433",
+   "title": "Explainable AI for Designers: A Human-Centered Perspective on Mixed-Initiative Co-Creation",
+   "year": 2018,
+   "citations": 246
+  },
+  {
+   "s2_id": "cec80995235d38e0bc2af8bdf614f2998d78d2df",
+   "arxiv_id": "1807.06843",
+   "doi": "10.48550/arXiv.1807.06843",
+   "title": "Learning Interpretable Anatomical Features Through Deep Generative Models: Application to Cardiac Remodeling",
+   "year": 2018,
+   "citations": 80
+  },
+  {
+   "s2_id": "4fbc63683b4d79c53488a8f98aa1e397e89426ed",
+   "arxiv_id": "1807.06300",
+   "doi": "10.1145/3270323.3270327",
+   "title": "Knowledge-aware Autoencoders for Explainable Recommender Systems",
+   "year": 2018,
+   "citations": 50
+  },
+  {
+   "s2_id": "1bd32735fa93c37577ce25c45ba862ef50d5c3d6",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-91122-9_18",
+   "title": "Using Perceptual and Cognitive Explanations for Enhanced Human-Agent Team Performance",
+   "year": 2018,
+   "citations": 88
+  },
+  {
+   "s2_id": "d9a62ae14d511362998b1645c1398d3d51202af6",
+   "arxiv_id": "1807.00787",
+   "doi": "10.1145/3219819.3220046",
+   "title": "A Unified Approach to Quantifying Algorithmic Unfairness: Measuring Individual &Group Unfairness via Inequality Indices",
+   "year": 2018,
+   "citations": 318
+  },
+  {
+   "s2_id": "c2ad38a690dfd2bbab16103a08c62d2c0cf74c00",
+   "arxiv_id": null,
+   "doi": "10.1016/j.inffus.2017.10.001",
+   "title": "Big Data: Tutorial and guidelines on information and process fusion for analytics algorithms with MapReduce",
+   "year": 2018,
+   "citations": 132
+  },
+  {
+   "s2_id": "6cf309cbe92c30e8f3cc1eac70970fb529401be0",
+   "arxiv_id": null,
+   "doi": "10.24963/ijcai.2018/189",
+   "title": "Learning Optimal Decision Trees with SAT",
+   "year": 2018,
+   "citations": 163
+  },
+  {
+   "s2_id": "bdf434f475654ee0a99fe11fd63405b038244f69",
+   "arxiv_id": "1807.00199",
+   "doi": "10.48550/arXiv.1807.00199",
+   "title": "Achieving Fairness through Adversarial Learning: an Application to Recidivism Prediction",
+   "year": 2018,
+   "citations": 201
+  },
+  {
+   "s2_id": "90661ea01aa9dc437c99f3c15ca6257540409798",
+   "arxiv_id": null,
+   "doi": "10.1109/MSP.2018.2701164",
+   "title": "Ethics and Privacy in AI and Big Data: Implementing Responsible Research and Innovation",
+   "year": 2018,
+   "citations": 264
+  },
+  {
+   "s2_id": "b4223cc72543656c28b55af1ffdabb1e47a0f2dd",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/N18-1201",
+   "title": "Stacking with Auxiliary Features for Visual Question Answering",
+   "year": 2018,
+   "citations": 17
+  },
+  {
+   "s2_id": "d7701e78e0bfc92b03a89582e80cfb751ac03f26",
+   "arxiv_id": "1806.00069",
+   "doi": "10.1109/DSAA.2018.00018",
+   "title": "Explaining Explanations: An Overview of Interpretability of Machine Learning",
+   "year": 2018,
+   "citations": 2380
+  },
+  {
+   "s2_id": "fd44d398b2945b4c20da8ec3cc32becd5e08100e",
+   "arxiv_id": "1805.10820",
+   "doi": "10.48550/arXiv.1805.10820",
+   "title": "Local Rule-Based Explanations of Black Box Decision Systems",
+   "year": 2018,
+   "citations": 524
+  },
+  {
+   "s2_id": "36ab504f16b6ac49194da43d03171f5d32b80a9f",
+   "arxiv_id": "1805.08819",
+   "doi": "10.48550/arXiv.1805.08819",
+   "title": "Global-and-local attention networks for visual recognition",
+   "year": 2018,
+   "citations": 33
+  },
+  {
+   "s2_id": "d2d79513f32c4d09b6255b18514d7ad07ebf43fe",
+   "arxiv_id": null,
+   "doi": "10.23919/MIPRO.2018.8400040",
+   "title": "Explainable artificial intelligence: A survey",
+   "year": 2018,
+   "citations": 1010
+  },
+  {
+   "s2_id": "60dc04bbdb4ad6fa91a1e831524fdeb042778470",
+   "arxiv_id": "1805.07468",
+   "doi": "10.48550/arXiv.1805.07468",
+   "title": "Unsupervised Learning of Neural Networks to Explain Neural Networks",
+   "year": 2018,
+   "citations": 30
+  },
+  {
+   "s2_id": "554b5fa4706bea1eca14f463ccdb90e3285d37a9",
+   "arxiv_id": null,
+   "doi": "10.5040/9780815751878",
+   "title": "The Future of Work",
+   "year": 2018,
+   "citations": 195
+  },
+  {
+   "s2_id": "f6e6fba61b654c5b799a9efe3b5849ce1197aab3",
+   "arxiv_id": "1805.10872",
+   "doi": "10.48550/arXiv.1805.10872",
+   "title": "DeepProbLog: Neural Probabilistic Logic Programming",
+   "year": 2018,
+   "citations": 887
+  },
+  {
+   "s2_id": "1d8f4f76ac6534627ef8a1c24b9937d8ab2a5c5f",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v32i1.11491",
+   "title": "Anchors: High-Precision Model-Agnostic Explanations",
+   "year": 2018,
+   "citations": 2555
+  },
+  {
+   "s2_id": "8552130c648b340a7c12743f5ea7b162aa3e5b29",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Semantic Image Interpretation - Integration of Numerical Data and Logical Knowledge for Cognitive Vision",
+   "year": 2018,
+   "citations": 14
+  },
+  {
+   "s2_id": "f4798a7dfc1a06469737ed52be124a1e3faf49f9",
+   "arxiv_id": "1804.06620",
+   "doi": "10.48550/arXiv.1804.06620",
+   "title": "Visualizing the Feature Importance for Black Box Models",
+   "year": 2018,
+   "citations": 226
+  },
+  {
+   "s2_id": "7b732a95481c297113b056b36fb0f1e1ea65d048",
+   "arxiv_id": "1804.04779",
+   "doi": "10.48550/arXiv.1804.04779",
+   "title": "A Hybrid Model for Identity Obfuscation by Face Replacement",
+   "year": 2018,
+   "citations": 137
+  },
+  {
+   "s2_id": "0c431c46fb1c1e337eb754c315f2acfb0cb98137",
+   "arxiv_id": "1804.01955",
+   "doi": "10.32614/RJ-2018-072",
+   "title": "Explanations of model predictions with live and breakDown packages",
+   "year": 2018,
+   "citations": 157
+  },
+  {
+   "s2_id": "303b260d5bef9b5c87c868110ec429fe5ea934ad",
+   "arxiv_id": "1804.11192",
+   "doi": "10.48550/arXiv.1804.11192",
+   "title": "Explainable Recommendation: A Survey and New Perspectives",
+   "year": 2018,
+   "citations": 1318
+  },
+  {
+   "s2_id": "b0c5dc3fa19a2bc97606ccb6f55226b913984395",
+   "arxiv_id": "1807.00517",
+   "doi": "10.48550/arXiv.1803.09797",
+   "title": "Women also Snowboard: Overcoming Bias in Captioning Models",
+   "year": 2018,
+   "citations": 540
+  },
+  {
+   "s2_id": "4ae37fff7f253e901a5c627ad0962ae537aa6c35",
+   "arxiv_id": "1803.07517",
+   "doi": "10.48550/arXiv.1803.07517",
+   "title": "Explanation Methods in Deep Learning: Users, Values, Concerns and Challenges",
+   "year": 2018,
+   "citations": 248
+  },
+  {
+   "s2_id": "2b50026b7b1054ef8e3643fcd7ef89d7b278a068",
+   "arxiv_id": "1803.04765",
+   "doi": "10.48550/arXiv.1803.04765",
+   "title": "Deep k-Nearest Neighbors: Towards Confident, Interpretable and Robust Deep Learning",
+   "year": 2018,
+   "citations": 602
+  },
+  {
+   "s2_id": "1150bcf52590ddbce8d3be6605df958edb3d278a",
+   "arxiv_id": "1803.04042",
+   "doi": "10.48550/arXiv.1803.04042",
+   "title": "Interpreting Deep Classifier by Visual Distillation of Dark Knowledge",
+   "year": 2018,
+   "citations": 30
+  },
+  {
+   "s2_id": "21937ecd9d66567184b83eca3d3e09eb4e6fbd60",
+   "arxiv_id": "1803.03635",
+   "doi": null,
+   "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+   "year": 2018,
+   "citations": 4684
+  },
+  {
+   "s2_id": "dcec575146174194d9ce4a36ce03a41fc2342b0c",
+   "arxiv_id": "1803.03239",
+   "doi": null,
+   "title": "Fairness Through Computationally-Bounded Awareness",
+   "year": 2018,
+   "citations": 160
+  },
+  {
+   "s2_id": "21af4ed208ea3ecdb20b75aa27cddd0bfe683eec",
+   "arxiv_id": null,
+   "doi": "10.23915/DISTILL.00010",
+   "title": "The Building Blocks of Interpretability",
+   "year": 2018,
+   "citations": 763
+  },
+  {
+   "s2_id": "32614c3ffebdb97544a4c08b065eafb42c6cc1f5",
+   "arxiv_id": "1803.02088",
+   "doi": "10.48550/arXiv.1803.02088",
+   "title": "Explain Yourself: A Natural Language Interface for Scrutable Autonomous Robots",
+   "year": 2018,
+   "citations": 26
+  },
+  {
+   "s2_id": "e01a77a4292f9b211d67e59cbd90853009f64e2c",
+   "arxiv_id": null,
+   "doi": "10.1145/3173386.3177057",
+   "title": "Explanations and Expectations: Trust Building in Automated Vehicles",
+   "year": 2018,
+   "citations": 85
+  },
+  {
+   "s2_id": "f6a4bf043af1a9ec7f104a7b7ab56806b241ceda",
+   "arxiv_id": "1802.05668",
+   "doi": "10.48550/arXiv.1802.05668",
+   "title": "Model compression via distillation and quantization",
+   "year": 2018,
+   "citations": 870
+  },
+  {
+   "s2_id": "ef153ece43ee50f8208f6197f0eaf3d324e4475b",
+   "arxiv_id": "1802.08129",
+   "doi": "10.48550/arXiv.1802.08129",
+   "title": "Multimodal Explanations: Justifying Decisions and Pointing to the Evidence",
+   "year": 2018,
+   "citations": 493
+  },
+  {
+   "s2_id": "71ff533c8b5001082a3aaade3097eb229864e69e",
+   "arxiv_id": "1810.03307",
+   "doi": "10.48550/arXiv.1810.03307",
+   "title": "Local Explanation Methods for Deep Neural Networks Lack Sensitivity to Parameter Values",
+   "year": 2018,
+   "citations": 142
+  },
+  {
+   "s2_id": "861aaf3e9c8af9e23f1990d20815f7602d664619",
+   "arxiv_id": "1802.03888",
+   "doi": "10.48550/arXiv.1802.03888",
+   "title": "Consistent Individualized Feature Attribution for Tree Ensembles",
+   "year": 2018,
+   "citations": 2103
+  },
+  {
+   "s2_id": "f7325d232c7ac7d2daaf6605377058db5b5b83cc",
+   "arxiv_id": "1802.01933",
+   "doi": "10.1145/3236009",
+   "title": "A Survey of Methods for Explaining Black Box Models",
+   "year": 2018,
+   "citations": 5787
+  },
+  {
+   "s2_id": "2c9efa87429f5522b755c868f2a3d29897fe43ea",
+   "arxiv_id": "1802.00121",
+   "doi": "10.1109/CVPR.2019.00642",
+   "title": "Interpreting CNNs via Decision Trees",
+   "year": 2018,
+   "citations": 365
+  },
+  {
+   "s2_id": "c7330852a07170cd0e6990f5fbde5fca12b6ccd6",
+   "arxiv_id": "1801.07593",
+   "doi": "10.1145/3278721.3278779",
+   "title": "Mitigating Unwanted Biases with Adversarial Learning",
+   "year": 2018,
+   "citations": 1826
+  },
+  {
+   "s2_id": "ed30592c4915e1c1de30a7ee36fa4a9b06c92637",
+   "arxiv_id": "1801.01586",
+   "doi": "10.1016/j.inffus.2017.12.007",
+   "title": "A practical tutorial on autoencoders for nonlinear feature fusion: Taxonomy, models, software and guidelines",
+   "year": 2018,
+   "citations": 285
+  },
+  {
+   "s2_id": "e8d02a38080e9119c82770b8bfc0b160dd36f1f5",
+   "arxiv_id": null,
+   "doi": "10.1126/sciadv.aao5580",
+   "title": "The accuracy, fairness, and limits of predicting recidivism",
+   "year": 2018,
+   "citations": 1184
+  },
+  {
+   "s2_id": "c194307b9dda7f53a0c639319d2ec1c23b86e6a6",
+   "arxiv_id": "1712.09923",
+   "doi": "10.48550/arXiv.1712.09923",
+   "title": "What do we need to build explainable AI systems for the medical domain?",
+   "year": 2017,
+   "citations": 1049
+  },
+  {
+   "s2_id": "640f0a09c026100e51b1937f17e692aed25b1172",
+   "arxiv_id": "1712.08238",
+   "doi": "10.48550/arXiv.1712.08238",
+   "title": "Interventions over Predictions: Reframing the Ethical Debate for Actuarial Risk Assessment",
+   "year": 2017,
+   "citations": 162
+  },
+  {
+   "s2_id": "03a507a0876c7e1a26608358b1a9dd39f1eb08e0",
+   "arxiv_id": "1712.07107",
+   "doi": "10.1109/TNNLS.2018.2886017",
+   "title": "Adversarial Examples: Attacks and Defenses for Deep Learning",
+   "year": 2017,
+   "citations": 1938
+  },
+  {
+   "s2_id": "0403275945c0f6d96fb22f69447b70c8967403f1",
+   "arxiv_id": "1712.00547",
+   "doi": "10.48550/arXiv.1712.00547",
+   "title": "Explainable AI: Beware of Inmates Running the Asylum Or: How I Learnt to Stop Worrying and Love the Social and Behavioural Sciences",
+   "year": 2017,
+   "citations": 449
+  },
+  {
+   "s2_id": "682b9d2212258fd5edbfca589c86390c31a956b0",
+   "arxiv_id": "1711.11279",
+   "doi": null,
+   "title": "Interpretability Beyond Feature Attribution: Quantitative Testing with Concept Activation Vectors (TCAV)",
+   "year": 2017,
+   "citations": 2688
+  },
+  {
+   "s2_id": "bbfa39ebb84d40a5e8152546213510bc597dea4d",
+   "arxiv_id": "1711.09784",
+   "doi": "10.48550/arXiv.1711.09784",
+   "title": "Distilling a Neural Network Into a Soft Decision Tree",
+   "year": 2017,
+   "citations": 761
+  },
+  {
+   "s2_id": "a1da80cca297f7f47a36dd2d68a3f16cbd1f6c36",
+   "arxiv_id": "1711.08998",
+   "doi": "10.48550/arXiv.1711.08998",
+   "title": "Visual Feature Attribution Using Wasserstein GANs",
+   "year": 2017,
+   "citations": 193
+  },
+  {
+   "s2_id": "de01f74a899ecc7e3228cddbc743aaf6faf5e55f",
+   "arxiv_id": "1711.06104",
+   "doi": "10.3929/ETHZ-B-000249929",
+   "title": "Towards better understanding of gradient-based attribution methods for Deep Neural Networks",
+   "year": 2017,
+   "citations": 1109
+  },
+  {
+   "s2_id": "19930147204c97be4d0964e166e8fe72ac1d6c3d",
+   "arxiv_id": "1711.05144",
+   "doi": "10.48550/arXiv.1711.05144",
+   "title": "Preventing Fairness Gerrymandering: Auditing and Learning for Subgroup Fairness",
+   "year": 2017,
+   "citations": 979
+  },
+  {
+   "s2_id": "e8b9fa6f9e0b606ff335a0557a838dea2696b084",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-030-28954-6_7",
+   "title": "Towards Reverse-Engineering Black-Box Neural Networks",
+   "year": 2017,
+   "citations": 408
+  },
+  {
+   "s2_id": "b57d27ca905e1eeac22119089c0238692573b63f",
+   "arxiv_id": "1803.02124",
+   "doi": "10.1145/3136755.3143022",
+   "title": "MIRIAM: a multimodal chat-based interface for autonomous systems",
+   "year": 2017,
+   "citations": 18
+  },
+  {
+   "s2_id": "1be08b3b92e493d508670d7d36c394b84f5982ce",
+   "arxiv_id": "1711.06178",
+   "doi": "10.48550/arXiv.1711.06178",
+   "title": "Beyond Sparsity: Tree Regularization of Deep Models for Interpretability",
+   "year": 2017,
+   "citations": 307
+  },
+  {
+   "s2_id": "9206cca6ced47353cf11f524c68d432d8496e171",
+   "arxiv_id": null,
+   "doi": "10.1016/j.inffus.2017.02.007",
+   "title": "Multi-view learning overview: Recent progress and new challenges",
+   "year": 2017,
+   "citations": 980
+  },
+  {
+   "s2_id": "c4c06578f4870e4b126e6837907929f3c900b99f",
+   "arxiv_id": "1710.09829",
+   "doi": "10.48550/arXiv.1710.09829",
+   "title": "Dynamic Routing Between Capsules",
+   "year": 2017,
+   "citations": 5395
+  },
+  {
+   "s2_id": "752fd6f73c0840e5919180441c3c575da4a41124",
+   "arxiv_id": "1710.06169",
+   "doi": "10.1145/3278721.3278725",
+   "title": "Distill-and-Compare: Auditing Black-Box Models Using Transparent Model Distillation",
+   "year": 2017,
+   "citations": 223
+  },
+  {
+   "s2_id": "fc0bb15ad4fd2212362bfc25d243735c4c168fdc",
+   "arxiv_id": "1710.03184",
+   "doi": "10.48550/arXiv.1710.03184",
+   "title": "On formalizing fairness in prediction with machine learning",
+   "year": 2017,
+   "citations": 231
+  },
+  {
+   "s2_id": "773ca5c76da50cf6f21553b0f8eee391ac65f9c8",
+   "arxiv_id": "1710.00935",
+   "doi": "10.48550/arXiv.1710.00935",
+   "title": "Interpretable Convolutional Neural Networks",
+   "year": 2017,
+   "citations": 877
+  },
+  {
+   "s2_id": "a0ba972791a530641cec11a7b8de18a3dcaa45fb",
+   "arxiv_id": "1710.00794",
+   "doi": "10.48550/arXiv.1710.00794",
+   "title": "What Does Explainable AI Really Mean? A New Conceptualization of Perspectives",
+   "year": 2017,
+   "citations": 500
+  },
+  {
+   "s2_id": "906f27ffbe1508f3b3d33dee3dab2d23b69d9505",
+   "arxiv_id": "1709.10256",
+   "doi": "10.48550/arXiv.1709.10256",
+   "title": "Explainable Planning",
+   "year": 2017,
+   "citations": 313
+  },
+  {
+   "s2_id": "5333db28382b58af1d209dd06ea9d987baac6e78",
+   "arxiv_id": "1709.05185",
+   "doi": "10.48550/arXiv.1709.05185",
+   "title": "Unsupervised state representation learning with robotic priors: a robustness benchmark",
+   "year": 2017,
+   "citations": 32
+  },
+  {
+   "s2_id": "58e0ca33ae3068fee7005f339bf6c444fc17d55f",
+   "arxiv_id": "1708.08296",
+   "doi": "10.48550/arXiv.1708.08296",
+   "title": "Explainable Artificial Intelligence: Understanding, Visualizing and Interpreting Deep Learning Models",
+   "year": 2017,
+   "citations": 1639
+  },
+  {
+   "s2_id": "cd7f63705b45ef2f66e9b41462a36901450c9d51",
+   "arxiv_id": null,
+   "doi": "10.1145/3109859.3109890",
+   "title": "Interpretable Convolutional Neural Networks with Dual Local and Global Attention for Review Rating Prediction",
+   "year": 2017,
+   "citations": 470
+  },
+  {
+   "s2_id": "3f2b8872605231f4da75168db090380a57b8986c",
+   "arxiv_id": null,
+   "doi": "10.24963/IJCAI.2017/733",
+   "title": "Logic meets Probability: Towards Explainable AI Systems for Uncertain Worlds",
+   "year": 2017,
+   "citations": 46
+  },
+  {
+   "s2_id": "d295a620fc10a7a656dc693e1b1bf668d1508a8e",
+   "arxiv_id": "1707.08945",
+   "doi": null,
+   "title": "Robust Physical-World Attacks on Deep Learning Models",
+   "year": 2017,
+   "citations": 630
+  },
+  {
+   "s2_id": "41578296efae9cdb1a54c7ef642465a3f91d8724",
+   "arxiv_id": "1707.01154",
+   "doi": "10.48550/arXiv.1707.01154",
+   "title": "Interpretable & Explorable Approximations of Black Box Models",
+   "year": 2017,
+   "citations": 264
+  },
+  {
+   "s2_id": "d8eb3e957bc6932549827ad00f6d0a799bc2690e",
+   "arxiv_id": null,
+   "doi": "10.1080/09540091.2017.1310182",
+   "title": "Designing and implementing transparency for real time inspection of autonomous robots",
+   "year": 2017,
+   "citations": 110
+  },
+  {
+   "s2_id": "a9007cf4c4ec7e4fc956bead7008a3605451de49",
+   "arxiv_id": "1706.09773",
+   "doi": "10.48550/arXiv.1706.09773",
+   "title": "Interpretability via Model Extraction",
+   "year": 2017,
+   "citations": 143
+  },
+  {
+   "s2_id": "c39ef7d43b994c258f5679d07de642c911eb450d",
+   "arxiv_id": "1706.08457",
+   "doi": "10.1073/pnas.1711236115",
+   "title": "Iterative random forests to discover predictive and stable high-order interactions",
+   "year": 2017,
+   "citations": 341
+  },
+  {
+   "s2_id": "a002e71561c90767240672f357b7d9e6d4d95186",
+   "arxiv_id": "1706.07979",
+   "doi": "10.1016/j.dsp.2017.10.011",
+   "title": "Methods for interpreting and understanding deep neural networks",
+   "year": 2017,
+   "citations": 2693
+  },
+  {
+   "s2_id": "e89dfa306723e8ef031765e9c44e5f6f94fd8fda",
+   "arxiv_id": "1706.07269",
+   "doi": "10.48550/arXiv.1706.07269",
+   "title": "Explanation in Artificial Intelligence: Insights from the Social Sciences",
+   "year": 2017,
+   "citations": 6246
+  },
+  {
+   "s2_id": "f22ac2e3e45debb13d635fddaccfff7e997e7db9",
+   "arxiv_id": "1706.07206",
+   "doi": "10.18653/v1/W17-5221",
+   "title": "Explaining Recurrent Neural Network Predictions in Sentiment Analysis",
+   "year": 2017,
+   "citations": 393
+  },
+  {
+   "s2_id": "cb38e3f2fe39ef689a4f969758719f9ce94e1555",
+   "arxiv_id": "1706.06691",
+   "doi": "10.1145/3097983.3098039",
+   "title": "Interpretable Predictions of Tree-based Ensembles via Actionable Feature Tweaking",
+   "year": 2017,
+   "citations": 249
+  },
+  {
+   "s2_id": "94b381f6bce1d5c6c7e6d7cca7be05c82a1378cf",
+   "arxiv_id": "1708.01870",
+   "doi": "10.48550/arXiv.1708.01870",
+   "title": "Challenges for Transparency",
+   "year": 2017,
+   "citations": 124
+  },
+  {
+   "s2_id": "c177ec73504a909d11e1848f16e713ae68f2b6f1",
+   "arxiv_id": "1707.07576",
+   "doi": "10.48550/arXiv.1707.07576",
+   "title": "Interpreting Classifiers through Attribute Interactions in Datasets",
+   "year": 2017,
+   "citations": 40
+  },
+  {
+   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "arxiv_id": "1706.03762",
+   "doi": "10.48550/arXiv.1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "citations": 207258
+  },
+  {
+   "s2_id": "f538dca4def5167a32fbc12107b69a05f0c9d832",
+   "arxiv_id": "1706.03825",
+   "doi": "10.48550/arXiv.1706.03825",
+   "title": "SmoothGrad: removing noise by adding noise",
+   "year": 2017,
+   "citations": 2869
+  },
+  {
+   "s2_id": "007112213ece771be72cbecfd59f048209facabd",
+   "arxiv_id": "1706.01427",
+   "doi": "10.48550/arXiv.1706.01427",
+   "title": "A simple neural network module for relational reasoning",
+   "year": 2017,
+   "citations": 1749
+  },
+  {
+   "s2_id": "7403e177957cbb51f17018210da02d2ceab88f8a",
+   "arxiv_id": null,
+   "doi": "10.1089/big.2016.0054",
+   "title": "Diversity in Big Data: A Review",
+   "year": 2017,
+   "citations": 159
+  },
+  {
+   "s2_id": "89535aa63bc5dac6f3beb60b813abb77aa4309d1",
+   "arxiv_id": null,
+   "doi": "10.1089/big.2016.0050",
+   "title": "Critique and Contribute: A Practice-Based Framework for Improving Critical Data Studies and Data Science",
+   "year": 2017,
+   "citations": 215
+  },
+  {
+   "s2_id": "2592aa0de9955a5b5bfc0039387dacb5874a1107",
+   "arxiv_id": "1907.09013",
+   "doi": "10.1089/big.2016.0048",
+   "title": "Conscientious Classification: A Data Scientist's Guide to Discrimination-Aware Classification",
+   "year": 2017,
+   "citations": 203
+  },
+  {
+   "s2_id": "caf1a5982b999a1826fed308cefb4dd3c5fa0052",
+   "arxiv_id": "1705.08968",
+   "doi": "10.24963/ijcai.2017/221",
+   "title": "Logic Tensor Networks for Semantic Image Interpretation",
+   "year": 2017,
+   "citations": 258
+  },
+  {
+   "s2_id": "442e10a3c6640ded9408622005e3c2a8906ce4c2",
+   "arxiv_id": "1705.07874",
+   "doi": "10.9728/dcs.2024.25.7.1847",
+   "title": "A Unified Approach to Interpreting Model Predictions",
+   "year": 2017,
+   "citations": 48434
+  },
+  {
+   "s2_id": "7e29b68fcc39b7ae94e4d8b1edea93d058804a92",
+   "arxiv_id": "1705.07857",
+   "doi": null,
+   "title": "Real Time Image Saliency for Black Box Classifiers",
+   "year": 2017,
+   "citations": 648
+  },
+  {
+   "s2_id": "ca2ed3e2e0514feb6f613b9875f3d98ade1b1dc1",
+   "arxiv_id": "1705.05598",
+   "doi": null,
+   "title": "Learning how to explain neural networks: PatternNet and PatternAttribution",
+   "year": 2017,
+   "citations": 380
+  },
+  {
+   "s2_id": "6315d7f2619d9ec05846765d1283dee28bce9bad",
+   "arxiv_id": null,
+   "doi": "10.1145/3077257.3077271",
+   "title": "PALM: Machine Learning Explanations For Iterative Debugging",
+   "year": 2017,
+   "citations": 90
+  },
+  {
+   "s2_id": "81d3ce427e0707b30ce80f6e07f9a8cab79dbb9b",
+   "arxiv_id": null,
+   "doi": "10.2139/SSRN.2903469",
+   "title": "Why a Right to Explanation of Automated Decision-Making Does Not Exist in the General Data Protection Regulation",
+   "year": 2017,
+   "citations": 1312
+  },
+  {
+   "s2_id": "77d30cf9a34fb6b50979c6a68863099da9a060ad",
+   "arxiv_id": "1704.06904",
+   "doi": "10.1109/CVPR.2017.683",
+   "title": "Residual Attention Network for Image Classification",
+   "year": 2017,
+   "citations": 3787
+  },
+  {
+   "s2_id": "744464cd6fa8341633cd3b5d378faab18a3b543a",
+   "arxiv_id": "1704.05796",
+   "doi": "10.48550/arXiv.1704.05796",
+   "title": "Network Dissection: Quantifying Interpretability of Deep Visual Representations",
+   "year": 2017,
+   "citations": 1924
+  },
+  {
+   "s2_id": "7380e343dd4547e21d5118b16daf03d021d98c4e",
+   "arxiv_id": "1704.03296",
+   "doi": "10.1109/ICCV.2017.371",
+   "title": "Interpretable Explanations of Black Boxes by Meaningful Perturbation",
+   "year": 2017,
+   "citations": 1831
+  },
+  {
+   "s2_id": "1a2118bed729579528deb51e745d58dd3629baf6",
+   "arxiv_id": "1704.02685",
+   "doi": "10.48550/arXiv.1704.02685",
+   "title": "Learning Important Features Through Propagating Activation Differences",
+   "year": 2017,
+   "citations": 5165
+  },
+  {
+   "s2_id": "664ec878de4b7170712baae4a7821fc2602bba25",
+   "arxiv_id": "1704.01444",
+   "doi": "10.48550/arXiv.1704.01444",
+   "title": "Learning to Generate Reviews and Discovering Sentiment",
+   "year": 2017,
+   "citations": 571
+  },
+  {
+   "s2_id": "08ad8fad21f6ec4cda4d56be1ca5e146b7c913a1",
+   "arxiv_id": "1703.04730",
+   "doi": "10.48550/arXiv.1703.04730",
+   "title": "Understanding Black-box Predictions via Influence Functions",
+   "year": 2017,
+   "citations": 4093
+  },
+  {
+   "s2_id": "ebfca6a48dde396e2274caa9f15389fdbf08fd12",
+   "arxiv_id": "1703.04096",
+   "doi": "10.1109/CVPR.2017.110",
+   "title": "Improving Interpretability of Deep Neural Networks with Semantic Information",
+   "year": 2017,
+   "citations": 136
+  },
+  {
+   "s2_id": "7db2afdc5eb5db46cc64185d0a51ed079b0976e8",
+   "arxiv_id": "1703.03717",
+   "doi": "10.24963/ijcai.2017/371",
+   "title": "Right for the Right Reasons: Training Differentiable Models by Constraining their Explanations",
+   "year": 2017,
+   "citations": 747
+  },
+  {
+   "s2_id": "f302e136c41db5de1d624412f68c9174cf7ae8be",
+   "arxiv_id": "1703.01365",
+   "doi": "10.48550/arXiv.1703.01365",
+   "title": "Axiomatic Attribution for Deep Networks",
+   "year": 2017,
+   "citations": 9823
+  },
+  {
+   "s2_id": "267980e417f1d01a897e87fa409f64e2a76b96cd",
+   "arxiv_id": "1703.00810",
+   "doi": "10.48550/arXiv.1703.00810",
+   "title": "Opening the Black Box of Deep Neural Networks via Information",
+   "year": 2017,
+   "citations": 1719
+  },
+  {
+   "s2_id": "92f51aaa6d7a9c39ffb527999fe48e3df198148f",
+   "arxiv_id": null,
+   "doi": "10.1109/TCDS.2016.2628365",
+   "title": "Learning From Explanations Using Sentiment and Advice in RL",
+   "year": 2017,
+   "citations": 78
+  },
+  {
+   "s2_id": "5c39e37022661f81f79e481240ed9b175dec6513",
+   "arxiv_id": "1702.08608",
+   "doi": null,
+   "title": "Towards A Rigorous Science of Interpretable Machine Learning",
+   "year": 2017,
+   "citations": 6083
+  },
+  {
+   "s2_id": "3576c0d521ddad0ceacc43dc19300b1facefe2b4",
+   "arxiv_id": null,
+   "doi": "10.1609/aaai.v31i1.19108",
+   "title": "Explainable Agency for Intelligent Autonomous Systems",
+   "year": 2017,
+   "citations": 204
+  },
+  {
+   "s2_id": "59b83c823a20cf1ce7a47805857d3c41c94357fe",
+   "arxiv_id": "1612.08468",
+   "doi": "10.1111/rssb.12377",
+   "title": "Visualizing the effects of predictor variables in black box supervised learning models",
+   "year": 2016,
+   "citations": 1777
+  },
+  {
+   "s2_id": "e1c8f86668d3e37e430f187b7fd91d1643a0a0ff",
+   "arxiv_id": "1612.08544",
+   "doi": "10.1109/TKDE.2017.2720168",
+   "title": "Theory-Guided Data Science: A New Paradigm for Scientific Discovery from Data",
+   "year": 2016,
+   "citations": 1614
+  },
+  {
+   "s2_id": "c5f82ef402ffddbab1cb8da2e8b5f4ba1b1906cb",
+   "arxiv_id": null,
+   "doi": "10.1145/3412815.3416893",
+   "title": "Tree Space Prototypes: Another Look at Making Tree Ensembles Interpretable",
+   "year": 2016,
+   "citations": 81
+  },
+  {
+   "s2_id": "60a928020cc80b2f320450aa4c03bfd57f8711ff",
+   "arxiv_id": "1611.07252",
+   "doi": "10.48550/arXiv.1611.07252",
+   "title": "Interpretable Recurrent Neural Networks Using Sequential Sparse Recovery",
+   "year": 2016,
+   "citations": 37
+  },
+  {
+   "s2_id": "bc568d4dd0dfb489b73d718ae4613f8caf4fda77",
+   "arxiv_id": "1611.07450",
+   "doi": "10.48550/arXiv.1611.07450",
+   "title": "Grad-CAM: Why did you say that?",
+   "year": 2016,
+   "citations": 647
+  },
+  {
+   "s2_id": "50a8dc4c1d40967a95b684eb421edd03415fb7ab",
+   "arxiv_id": "1611.05817",
+   "doi": "10.48550/arXiv.1611.05817",
+   "title": "Nothing Else Matters: Model-Agnostic Explanations By Identifying Prediction Invariance",
+   "year": 2016,
+   "citations": 76
+  },
+  {
+   "s2_id": "453e9794aa32f6b548d5211bf440dc38119b3594",
+   "arxiv_id": "1611.04967",
+   "doi": "10.48550/arXiv.1611.04967",
+   "title": "Iterative Orthogonal Feature Projection for Diagnosing Bias in Black-Box Models",
+   "year": 2016,
+   "citations": 74
+  },
+  {
+   "s2_id": "6b4112fbbc565adbce699bd8ccbd3eb5b77277b5",
+   "arxiv_id": "1611.04246",
+   "doi": "10.1609/aaai.v31i1.10924",
+   "title": "Growing Interpretable Part Graphs on ConvNets via Multi-Shot Learning",
+   "year": 2016,
+   "citations": 74
+  },
+  {
+   "s2_id": "57b9ec1b2c4ff17baed4ecca932880fd13eb5d19",
+   "arxiv_id": "1702.02540",
+   "doi": "10.48550/arXiv.1702.02540",
+   "title": "Automatic Rule Extraction from Long Short Term Memory Networks",
+   "year": 2016,
+   "citations": 96
+  },
+  {
+   "s2_id": "a90226c41b79f8b06007609f39f82757073641e2",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework",
+   "year": 2016,
+   "citations": 6478
+  },
+  {
+   "s2_id": "8cc19312d64a747651c3c0148af626095de41ae9",
+   "arxiv_id": "1611.07429",
+   "doi": "10.48550/arXiv.1611.07429",
+   "title": "TreeView: Peeking into Deep Neural Networks Via Feature-Space Partitioning",
+   "year": 2016,
+   "citations": 45
+  },
+  {
+   "s2_id": "707095416e8d814c08a2f33e7533ddaefdf4f338",
+   "arxiv_id": "1610.09045",
+   "doi": null,
+   "title": "Machine Learning Model Interpretability for Precision Medicine",
+   "year": 2016,
+   "citations": 66
+  },
+  {
+   "s2_id": "8302db0d7a31aef5c4562481af668f209a074d1c",
+   "arxiv_id": "1610.09036",
+   "doi": null,
+   "title": "Interpreting Models via Single Tree Approximation",
+   "year": 2016,
+   "citations": 56
+  },
+  {
+   "s2_id": "cd7482196a8c183cc50138214b6e831392f19297",
+   "arxiv_id": "1610.08210",
+   "doi": "10.48550/arXiv.1610.08210",
+   "title": "Price of Transparency in Strategic Machine Learning",
+   "year": 2016,
+   "citations": 23
+  },
+  {
+   "s2_id": "37f5d47019f467c74acff22a38ffd4b98bdcb5d4",
+   "arxiv_id": "1703.00056",
+   "doi": "10.1089/big.2016.0047",
+   "title": "Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments",
+   "year": 2016,
+   "citations": 2776
+  },
+  {
+   "s2_id": "da30b11e192db0e29ad73b7c3755c22c248576d3",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-46307-0_29",
+   "title": "DeepRED - Rule Extraction from Deep Neural Networks",
+   "year": 2016,
+   "citations": 246
+  },
+  {
+   "s2_id": "7fcb90f68529cbfab49f471b54719ded7528d0ef",
+   "arxiv_id": "1610.05492",
+   "doi": "10.48550/arXiv.1610.05492",
+   "title": "Federated Learning: Strategies for Improving Communication Efficiency",
+   "year": 2016,
+   "citations": 5819
+  },
+  {
+   "s2_id": "561269a24f2f2a06409109723a8ab93a01696efc",
+   "arxiv_id": "1610.02527",
+   "doi": "10.48550/arXiv.1610.02527",
+   "title": "Federated Optimization: Distributed Machine Learning for On-Device Intelligence",
+   "year": 2016,
+   "citations": 2352
+  },
+  {
+   "s2_id": "5582bebed97947a41e3ddd9bd1f284b73f1648c2",
+   "arxiv_id": "1610.02391",
+   "doi": "10.1007/s11263-019-01228-7",
+   "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+   "year": 2016,
+   "citations": 32322
+  },
+  {
+   "s2_id": "d42b11ce90c9c69a20ed015b73dc33e0e4100a7b",
+   "arxiv_id": "1610.02413",
+   "doi": "10.48550/arXiv.1610.02413",
+   "title": "Equality of Opportunity in Supervised Learning",
+   "year": 2016,
+   "citations": 5846
+  },
+  {
+   "s2_id": "f7d3f3a23c1b284a17adc93a922c56be38d221df",
+   "arxiv_id": "1610.01256",
+   "doi": "10.1089/big.2016.0051",
+   "title": "On the Safety of Machine Learning: Cyber-Physical Systems, Decision Sciences, and Data Products",
+   "year": 2016,
+   "citations": 257
+  },
+  {
+   "s2_id": "06deb11d97639514b9ef569256c8ebf0c7ffd471",
+   "arxiv_id": null,
+   "doi": "10.1038/538020a",
+   "title": "Can we open the black box of AI?",
+   "year": 2016,
+   "citations": 1741
+  },
+  {
+   "s2_id": "ed46777287b287969571f4e9bffbbf3741ebb769",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.1610.00768",
+   "title": "Cleverhans V0.1: an Adversarial Machine Learning Library",
+   "year": 2016,
+   "citations": 317
+  },
+  {
+   "s2_id": "c1b8dfb08137c431609c22c237b0b7ffe0cc08f4",
+   "arxiv_id": null,
+   "doi": "10.1177/2053951716674238",
+   "title": "Critical data studies: An introduction",
+   "year": 2016,
+   "citations": 397
+  },
+  {
+   "s2_id": "376f23cce537235122fdce5524d084e3a869c403",
+   "arxiv_id": "1609.05518",
+   "doi": "10.48550/arXiv.1609.05518",
+   "title": "Towards Deep Symbolic Reinforcement Learning",
+   "year": 2016,
+   "citations": 242
+  },
+  {
+   "s2_id": "a3d93f92c3f3fb4a76a9ce21dd9101926b0c2d81",
+   "arxiv_id": "1610.05267",
+   "doi": "10.48550/arXiv.1610.05267",
+   "title": "Rule Extraction Algorithm for Deep Neural Networks: A Review",
+   "year": 2016,
+   "citations": 107
+  },
+  {
+   "s2_id": "f8645f298cc67a7ab751488f3945dc1beaffe8da",
+   "arxiv_id": "1608.08974",
+   "doi": null,
+   "title": "Towards Transparent AI Systems: Interpreting Visual Question Answering Models",
+   "year": 2016,
+   "citations": 77
+  },
+  {
+   "s2_id": "e8e9125704edbcf73999f2f452fe4a701163d6b6",
+   "arxiv_id": "1608.05745",
+   "doi": null,
+   "title": "RETAIN: An Interpretable Predictive Model for Healthcare using Reverse Time Attention Mechanism",
+   "year": 2016,
+   "citations": 1698
+  },
+  {
+   "s2_id": "b12492b3a0026a0ad10408c1cb1449c2a6c8b3d1",
+   "arxiv_id": "1607.08438",
+   "doi": "10.48550/arXiv.1607.08438",
+   "title": "Faceless Person Recognition; Privacy Implications in Social Media",
+   "year": 2016,
+   "citations": 184
+  },
+  {
+   "s2_id": "e2870179fc1ce740206d03a30ecb2aeac527599b",
+   "arxiv_id": "1607.06280",
+   "doi": "10.48550/arXiv.1607.06280",
+   "title": "Explaining Classification Models Built on High-Dimensional Sparse Data",
+   "year": 2016,
+   "citations": 16
+  },
+  {
+   "s2_id": "cc5afe344cc7ed7acd68a28b9774ea8023a162dc",
+   "arxiv_id": "1606.08813",
+   "doi": "10.1609/aimag.v38i3.2741",
+   "title": "European Union Regulations on Algorithmic Decision-Making and a \"Right to Explanation\"",
+   "year": 2016,
+   "citations": 2406
+  },
+  {
+   "s2_id": "792356125eb36b3d9fdac45c173fe82dec1499ec",
+   "arxiv_id": "1606.08063",
+   "doi": "10.1089/big.2017.0074",
+   "title": "Enhancing Transparency and Control When Drawing Data-Driven Inferences About Individuals",
+   "year": 2016,
+   "citations": 42
+  },
+  {
+   "s2_id": "19d344ede4d7af90721cede747900ad504adda38",
+   "arxiv_id": null,
+   "doi": "10.1145/2906388.2906412",
+   "title": "I-Pic: A Platform for Privacy-Compliant Image Capture",
+   "year": 2016,
+   "citations": 133
+  },
+  {
+   "s2_id": "f39b6a7271299622a774982955aa5f65e7c9a534",
+   "arxiv_id": "1606.05390",
+   "doi": null,
+   "title": "Making Tree Ensembles Interpretable",
+   "year": 2016,
+   "citations": 73
+  },
+  {
+   "s2_id": "fdd025e077a36166b10120b448d0c4e4009824a9",
+   "arxiv_id": "1606.05386",
+   "doi": "10.48550/arXiv.1606.05386",
+   "title": "Model-Agnostic Interpretability of Machine Learning",
+   "year": 2016,
+   "citations": 1017
+  },
+  {
+   "s2_id": "c9e53c04e1cd5d89fdce676aa5e7a61e93a662da",
+   "arxiv_id": "1606.05320",
+   "doi": "10.48550/arXiv.1611.05934",
+   "title": "Increasing the Interpretability of Recurrent Neural Networks Using Hidden Markov Models",
+   "year": 2016,
+   "citations": 71
+  },
+  {
+   "s2_id": "eb7ee0bc355652654990bcf9f92f124688fde493",
+   "arxiv_id": "1606.03657",
+   "doi": "10.48550/arXiv.1606.03657",
+   "title": "InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets",
+   "year": 2016,
+   "citations": 4649
+  },
+  {
+   "s2_id": "58cb0c24c936b8a14ca7b2d56ba80de733c545b3",
+   "arxiv_id": "1606.03556",
+   "doi": "10.18653/v1/D16-1092",
+   "title": "Human Attention in Visual Question Answering: Do Humans and Deep Networks look at the same regions?",
+   "year": 2016,
+   "citations": 518
+  },
+  {
+   "s2_id": "d516daff247f7157fccde6649ace91d969cd1973",
+   "arxiv_id": "1606.03490",
+   "doi": "10.1145/3233231",
+   "title": "The mythos of model interpretability",
+   "year": 2016,
+   "citations": 5005
+  },
+  {
+   "s2_id": "12f7de07f9b00315418e381b2bd797d21f12b419",
+   "arxiv_id": "1606.01847",
+   "doi": "10.18653/v1/D16-1044",
+   "title": "Multimodal Compact Bilinear Pooling for Visual Question Answering and Visual Grounding",
+   "year": 2016,
+   "citations": 1646
+  },
+  {
+   "s2_id": "8f5537c30582238d012a86426a08d208032a91fd",
+   "arxiv_id": "1606.01552",
+   "doi": "10.48550/arXiv.1606.01552",
+   "title": "View-tolerant face recognition and Hebbian learning imply mirror-symmetric neural tuning to head orientation",
+   "year": 2016,
+   "citations": 59
+  },
+  {
+   "s2_id": "dd31d92bc9c73a39fea1119351a2441e8deda8c9",
+   "arxiv_id": null,
+   "doi": "10.1089/big.2016.0007",
+   "title": "A Framework for Considering Comprehensibility in Modeling",
+   "year": 2016,
+   "citations": 64
+  },
+  {
+   "s2_id": "fb9d253258d6b3beceb9d6cd7bba6e0a29ab875b",
+   "arxiv_id": "1606.00061",
+   "doi": "10.48550/arXiv.1606.00061",
+   "title": "Hierarchical Question-Image Co-Attention for Visual Question Answering",
+   "year": 2016,
+   "citations": 1791
+  },
+  {
+   "s2_id": "e1ce8d00729f9e61eeb315f3cbd7b5354706adbd",
+   "arxiv_id": "1605.09304",
+   "doi": "10.48550/arXiv.1605.09304",
+   "title": "Synthesizing the preferred inputs for neurons in neural networks via deep generator networks",
+   "year": 2016,
+   "citations": 769
+  },
+  {
+   "s2_id": "2cb25b48afe89c34fb6f029a872134a06177b550",
+   "arxiv_id": "1605.09196",
+   "doi": "10.48550/arXiv.1605.09196",
+   "title": "Forest Floor Visualizations of Random Forests",
+   "year": 2016,
+   "citations": 80
+  },
+  {
+   "s2_id": "fc05299c68af1dc42a24ad08533268fbb67dd4db",
+   "arxiv_id": "1605.08179",
+   "doi": "10.48550/arXiv.1605.08179",
+   "title": "Discovering Causal Signals in Images",
+   "year": 2016,
+   "citations": 263
+  },
+  {
+   "s2_id": "07925910d45761d96269fc3bdfdc21b1d20d84ad",
+   "arxiv_id": "1605.07110",
+   "doi": "10.48550/arXiv.1605.07110",
+   "title": "Deep Learning without Poor Local Minima",
+   "year": 2016,
+   "citations": 1036
+  },
+  {
+   "s2_id": "b2681fbc27089797cedc1a454b0c1b94c6482abe",
+   "arxiv_id": null,
+   "doi": "10.1109/SP.2016.42",
+   "title": "Algorithmic Transparency via Quantitative Input Influence: Theory and Experiments with Learning Systems",
+   "year": 2016,
+   "citations": 803
+  },
+  {
+   "s2_id": "6768ed8d51d1eb0d06f9726a42cef2f17a401f65",
+   "arxiv_id": "1605.06432",
+   "doi": "10.48550/arXiv.1605.06432",
+   "title": "Deep Variational Bayes Filters: Unsupervised Learning of State Space Models from Raw Data",
+   "year": 2016,
+   "citations": 440
+  },
+  {
+   "s2_id": "4db4ba1c0bebb91f95c59d0aa22dfab6ca6eddf6",
+   "arxiv_id": null,
+   "doi": "10.1145/2858036.2858529",
+   "title": "Interacting with Predictions: Visual Inspection of Black-box Machine Learning Models",
+   "year": 2016,
+   "citations": 425
+  },
+  {
+   "s2_id": "2ac9995a47f9753041e8e760fb083dfb83998267",
+   "arxiv_id": "1605.01713",
+   "doi": "10.48550/arXiv.1605.01713",
+   "title": "Not Just a Black Box: Learning Important Features Through Propagating Activation Differences",
+   "year": 2016,
+   "citations": 916
+  },
+  {
+   "s2_id": "bfb2c95a46149dff6f03e0869393b15d316d2071",
+   "arxiv_id": "1604.07043",
+   "doi": "10.48550/arXiv.1604.07043",
+   "title": "Towards Better Analysis of Deep Convolutional Neural Networks",
+   "year": 2016,
+   "citations": 530
+  },
+  {
+   "s2_id": "e32dcf5aa3c28e6fbf4da381e03f1bea73e4f1b0",
+   "arxiv_id": "1603.08507",
+   "doi": "10.48550/arXiv.1603.08507",
+   "title": "Generating Visual Explanations",
+   "year": 2016,
+   "citations": 667
+  },
+  {
+   "s2_id": "6c666eefbffba3051f68d14c861acdd629c9f77e",
+   "arxiv_id": "1603.06463",
+   "doi": "10.48550/arXiv.1603.06463",
+   "title": "Controlling explanatory heatmap resolution and semantics via decomposition depth",
+   "year": 2016,
+   "citations": 25
+  },
+  {
+   "s2_id": "9ca3af4440eb4aa4fd0a65dfa559685b2c39cd42",
+   "arxiv_id": "1603.06277",
+   "doi": null,
+   "title": "Composing graphical models with neural networks for structured representations and fast inference",
+   "year": 2016,
+   "citations": 528
+  },
+  {
+   "s2_id": "ed1cf09317330a498bdc3b5a566a0d2f2963bdf1",
+   "arxiv_id": "1602.07043",
+   "doi": "10.1007/s10115-017-1116-3",
+   "title": "Auditing black-box models for indirect influence",
+   "year": 2016,
+   "citations": 320
+  },
+  {
+   "s2_id": "d1dbf643447405984eeef098b1b320dee0b3b8a7",
+   "arxiv_id": "1602.05629",
+   "doi": null,
+   "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+   "year": 2016,
+   "citations": 29826
+  },
+  {
+   "s2_id": "c0883f5930a232a9c1ad601c978caede29155979",
+   "arxiv_id": "1602.04938",
+   "doi": "10.1145/2939672.2939778",
+   "title": "“Why Should I Trust You?”: Explaining the Predictions of Any Classifier",
+   "year": 2016,
+   "citations": 26679
+  },
+  {
+   "s2_id": "98a0ea52ccc31bacbb59c2e26ece9f7389abb00f",
+   "arxiv_id": null,
+   "doi": "10.1177/2053951715622512",
+   "title": "How the machine ‘thinks’: Understanding opacity in machine learning algorithms",
+   "year": 2016,
+   "citations": 2869
+  },
+  {
+   "s2_id": "31f9eb39d840821979e5df9f34a6e92dd9c879f2",
+   "arxiv_id": "1512.04150",
+   "doi": "10.1109/CVPR.2016.319",
+   "title": "Learning Deep Features for Discriminative Localization",
+   "year": 2015,
+   "citations": 11222
+  },
+  {
+   "s2_id": "2106c9c3ce8456be4c128173041d77b0f949f02c",
+   "arxiv_id": "1512.03542",
+   "doi": "10.48550/arXiv.1512.03542",
+   "title": "Distilling Knowledge from Deep Networks with Applications to Healthcare Domain",
+   "year": 2015,
+   "citations": 151
+  },
+  {
+   "s2_id": "056713e422a0753c5eb1733d73e9f8185e2015d4",
+   "arxiv_id": "1512.02479",
+   "doi": "10.1016/j.patcog.2016.11.008",
+   "title": "Explaining nonlinear classification decisions with deep Taylor decomposition",
+   "year": 2015,
+   "citations": 990
+  },
+  {
+   "s2_id": "364190c228efb2d2c4ac711b6029d3e3f4858257",
+   "arxiv_id": null,
+   "doi": "10.1111/GEB.12335",
+   "title": "BHPMF – a hierarchical Bayesian approach to gap-filling and trait prediction for macroecology and functional biogeography",
+   "year": 2015,
+   "citations": 215
+  },
+  {
+   "s2_id": "12ed146bba4d7654c9603510bd0cae07010b5ff6",
+   "arxiv_id": null,
+   "doi": "10.1109/ASRU.2015.7404853",
+   "title": "Improving the interpretability of deep neural networks with stimulated learning",
+   "year": 2015,
+   "citations": 48
+  },
+  {
+   "s2_id": "98e0d0e31f44d35116d5685119b9f6f9741d3825",
+   "arxiv_id": "1511.08158",
+   "doi": "10.1109/ICRA.2017.7989155",
+   "title": "Plan explicability and predictability for robot task planning",
+   "year": 2015,
+   "citations": 191
+  },
+  {
+   "s2_id": "dc49884e1552d21b129eacf3b0a4c72393556158",
+   "arxiv_id": "1511.07543",
+   "doi": "10.48550/arXiv.1511.07543",
+   "title": "Convergent Learning: Do different neural networks learn the same representations?",
+   "year": 2015,
+   "citations": 471
+  },
+  {
+   "s2_id": "72418c52df44500ca805d0a7461135791986da42",
+   "arxiv_id": "1606.05798",
+   "doi": "10.48550/arXiv.1511.07361",
+   "title": "Interpretable Two-level Boolean Rule Learning for Classification",
+   "year": 2015,
+   "citations": 57
+  },
+  {
+   "s2_id": "89e7593359c4e07b34a02644bfd9a2b5dd6c36f6",
+   "arxiv_id": "1511.05121",
+   "doi": "10.48550/arXiv.1511.05121",
+   "title": "Deep Kalman Filters",
+   "year": 2015,
+   "citations": 467
+  },
+  {
+   "s2_id": "215e8fe6749282003f1fdae159266bb19863c3e3",
+   "arxiv_id": null,
+   "doi": "10.1145/2820783.2820821",
+   "title": "coMobile: real-time human mobility modeling at urban scale using multi-view learning",
+   "year": 2015,
+   "citations": 39
+  },
+  {
+   "s2_id": "06b919f865d0a0c3adbc10b3c34cbfc35fb98d43",
+   "arxiv_id": "1510.03820",
+   "doi": "10.48550/arXiv.1510.03820",
+   "title": "A Sensitivity Analysis of (and Practitioners’ Guide to) Convolutional Neural Networks for Sentence Classification",
+   "year": 2015,
+   "citations": 1349
+  },
+  {
+   "s2_id": "c7ce535509141e489a18d90cc2d50270a8b387ab",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-24571-3_62",
+   "title": "Robust Transmural Electrophysiological Imaging: Integrating Sparse and Dynamic Physiological Models into ECG-Based Inference",
+   "year": 2015,
+   "citations": 13
+  },
+  {
+   "s2_id": "aa3ddefacc4ff784f270bf4fac12fd7b99acc53e",
+   "arxiv_id": "1511.01644",
+   "doi": "10.1214/15-AOAS848",
+   "title": "Interpretable classifiers using rules and Bayesian analysis: Building a better stroke prediction model",
+   "year": 2015,
+   "citations": 909
+  },
+  {
+   "s2_id": "cb030975a3dbcdf52a01cbd1c140711332313e13",
+   "arxiv_id": null,
+   "doi": "10.1145/2783258.2788613",
+   "title": "Intelligible Models for HealthCare: Predicting Pneumonia Risk and Hospital 30-day Readmission",
+   "year": 2015,
+   "citations": 2097
+  },
+  {
+   "s2_id": "a62acf1ba3d7a2b0102de3c4e9dc68f3760b3a25",
+   "arxiv_id": "2206.00352",
+   "doi": "10.1016/j.neucom.2014.08.081",
+   "title": "Support vector machines under adversarial label contamination",
+   "year": 2015,
+   "citations": 245
+  },
+  {
+   "s2_id": "17a273bbd4448083b01b5a9389b3c37f5425aac0",
+   "arxiv_id": null,
+   "doi": "10.1371/journal.pone.0130140",
+   "title": "On Pixel-Wise Explanations for Non-Linear Classifier Decisions by Layer-Wise Relevance Propagation",
+   "year": 2015,
+   "citations": 5416
+  },
+  {
+   "s2_id": "62786eaf14f64d31aa0a074b58fb3f6f4b5b7e82",
+   "arxiv_id": null,
+   "doi": "10.1016/j.media.2015.06.008",
+   "title": "Interpreting support vector machine models for multivariate group wise analysis in neuroimaging",
+   "year": 2015,
+   "citations": 68
+  },
+  {
+   "s2_id": "1b5a24639fa80056d1a17b15f6997d10e76cc731",
+   "arxiv_id": "1506.06579",
+   "doi": "10.48550/arXiv.1506.06579",
+   "title": "Understanding Neural Networks Through Deep Visualization",
+   "year": 2015,
+   "citations": 1997
+  },
+  {
+   "s2_id": "40be3888daa5c2e5af4d36ae22f690bcc8caf600",
+   "arxiv_id": "1506.02078",
+   "doi": "10.48550/arXiv.1506.02078",
+   "title": "Visualizing and Understanding Recurrent Networks",
+   "year": 2015,
+   "citations": 1162
+  },
+  {
+   "s2_id": "fafa541419b3756968fe5b3156c6f0257cb29c23",
+   "arxiv_id": "1506.01066",
+   "doi": "10.18653/v1/N16-1082",
+   "title": "Visualizing and Understanding Neural Models in NLP",
+   "year": 2015,
+   "citations": 788
+  },
+  {
+   "s2_id": "97ad70a9fa3f99adf18030e5e38ebe3d90daa2db",
+   "arxiv_id": "1505.00468",
+   "doi": "10.1007/s11263-016-0966-6",
+   "title": "VQA: Visual Question Answering",
+   "year": 2015,
+   "citations": 7111
+  },
+  {
+   "s2_id": "86ce004214845a1683d59b64c4363a067d342cac",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Machine Learning Methods for Estimating Heterogeneous Causal Eects",
+   "year": 2015,
+   "citations": 128
+  },
+  {
+   "s2_id": "b3b465d29cc5eb5a38e596e1774a3ef0c373c3ec",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "iBCM: Interactive Bayesian Case Model Empowering Humans via Intuitive Interaction",
+   "year": 2015,
+   "citations": 56
+  },
+  {
+   "s2_id": "0c908739fbff75f03469d13d4a1a07de3414ee19",
+   "arxiv_id": "1503.02531",
+   "doi": "10.48550/arXiv.1503.02531",
+   "title": "Distilling the Knowledge in a Neural Network",
+   "year": 2015,
+   "citations": 28409
+  },
+  {
+   "s2_id": "ac27160e2ef229aec82314193e88b488d184244d",
+   "arxiv_id": null,
+   "doi": "10.1145/2700832",
+   "title": "Beat the Machine: Challenging Humans to Find a Predictive Model's “Unknown Unknowns”",
+   "year": 2015,
+   "citations": 116
+  },
+  {
+   "s2_id": "ca5c766b2d31a1f5ce8896a0a42b40a2bff9323a",
+   "arxiv_id": "1502.03240",
+   "doi": "10.1109/ICCV.2015.179",
+   "title": "Conditional Random Fields as Recurrent Neural Networks",
+   "year": 2015,
+   "citations": 2633
+  },
+  {
+   "s2_id": "bddc714813a5331505eaf308a10a8a6cafe273d4",
+   "arxiv_id": "1502.03044",
+   "doi": "10.48550/arXiv.1502.03044",
+   "title": "Show, Attend and Tell: Neural Image Caption Generation with Visual Attention",
+   "year": 2015,
+   "citations": 11253
+  },
+  {
+   "s2_id": "33af9298e5399269a12d4b9901492fe406af62b4",
+   "arxiv_id": "1412.6806",
+   "doi": "10.48550/arXiv.1412.6806",
+   "title": "Striving for Simplicity: The All Convolutional Net",
+   "year": 2014,
+   "citations": 5260
+  },
+  {
+   "s2_id": "401192b00b650adfa5ac49de59b720e1c81f1410",
+   "arxiv_id": "1412.6856",
+   "doi": "10.48550/arXiv.1412.6856",
+   "title": "Object Detectors Emerge in Deep Scene CNNs",
+   "year": 2014,
+   "citations": 1360
+  },
+  {
+   "s2_id": "bee044c8e8903fb67523c1f8c105ab4718600cdb",
+   "arxiv_id": "1412.6572",
+   "doi": "10.48550/arXiv.1412.6572",
+   "title": "Explaining and Harnessing Adversarial Examples",
+   "year": 2014,
+   "citations": 24138
+  },
+  {
+   "s2_id": "dcb6455d985788c6309dbb61786340d6a32426f6",
+   "arxiv_id": "1503.01161",
+   "doi": "10.48550/arXiv.1503.01161",
+   "title": "The Bayesian Case Model: A Generative Approach for Case-Based Reasoning and Prototype Classification",
+   "year": 2014,
+   "citations": 346
+  },
+  {
+   "s2_id": "4543670c4b2d88a9b67525e0084044adef94ae76",
+   "arxiv_id": "1412.1897",
+   "doi": "10.1109/CVPR.2015.7298640",
+   "title": "Deep neural networks are easily fooled: High confidence predictions for unrecognizable images",
+   "year": 2014,
+   "citations": 3619
+  },
+  {
+   "s2_id": "4d790c8fae40357d24813d085fa74a436847fb49",
+   "arxiv_id": "1412.0035",
+   "doi": "10.48550/arXiv.1412.0035",
+   "title": "Understanding deep image representations by inverting them",
+   "year": 2014,
+   "citations": 2166
+  },
+  {
+   "s2_id": "7d5fd29a02f7fc50f7c36f1a74563d529620aa66",
+   "arxiv_id": "1411.6447",
+   "doi": "10.48550/arXiv.1411.6447",
+   "title": "The application of two-level attention models in deep convolutional neural network for fine-grained image classification",
+   "year": 2014,
+   "citations": 831
+  },
+  {
+   "s2_id": "f01fc808592ea7c473a69a6e7484040a435f36d9",
+   "arxiv_id": "1411.4389",
+   "doi": "10.1109/CVPR.2015.7298878",
+   "title": "Long-term recurrent convolutional networks for visual recognition and description",
+   "year": 2014,
+   "citations": 6623
+  },
+  {
+   "s2_id": "081651b38ff7533550a3adfc1c00da333a8fe86c",
+   "arxiv_id": "1411.1792",
+   "doi": "10.48550/arXiv.1411.1792",
+   "title": "How transferable are features in deep neural networks?",
+   "year": 2014,
+   "citations": 9969
+  },
+  {
+   "s2_id": "5c5b2b96891356a159cb9898a4dd48a76e75b877",
+   "arxiv_id": null,
+   "doi": "10.1142/9789814644730_0014",
+   "title": "UNSUPERVISED FEATURE CONSTRUCTION AND KNOWLEDGE EXTRACTION FROM GENOME-WIDE ASSAYS OF BREAST CANCER WITH DENOISING AUTOENCODERS",
+   "year": 2014,
+   "citations": 149
+  },
+  {
+   "s2_id": "12d9f284bc500481215e460b9eb7d71a3c6efafe",
+   "arxiv_id": null,
+   "doi": "10.22059/IJER.2014.798",
+   "title": "A modified Geosite Assessment Model (M-GAM) and its Application on the Lazar Canyon area (Serbia)",
+   "year": 2014,
+   "citations": 155
+  },
+  {
+   "s2_id": "de8dadc5ee658dfb345a0cf1a80eeb2cfd6597f5",
+   "arxiv_id": "1408.5456",
+   "doi": "10.1007/s41060-018-0144-8",
+   "title": "Interpreting tree ensembles with inTrees",
+   "year": 2014,
+   "citations": 285
+  },
+  {
+   "s2_id": "bfb973f3f79dbcb8a055a5133ec1d3c8f272b12f",
+   "arxiv_id": null,
+   "doi": "10.1007/s10618-014-0368-8",
+   "title": "A peek into the black box: exploring classifiers by randomization",
+   "year": 2014,
+   "citations": 133
+  },
+  {
+   "s2_id": "6270baedeba28001cd1b563a199335720d6e0fe0",
+   "arxiv_id": "1403.6382",
+   "doi": "10.1109/CVPRW.2014.131",
+   "title": "CNN Features Off-the-Shelf: An Astounding Baseline for Recognition",
+   "year": 2014,
+   "citations": 5233
+  },
+  {
+   "s2_id": "35db1c68ac5ac1156ef3df48e5fe7d7ded2689df",
+   "arxiv_id": null,
+   "doi": "10.1145/2594473.2594475",
+   "title": "Comprehensible classification models: a position paper",
+   "year": 2014,
+   "citations": 681
+  },
+  {
+   "s2_id": "add9930a368c1f281a1428d09ba65751edf06555",
+   "arxiv_id": null,
+   "doi": "10.25300/MISQ/2014/38.1.04",
+   "title": "Explaining Data-Driven Document Classifications",
+   "year": 2014,
+   "citations": 329
+  },
+  {
+   "s2_id": "dc6ac3437f0a6e64e4404b1b9d188394f8a3bf71",
+   "arxiv_id": "1312.6034",
+   "doi": "10.48550/arXiv.1312.6034",
+   "title": "Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps",
+   "year": 2013,
+   "citations": 8903
+  },
+  {
+   "s2_id": "d891dc72cbd40ffaeefdc79f2e7afe1e530a23ad",
+   "arxiv_id": "1312.6199",
+   "doi": "10.48550/arXiv.1312.6199",
+   "title": "Intriguing properties of neural networks",
+   "year": 2013,
+   "citations": 17504
+  },
+  {
+   "s2_id": "7d6eaf115722d960f7115fdaeece39313857fc38",
+   "arxiv_id": "1312.1121",
+   "doi": "10.48550/arXiv.1312.1121",
+   "title": "Interpreting random forest classification models using a feature contribution method",
+   "year": 2013,
+   "citations": 152
+  },
+  {
+   "s2_id": "1a2a770d23b4a171fa81de62a78a3deb0588f238",
+   "arxiv_id": "1311.2901",
+   "doi": "10.1007/978-3-319-10590-1_53",
+   "title": "Visualizing and Understanding Convolutional Networks",
+   "year": 2013,
+   "citations": 17945
+  },
+  {
+   "s2_id": "c46ff777ade986eb56c57ae2e5d9a2039d4847ae",
+   "arxiv_id": "1811.09982",
+   "doi": "10.1145/2517312.2517321",
+   "title": "Is data clustering in adversarial settings secure?",
+   "year": 2013,
+   "citations": 138
+  },
+  {
+   "s2_id": "a90c83628e585ed2b5d88238a772ca71a106e2e1",
+   "arxiv_id": "1309.6392",
+   "doi": "10.1080/10618600.2014.907095",
+   "title": "Peeking Inside the Black Box: Visualizing Statistical Learning With Plots of Individual Conditional Expectation",
+   "year": 2013,
+   "citations": 1946
+  },
+  {
+   "s2_id": "033c08ca48aaed2d5ab0a17d668d410538678ed8",
+   "arxiv_id": "1708.06131",
+   "doi": "10.1007/978-3-642-40994-3_25",
+   "title": "Evasion Attacks against Machine Learning at Test Time",
+   "year": 2013,
+   "citations": 2418
+  },
+  {
+   "s2_id": "a70dc05e020f08944ee7ec910fdf1d4ac1b812c4",
+   "arxiv_id": null,
+   "doi": "10.2139/SSRN.2293765",
+   "title": "Big Data and Its Exclusions",
+   "year": 2013,
+   "citations": 112
+  },
+  {
+   "s2_id": "44b0e81ad611d5c87c6b63ba886236d8253dc867",
+   "arxiv_id": null,
+   "doi": "10.1109/ICDE.2013.6544914",
+   "title": "Big data integration",
+   "year": 2013,
+   "citations": 649
+  },
+  {
+   "s2_id": "5b3791047274b9fb7a89bc28f69c70bbd4c4843e",
+   "arxiv_id": null,
+   "doi": "10.1145/2487575.2487579",
+   "title": "Accurate intelligible models with pairwise interactions",
+   "year": 2013,
+   "citations": 827
+  },
+  {
+   "s2_id": "ba0a255fc5f3a948d73e69005b6c64f0365b0d17",
+   "arxiv_id": null,
+   "doi": "10.1111/1745-9133.12047",
+   "title": "Statistical Procedures for Forecasting Criminal Behavior",
+   "year": 2013,
+   "citations": 163
+  },
+  {
+   "s2_id": "16b3c8f6f1dffd31271c59c11e17241e51377d68",
+   "arxiv_id": null,
+   "doi": "10.1007/978-1-4614-7138-7",
+   "title": "An Introduction to Statistical Learning",
+   "year": 2013,
+   "citations": 10979
+  },
+  {
+   "s2_id": "37c3303d173c055592ef923235837e1cbc6bd986",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Learning Fair Representations",
+   "year": 2013,
+   "citations": 2202
+  },
+  {
+   "s2_id": "c4131557b1465f9f72de128a84e883a81f3de6c6",
+   "arxiv_id": null,
+   "doi": "10.32614/cran.package.appliedpredictivemodeling",
+   "title": "Applied Predictive Modeling",
+   "year": 2013,
+   "citations": 5768
+  },
+  {
+   "s2_id": "2cf3ba61f1dc0765f48f784dd9e9df377964730f",
+   "arxiv_id": null,
+   "doi": "10.1109/CIDM.2013.6597214",
+   "title": "Interpreting individual classifications of hierarchical networks",
+   "year": 2013,
+   "citations": 79
+  },
+  {
+   "s2_id": "f98d5f3361956787f594ef51b5793e13d25d42a6",
+   "arxiv_id": null,
+   "doi": "10.1038/nmat3568",
+   "title": "The high-throughput highway to computational materials design.",
+   "year": 2013,
+   "citations": 1985
+  },
+  {
+   "s2_id": "ab9d7b6b120e98be42ff2d7a73233cf7e032db9b",
+   "arxiv_id": null,
+   "doi": "10.1016/J.INS.2012.10.039",
+   "title": "Using sensitivity analysis and visualization techniques to open black box data mining models",
+   "year": 2013,
+   "citations": 444
+  },
+  {
+   "s2_id": "3fdd37c3a30da1dd0e376889bf2bdddc637b0b34",
+   "arxiv_id": null,
+   "doi": "10.1007/s00521-013-1362-6",
+   "title": "A survey of multi-view machine learning",
+   "year": 2013,
+   "citations": 888
+  },
+  {
+   "s2_id": "4da8f0110c0a0691a40f8457f7e3a9ae8fe5e813",
+   "arxiv_id": null,
+   "doi": "10.1007/s11229-011-0020-8",
+   "title": "General theories of explanation: buyer beware",
+   "year": 2013,
+   "citations": 25
+  },
+  {
+   "s2_id": "7d1672b53b7b7d8cc107fa5f80def0be8b3822ca",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Estimating bank loans loss given default by generalized additive models",
+   "year": 2012,
+   "citations": 17
+  },
+  {
+   "s2_id": "86b5493a336cc4e44ba192e7fdc5b5ecf97343ca",
+   "arxiv_id": null,
+   "doi": "10.1145/2339530.2339556",
+   "title": "Intelligible models for classification and regression",
+   "year": 2012,
+   "citations": 623
+  },
+  {
+   "s2_id": "372f740b42ff6340bbf6acbe27f363e6b85db108",
+   "arxiv_id": null,
+   "doi": "10.1016/J.MINENG.2012.05.008",
+   "title": "Interpretation of nonlinear relationships between process variables by use of random forests",
+   "year": 2012,
+   "citations": 253
+  },
+  {
+   "s2_id": "1c61eb26f904b4652c5c6cac5973fd8d137fe60d",
+   "arxiv_id": null,
+   "doi": "10.1007/s11063-011-9207-8",
+   "title": "Reverse Engineering the Neural Networks for Rule Extraction in Classification Problems",
+   "year": 2011,
+   "citations": 40
+  },
+  {
+   "s2_id": "3ac3c11bf6cd8ccc657eb629148d6e346e52c8e0",
+   "arxiv_id": null,
+   "doi": "10.1007/s10115-011-0463-8",
+   "title": "Data preprocessing techniques for classification without discrimination",
+   "year": 2011,
+   "citations": 1751
+  },
+  {
+   "s2_id": "d743430cb2329caa5d446c17fc9ec07f5e916ab0",
+   "arxiv_id": null,
+   "doi": "10.1109/ICCV.2011.6126474",
+   "title": "Adaptive deconvolutional networks for mid and high level feature learning",
+   "year": 2011,
+   "citations": 1325
+  },
+  {
+   "s2_id": "e5cfd870e9ccea1b7a31e4428043b3ff96bb71f2",
+   "arxiv_id": null,
+   "doi": "10.1016/J.DSS.2011.01.013",
+   "title": "Performance of classification models from a user perspective",
+   "year": 2011,
+   "citations": 134
+  },
+  {
+   "s2_id": "c72419bd1be46de228790bc3a687b940103b99eb",
+   "arxiv_id": null,
+   "doi": "10.1109/CIG.2011.6032018",
+   "title": "A Bayesian model for opening prediction in RTS games with application to StarCraft",
+   "year": 2011,
+   "citations": 121
+  },
+  {
+   "s2_id": "de03d9438be30501a4d219f50333ac72d3ad4c6d",
+   "arxiv_id": null,
+   "doi": "10.1109/CIDM.2011.5949423",
+   "title": "Opening black box Data Mining models using Sensitivity Analysis",
+   "year": 2011,
+   "citations": 120
+  },
+  {
+   "s2_id": "3d0bca994cf11e0e4cef6900f4f14072aed3915f",
+   "arxiv_id": null,
+   "doi": "10.1016/J.DSS.2010.12.003",
+   "title": "An empirical evaluation of the comprehensibility of decision table, tree and rule based predictive models",
+   "year": 2011,
+   "citations": 464
+  },
+  {
+   "s2_id": "8c9b1d1125c3bbb233e23af4b16866c137fc638c",
+   "arxiv_id": null,
+   "doi": "10.1186/1758-2946-3-11",
+   "title": "Interpreting linear support vector machine models with heat map molecule coloring",
+   "year": 2011,
+   "citations": 55
+  },
+  {
+   "s2_id": "1ac90db1486aa2b6683b0adb240191a9f20c23c4",
+   "arxiv_id": null,
+   "doi": "10.1177/1471082X0901000404",
+   "title": "A Bayesian model for repeated measures zero-inflated count data with application to outpatient psychiatric service use",
+   "year": 2010,
+   "citations": 149
+  },
+  {
+   "s2_id": "a25fbcbbae1e8f79c4360d26aa11a3abf1a11972",
+   "arxiv_id": null,
+   "doi": "10.1109/TKDE.2009.191",
+   "title": "A Survey on Transfer Learning",
+   "year": 2010,
+   "citations": 24950
+  },
+  {
+   "s2_id": "b2a7ac9efca1e7c9f4e61e3163fe71b46539814e",
+   "arxiv_id": null,
+   "doi": "10.1109/WI-IAT.2010.115",
+   "title": "Design and Evaluation of Explainable BDI Agents",
+   "year": 2010,
+   "citations": 73
+  },
+  {
+   "s2_id": "83dfe3980b875c4e5fe6f2cb1df131cc46d175c8",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPR.2010.5539957",
+   "title": "Deconvolutional networks",
+   "year": 2010,
+   "citations": 1787
+  },
+  {
+   "s2_id": "b0e5dd88e56d70e841019af0f90fee5590cb9c9a",
+   "arxiv_id": null,
+   "doi": "10.1021/CM100795D",
+   "title": "Finding Nature’s Missing Ternary Oxide Compounds Using Machine Learning and Density Functional Theory",
+   "year": 2010,
+   "citations": 520
+  },
+  {
+   "s2_id": "7715bb1070691455d1fcfc6346ff458dbca77b2c",
+   "arxiv_id": null,
+   "doi": "10.5555/1756006.1756007",
+   "title": "An Efficient Explanation of Individual Classifications using Game Theory",
+   "year": 2010,
+   "citations": 913
+  },
+  {
+   "s2_id": "08ae35a335b9086aade38495a2b35e5cab1ea800",
+   "arxiv_id": null,
+   "doi": "10.1155/2010/901095",
+   "title": "Assessment of Landslide Susceptibility by Decision Trees in the Metropolitan Area of Istanbul, Turkey",
+   "year": 2010,
+   "citations": 281
+  },
+  {
+   "s2_id": "0e55b94930f02093a9ed31462c301990ceefe42c",
+   "arxiv_id": null,
+   "doi": "10.1093/ESR/JCP006",
+   "title": "Logistic Regression: Why We Cannot Do What We Think We Can Do, and What We Can Do About It",
+   "year": 2010,
+   "citations": 3342
+  },
+  {
+   "s2_id": "4e6238c8613b5b81f81552939bce33296aedfbfe",
+   "arxiv_id": "0912.1128",
+   "doi": "10.5555/1756006.1859912",
+   "title": "How to Explain Individual Classification Decisions",
+   "year": 2009,
+   "citations": 1287
+  },
+  {
+   "s2_id": "deef053fb82df471a6634a4ec86a261726e97c23",
+   "arxiv_id": null,
+   "doi": "10.1093/ICESJMS/FSP105",
+   "title": "Application of a generalized additive model (GAM) to reveal relationships between environmental factors and distributions of pelagic fish and krill: a case study in Sendai Bay, Japan",
+   "year": 2009,
+   "citations": 190
+  },
+  {
+   "s2_id": "5e8eca2fcecd5e0b508a8a9aaca4686bb47f0dea",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-642-01932-6_25",
+   "title": "Active Model with Orthotropic Hyperelastic Material for Cardiac Image Analysis",
+   "year": 2009,
+   "citations": 15
+  },
+  {
+   "s2_id": "15326c8bcd954e4582642b78d415f8d81eef1cee",
+   "arxiv_id": null,
+   "doi": "10.1109/CIDM.2009.4938655",
+   "title": "Evolving decision trees using oracle guides",
+   "year": 2009,
+   "citations": 70
+  },
+  {
+   "s2_id": "10205ce087b9190ac18ade8be02a660d92a6ea52",
+   "arxiv_id": null,
+   "doi": "10.1145/1498759.1498766",
+   "title": "Diversifying search results",
+   "year": 2009,
+   "citations": 1189
+  },
+  {
+   "s2_id": "6fc8125515f50074e62b1fb942074355abfe4026",
+   "arxiv_id": null,
+   "doi": "10.1186/1751-0473-3-17",
+   "title": "Purposeful selection of variables in logistic regression",
+   "year": 2008,
+   "citations": 4057
+  },
+  {
+   "s2_id": "f39e919772150bb25a33e2d4c74991262821853e",
+   "arxiv_id": null,
+   "doi": "10.1109/ICDMW.2008.117",
+   "title": "G-REX: A Versatile Framework for Evolutionary Data Mining",
+   "year": 2008,
+   "citations": 42
+  },
+  {
+   "s2_id": "807f6955c7a3879c53cb4eed67d849876c61a243",
+   "arxiv_id": null,
+   "doi": "10.1016/J.FSS.2008.05.016",
+   "title": "Low-level interpretability and high-level interpretability: a unified view of data-driven interpretable fuzzy system modelling",
+   "year": 2008,
+   "citations": 282
+  },
+  {
+   "s2_id": "dfa6247a208e31d67281ab3bd4d3516f3c728c35",
+   "arxiv_id": null,
+   "doi": "10.1109/TKDE.2007.190734",
+   "title": "Explaining Classifications For Individual Instances",
+   "year": 2008,
+   "citations": 362
+  },
+  {
+   "s2_id": "1a93d1d8961ec58d4c2a606d57fa746f34486c2c",
+   "arxiv_id": null,
+   "doi": "10.1017/CBO9780511816772.006",
+   "title": "Bayesian Models of Cognition",
+   "year": 2008,
+   "citations": 687
+  },
+  {
+   "s2_id": "7a91fc1f1b407c28d5848e2a9dad78f634ff2c60",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-540-75390-2",
+   "title": "Rule Extraction from Support Vector Machines",
+   "year": 2008,
+   "citations": 224
+  },
+  {
+   "s2_id": "104ddf3dbb59096999ae310eea6771dcd3d7f252",
+   "arxiv_id": null,
+   "doi": "10.1142/6604",
+   "title": "Data Mining with Decision Trees - Theory and Applications",
+   "year": 2007,
+   "citations": 805
+  },
+  {
+   "s2_id": "b14d482c5f86f50ed0bdea1341e1670fc3b85903",
+   "arxiv_id": null,
+   "doi": "10.1016/J.EJOR.2006.04.051",
+   "title": "Comprehensible credit scoring models using rule extraction from support vector machines",
+   "year": 2007,
+   "citations": 482
+  },
+  {
+   "s2_id": "ca05eb439b1b339ff303a77461256ed03fbf82c6",
+   "arxiv_id": null,
+   "doi": "10.1016/J.ARTMED.2007.07.008",
+   "title": "A multiple kernel support vector machine scheme for feature selection and rule extraction from gene expression data of cancer tissue",
+   "year": 2007,
+   "citations": 126
+  },
+  {
+   "s2_id": "a82aa0147ca042485ed46a103e34af9321a78721",
+   "arxiv_id": null,
+   "doi": "10.1080/02331930701618740",
+   "title": "New approaches to regression by generalized additive models and continuous optimization for modern applications in finance, science and technology",
+   "year": 2007,
+   "citations": 88
+  },
+  {
+   "s2_id": "35ac2d4689123c13b9441a6305356eb8d8804e69",
+   "arxiv_id": null,
+   "doi": "10.1016/J.CSDA.2006.11.006",
+   "title": "Algorithms and applications for approximate nonnegative matrix factorization",
+   "year": 2007,
+   "citations": 1669
+  },
+  {
+   "s2_id": "27ee9651bb35a35f5b0e3763dc56b84daf9a5ef3",
+   "arxiv_id": null,
+   "doi": "10.1098/rsta.2007.2070",
+   "title": "Probabilistic climate change predictions applying Bayesian model averaging",
+   "year": 2007,
+   "citations": 91
+  },
+  {
+   "s2_id": "1dfd68cb8e2508b774a5e3656ea16b5235fccf1d",
+   "arxiv_id": null,
+   "doi": "10.1016/J.ACA.2007.03.023",
+   "title": "Visualisation and interpretation of Support Vector Regression models.",
+   "year": 2007,
+   "citations": 170
+  },
+  {
+   "s2_id": "77e7b6a3c431f6f28e636607712687c81467c338",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-540-72393-6_139",
+   "title": "Comparing Analytical Decision Support Models Through Boolean Rule Extraction: A Case Study of Ovarian Tumour Malignancy",
+   "year": 2007,
+   "citations": 11
+  },
+  {
+   "s2_id": "b61c182b7a357e06587215c6d4ddd249eadf640f",
+   "arxiv_id": null,
+   "doi": "10.1109/TKDE.2007.190610",
+   "title": "Rule Extraction from Support Vector Machines: A Sequential Covering Approach",
+   "year": 2007,
+   "citations": 112
+  },
+  {
+   "s2_id": "ad51240e5c9a2de87666040de75bd4c7168c7c79",
+   "arxiv_id": null,
+   "doi": "10.1109/TITB.2006.880553",
+   "title": "Confident Interpretation of Bayesian Decision Tree Ensembles for Clinical Applications",
+   "year": 2007,
+   "citations": 68
+  },
+  {
+   "s2_id": "89bf6eef5bbdaf2c56e88e4018ae72dd4aa0a04c",
+   "arxiv_id": null,
+   "doi": "10.1017/CBO9780511802447.015",
+   "title": "Bayesian Econometric Methods",
+   "year": 2007,
+   "citations": 319
+  },
+  {
+   "s2_id": "5908ee8f095fecc2a675a16a92e05102906e7c8e",
+   "arxiv_id": null,
+   "doi": "10.1002/ASMB.658",
+   "title": "Bankruptcy Prediction by Generalized Additive Models",
+   "year": 2006,
+   "citations": 119
+  },
+  {
+   "s2_id": "30c9bb327b7f2b9f1d1e5b69b9d0c97b410948d9",
+   "arxiv_id": null,
+   "doi": "10.1145/1150402.1150464",
+   "title": "Model compression",
+   "year": 2006,
+   "citations": 2999
+  },
+  {
+   "s2_id": "a3770d9252ec10519b0f8abd8116e41542567424",
+   "arxiv_id": null,
+   "doi": "10.1007/s11063-006-9007-8",
+   "title": "Rule-Based Learning Systems for Support Vector Machines",
+   "year": 2006,
+   "citations": 59
+  },
+  {
+   "s2_id": "f7338a1a53f58fa40336fd84d023637fe8e4fdc9",
+   "arxiv_id": null,
+   "doi": "10.1038/NMAT1691",
+   "title": "Predicting crystal structure by merging data mining with quantum mechanics",
+   "year": 2006,
+   "citations": 448
+  },
+  {
+   "s2_id": "1d8e1fbc489d691e6d4c133491a508018f12f1c9",
+   "arxiv_id": null,
+   "doi": "10.1016/j.neucom.2005.12.118",
+   "title": "Support vector machine interpretation",
+   "year": 2006,
+   "citations": 36
+  },
+  {
+   "s2_id": "06ba50efe1958c19197c985cbc2a611bde1506fd",
+   "arxiv_id": null,
+   "doi": "10.1109/TNN.2005.863472",
+   "title": "Orthogonal search-based rule extraction (OSRE) for trained neural networks: a practical and efficient approach",
+   "year": 2006,
+   "citations": 114
+  },
+  {
+   "s2_id": "fb1778bbbfd2631e4ad0154e1389b49b1a1f183d",
+   "arxiv_id": null,
+   "doi": "10.1109/ICHIS.2005.51",
+   "title": "Fuzzy rule extraction from support vector machines",
+   "year": 2005,
+   "citations": 52
+  },
+  {
+   "s2_id": "e6f7ee0bf000ea256686f99231081d123006fa6e",
+   "arxiv_id": null,
+   "doi": "10.1007/s10044-006-0025-y",
+   "title": "An empirical study of machine learning techniques for affect recognition in human–robot interaction",
+   "year": 2005,
+   "citations": 371
+  },
+  {
+   "s2_id": "80e23250fdc83391d1bfa10872207446534e4b8e",
+   "arxiv_id": null,
+   "doi": "10.1145/1081870.1081878",
+   "title": "Rule extraction from linear support vector machines",
+   "year": 2005,
+   "citations": 171
+  },
+  {
+   "s2_id": "2fb36d792b369afa9d4bbded9259613497b6ce16",
+   "arxiv_id": null,
+   "doi": "10.1145/1081870.1081886",
+   "title": "Nomograms for visualizing support vector machines",
+   "year": 2005,
+   "citations": 95
+  },
+  {
+   "s2_id": "1ff9e71e3896caf5c66973ac03ac105b8be54141",
+   "arxiv_id": null,
+   "doi": "10.1007/11430919_9",
+   "title": "Rule Extraction from Trained Support Vector Machines",
+   "year": 2005,
+   "citations": 60
+  },
+  {
+   "s2_id": "b7aa96a2409e746bc7180ee332f719a04b478cb7",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Explainable Artificial Intelligence for Training and Tutoring",
+   "year": 2005,
+   "citations": 71
+  },
+  {
+   "s2_id": "c3785192f68164a30a17ccbaec8a8802854d2a2f",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Eclectic Rule-Extraction from Support Vector Machines",
+   "year": 2005,
+   "citations": 160
+  },
+  {
+   "s2_id": "3f8c2a71dd1f399079cc2fa87e15e065b59ebfbe",
+   "arxiv_id": null,
+   "doi": "10.1109/TPAMI.2005.78",
+   "title": "Feature space interpretation of SVMs with indefinite kernels",
+   "year": 2005,
+   "citations": 278
+  },
+  {
+   "s2_id": "0673c89531494371d90f0cff4a9a895f75fea785",
+   "arxiv_id": null,
+   "doi": "10.1145/1014052.1014122",
+   "title": "Discovering additive structure in black box functions",
+   "year": 2004,
+   "citations": 171
+  },
+  {
+   "s2_id": "833b347e8f7440739085cfb819ae37a3ce0b6dc8",
+   "arxiv_id": null,
+   "doi": "10.1109/IJCNN.2004.1379916",
+   "title": "Extracting the knowledge embedded in support vector machines",
+   "year": 2004,
+   "citations": 74
+  },
+  {
+   "s2_id": "506f3ee81219acecfd391e334f9062879ecc491a",
+   "arxiv_id": null,
+   "doi": "10.1093/bioinformatics/bth098",
+   "title": "Application of the GA/KNN method to SELDI proteomics data",
+   "year": 2004,
+   "citations": 110
+  },
+  {
+   "s2_id": "efee5e554716d3f3cd5ecf163506fb01c24ce263",
+   "arxiv_id": null,
+   "doi": "10.1145/1007730.1007734",
+   "title": "Mining with rarity: a unifying framework",
+   "year": 2004,
+   "citations": 1538
+  },
+  {
+   "s2_id": "d0dfaf47df0a58531711a327455071133a140b72",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-540-24630-5_69",
+   "title": "An kNN Model-Based Approach and Its Application in Text Categorization",
+   "year": 2004,
+   "citations": 87
+  },
+  {
+   "s2_id": "490ab325ba480f6fb71cdbb5f87ff4cb70918686",
+   "arxiv_id": "cs/0306099",
+   "doi": "10.48550/arXiv.cs/0306099",
+   "title": "An Improved k-Nearest Neighbor Algorithm for Text Categorization",
+   "year": 2003,
+   "citations": 242
+  },
+  {
+   "s2_id": "943cbff701efb2fcbc2c7b68f939494f221ccfd9",
+   "arxiv_id": null,
+   "doi": "10.1093/INTQHC/MZG031",
+   "title": "Good practice in the conduct and reporting of survey research.",
+   "year": 2003,
+   "citations": 2314
+  },
+  {
+   "s2_id": "0064efdb8008e433c4a18eb6f17c157f12742dc3",
+   "arxiv_id": null,
+   "doi": "10.3233/EAI-2003-272",
+   "title": "Extracting symbolic rules from trained neural network ensembles",
+   "year": 2003,
+   "citations": 219
+  },
+  {
+   "s2_id": "0ab9fb67e222064da645cda397f109cbf0246410",
+   "arxiv_id": null,
+   "doi": "10.1177/011542650301800175",
+   "title": "The art and science.",
+   "year": 2003,
+   "citations": 65
+  },
+  {
+   "s2_id": "59fcfb06be1200d1881c2c13db78f595d5938557",
+   "arxiv_id": null,
+   "doi": "10.1023/A:1014858517172",
+   "title": "The Use and Interpretation of Logistic Regression in Higher Education Journals: 1988–1999",
+   "year": 2002,
+   "citations": 277
+  },
+  {
+   "s2_id": "29264bdfd6d785230993bc0422df67b2d406915f",
+   "arxiv_id": null,
+   "doi": "10.1016/S0304-3800(02)00204-1",
+   "title": "Generalized linear and generalized additive models in studies of species distributions: setting the scene",
+   "year": 2002,
+   "citations": 2397
+  },
+  {
+   "s2_id": "2a521babaca00d52e298b4eb298735ec7d3a5e26",
+   "arxiv_id": null,
+   "doi": "10.1109/SBRN.2002.1181456",
+   "title": "Support vector machines with symbolic interpretation",
+   "year": 2002,
+   "citations": 18
+  },
+  {
+   "s2_id": "21f2aeb5e5d6c47a8e3dd05b3d7be4c15d73c886",
+   "arxiv_id": null,
+   "doi": "10.1080/00220670209598786",
+   "title": "An Introduction to Logistic Regression Analysis and Reporting",
+   "year": 2002,
+   "citations": 2884
+  },
+  {
+   "s2_id": "be473ca309b02a02d280de33b8131acfd39612cc",
+   "arxiv_id": null,
+   "doi": "10.1016/S0304-3800(02)00064-9",
+   "title": "Illuminating the “black box”: a randomization approach for understanding variable contributions in artificial neural networks",
+   "year": 2002,
+   "citations": 1249
+  },
+  {
+   "s2_id": "b031f204e2e5907f78f8d81c3aaf0df62f676166",
+   "arxiv_id": null,
+   "doi": "10.1023/A:1012489924661",
+   "title": "Bayesian Methods for Support Vector Machines: Evidence and Predictive Class Probabilities",
+   "year": 2002,
+   "citations": 219
+  },
+  {
+   "s2_id": "d84287d4310a83ecee317ed36914bd72ed7768df",
+   "arxiv_id": null,
+   "doi": "10.1016/S0893-6080(01)00127-7",
+   "title": "A methodology to explain neural network classification",
+   "year": 2002,
+   "citations": 160
+  },
+  {
+   "s2_id": "0c82e094e4d6bfd70aceb5ab0fd4990d433e6e76",
+   "arxiv_id": null,
+   "doi": "10.1080/02664760120074979",
+   "title": "Application of generalized additive models to butterfly transect count data",
+   "year": 2001,
+   "citations": 84
+  },
+  {
+   "s2_id": "9fff8f7e29ce8b44acf43e74b609f6e5014525b3",
+   "arxiv_id": null,
+   "doi": "10.1007/3-540-44593-5_25",
+   "title": "Similarity vs. Diversity",
+   "year": 2001,
+   "citations": 491
+  },
+  {
+   "s2_id": "09013a719d464caf77f623f40e380cd62e40572c",
+   "arxiv_id": null,
+   "doi": "10.1109/IJCNN.2001.938448",
+   "title": "Rule extraction from neural networks via decision tree induction",
+   "year": 2001,
+   "citations": 136
+  },
+  {
+   "s2_id": "413781a18b5cff233137e90901d6bf4df4f64ec2",
+   "arxiv_id": null,
+   "doi": "10.1111/j.0006-341X.2000.00909.x",
+   "title": "Interpreting Parameters in the Logistic Regression Model with Random Effects",
+   "year": 2000,
+   "citations": 568
+  },
+  {
+   "s2_id": "577d19a115f9ef6f002483fcf88adbb3b5479556",
+   "arxiv_id": null,
+   "doi": "10.1016/S0893-6080(00)00026-5",
+   "title": "Independent component analysis: algorithms and applications",
+   "year": 2000,
+   "citations": 9672
+  },
+  {
+   "s2_id": "4ed2d2766277538ac6a79aef9d79a87f7ba01d97",
+   "arxiv_id": null,
+   "doi": "10.1109/72.839008",
+   "title": "Extracting rules from trained neural networks",
+   "year": 2000,
+   "citations": 109
+  },
+  {
+   "s2_id": "07dea56b5d25c0761cd00c5bccc02b3d8f2a7232",
+   "arxiv_id": null,
+   "doi": "10.1016/S0031-3203(98)00181-2",
+   "title": "Extracting decision trees from trained neural networks",
+   "year": 1999,
+   "citations": 53
+  },
+  {
+   "s2_id": "50060458d8f46ef751b58fad0f23edeac263f468",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Probabilistic Methods for Support Vector Machines",
+   "year": 1999,
+   "citations": 77
+  },
+  {
+   "s2_id": "096430d3ded329be7bf5ce6397824447ea8920f1",
+   "arxiv_id": null,
+   "doi": "10.1109/72.809084",
+   "title": "ANN-DT: an algorithm for extraction of decision trees from artificial neural networks",
+   "year": 1999,
+   "citations": 105
+  },
+  {
+   "s2_id": "bc37101dc273c4aa75ccdefc0f3ee439d28212dd",
+   "arxiv_id": null,
+   "doi": "10.1109/69.774103",
+   "title": "Symbolic Interpretation of Artificial Neural Networks",
+   "year": 1999,
+   "citations": 249
+  },
+  {
+   "s2_id": "b12bec15f869d13f97154cd74b92671c69ce9a4f",
+   "arxiv_id": null,
+   "doi": "10.1093/OXFORDJOURNALS.AJE.A009864",
+   "title": "Smoking and the Occurence of Alzheimer's Disease: Cross-Sectional and Longitudinal Data in a Population-based Study",
+   "year": 1999,
+   "citations": 92
+  },
+  {
+   "s2_id": "e17fd2435f111aa27a7dd1f86b397a0be836d672",
+   "arxiv_id": null,
+   "doi": "10.1006/JMSC.1998.0425",
+   "title": "Bayesian stock assessment: a review and example application using the logistic model",
+   "year": 1998,
+   "citations": 163
+  },
+  {
+   "s2_id": "1b62fb583965a134d5fa621d2a01ec06599bc727",
+   "arxiv_id": null,
+   "doi": "10.1109/72.728352",
+   "title": "The truth will come to light: directions and challenges in extracting the knowledge embedded within trained artificial neural networks",
+   "year": 1998,
+   "citations": 471
+  },
+  {
+   "s2_id": "2d1e0a5d5309354d4948fa88b01232e59eee94dc",
+   "arxiv_id": null,
+   "doi": "10.1080/01621459.1998.10473750",
+   "title": "Bayesian CART Model Search",
+   "year": 1998,
+   "citations": 878
+  },
+  {
+   "s2_id": "72bf7975f43be8445464d5b637f986a9267d8ca9",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Interpretable Boosted Naïve Bayes Classification",
+   "year": 1998,
+   "citations": 99
+  },
+  {
+   "s2_id": "5afaaa6547e10c6ca7108539c3e55991f98ebc9b",
+   "arxiv_id": null,
+   "doi": "10.1097/00001888-199805000-00024",
+   "title": "Using natural frequencies to improve diagnostic inferences",
+   "year": 1998,
+   "citations": 450
+  },
+  {
+   "s2_id": "a7830bf11ba0758330e8ca5693bf74f0724c2c37",
+   "arxiv_id": null,
+   "doi": "10.3233/IDA-1998-2303",
+   "title": "Knowledge Discovery Via Multiple Models",
+   "year": 1998,
+   "citations": 147
+  },
+  {
+   "s2_id": "8c29e19068f9e87a66ec0f791e8534bfb5df2f1a",
+   "arxiv_id": null,
+   "doi": "10.1016/S0362-546X(96)00267-2",
+   "title": "Rule extraction from trained neural networks using genetic algorithms",
+   "year": 1997,
+   "citations": 40
+  },
+  {
+   "s2_id": "9e717a6b761f4bd5e7d57be563d6fa8efe62b186",
+   "arxiv_id": null,
+   "doi": "10.1109/72.623216",
+   "title": "Are artificial neural networks black boxes?",
+   "year": 1997,
+   "citations": 570
+  },
+  {
+   "s2_id": "ab2af1f206580d49f4eed40e4b61ebf88d93d705",
+   "arxiv_id": null,
+   "doi": "10.1109/IROS.1996.571080",
+   "title": "Acting under uncertainty: discrete Bayesian models for mobile-robot navigation",
+   "year": 1996,
+   "citations": 601
+  },
+  {
+   "s2_id": "c66505e1ebd62c4ef312ed7d0b67ea7f787848a3",
+   "arxiv_id": null,
+   "doi": "10.1145/219717.219768",
+   "title": "Applications of machine learning and rule induction",
+   "year": 1995,
+   "citations": 597
+  },
+  {
+   "s2_id": "b12aa7b8184e09b9b1a6b0323d491ce2373b198c",
+   "arxiv_id": null,
+   "doi": "10.1109/59.336122",
+   "title": "Decision trees for real-time transient stability prediction",
+   "year": 1994,
+   "citations": 254
+  },
+  {
+   "s2_id": "936806337a56ddead1e1968479fe4670e7a71236",
+   "arxiv_id": null,
+   "doi": "10.1109/21.299696",
+   "title": "Rule Generation from Neural Networks",
+   "year": 1994,
+   "citations": 409
+  },
+  {
+   "s2_id": "ba176454d1ade52e6eec74e3f9eed5f61179761a",
+   "arxiv_id": null,
+   "doi": "10.1016/B978-1-55860-335-6.50013-1",
+   "title": "Using Sampling and Queries to Extract Rules from Trained Neural Networks",
+   "year": 1994,
+   "citations": 401
+  },
+  {
+   "s2_id": "fca0e8bb93a8242c153ef966cefade5e19e5ed21",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Feature Visualization",
+   "year": 1994,
+   "citations": 1415
+  },
+  {
+   "s2_id": "2dc4114f697c1bd15b8289bcc09eab9ec57e498b",
+   "arxiv_id": null,
+   "doi": "10.1023/A:1022699900025",
+   "title": "Incremental Induction of Decision Trees",
+   "year": 1989,
+   "citations": 713
+  },
+  {
+   "s2_id": "a5d691a683ddf08c2f73b22548440636959df9b3",
+   "arxiv_id": null,
+   "doi": "10.1016/S0020-7373(87)80053-6",
+   "title": "Simplifying Decision Trees",
+   "year": 1987,
+   "citations": 1182
+  },
+  {
+   "s2_id": "ea4bdeb0ba42ed22c85290528372941678680755",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Generating Production Rules from Decision Trees",
+   "year": 1987,
+   "citations": 622
+  },
+  {
+   "s2_id": "ee44540cbffa881162169299e0e79a51dc33ff9c",
+   "arxiv_id": null,
+   "doi": "10.2307/2987975",
+   "title": "Robust Statistics—The Approach Based on Influence Functions",
+   "year": 1986,
+   "citations": 2953
+  },
+  {
+   "s2_id": "7b35afd47433b635ce090e87997cb2dfdc79da5a",
+   "arxiv_id": null,
+   "doi": "10.1016/0004-3702(83)90016-4",
+   "title": "A Theory and Methodology of Inductive Learning",
+   "year": 1983,
+   "citations": 2282
+  },
+  {
+   "s2_id": "b823846c6c8f1861424256467086ecec3fcd4693",
+   "arxiv_id": null,
+   "doi": "10.1016/0020-0190(76)90095-8",
+   "title": "Constructing Optimal Binary Decision Trees is NP-Complete",
+   "year": 1976,
+   "citations": 1236
+  },
+  {
+   "s2_id": "9a2585a9f985f8f0955a2dd8c1f331f239844b76",
+   "arxiv_id": "1310.0150",
+   "doi": "10.3150/13-BEJSP14",
+   "title": "Stability",
+   "year": 1973,
+   "citations": 1214
+  },
+  {
+   "s2_id": "89c4c4057cabfcdd8a9d9c0ef4c343affbcb1d58",
+   "arxiv_id": null,
+   "doi": "10.1007/978-981-15-7812-0_2",
+   "title": "Transforming Our World: The 2030 Agenda for Sustainable Development: An Appeal of Global Cooperation for Building Green Civilization",
+   "year": 2020,
+   "citations": 8964
+  },
+  {
+   "s2_id": "ef4f5a50837a7c1b3e87b9300ffc7ba00d461a0f",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "AUTO-ENCODING VARIATIONAL BAYES",
+   "year": 2020,
+   "citations": 26127
+  },
+  {
+   "s2_id": "081a43ca6aab5db756f3285117ee281d669df6f4",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Persuasive Explanation of Reasoning Inferences on Dietary Data",
+   "year": 2019,
+   "citations": 20
+  },
+  {
+   "s2_id": "781d6c6c2c2e891992e437ac77d8dff75458a08c",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-319-98131-4_7",
+   "title": "Ensembling Visual Explanations",
+   "year": 2018,
+   "citations": 5
+  },
+  {
+   "s2_id": "5256e376fa2a019486168bea0356a95698f511a5",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Working with Beliefs: AI Transparency in the Enterprise",
+   "year": 2018,
+   "citations": 46
+  },
+  {
+   "s2_id": "ca68496cb928636b8d735b4b3ad864daad50d386",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Towards Explainable Text Classification by Jointly Learning Lexicon and Modifier Terms",
+   "year": 2017,
+   "citations": 22
+  },
+  {
+   "s2_id": "8b0a16b2475798ed1b5f5cffed62a47e1ef30c7d",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Local Interpretable Model-Agnostic Explanations for Music Content Analysis",
+   "year": 2017,
+   "citations": 212
+  },
+  {
+   "s2_id": "02e2e79a77d8aabc1af1900ac80ceebac20abde4",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Explanation and Justification in Machine Learning : A Survey Or",
+   "year": 2017,
+   "citations": 579
+  },
+  {
+   "s2_id": "a887ecb6bd5c2423acc3633f8a55442068e702d2",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "SLAVE TO THE ALGORITHM ? WHY A ‘ RIGHT TO AN EXPLANATION ’ IS PROBABLY NOT THE REMEDY YOU ARE LOOKING FOR",
+   "year": 2017,
+   "citations": 582
+  },
+  {
+   "s2_id": "1d174f0e3c391368d0f3384a144a6c7487f2a143",
+   "arxiv_id": null,
+   "doi": "10.2139/SSRN.2477899",
+   "title": "Big Data's Disparate Impact",
+   "year": 2016,
+   "citations": 3506
+  },
+  {
+   "s2_id": "4f8549f0859330fd6e46f7579efc19652e5e09ae",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Examples are not enough, learn to criticize! Criticism for Interpretability",
+   "year": 2016,
+   "citations": 896
+  },
+  {
+   "s2_id": "e0837740fefd78c82c6ceabce1301eda0f99d98d",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Interpretable Deep Models for ICU Outcome Prediction",
+   "year": 2016,
+   "citations": 302
+  },
+  {
+   "s2_id": "394526aa2b9a63c3794f440a0151e219b09368bf",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "and Communication Technology, Electronics and Microelectronics (MIPRO)",
+   "year": 2015,
+   "citations": 357
+  },
+  {
+   "s2_id": "2f96aa1af35d4ab705c6a287ce638b00871f7ec9",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "THE ACCURACY OF",
+   "year": 2014,
+   "citations": 175
+  },
+  {
+   "s2_id": "b8368b5dde1af984dd4769d0bbdff11d4d065b5e",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "ANN-DT : An Algorithm for Extraction of Decision Trees from Artificial Neural Networks",
+   "year": 2013,
+   "citations": 83
+  },
+  {
+   "s2_id": "72007430928c7c99111ddf9bc2ad498470aad75b",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Application of K-Nearest Neighbor (KNN) Approach for Predicting Economic Events: Theoretical Background",
+   "year": 2013,
+   "citations": 556
+  },
+  {
+   "s2_id": "e68f050a231e9170e26b9a5c7c0ba52d0ee9e7bc",
+   "arxiv_id": null,
+   "doi": "10.1016/j.eswa.2011.08.040",
+   "title": "An improved K-nearest-neighbor algorithm for text categorization",
+   "year": 2012,
+   "citations": 266
+  },
+  {
+   "s2_id": "ce0b8b6fca7dc089548cc2e9aaac3bae82bb19da",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Making machine learning models interpretable",
+   "year": 2012,
+   "citations": 326
+  },
+  {
+   "s2_id": "01373261bfbba42a806d21d5b759d5a27f509892",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Understanding Representations Learned in Deep Architectures",
+   "year": 2010,
+   "citations": 121
+  },
+  {
+   "s2_id": "20c56c43622ed9abac4f454274ba2a788bf6bcc1",
+   "arxiv_id": null,
+   "doi": "10.4018/978-1-5225-1776-4.ch002",
+   "title": "Data Clustering",
+   "year": 2008,
+   "citations": 408
+  },
+  {
+   "s2_id": "4a746cb25add8d33690087272331eb35e869ba3b",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-540-75256-1_3",
+   "title": "Elements of Argumentation",
+   "year": 2007,
+   "citations": 646
+  },
+  {
+   "s2_id": "a5c27dffa829ec969060f8d3c663209a24a78868",
+   "arxiv_id": null,
+   "doi": "10.7892/BORIS.19416",
+   "title": "Design and Implementation of a Backward-In-Time Debugger",
+   "year": 2006,
+   "citations": 50
+  },
+  {
+   "s2_id": "dd4b2d21148fb84eba73776ae33285cae0e05bb6",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "International Conference on Information Fusion ( FUSION ) Automatically Balancing Accuracy and Comprehensibility in Predictive Modeling",
+   "year": 2006,
+   "citations": 22
+  },
+  {
+   "s2_id": "987e9d43778d717c2478d0fa90701d73b8b39fc1",
+   "arxiv_id": null,
+   "doi": "10.1016/0143-6236(81)90010-7",
+   "title": "Quantitative Applications in the Social Sciences",
+   "year": 2006,
+   "citations": 2317
+  },
+  {
+   "s2_id": "cbc3f48f918a0228034e0ac4d3d48073db75375a",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Cambridge advanced learner's dictionary",
+   "year": 2005,
+   "citations": 252
+  },
+  {
+   "s2_id": "f6c15e2b523c40eac8c21084ebe24730a4d7b32e",
+   "arxiv_id": null,
+   "doi": "10.1023/A:1008307919726",
+   "title": "FERNN: An Algorithm for Fast Extraction of Rules from Neural Networks",
+   "year": 2004,
+   "citations": 158
+  },
+  {
+   "s2_id": "6ccb34bf2122304af5cbecf54402ee3d970e43f2",
+   "arxiv_id": null,
+   "doi": "10.1007/BF00116251",
+   "title": "Induction of decision trees",
+   "year": 2004,
+   "citations": 17597
+  },
+  {
+   "s2_id": "146a56ccfee399fe99a3d14b3b8ad4e6b4213247",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "The Truth is in There : Rule Extraction from Opaque Models Using Genetic Programming",
+   "year": 2004,
+   "citations": 66
+  },
+  {
+   "s2_id": "df29e9889796f733bca627c742f26615cf6f97c1",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Accuracy vs. comprehensibility in data mining models",
+   "year": 2004,
+   "citations": 53
+  },
+  {
+   "s2_id": "013a37ec703b8b0d002c4cb8c9a7d8cbd4fa148c",
+   "arxiv_id": null,
+   "doi": "10.1007/BF00993103",
+   "title": "Extracting refined rules from knowledge-based neural networks",
+   "year": 2004,
+   "citations": 303
+  },
+  {
+   "s2_id": "352016529407f50858157897fffd0590caf39a47",
+   "arxiv_id": null,
+   "doi": "10.1007/978-1-4471-0513-8_46",
+   "title": "Case-Based Explanation for Artificial Neural Nets",
+   "year": 2000,
+   "citations": 17
+  },
+  {
+   "s2_id": "d7a977c4373eea728c4e11578ef0da765ddf969d",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Extracting -of- Rules from Trained Neural Networks",
+   "year": 2000,
+   "citations": 98
+  },
+  {
+   "s2_id": "b365b8e45b7d81f081de44ac8f9eadf9144f3ca5",
+   "arxiv_id": null,
+   "doi": "10.1111/J.2517-6161.1996.TB02080.X",
+   "title": "Regression Shrinkage and Selection via the Lasso",
+   "year": 1996,
+   "citations": 55163
+  },
+  {
+   "s2_id": "ad54a24f1dc6af474781bb45ae8e081b2539d283",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Extracting comprehensible models from trained neural networks",
+   "year": 1996,
+   "citations": 282
+  },
+  {
+   "s2_id": "941d725f31dad60c70523cde1a90bef556f28745",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Are Arti cial Neural Networks Black Boxes ?",
+   "year": 1996,
+   "citations": 86
+  },
+  {
+   "s2_id": "40e9e7a3cc0880b53c464e0df9502064a27f9956",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Extracting Rules from Artifical Neural Networks with Distributed Representations",
+   "year": 1994,
+   "citations": 236
+  },
+  {
+   "s2_id": "c4e2a160c5a4c0de3036935e95cb266d00546762",
+   "arxiv_id": null,
+   "doi": "10.1002/0471722146",
+   "title": "Applied Logistic Regression, Second Edition",
+   "year": 1989,
+   "citations": 9086
+  },
+  {
+   "s2_id": "36e07bdcb9f8aa618d6d077238d3de2e7818a0f5",
+   "arxiv_id": null,
+   "doi": "10.2307/1269782",
+   "title": "Robust statistics: the approach based on influence functions",
+   "year": 1986,
+   "citations": 2908
+  },
+  {
+   "s2_id": "438833b2e3e1857b7ddabbba0bd4c546576aebe4",
+   "arxiv_id": null,
+   "doi": "10.1007/978-1-4757-1904-8_7",
+   "title": "Principal Component Analysis and Factor Analysis",
+   "year": 1986,
+   "citations": 637
+  },
+  {
+   "s2_id": "378e8a238d156859dfc88cc13489441d47cf661a",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Classification and regression trees",
+   "year": 1983,
+   "citations": 2827
+  },
+  {
+   "s2_id": "20d117f0cccf4aaaeadfdeb58d7af0fc201f7a9a",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "UvA-DARE (Digital Academic Repository) Causal Effect Inference with Deep Latent-Variable Models Causal Effect Inference with Deep Latent-Variable Models",
+   "year": null,
+   "citations": 907
+  },
+  {
+   "s2_id": "fbd2ff435ec96b707babd5adb01b9e20ec056e30",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Artificial intelligence : a modern approach",
+   "year": null,
+   "citations": 6153
+  }
+ ],
+ "canonical": [
+  {
+   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "arxiv_id": "1706.03762",
+   "doi": "10.48550/arXiv.1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "citations": 207258
+  },
+  {
+   "s2_id": "b365b8e45b7d81f081de44ac8f9eadf9144f3ca5",
+   "arxiv_id": null,
+   "doi": "10.1111/J.2517-6161.1996.TB02080.X",
+   "title": "Regression Shrinkage and Selection via the Lasso",
+   "year": 1996,
+   "citations": 55163
+  },
+  {
+   "s2_id": "442e10a3c6640ded9408622005e3c2a8906ce4c2",
+   "arxiv_id": "1705.07874",
+   "doi": "10.9728/dcs.2024.25.7.1847",
+   "title": "A Unified Approach to Interpreting Model Predictions",
+   "year": 2017,
+   "citations": 48434
+  },
+  {
+   "s2_id": "5582bebed97947a41e3ddd9bd1f284b73f1648c2",
+   "arxiv_id": "1610.02391",
+   "doi": "10.1007/s11263-019-01228-7",
+   "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+   "year": 2016,
+   "citations": 32322
+  },
+  {
+   "s2_id": "d1dbf643447405984eeef098b1b320dee0b3b8a7",
+   "arxiv_id": "1602.05629",
+   "doi": null,
+   "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+   "year": 2016,
+   "citations": 29826
+  },
+  {
+   "s2_id": "0c908739fbff75f03469d13d4a1a07de3414ee19",
+   "arxiv_id": "1503.02531",
+   "doi": "10.48550/arXiv.1503.02531",
+   "title": "Distilling the Knowledge in a Neural Network",
+   "year": 2015,
+   "citations": 28409
+  },
+  {
+   "s2_id": "c0883f5930a232a9c1ad601c978caede29155979",
+   "arxiv_id": "1602.04938",
+   "doi": "10.1145/2939672.2939778",
+   "title": "“Why Should I Trust You?”: Explaining the Predictions of Any Classifier",
+   "year": 2016,
+   "citations": 26679
+  },
+  {
+   "s2_id": "ef4f5a50837a7c1b3e87b9300ffc7ba00d461a0f",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "AUTO-ENCODING VARIATIONAL BAYES",
+   "year": 2020,
+   "citations": 26127
+  },
+  {
+   "s2_id": "a25fbcbbae1e8f79c4360d26aa11a3abf1a11972",
+   "arxiv_id": null,
+   "doi": "10.1109/TKDE.2009.191",
+   "title": "A Survey on Transfer Learning",
+   "year": 2010,
+   "citations": 24950
+  },
+  {
+   "s2_id": "bee044c8e8903fb67523c1f8c105ab4718600cdb",
+   "arxiv_id": "1412.6572",
+   "doi": "10.48550/arXiv.1412.6572",
+   "title": "Explaining and Harnessing Adversarial Examples",
+   "year": 2014,
+   "citations": 24138
+  },
+  {
+   "s2_id": "1a2a770d23b4a171fa81de62a78a3deb0588f238",
+   "arxiv_id": "1311.2901",
+   "doi": "10.1007/978-3-319-10590-1_53",
+   "title": "Visualizing and Understanding Convolutional Networks",
+   "year": 2013,
+   "citations": 17945
+  },
+  {
+   "s2_id": "6ccb34bf2122304af5cbecf54402ee3d970e43f2",
+   "arxiv_id": null,
+   "doi": "10.1007/BF00116251",
+   "title": "Induction of decision trees",
+   "year": 2004,
+   "citations": 17597
+  },
+  {
+   "s2_id": "d891dc72cbd40ffaeefdc79f2e7afe1e530a23ad",
+   "arxiv_id": "1312.6199",
+   "doi": "10.48550/arXiv.1312.6199",
+   "title": "Intriguing properties of neural networks",
+   "year": 2013,
+   "citations": 17504
+  },
+  {
+   "s2_id": "bc00ff34ec7772080c7039b17f7069a2f7df0889",
+   "arxiv_id": null,
+   "doi": "10.1038/s42256-019-0048-x",
+   "title": "Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead",
+   "year": 2018,
+   "citations": 12027
+  },
+  {
+   "s2_id": "bddc714813a5331505eaf308a10a8a6cafe273d4",
+   "arxiv_id": "1502.03044",
+   "doi": "10.48550/arXiv.1502.03044",
+   "title": "Show, Attend and Tell: Neural Image Caption Generation with Visual Attention",
+   "year": 2015,
+   "citations": 11253
+  },
+  {
+   "s2_id": "31f9eb39d840821979e5df9f34a6e92dd9c879f2",
+   "arxiv_id": "1512.04150",
+   "doi": "10.1109/CVPR.2016.319",
+   "title": "Learning Deep Features for Discriminative Localization",
+   "year": 2015,
+   "citations": 11222
+  },
+  {
+   "s2_id": "16b3c8f6f1dffd31271c59c11e17241e51377d68",
+   "arxiv_id": null,
+   "doi": "10.1007/978-1-4614-7138-7",
+   "title": "An Introduction to Statistical Learning",
+   "year": 2013,
+   "citations": 10979
+  },
+  {
+   "s2_id": "081651b38ff7533550a3adfc1c00da333a8fe86c",
+   "arxiv_id": "1411.1792",
+   "doi": "10.48550/arXiv.1411.1792",
+   "title": "How transferable are features in deep neural networks?",
+   "year": 2014,
+   "citations": 9969
+  },
+  {
+   "s2_id": "f302e136c41db5de1d624412f68c9174cf7ae8be",
+   "arxiv_id": "1703.01365",
+   "doi": "10.48550/arXiv.1703.01365",
+   "title": "Axiomatic Attribution for Deep Networks",
+   "year": 2017,
+   "citations": 9823
+  },
+  {
+   "s2_id": "577d19a115f9ef6f002483fcf88adbb3b5479556",
+   "arxiv_id": null,
+   "doi": "10.1016/S0893-6080(00)00026-5",
+   "title": "Independent component analysis: algorithms and applications",
+   "year": 2000,
+   "citations": 9672
+  },
+  {
+   "s2_id": "c4e2a160c5a4c0de3036935e95cb266d00546762",
+   "arxiv_id": null,
+   "doi": "10.1002/0471722146",
+   "title": "Applied Logistic Regression, Second Edition",
+   "year": 1989,
+   "citations": 9086
+  },
+  {
+   "s2_id": "89c4c4057cabfcdd8a9d9c0ef4c343affbcb1d58",
+   "arxiv_id": null,
+   "doi": "10.1007/978-981-15-7812-0_2",
+   "title": "Transforming Our World: The 2030 Agenda for Sustainable Development: An Appeal of Global Cooperation for Building Green Civilization",
+   "year": 2020,
+   "citations": 8964
+  },
+  {
+   "s2_id": "dc6ac3437f0a6e64e4404b1b9d188394f8a3bf71",
+   "arxiv_id": "1312.6034",
+   "doi": "10.48550/arXiv.1312.6034",
+   "title": "Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps",
+   "year": 2013,
+   "citations": 8903
+  },
+  {
+   "s2_id": "97ad70a9fa3f99adf18030e5e38ebe3d90daa2db",
+   "arxiv_id": "1505.00468",
+   "doi": "10.1007/s11263-016-0966-6",
+   "title": "VQA: Visual Question Answering",
+   "year": 2015,
+   "citations": 7111
+  },
+  {
+   "s2_id": "f01fc808592ea7c473a69a6e7484040a435f36d9",
+   "arxiv_id": "1411.4389",
+   "doi": "10.1109/CVPR.2015.7298878",
+   "title": "Long-term recurrent convolutional networks for visual recognition and description",
+   "year": 2014,
+   "citations": 6623
+  },
+  {
+   "s2_id": "a90226c41b79f8b06007609f39f82757073641e2",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework",
+   "year": 2016,
+   "citations": 6478
+  },
+  {
+   "s2_id": "e89dfa306723e8ef031765e9c44e5f6f94fd8fda",
+   "arxiv_id": "1706.07269",
+   "doi": "10.48550/arXiv.1706.07269",
+   "title": "Explanation in Artificial Intelligence: Insights from the Social Sciences",
+   "year": 2017,
+   "citations": 6246
+  },
+  {
+   "s2_id": "5c39e37022661f81f79e481240ed9b175dec6513",
+   "arxiv_id": "1702.08608",
+   "doi": null,
+   "title": "Towards A Rigorous Science of Interpretable Machine Learning",
+   "year": 2017,
+   "citations": 6083
+  },
+  {
+   "s2_id": "d42b11ce90c9c69a20ed015b73dc33e0e4100a7b",
+   "arxiv_id": "1610.02413",
+   "doi": "10.48550/arXiv.1610.02413",
+   "title": "Equality of Opportunity in Supervised Learning",
+   "year": 2016,
+   "citations": 5846
+  },
+  {
+   "s2_id": "7fcb90f68529cbfab49f471b54719ded7528d0ef",
+   "arxiv_id": "1610.05492",
+   "doi": "10.48550/arXiv.1610.05492",
+   "title": "Federated Learning: Strategies for Improving Communication Efficiency",
+   "year": 2016,
+   "citations": 5819
+  }
+ ],
+ "built_at": "2026-12-05T12:05:32+00:00"
+}

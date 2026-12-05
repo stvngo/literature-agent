@@ -1,0 +1,3185 @@
+{
+ "id": "vit",
+ "prompt": "Map the literature on vision transformers",
+ "mode": "broad_survey",
+ "survey": {
+  "s2_id": "d40c77c010c8dbef6142903a02f2a73a85012d5d",
+  "arxiv_id": "2012.12556",
+  "doi": "10.1109/TPAMI.2022.3152247",
+  "title": "A Survey on Vision Transformer",
+  "year": 2020
+ },
+ "cutoff_year": 2022,
+ "reference_ids": [
+  "c57293882b2561e1ba03017902df9fc2f289dea2",
+  "f58acfeb022ba15282ec5fc047c98010311fa9da",
+  "9c4753ef43d2928866dc5bf6cec53d03373ec2fa",
+  "6351ebb4a3287f5f3e1273464b3b91e5df5a16d7",
+  "f829a355de02c08567927154d3045a6eb5425c91",
+  "9933a5af7895354087baf6c96b64dc8a8973eaed",
+  "a9c214e846188adb645021cd7b1964b8ea1fef6f",
+  "761240b06248b9836ee564bdab61559c84b681ed",
+  "a143725bccbef904b10348625f5b0dd1eafd7f32",
+  "bd163f27b409a4d903632009d38df77cfd70a437",
+  "66775d9f16b3f4ca43dba2b31c7c42ca6dcba72b",
+  "babfcebd9141cf44e39d04067d22af6f4ef2f93d",
+  "c723187a2230749b1e706df2217e928c8271a660",
+  "800cfb3d23115cdcd4d114234b65bbdf2080f798",
+  "d645bd08fc19d52164695f9cd5ae863345459a06",
+  "bb6eba6d1c7f09255a9649eb2ed55bbd4f048091",
+  "7b664a306b7d2f68dd816ea1d6586cf3472d75c1",
+  "c295391129426d89ec58cebb049d1cd2e976deec",
+  "ae88babf38716142d630fb6ee4059e46d787cb4e",
+  "1fb10189c500e4902cd1b5afd406f57323d21be8",
+  "b70bb1855e217edffb5dfa0632e8216860821870",
+  "7fff8018bf625447df837c2fda5c58a705fbc038",
+  "722ad6ac92286507437b31486f47987d6ece05c9",
+  "ab70c5e1a338cb470ec39c22a4f10e0f19e61edd",
+  "36b9d0f8610a82fd25854889d9327a04da4ff8fd",
+  "2a805d0e1b067444a554c5169d189fa1f649f411",
+  "90bd7648bf2e4dc8644e67c427e374a2bcabbe5e",
+  "fbcbe5a222786f38a1c69c3487b4edf8ca469934",
+  "8602fd5b0ac73bb422f238b265479f363c0ffe61",
+  "f43b98fcc2d56c60fc71bce96374c1e6b8e12c66",
+  "2835951fabf12804e17d5a525b2be2bee70e7910",
+  "14179738f12926441901a6c04500dba124b7da67",
+  "9b5efe76b5747f0615c00052899b4eb93a0c4af5",
+  "2e8149dafb864ec3675087c99bf5572fcf4eb170",
+  "3d4b1c580c4df032549a84ee1a5114a09863ce18",
+  "ab0ef8e705fa88f079a055842ba20b4f413a69db",
+  "9d1934ea1bd69d928d17e05d44495d42edf8601d",
+  "f7c9e28a820cb3166ab3a25e3475695feb36b0e6",
+  "e3d7778a47c6cab4ea1ef3ee9d19ec1510c15c60",
+  "a0964686d80e173529efca6377f47e6a1b2fe69a",
+  "fb987ebe5ff5276fbbe6a5c5b16b6bfd759afa37",
+  "f80775a79d42a1ddfc0df808ea760c57af4949d0",
+  "1197ae4a62f0e0e4e3f3fb70396b5ff06ef371aa",
+  "cad93be77164f1e9c3149098f81524af01cecb3b",
+  "ef3804a82a642b2b6f7297d672c158a876358de4",
+  "ea7cfe7f2340584cbe653da6077ee7c213e49b92",
+  "68f080e0ac836ea230cb5316fbed273c70422d75",
+  "039d4956224e7fe280fe61bcbb816fbd96d5745e",
+  "db33c408174eef1e40661e8279afbbbf6db2352c",
+  "f56fa871dade366fd20551e25dd9c9492ab803bc",
+  "48a6aadf7fd6a1de64a6971ae3eeb24aae007bb5",
+  "a1d19b72a8a4a9e2db4a913265415be374e8bb9e",
+  "fc92009ab34045f9e6d490684c7761f768e88c54",
+  "67571d29190faea9fbd104acd16274f8c4edf254",
+  "b7fefc4b44faaefead638c61911c6c09fb3a8021",
+  "6709d5583f658f589ae6a2184805933aceb18849",
+  "8d3ddc27dce9c6c0fe110e4f9cb45d3b59feb04b",
+  "82debd146c2351ec37ef2f6b51ca7fb04244d527",
+  "18863dbfa32eaa1ccdb56ff180e6ab079a7f1ec6",
+  "93efaf8c27940aaef145d8bcbca957be634d26e5",
+  "37324374e194bb4d07e1d0a5d81e778020afa776",
+  "bbe78443eb2d97511d84cf90dbcc917b8e666f81",
+  "16f5ad832b5804a24ca6ea423641082709ae160f",
+  "739ceacfafb1c4eaa17509351b647c773270b3ae",
+  "37b66aefc502b205da52a0a811fd9a3bafb399f3",
+  "98e43a3d161e78d15fbdac9e5fb2fe944ea521c6",
+  "43e51c1bfd69df518e2907f7a955e485985ba423",
+  "b364cdb02d18b9d9a3c097f5ea446f7e9ab10325",
+  "0216e5538eeb93c3adea7a6e01bd87709b277b0a",
+  "40f4d7fe800810288a80f84cdb357a8f4c28e880",
+  "7c3ce1b3ad598a282546e03e2dc8b52c338caed6",
+  "e775e649d815a02373eac840cf5e33a04ff85c95",
+  "c2d3d668228cfce0004b56f5d8e59578a91a7063",
+  "0eff37167876356da2163b2e396df2719adf7de9",
+  "421fba3813d04684b42dd667e16ed22a64f50752",
+  "96da196d6f8c947db03d13759f030642f8234abf",
+  "2984ab83ade26639c3a82d29628d0d9e4abbebb0",
+  "75284d5e4dfe1cd8a9ce69085210319e14fcfa3d",
+  "81fcd9309e1168fe0664d8df4213771e4ebfa343",
+  "b3bf9fe13195e9aa70e1dac04e01fcff7008e812",
+  "0ae67202f0584afccefa770865d14a46655d2975",
+  "6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4",
+  "795a9f6d81a4b9c636c5711dead7786109ada440",
+  "8fb1c04dab87ca6c116495e4d03c46c9547e4ec3",
+  "63812f583caac3ac32bbfb64f66ba69e57c1e90a",
+  "a87bb9e70d1127b6a9c0e721e48c0b58c997c70e",
+  "367f7f64ded5d18528c1013db9dfa01b075db484",
+  "b4ce7f92a8b987b5e76d580bf5076e2495f06883",
+  "dbe077f8521ecbe0a1477d6148c726d4f053d9c9",
+  "16f2d2f2b8103ed0c4a4e6f339a21247e58c5e78",
+  "69621df0df837d345d764525696899e0570194b6",
+  "d29430adccb805ab57b349afa8553954347b3197",
+  "1020da59ab3db2b3051fb558559d7fdcd2c7e57b",
+  "6c9710487ffe7161bf5a7b4e436ee6a76fc114cf",
+  "ad7ddcc14984caae308c397f1a589aae75d4ab71",
+  "e374193760d53abd55be0846665dde9e028cc42b",
+  "88a157eec5bfd29610800c961d1f1d6d169f00a1",
+  "ff50b46b4e1cc0fd9beb832fc3468785b635a824",
+  "30e77fb57578bf6c7fd8f44d63a9467e6f7804dd",
+  "0acd7ff5817d29839b40197f7a4b600b7fba24e4",
+  "75400de0e514abd0e98663513d348562772db36d",
+  "d2e54b3a596a1dce0def9d035dfe1fb7c0c6142a",
+  "f76bf23f0c7211a398ada1a789b907137aaf565f",
+  "787119e3c3f819244c82b7d97779473773e60696",
+  "6f6f73e69ee0d9d5d7d088bb882db1851d98175a",
+  "2ac7999cce9f415ee87643f56631b55ed26aa10e",
+  "ddf7dfd1d9096f4a58f33b575bd1b4630309e7b2",
+  "234763381de73a18f49430b0238310a6853d184e",
+  "84c8f8e4102ae867f0b7f64092f82a2188b49a00",
+  "a5661066faa0f28a61f238e860fb14a9057acf6b",
+  "42aa775a29ff4b3a1cec178301708b8c54266ae7",
+  "2e1db8cb373f4d4a51d44308b7a457886d855fbb",
+  "c13a8f9edb933e60c7a989244aee56283a54ce37",
+  "566f12bc938fab439ca3a1f6162f54be02abddf2",
+  "e1d082562981a9f51649c60663aa484ee623dbb0",
+  "09155c81f5ed73136c02d59c3f0c79c83c1d86b2",
+  "35248e4b63c96067ccf1bc3f3fa0f2e27a0e6cee",
+  "6a3839aba1285f31b9178739470b0dab86b438fe",
+  "268d347e8a55b5eb82fb5e7d2f800e33c75ab18a",
+  "9169f9afdd42aaa60e34f57ff89c882a50e71229",
+  "8e9554c48785af61f81df2d86178a653dcd1d3fc",
+  "907a5239ea4b8d0bed424d18aa229eafdfaf1bd2",
+  "39ca8f8ff28cc640e3b41a6bd7814ab85c586504",
+  "c5b52203898aae655954a79807d00a9cb5145bee",
+  "b0349a32497cf2586d784b639999c38d6a167c9d",
+  "5de27db489b13d9b7e3b39a5bfc9519e0a7993b2",
+  "d6c7a5882aa3a076261b95c212fd219aace24a1f",
+  "2a218786f4615b82389f78472e7ff22e6ce57490",
+  "8d39bd11f54f7889eca269899e52323f2702c8fa",
+  "044e13d7dd4e0655eb76f0bd00b2c1bdb44e2be3",
+  "6871f6c5437a747fae75a19962f418d234ce2dc1",
+  "f7f89feee68b6856c0a980a5888b42d18231be07",
+  "672aef6f84f240005a09cf4f31ab6880584c1491",
+  "bc022dbb37b1bbf3905a7404d19c03ccbf6b81a8",
+  "93a23cb12c011a1f414c53f151714a47fa85b6a7",
+  "6f68e1bb253925d8431588555d3010419f322e04",
+  "5c126ae3421f05768d8edd97ecd44b1364e2c99a",
+  "40ca4fcfffa7ca9aa9b7ff06ecf3cd0436712d78",
+  "a0185d4f32dde88aa1749f3a8000ed4721787b65",
+  "c209d9c0d49b2377860acad2acbcc13523a40b7f",
+  "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+  "962dc29fdc3fbdc5930a10aba114050b82fe5a3e",
+  "51a36db5ff0df3211994816ae66f20de92a2a3b3",
+  "eec059526769c2e50823a175425a0bc2d4538b57",
+  "8af925f4edf45131b5b6fed8aa655089d58692fa",
+  "101baf17a9eeb89fc48391d6f8a6c273ecfb7fd4",
+  "90d668b9ff44af25fbe84f888e3c29ec7d86d95a",
+  "2573af4e13d9a5dddb257d22cd38a600528d9a8b",
+  "9c5a239b75bade55c830b164e2fadc424e879137",
+  "e401f6b5118279afb7304ab07d18581d286155de",
+  "1c332cfa211400fc6f56983fb01a6692046116dd",
+  "d177361ddf2765d509882b414a697e94d57dc59e",
+  "e1e3a36644d71bf1e8a09ad943c7a1bbb65ae73e",
+  "1aac055d35a1e230415f8fb14206acf45fa6adf2",
+  "3d5dd5c128afa0f11a7cbdf2c3f879c82fca4351",
+  "bc1991b46e5c94c0b53eac706b8ce7f48b0ed2fd",
+  "b9d4d87ea78099da5ba3c4351b0889dc203a9ba2",
+  "3e3ccedaec21f9cb2fa6a6b11d29938bc9ca02f6",
+  "156d11ca27740b591fb827e143cc71e9795a9745",
+  "e52051204cb1179584f3b008c9d38848b52c1f28",
+  "a1b8a8df281bbaec148a897927a49ea47ea31515",
+  "c6c734e16f66fbfcefac7625cc64599e83292c1e",
+  "43f2ad297941db230c089ba353efc3f281ab678c",
+  "87542335a9964f21a1e5631b832cb9ae67b79048",
+  "e89ebd73ebf4151356e37b2f1ed516fc6789f6f7",
+  "1a857da1a8ce47b2aa185b91b5cb215ddef24de7",
+  "bc51622358d8eea83248ef29402fe10640d07ba6",
+  "03887d5a9829301f6e5cb2d47655db68430f4d16",
+  "a4cc0701170331a1fd0e58bad962bd7f39f5efc9",
+  "40922d386116975853a743b1d810c1e0f03e886a",
+  "add2f205338d70e10ce5e686df4a690e2851bdfc",
+  "59c7f27be8b09596714384f4a35face7cb74ad11",
+  "395de0bd3837fdf4b4b5e5f04835bcc69c279481",
+  "2be2f27c079663d3e3a769bcb04b0d341e76a707",
+  "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+  "132ae47905b1a648c095da54b8533e87cf642897",
+  "ce106590145e89ea4b621c99665862967ccf5dac",
+  "83b8108014e3db4f46354a28ae68193f143c4e7e",
+  "a54b56af24bb4873ed0163b77df63b92bd018ddc",
+  "85b9e68eb27069e87181050035f40b79438dd220",
+  "0be0313db9a4fd54a2e3a4f427772498a1419db8",
+  "7c4530882cfcef1d2b4aa2996f494dfac626b5d9",
+  "7a064df1aeada7e69e5173f7d4c8606f4470365b",
+  "f4a8480cffa491020bdbb8c4c4e7a7e923b1c2c1",
+  "6648b4db5f12c30941ea78c695e77aded19672bb",
+  "0cbf97173391b0430140117027edcaf1a37968c7",
+  "289976cbe82222a30a388b4af380244cb39360d0",
+  "4a93ca3250536c587c99c8ddf419b28356b13a5d",
+  "b480e1ea77d52f62bd86fbf960710b3f4d8cd155",
+  "745e4b36a1759177871288cae51fbae0b873b5e5",
+  "bfeb827d06c1a3583b5cc6d25241203a81f6af09",
+  "570e411c174e74e0df4ae15a3b66d7911b6b6a82",
+  "80cf2a6af4200ecfca1c18fc89de16148f1cd4bf",
+  "93ad19fbc85360043988fa9ea7932b7fdf1fa948",
+  "4aa6298b606941a282d735fa3143da293199d2ca",
+  "ce177672b00ddf46e4906157a7e997ca9338b8b9",
+  "5aec474c31a2f4b74703c6f786c0a8ff85c450da",
+  "58d20519b190308d144d4b0110527231179ea100",
+  "78b6d0b2a12de2e7c106e8b4a81a6b29cf5c47b7",
+  "918ee34e404ba5872d1ceae4d42dedb7f674c9f1",
+  "bae9c127f631f6fd321950c4612ca5c7d0eaea49",
+  "077f8329a7b6fa3b7c877a57b81eb6c18b5f87de",
+  "81f5810fbbab9b7203b9556f4ce3c741875407bc",
+  "e0c6abdbdecf04ffac65c440da77fb9d66bb474c",
+  "d6dccb5d71fbb6f5765f89633ba3a8e6809a720d",
+  "e364a32064235297e6bcf7b86aeb73679527222c",
+  "b2cb203f6b09a3bf734c705c999da706b7a7c031",
+  "a39398f68ae7e042f2ef5009e31b4e6a20fd5736",
+  "3366e9eb81880d172752d4397cb8e9e6de02b935",
+  "135112c7ba1762d65f39b1a61777f26ae4dfd8ad",
+  "60f791a926ed64830736d3d25ae0dbd89e60671d",
+  "70d6451f420cb33cbe0dfed5414b4fbfc312a3d0",
+  "6ab21bdffa91fa2460e7f8f8bb8f756abb29484e",
+  "4f2eda8077dc7a69bb2b4e0a1a086cf054adb3f9",
+  "5f994dc8cae24ca9d1ed629e517fcc652660ddde",
+  "1c71771c701aadfd72c5866170a9f5d71464bb88",
+  "b03c7ff961822183bab66b2e594415e585d3fd09",
+  "66143960c0325c70329a3869cc8052f0416b87aa",
+  "b3c2c9f53ab130f3eb76eaaab3afa481c5a405eb",
+  "c41a11c0e9b8b92b4faaf97749841170b760760a",
+  "e2751a898867ce6687e08a5cc7bdb562e999b841",
+  "156d217b0a911af97fa1b5a71dc909ccef7a8028",
+  "bc6dfc6bda2d929fec91042dce1831fd07999b39",
+  "16c844fd4d97f3c6eb38b0d6527c87d184efedc3",
+  "8d07fc18aa55c775760f721be4ace03de2693289",
+  "1e43c7084bdcb6b3102afaf301cce10faead2702",
+  "652107ea8161f607e3bdabc89199e9ff2fdfd015",
+  "9bd25f99bfc73af7e6d76f83d92f8270eab7be1d",
+  "1eaee16f6395c9602ad1dc17e69a6e235ec9ddd6",
+  "5132500b23d2da47129b3f4f68dd30947a29e502",
+  "d9dc41d3bc92e194c5a881ee9d741f898310ce9e",
+  "157bc9990bfe3df1d1100ea39e405121017fd6b5",
+  "b7339c1deeb617c894cc08c92ed8c2d4ab14b4b5",
+  "acf1ab10bb9b20534e5b5cb994ae7546728ae971",
+  "47d79963ac69111d8dc82a228d26e6a746a4d087",
+  "7c42d7ff616efc45a42b264b0da6c74e8141a9ed",
+  "d170bd486e4c0fe82601e322b0e9e0dde63ab299",
+  "ad655c25e052fa4eeed53421344aca6f239c4c9d",
+  "4eee87d960754f755fdec073a160af3e2e31672f",
+  "796a6e78d4c4b63926ee956f202d874a8c4542b0",
+  "1fad7fe0a7a90a8470a0688ad26bab6ceb8a85b7",
+  "51063caeb691f9a20e34feb721f14660a0df968e",
+  "ae1c89817a3a239e5344293138bdd80293983460",
+  "35ed258aede3df17ee20a6635364cb5fd2461049",
+  "21937ecd9d66567184b83eca3d3e09eb4e6fbd60",
+  "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
+  "1db9bd18681b96473f3c82b21edc9240b44dc329",
+  "c70218603f0af1be5d063056cbe629e042141a86",
+  "9f501c7188349c1c18be7a55224f407f18c8b0a4",
+  "04957e40d47ca89d38653e97f728883c0ad26e5d",
+  "6a0aaefce8a27a8727d896fa444ba27558b2d381",
+  "8899094797e82c5c185a0893896320ef77f60e64",
+  "f466157848d1a7772fb6d02cdac9a7a5e7ef982e",
+  "fb37561499573109fc2cebb6a7b08f44917267dd",
+  "90a16f34d109b63d95ab4da2d491cbe3a1c8b656",
+  "79cfb51a51fc093f66aac8e858afe2e14d4a1f20",
+  "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+  "8674494bd7a076286b905912d26d47f7501c4046",
+  "b61a3f8b80bbd44f24544dc915f52fd30bbdf485",
+  "43428880d75b3a14257c3ee9bda054e61eb869c0",
+  "77d30cf9a34fb6b50979c6a68863099da9a060ad",
+  "2a94c84383ee3de5e6211d43d16e7de387f68878",
+  "d997beefc0922d97202789d2ac307c55c2c52fba",
+  "97fb4e3d45bb098e27e0071448b6152217bd35a5",
+  "de5e7320729f5d3cbb6709eb6329ec41ace8c95d",
+  "0936352b78a52bc5d2b5e3f04233efc56664af51",
+  "2cd8e8f510c89c7c18268e8ad51c061e459ad321",
+  "7d0effebfa4bed19b6ba41f3af5b7e5b6890de87",
+  "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+  "0e6824e137847be0599bb0032e37042ed2ef5045",
+  "424561d8585ff8ebce7d5d07de8dbf7aae5e7270",
+  "0c908739fbff75f03469d13d4a1a07de3414ee19",
+  "bddc714813a5331505eaf308a10a8a6cafe273d4",
+  "995c5f5e62614fcb4d2796ad2faab969da51713e",
+  "7845f1d3e796b5704d4bd37a945e0cf3fb8bbf1f",
+  "ac3ee98020251797c2b401e1389461df88e52e62",
+  "6fc6803df5f9ae505cae5b2f178ade4062c768d0",
+  "4c48a4c2f8bbeb6038fa2f8bc7745e8b9a835818",
+  "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+  "8a756d4d25511d92a45d0f4545fa819de993851d",
+  "71b7178df5d2b112d07e45038cb5637208659ff7",
+  "22e477a9fdde86ab1f8f4dafdb4d88ea37e31fbd",
+  "d770060812fb646b3846a7d398a3066145b5e3c8",
+  "f8a38c8aa9d2f9f2db64fcc98f5b4770551d70f2",
+  "abd1c342495432171beb7ca8fd9551ef13cbd0ff",
+  "8d5f8d63a51dbb1554bcab132dd87ac911d9f6ec",
+  "53d12a37bc6ea511e9f59fe153df4bc8abf41cfc",
+  "843959ffdccf31c6694d135fad07425924f785b1",
+  "30c9bb327b7f2b9f1d1e5b69b9d0c97b410948d9",
+  "9c842b2926fd60b9e6ff80fee28c65e7c1ae5f1d",
+  "45949349948c58244017294b6db9d6d445b111ea",
+  "eff3e2a802a63b15ce57498611165eccca0ddbe3",
+  "2e9d221c206e9503ceb452302d68d10e293f2a10",
+  "d00444435757a21a47837040e3ea16a78ea73987",
+  "3dc3a0efe58eaf8564ca1965c0ffd23ec495b83f",
+  "319f22bd5abfd67ac15988aa5c7f705f018c3ccd",
+  "9b486c647916df9f8be0f8d4fc5c94c493bfaa80",
+  "c8b25fab5608c3e033d34b4483ec47e68ba109b7",
+  "99c13ed582611b7e19993fdcb45d37ddae72c852",
+  "a0269530e9fc45974233e6149d8c6ee856665b3c",
+  "083ca4bd4d5b231a1d7a0715ec55cc57a0f44b13",
+  "5366919840236059252c7f8f510dfb36df9e3206",
+  "c45c7b1da19f0a6644c0f09c231aadb6d1653eb7",
+  "976a609cf540d1ded373b872d34779f7164d840a",
+  "977424d679d4300a506d31374135413d5d9270b2",
+  "2f8718cbc567e941b778cc829b35426d25ecabd4",
+  "314218aa47999a8ee16599930bed226cbd1c8fd9",
+  "64eba0de822754df1bc1303f96163265dea9ac4f",
+  "875880dcce5e0112e65375eeb70b202742a970a0",
+  "df2b0e26d0599ce3e70df8a9da02e51594e0e992",
+  "61b56f29e4e5123f6d4b510cb85c00b63a6ee470",
+  "fe82735fe8ae2163a37aa2787eee0db8efc745b6",
+  "9405cc0d6169988371b2755e573cc28650d14dfe",
+  "cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+  "bbbbf43dede6962ab42fa79afaa7fc97b00bcb90",
+  "531afd8539dd14efbb32a8edddb2674de83beaed",
+  "8d62db434a5fec66c85153a8109509ff786dd29a",
+  "fbeaa499e10e98515f7e1c4ad89165e8c0677427",
+  "5d90f06bb70a0a3dced62413346235c02b1aa086",
+  "304a48f708d3afe59782efd9faa595f5a20c228c",
+  "b37d36d2da2d9b97d535afd6fa83e277ed00d271",
+  "4a082dfea7b8bcc048515071cb4e3d8099be0adf",
+  "162d958ff885f1462aeda91cd72582323fd6a1f4",
+  "d92bf274d0a28378c3638d18415be4756ffa1c52",
+  "cccc0a4817fd5f6d8758c66b4065a23897d49f1d"
+ ],
+ "references": [
+  {
+   "s2_id": "c57293882b2561e1ba03017902df9fc2f289dea2",
+   "arxiv_id": "2204.06125",
+   "doi": "10.48550/arXiv.2204.06125",
+   "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+   "year": 2022,
+   "citations": 9827
+  },
+  {
+   "s2_id": "f58acfeb022ba15282ec5fc047c98010311fa9da",
+   "arxiv_id": "2112.10752",
+   "doi": "10.1109/CVPR52688.2022.01042",
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "year": 2021,
+   "citations": 29874
+  },
+  {
+   "s2_id": "9c4753ef43d2928866dc5bf6cec53d03373ec2fa",
+   "arxiv_id": "2111.09886",
+   "doi": "10.1109/CVPR52688.2022.00943",
+   "title": "SimMIM: a Simple Framework for Masked Image Modeling",
+   "year": 2021,
+   "citations": 2032
+  },
+  {
+   "s2_id": "6351ebb4a3287f5f3e1273464b3b91e5df5a16d7",
+   "arxiv_id": "2111.06377",
+   "doi": "10.1109/CVPR52688.2022.01553",
+   "title": "Masked Autoencoders Are Scalable Vision Learners",
+   "year": 2021,
+   "citations": 14059
+  },
+  {
+   "s2_id": "f829a355de02c08567927154d3045a6eb5425c91",
+   "arxiv_id": "2109.04553",
+   "doi": "10.48550/arXiv.2109.04553",
+   "title": "Is Attention Better Than Matrix Decomposition?",
+   "year": 2021,
+   "citations": 197
+  },
+  {
+   "s2_id": "9933a5af7895354087baf6c96b64dc8a8973eaed",
+   "arxiv_id": "2107.14795",
+   "doi": "10.48550/arXiv.2107.14795",
+   "title": "Perceiver IO: A General Architecture for Structured Inputs & Outputs",
+   "year": 2021,
+   "citations": 1016
+  },
+  {
+   "s2_id": "a9c214e846188adb645021cd7b1964b8ea1fef6f",
+   "arxiv_id": "2107.14222",
+   "doi": "10.48550/arXiv.2107.14222",
+   "title": "Rethinking and Improving Relative Position Encoding for Vision Transformer",
+   "year": 2021,
+   "citations": 482
+  },
+  {
+   "s2_id": "761240b06248b9836ee564bdab61559c84b681ed",
+   "arxiv_id": "2107.06263",
+   "doi": "10.1109/CVPR52688.2022.01186",
+   "title": "CMT: Convolutional Neural Networks Meet Vision Transformers",
+   "year": 2021,
+   "citations": 1024
+  },
+  {
+   "s2_id": "a143725bccbef904b10348625f5b0dd1eafd7f32",
+   "arxiv_id": "2107.05790",
+   "doi": "10.48550/arXiv.2107.05790",
+   "title": "Visual Parser: Representing Part-whole Hierarchies with Transformers",
+   "year": 2021,
+   "citations": 30
+  },
+  {
+   "s2_id": "bd163f27b409a4d903632009d38df77cfd70a437",
+   "arxiv_id": "2107.04589",
+   "doi": "10.48550/arXiv.2107.04589",
+   "title": "ViTGAN: Training GANs with Vision Transformers",
+   "year": 2021,
+   "citations": 241
+  },
+  {
+   "s2_id": "66775d9f16b3f4ca43dba2b31c7c42ca6dcba72b",
+   "arxiv_id": "2107.02960",
+   "doi": "10.1109/ICCV48922.2021.00008",
+   "title": "GLiT: Neural Architecture Search for Global and Local Image Transformer",
+   "year": 2021,
+   "citations": 109
+  },
+  {
+   "s2_id": "babfcebd9141cf44e39d04067d22af6f4ef2f93d",
+   "arxiv_id": "2107.02133",
+   "doi": "10.48550/arXiv.2107.02133",
+   "title": "Test-Time Personalization with a Transformer for Human Pose Estimation",
+   "year": 2021,
+   "citations": 58
+  },
+  {
+   "s2_id": "c723187a2230749b1e706df2217e928c8271a660",
+   "arxiv_id": "2107.01378",
+   "doi": "10.52202/068431-0666",
+   "title": "Learning Efficient Vision Transformers via Fine-Grained Manifold Distillation",
+   "year": 2021,
+   "citations": 108
+  },
+  {
+   "s2_id": "800cfb3d23115cdcd4d114234b65bbdf2080f798",
+   "arxiv_id": "2107.00652",
+   "doi": "10.1109/CVPR52688.2022.01181",
+   "title": "CSWin Transformer: A General Vision Transformer Backbone with Cross-Shaped Windows",
+   "year": 2021,
+   "citations": 1506
+  },
+  {
+   "s2_id": "d645bd08fc19d52164695f9cd5ae863345459a06",
+   "arxiv_id": "2107.00651",
+   "doi": "10.1109/ICCV48922.2021.01205",
+   "title": "AutoFormer: Searching Transformers for Visual Recognition",
+   "year": 2021,
+   "citations": 380
+  },
+  {
+   "s2_id": "bb6eba6d1c7f09255a9649eb2ed55bbd4f048091",
+   "arxiv_id": "2106.15941",
+   "doi": "10.48550/arXiv.2106.15941",
+   "title": "Augmented Shortcuts for Vision Transformers",
+   "year": 2021,
+   "citations": 56
+  },
+  {
+   "s2_id": "7b664a306b7d2f68dd816ea1d6586cf3472d75c1",
+   "arxiv_id": "2106.14881",
+   "doi": "10.48550/arXiv.2106.14881",
+   "title": "Early Convolutions Help Transformers See Better",
+   "year": 2021,
+   "citations": 1005
+  },
+  {
+   "s2_id": "c295391129426d89ec58cebb049d1cd2e976deec",
+   "arxiv_id": "2106.14156",
+   "doi": "10.48550/arXiv.2106.14156",
+   "title": "Post-Training Quantization for Vision Transformer",
+   "year": 2021,
+   "citations": 554
+  },
+  {
+   "s2_id": "ae88babf38716142d630fb6ee4059e46d787cb4e",
+   "arxiv_id": "2106.13700",
+   "doi": "10.48550/arXiv.2106.13700",
+   "title": "Vision Transformer Architecture Search",
+   "year": 2021,
+   "citations": 58
+  },
+  {
+   "s2_id": "1fb10189c500e4902cd1b5afd406f57323d21be8",
+   "arxiv_id": "2106.13112",
+   "doi": "10.1109/TPAMI.2022.3206108",
+   "title": "VOLO: Vision Outlooker for Visual Recognition",
+   "year": 2021,
+   "citations": 438
+  },
+  {
+   "s2_id": "b70bb1855e217edffb5dfa0632e8216860821870",
+   "arxiv_id": "2106.09785",
+   "doi": "10.48550/arXiv.2106.09785",
+   "title": "Efficient Self-supervised Vision Transformers for Representation Learning",
+   "year": 2021,
+   "citations": 237
+  },
+  {
+   "s2_id": "7fff8018bf625447df837c2fda5c58a705fbc038",
+   "arxiv_id": "2106.09681",
+   "doi": "10.48550/arXiv.2106.09681",
+   "title": "XCiT: Cross-Covariance Image Transformers",
+   "year": 2021,
+   "citations": 721
+  },
+  {
+   "s2_id": "722ad6ac92286507437b31486f47987d6ece05c9",
+   "arxiv_id": "2106.08254",
+   "doi": "10.48550/arXiv.2106.08254",
+   "title": "BEiT: BERT Pre-Training of Image Transformers",
+   "year": 2021,
+   "citations": 4101
+  },
+  {
+   "s2_id": "ab70c5e1a338cb470ec39c22a4f10e0f19e61edd",
+   "arxiv_id": "2106.05786",
+   "doi": "10.1109/ICME52920.2022.9859720",
+   "title": "CAT: Cross Attention in Vision Transformer",
+   "year": 2021,
+   "citations": 363
+  },
+  {
+   "s2_id": "36b9d0f8610a82fd25854889d9327a04da4ff8fd",
+   "arxiv_id": "2106.05656",
+   "doi": "10.48550/arXiv.2106.05656",
+   "title": "MST: Masked Self-Supervised Transformer for Visual Representation",
+   "year": 2021,
+   "citations": 196
+  },
+  {
+   "s2_id": "2a805d0e1b067444a554c5169d189fa1f649f411",
+   "arxiv_id": "2106.04560",
+   "doi": "10.1109/CVPR52688.2022.01179",
+   "title": "Scaling Vision Transformers",
+   "year": 2021,
+   "citations": 1601
+  },
+  {
+   "s2_id": "90bd7648bf2e4dc8644e67c427e374a2bcabbe5e",
+   "arxiv_id": "2106.04550",
+   "doi": "10.1109/CVPR52688.2022.01420",
+   "title": "DETReg: Unsupervised Pretraining with Region Priors for Object Detection",
+   "year": 2021,
+   "citations": 144
+  },
+  {
+   "s2_id": "fbcbe5a222786f38a1c69c3487b4edf8ca469934",
+   "arxiv_id": "2106.04108",
+   "doi": "10.48550/arXiv.2106.04108",
+   "title": "Fully Transformer Networks for Semantic Image Segmentation",
+   "year": 2021,
+   "citations": 51
+  },
+  {
+   "s2_id": "8602fd5b0ac73bb422f238b265479f363c0ffe61",
+   "arxiv_id": "2106.03714",
+   "doi": "10.48550/arXiv.2106.03714",
+   "title": "Refiner: Refining Self-attention for Vision Transformers",
+   "year": 2021,
+   "citations": 70
+  },
+  {
+   "s2_id": "f43b98fcc2d56c60fc71bce96374c1e6b8e12c66",
+   "arxiv_id": "2106.03650",
+   "doi": "10.48550/arXiv.2106.03650",
+   "title": "Shuffle Transformer: Rethinking Spatial Shuffle for Vision Transformer",
+   "year": 2021,
+   "citations": 219
+  },
+  {
+   "s2_id": "2835951fabf12804e17d5a525b2be2bee70e7910",
+   "arxiv_id": "2106.03106",
+   "doi": "10.1109/CVPR52688.2022.01716",
+   "title": "Uformer: A General U-Shaped Transformer for Image Restoration",
+   "year": 2021,
+   "citations": 2537
+  },
+  {
+   "s2_id": "14179738f12926441901a6c04500dba124b7da67",
+   "arxiv_id": "2106.03146",
+   "doi": "10.48550/arXiv.2106.03146",
+   "title": "Oriented Object Detection with Transformer",
+   "year": 2021,
+   "citations": 73
+  },
+  {
+   "s2_id": "9b5efe76b5747f0615c00052899b4eb93a0c4af5",
+   "arxiv_id": "2106.02852",
+   "doi": "10.1109/CVPR52688.2022.01185",
+   "title": "Patch Slimming for Efficient Vision Transformers",
+   "year": 2021,
+   "citations": 229
+  },
+  {
+   "s2_id": "2e8149dafb864ec3675087c99bf5572fcf4eb170",
+   "arxiv_id": "2106.02689",
+   "doi": "10.48550/arXiv.2106.02689",
+   "title": "RegionViT: Regional-to-Local Attention for Vision Transformers",
+   "year": 2021,
+   "citations": 267
+  },
+  {
+   "s2_id": "3d4b1c580c4df032549a84ee1a5114a09863ce18",
+   "arxiv_id": "2106.02351",
+   "doi": "10.48550/arXiv.2106.02351",
+   "title": "SOLQ: Segmenting Objects by Learning Queries",
+   "year": 2021,
+   "citations": 146
+  },
+  {
+   "s2_id": "ab0ef8e705fa88f079a055842ba20b4f413a69db",
+   "arxiv_id": "2106.02638",
+   "doi": "10.48550/arXiv.2106.02638",
+   "title": "Associating Objects with Transformers for Video Object Segmentation",
+   "year": 2021,
+   "citations": 420
+  },
+  {
+   "s2_id": "9d1934ea1bd69d928d17e05d44495d42edf8601d",
+   "arxiv_id": "2106.00666",
+   "doi": "10.48550/arXiv.2106.00666",
+   "title": "You Only Look at One Sequence: Rethinking Transformer in Vision through Object Detection",
+   "year": 2021,
+   "citations": 447
+  },
+  {
+   "s2_id": "f7c9e28a820cb3166ab3a25e3475695feb36b0e6",
+   "arxiv_id": "2105.15168",
+   "doi": "10.1109/CVPR52688.2022.01175",
+   "title": "MSG-Transformer: Exchanging Local Spatial Information by Manipulating Messenger Tokens",
+   "year": 2021,
+   "citations": 91
+  },
+  {
+   "s2_id": "e3d7778a47c6cab4ea1ef3ee9d19ec1510c15c60",
+   "arxiv_id": "2105.15203",
+   "doi": "10.48550/arXiv.2105.15203",
+   "title": "SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers",
+   "year": 2021,
+   "citations": 10543
+  },
+  {
+   "s2_id": "a0964686d80e173529efca6377f47e6a1b2fe69a",
+   "arxiv_id": "2105.14217",
+   "doi": "10.48550/arXiv.2105.14217",
+   "title": "Less is More: Pay Less Attention in Vision Transformers",
+   "year": 2021,
+   "citations": 115
+  },
+  {
+   "s2_id": "fb987ebe5ff5276fbbe6a5c5b16b6bfd759afa37",
+   "arxiv_id": "2106.00515",
+   "doi": "10.48550/arXiv.2106.00515",
+   "title": "KVT: k-NN Attention for Boosting Vision Transformers",
+   "year": 2021,
+   "citations": 166
+  },
+  {
+   "s2_id": "f80775a79d42a1ddfc0df808ea760c57af4949d0",
+   "arxiv_id": "2105.12723",
+   "doi": "10.1609/aaai.v36i3.20252",
+   "title": "Nested Hierarchical Transformer: Towards Accurate, Data-Efficient and Interpretable Visual Understanding",
+   "year": 2021,
+   "citations": 236
+  },
+  {
+   "s2_id": "1197ae4a62f0e0e4e3f3fb70396b5ff06ef371aa",
+   "arxiv_id": "2105.13290",
+   "doi": "10.48550/arXiv.2105.13290",
+   "title": "CogView: Mastering Text-to-Image Generation via Transformers",
+   "year": 2021,
+   "citations": 1058
+  },
+  {
+   "s2_id": "cad93be77164f1e9c3149098f81524af01cecb3b",
+   "arxiv_id": null,
+   "doi": "10.1007/s11263-021-01465-9",
+   "title": "OCNet: Object Context for Semantic Segmentation",
+   "year": 2021,
+   "citations": 267
+  },
+  {
+   "s2_id": "ef3804a82a642b2b6f7297d672c158a876358de4",
+   "arxiv_id": "2105.07926",
+   "doi": "10.1109/CVPR52688.2022.01173",
+   "title": "Towards Robust Vision Transformer",
+   "year": 2021,
+   "citations": 267
+  },
+  {
+   "s2_id": "ea7cfe7f2340584cbe653da6077ee7c213e49b92",
+   "arxiv_id": "2105.05537",
+   "doi": "10.48550/arXiv.2105.05537",
+   "title": "Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation",
+   "year": 2021,
+   "citations": 6272
+  },
+  {
+   "s2_id": "68f080e0ac836ea230cb5316fbed273c70422d75",
+   "arxiv_id": "2105.05633",
+   "doi": "10.1109/ICCV48922.2021.00717",
+   "title": "Segmenter: Transformer for Semantic Segmentation",
+   "year": 2021,
+   "citations": 2148
+  },
+  {
+   "s2_id": "039d4956224e7fe280fe61bcbb816fbd96d5745e",
+   "arxiv_id": "2105.05003",
+   "doi": "10.1109/ICCV48922.2021.00375",
+   "title": "CondLaneNet: a Top-to-down Lane Detection Framework Based on Conditional Convolution",
+   "year": 2021,
+   "citations": 364
+  },
+  {
+   "s2_id": "db33c408174eef1e40661e8279afbbbf6db2352c",
+   "arxiv_id": "2105.04553",
+   "doi": "10.48550/arXiv.2105.04553",
+   "title": "Self-Supervised Learning with Swin Transformers",
+   "year": 2021,
+   "citations": 226
+  },
+  {
+   "s2_id": "f56fa871dade366fd20551e25dd9c9492ab803bc",
+   "arxiv_id": "2105.03817",
+   "doi": "10.48550/arXiv.2105.03817",
+   "title": "TrTr: Visual Tracking with Transformer",
+   "year": 2021,
+   "citations": 109
+  },
+  {
+   "s2_id": "48a6aadf7fd6a1de64a6971ae3eeb24aae007bb5",
+   "arxiv_id": "2105.03404",
+   "doi": "10.1109/TPAMI.2022.3206148",
+   "title": "ResMLP: Feedforward Networks for Image Classification With Data-Efficient Training",
+   "year": 2021,
+   "citations": 974
+  },
+  {
+   "s2_id": "a1d19b72a8a4a9e2db4a913265415be374e8bb9e",
+   "arxiv_id": "2105.02723",
+   "doi": "10.48550/arXiv.2105.02723",
+   "title": "Do You Even Need Attention? A Stack of Feed-Forward Layers Does Surprisingly Well on ImageNet",
+   "year": 2021,
+   "citations": 125
+  },
+  {
+   "s2_id": "fc92009ab34045f9e6d490684c7761f768e88c54",
+   "arxiv_id": "2105.02358",
+   "doi": "10.1109/TPAMI.2022.3211006",
+   "title": "Beyond Self-Attention: External Attention Using Two Linear Layers for Visual Tasks",
+   "year": 2021,
+   "citations": 748
+  },
+  {
+   "s2_id": "67571d29190faea9fbd104acd16274f8c4edf254",
+   "arxiv_id": "2105.01601",
+   "doi": "10.48550/arXiv.2105.01601",
+   "title": "MLP-Mixer: An all-MLP Architecture for Vision",
+   "year": 2021,
+   "citations": 4048
+  },
+  {
+   "s2_id": "b7fefc4b44faaefead638c61911c6c09fb3a8021",
+   "arxiv_id": "2105.00637",
+   "doi": "10.48550/arXiv.2105.00637",
+   "title": "ISTR: End-to-End Instance Segmentation with Transformers",
+   "year": 2021,
+   "citations": 117
+  },
+  {
+   "s2_id": "6709d5583f658f589ae6a2184805933aceb18849",
+   "arxiv_id": "2104.13840",
+   "doi": null,
+   "title": "Twins: Revisiting the Design of Spatial Attention in Vision Transformers",
+   "year": 2021,
+   "citations": 1434
+  },
+  {
+   "s2_id": "8d3ddc27dce9c6c0fe110e4f9cb45d3b59feb04b",
+   "arxiv_id": "2104.12533",
+   "doi": "10.1109/ICCV48922.2021.00063",
+   "title": "Visformer: The Vision-friendly Transformer",
+   "year": 2021,
+   "citations": 341
+  },
+  {
+   "s2_id": "82debd146c2351ec37ef2f6b51ca7fb04244d527",
+   "arxiv_id": "2104.11712",
+   "doi": "10.1109/CVPRW53098.2021.00378",
+   "title": "Skeletor: Skeletal Transformers for Robust Body-Pose Estimation",
+   "year": 2021,
+   "citations": 51
+  },
+  {
+   "s2_id": "18863dbfa32eaa1ccdb56ff180e6ab079a7f1ec6",
+   "arxiv_id": "2104.11227",
+   "doi": "10.1109/ICCV48922.2021.00675",
+   "title": "Multiscale Vision Transformers",
+   "year": 2021,
+   "citations": 1815
+  },
+  {
+   "s2_id": "93efaf8c27940aaef145d8bcbca957be634d26e5",
+   "arxiv_id": "2104.08500",
+   "doi": null,
+   "title": "Vision Transformer Pruning",
+   "year": 2021,
+   "citations": 128
+  },
+  {
+   "s2_id": "37324374e194bb4d07e1d0a5d81e778020afa776",
+   "arxiv_id": "2104.05707",
+   "doi": "10.1109/IROS55552.2023.10342025",
+   "title": "LocalViT: Analyzing Locality in Vision Transformers",
+   "year": 2021,
+   "citations": 471
+  },
+  {
+   "s2_id": "bbe78443eb2d97511d84cf90dbcc917b8e666f81",
+   "arxiv_id": "2104.03516",
+   "doi": "10.1109/ICCV48922.2021.01112",
+   "title": "TokenPose: Learning Keypoint Tokens for Human Pose Estimation",
+   "year": 2021,
+   "citations": 436
+  },
+  {
+   "s2_id": "16f5ad832b5804a24ca6ea423641082709ae160f",
+   "arxiv_id": "2104.01745",
+   "doi": "10.1109/TITS.2024.3386914",
+   "title": "A Video Is Worth Three Views: Trigeminal Transformers for Video-Based Person Re-Identification",
+   "year": 2021,
+   "citations": 72
+  },
+  {
+   "s2_id": "739ceacfafb1c4eaa17509351b647c773270b3ae",
+   "arxiv_id": "2104.02057",
+   "doi": "10.1109/ICCV48922.2021.00950",
+   "title": "An Empirical Study of Training Self-Supervised Vision Transformers",
+   "year": 2021,
+   "citations": 2644
+  },
+  {
+   "s2_id": "37b66aefc502b205da52a0a811fd9a3bafb399f3",
+   "arxiv_id": "2104.01318",
+   "doi": "10.48550/arXiv.2104.01318",
+   "title": "Efficient DETR: Improving End-to-End Object Detector with Dense Prior",
+   "year": 2021,
+   "citations": 384
+  },
+  {
+   "s2_id": "98e43a3d161e78d15fbdac9e5fb2fe944ea521c6",
+   "arxiv_id": "2104.01136",
+   "doi": "10.1109/ICCV48922.2021.01204",
+   "title": "LeViT: a Vision Transformer in ConvNet’s Clothing for Faster Inference",
+   "year": 2021,
+   "citations": 1122
+  },
+  {
+   "s2_id": "43e51c1bfd69df518e2907f7a955e485985ba423",
+   "arxiv_id": "2104.02610",
+   "doi": "10.1109/ICCV48922.2021.00774",
+   "title": "On the Robustness of Vision Transformers to Adversarial Examples",
+   "year": 2021,
+   "citations": 296
+  },
+  {
+   "s2_id": "b364cdb02d18b9d9a3c097f5ea446f7e9ab10325",
+   "arxiv_id": "2103.17239",
+   "doi": "10.1109/ICCV48922.2021.00010",
+   "title": "Going deeper with Image Transformers",
+   "year": 2021,
+   "citations": 1511
+  },
+  {
+   "s2_id": "0216e5538eeb93c3adea7a6e01bd87709b277b0a",
+   "arxiv_id": "2103.16469",
+   "doi": "10.48550/arXiv.2103.16469",
+   "title": "Spatiotemporal Transformer for Video-based Person Re-identification",
+   "year": 2021,
+   "citations": 41
+  },
+  {
+   "s2_id": "40f4d7fe800810288a80f84cdb357a8f4c28e880",
+   "arxiv_id": "2103.16302",
+   "doi": "10.1109/ICCV48922.2021.01172",
+   "title": "Rethinking Spatial Dimensions of Vision Transformers",
+   "year": 2021,
+   "citations": 811
+  },
+  {
+   "s2_id": "7c3ce1b3ad598a282546e03e2dc8b52c338caed6",
+   "arxiv_id": "2103.15436",
+   "doi": "10.48550/arXiv.2103.15436",
+   "title": "Transformer Tracking",
+   "year": 2021,
+   "citations": 1473
+  },
+  {
+   "s2_id": "e775e649d815a02373eac840cf5e33a04ff85c95",
+   "arxiv_id": "2103.15808",
+   "doi": "10.1109/ICCV48922.2021.00009",
+   "title": "CvT: Introducing Convolutions to Vision Transformers",
+   "year": 2021,
+   "citations": 2635
+  },
+  {
+   "s2_id": "c2d3d668228cfce0004b56f5d8e59578a91a7063",
+   "arxiv_id": "2103.15320",
+   "doi": "10.48550/arXiv.2103.15320",
+   "title": "TFPose: Direct Human Pose Estimation with Transformers",
+   "year": 2021,
+   "citations": 113
+  },
+  {
+   "s2_id": "0eff37167876356da2163b2e396df2719adf7de9",
+   "arxiv_id": "2103.14899",
+   "doi": "10.1109/ICCV48922.2021.00041",
+   "title": "CrossViT: Cross-Attention Multi-Scale Vision Transformer for Image Classification",
+   "year": 2021,
+   "citations": 2416
+  },
+  {
+   "s2_id": "421fba3813d04684b42dd667e16ed22a64f50752",
+   "arxiv_id": "2103.12424",
+   "doi": "10.1109/ICCV48922.2021.01206",
+   "title": "BossNAS: Exploring Hybrid CNN-transformers with Block-wisely Self-supervised Neural Architecture Search",
+   "year": 2021,
+   "citations": 130
+  },
+  {
+   "s2_id": "96da196d6f8c947db03d13759f030642f8234abf",
+   "arxiv_id": "2103.11886",
+   "doi": "10.48550/arXiv.2103.11886",
+   "title": "DeepViT: Towards Deeper Vision Transformer",
+   "year": 2021,
+   "citations": 663
+  },
+  {
+   "s2_id": "2984ab83ade26639c3a82d29628d0d9e4abbebb0",
+   "arxiv_id": "2103.11816",
+   "doi": "10.1109/ICCV48922.2021.00062",
+   "title": "Incorporating Convolution Designs into Visual Transformers",
+   "year": 2021,
+   "citations": 629
+  },
+  {
+   "s2_id": "75284d5e4dfe1cd8a9ce69085210319e14fcfa3d",
+   "arxiv_id": "2103.11681",
+   "doi": "10.1109/CVPR46437.2021.00162",
+   "title": "Transformer Meets Tracker: Exploiting Temporal Context for Robust Visual Tracking",
+   "year": 2021,
+   "citations": 791
+  },
+  {
+   "s2_id": "81fcd9309e1168fe0664d8df4213771e4ebfa343",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2103.10619",
+   "title": "Scalable Visual Transformers with Hierarchical Pooling",
+   "year": 2021,
+   "citations": 29
+  },
+  {
+   "s2_id": "b3bf9fe13195e9aa70e1dac04e01fcff7008e812",
+   "arxiv_id": "2103.03206",
+   "doi": "10.48550/arXiv.2103.03206",
+   "title": "Perceiver: General Perception with Iterative Attention",
+   "year": 2021,
+   "citations": 1852
+  },
+  {
+   "s2_id": "0ae67202f0584afccefa770865d14a46655d2975",
+   "arxiv_id": "2103.00112",
+   "doi": "10.48550/arXiv.2103.00112",
+   "title": "Transformer in Transformer",
+   "year": 2021,
+   "citations": 2381
+  },
+  {
+   "s2_id": "6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4",
+   "arxiv_id": "2103.00020",
+   "doi": "10.48550/arXiv.2103.00020",
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "year": 2021,
+   "citations": 62177
+  },
+  {
+   "s2_id": "795a9f6d81a4b9c636c5711dead7786109ada440",
+   "arxiv_id": "2102.12092",
+   "doi": "10.48550/arXiv.2102.12092",
+   "title": "Zero-Shot Text-to-Image Generation",
+   "year": 2021,
+   "citations": 7002
+  },
+  {
+   "s2_id": "8fb1c04dab87ca6c116495e4d03c46c9547e4ec3",
+   "arxiv_id": "2102.12122",
+   "doi": "10.1109/ICCV48922.2021.00061",
+   "title": "Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions",
+   "year": 2021,
+   "citations": 5495
+  },
+  {
+   "s2_id": "63812f583caac3ac32bbfb64f66ba69e57c1e90a",
+   "arxiv_id": "2102.10882",
+   "doi": null,
+   "title": "Conditional Positional Encodings for Vision Transformers",
+   "year": 2021,
+   "citations": 905
+  },
+  {
+   "s2_id": "a87bb9e70d1127b6a9c0e721e48c0b58c997c70e",
+   "arxiv_id": "2102.10772",
+   "doi": "10.1109/ICCV48922.2021.00147",
+   "title": "UniT: Multimodal Multitask Learning with a Unified Transformer",
+   "year": 2021,
+   "citations": 387
+  },
+  {
+   "s2_id": "367f7f64ded5d18528c1013db9dfa01b075db484",
+   "arxiv_id": "2102.10662",
+   "doi": "10.48550/arXiv.2102.10662",
+   "title": "Medical Transformer: Gated Axial-Attention for Medical Image Segmentation",
+   "year": 2021,
+   "citations": 1550
+  },
+  {
+   "s2_id": "b4ce7f92a8b987b5e76d580bf5076e2495f06883",
+   "arxiv_id": "2102.04378",
+   "doi": "10.1109/ICCV48922.2021.01474",
+   "title": "TransReID: Transformer-based Object Re-Identification",
+   "year": 2021,
+   "citations": 1427
+  },
+  {
+   "s2_id": "dbe077f8521ecbe0a1477d6148c726d4f053d9c9",
+   "arxiv_id": "2101.11986",
+   "doi": "10.1109/ICCV48922.2021.00060",
+   "title": "Tokens-to-Token ViT: Training Vision Transformers from Scratch on ImageNet",
+   "year": 2021,
+   "citations": 2688
+  },
+  {
+   "s2_id": "16f2d2f2b8103ed0c4a4e6f339a21247e58c5e78",
+   "arxiv_id": "2101.11605",
+   "doi": "10.1109/CVPR46437.2021.01625",
+   "title": "Bottleneck Transformers for Visual Recognition",
+   "year": 2021,
+   "citations": 1256
+  },
+  {
+   "s2_id": "69621df0df837d345d764525696899e0570194b6",
+   "arxiv_id": "2101.07448",
+   "doi": "10.1109/ICCV48922.2021.00360",
+   "title": "Fast Convergence of DETR with Spatially Modulated Co-Attention",
+   "year": 2021,
+   "citations": 427
+  },
+  {
+   "s2_id": "d29430adccb805ab57b349afa8553954347b3197",
+   "arxiv_id": "2012.15840",
+   "doi": "10.1109/CVPR46437.2021.00681",
+   "title": "Rethinking Semantic Segmentation from a Sequence-to-Sequence Perspective with Transformers",
+   "year": 2020,
+   "citations": 3961
+  },
+  {
+   "s2_id": "1020da59ab3db2b3051fb558559d7fdcd2c7e57b",
+   "arxiv_id": "2012.15460",
+   "doi": "10.48550/arXiv.2012.15460",
+   "title": "TransTrack: Multiple-Object Tracking with Transformer",
+   "year": 2020,
+   "citations": 866
+  },
+  {
+   "s2_id": "6c9710487ffe7161bf5a7b4e436ee6a76fc114cf",
+   "arxiv_id": "2012.14214",
+   "doi": "10.1109/ICCV48922.2021.01159",
+   "title": "TransPose: Keypoint Localization via Transformer",
+   "year": 2020,
+   "citations": 410
+  },
+  {
+   "s2_id": "ad7ddcc14984caae308c397f1a589aae75d4ab71",
+   "arxiv_id": "2012.12877",
+   "doi": "10.48550/arXiv.2012.12877",
+   "title": "Training data-efficient image transformers & distillation through attention",
+   "year": 2020,
+   "citations": 10507
+  },
+  {
+   "s2_id": "e374193760d53abd55be0846665dde9e028cc42b",
+   "arxiv_id": "2012.11409",
+   "doi": "10.1109/CVPR46437.2021.00738",
+   "title": "3D Object Detection with Pointformer",
+   "year": 2020,
+   "citations": 481
+  },
+  {
+   "s2_id": "88a157eec5bfd29610800c961d1f1d6d169f00a1",
+   "arxiv_id": "2012.09760",
+   "doi": "10.1109/CVPR46437.2021.00199",
+   "title": "End-to-End Human Pose and Mesh Reconstruction with Transformers",
+   "year": 2020,
+   "citations": 834
+  },
+  {
+   "s2_id": "ff50b46b4e1cc0fd9beb832fc3468785b635a824",
+   "arxiv_id": "2012.09688",
+   "doi": "10.1007/s41095-021-0229-5",
+   "title": "PCT: Point cloud transformer",
+   "year": 2020,
+   "citations": 2386
+  },
+  {
+   "s2_id": "30e77fb57578bf6c7fd8f44d63a9467e6f7804dd",
+   "arxiv_id": "2012.09793",
+   "doi": "10.1109/3DV53792.2021.00021",
+   "title": "SceneFormer: Indoor Scene Generation with Transformers",
+   "year": 2020,
+   "citations": 250
+  },
+  {
+   "s2_id": "0acd7ff5817d29839b40197f7a4b600b7fba24e4",
+   "arxiv_id": "2012.09838",
+   "doi": "10.1109/CVPR46437.2021.00084",
+   "title": "Transformer Interpretability Beyond Attention Visualization",
+   "year": 2020,
+   "citations": 1316
+  },
+  {
+   "s2_id": "75400de0e514abd0e98663513d348562772db36d",
+   "arxiv_id": "2012.09841",
+   "doi": "10.1109/CVPR46437.2021.01268",
+   "title": "Taming Transformers for High-Resolution Image Synthesis",
+   "year": 2020,
+   "citations": 4972
+  },
+  {
+   "s2_id": "d2e54b3a596a1dce0def9d035dfe1fb7c0c6142a",
+   "arxiv_id": "2012.09958",
+   "doi": "10.48550/arXiv.2012.09958",
+   "title": "Toward Transformer-Based Object Detection",
+   "year": 2020,
+   "citations": 265
+  },
+  {
+   "s2_id": "f76bf23f0c7211a398ada1a789b907137aaf565f",
+   "arxiv_id": "2012.06785",
+   "doi": "10.48550/arXiv.2012.06785",
+   "title": "DETR for Pedestrian Detection",
+   "year": 2020,
+   "citations": 12
+  },
+  {
+   "s2_id": "787119e3c3f819244c82b7d97779473773e60696",
+   "arxiv_id": "2012.00759",
+   "doi": "10.1109/CVPR46437.2021.00542",
+   "title": "MaX-DeepLab: End-to-End Panoptic Segmentation with Mask Transformers",
+   "year": 2020,
+   "citations": 633
+  },
+  {
+   "s2_id": "6f6f73e69ee0d9d5d7d088bb882db1851d98175a",
+   "arxiv_id": "2012.00364",
+   "doi": "10.1109/CVPR46437.2021.01212",
+   "title": "Pre-Trained Image Processing Transformer",
+   "year": 2020,
+   "citations": 2415
+  },
+  {
+   "s2_id": "2ac7999cce9f415ee87643f56631b55ed26aa10e",
+   "arxiv_id": "2011.14503",
+   "doi": "10.1109/CVPR46437.2021.00863",
+   "title": "End-to-End Video Instance Segmentation with Transformers",
+   "year": 2020,
+   "citations": 841
+  },
+  {
+   "s2_id": "ddf7dfd1d9096f4a58f33b575bd1b4630309e7b2",
+   "arxiv_id": "2011.13628",
+   "doi": "10.48550/arXiv.2011.13628",
+   "title": "Temporal-Channel Transformer for 3D Lidar-Based Video Object Detection in Autonomous Driving",
+   "year": 2020,
+   "citations": 176
+  },
+  {
+   "s2_id": "234763381de73a18f49430b0238310a6853d184e",
+   "arxiv_id": "2011.10881",
+   "doi": "10.1109/ICCV48922.2021.00359",
+   "title": "Rethinking Transformer-based Set Prediction for Object Detection",
+   "year": 2020,
+   "citations": 396
+  },
+  {
+   "s2_id": "84c8f8e4102ae867f0b7f64092f82a2188b49a00",
+   "arxiv_id": "2011.10185",
+   "doi": "10.48550/arXiv.2011.10185",
+   "title": "ConvTransformer: A Convolutional Transformer Network for Video Frame Synthesis",
+   "year": 2020,
+   "citations": 95
+  },
+  {
+   "s2_id": "a5661066faa0f28a61f238e860fb14a9057acf6b",
+   "arxiv_id": "2011.10084",
+   "doi": "10.48550/arXiv.2011.10084",
+   "title": "Classification by Attention: Scene Graph Classification with Prior Knowledge",
+   "year": 2020,
+   "citations": 63
+  },
+  {
+   "s2_id": "42aa775a29ff4b3a1cec178301708b8c54266ae7",
+   "arxiv_id": "2011.09763",
+   "doi": "10.1109/BIBM49941.2020.9313305",
+   "title": "Attention-Based Transformers for Instance Segmentation of Cells in Microstructures",
+   "year": 2020,
+   "citations": 116
+  },
+  {
+   "s2_id": "2e1db8cb373f4d4a51d44308b7a457886d855fbb",
+   "arxiv_id": "2011.09315",
+   "doi": "10.48550/arXiv.2011.09315",
+   "title": "End-to-End Object Detection with Adaptive Clustering Transformer",
+   "year": 2020,
+   "citations": 227
+  },
+  {
+   "s2_id": "c13a8f9edb933e60c7a989244aee56283a54ce37",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPR46437.2021.00165",
+   "title": "UP-DETR: Unsupervised Pre-training for Object Detection with Transformers",
+   "year": 2020,
+   "citations": 590
+  },
+  {
+   "s2_id": "566f12bc938fab439ca3a1f6162f54be02abddf2",
+   "arxiv_id": "2011.04233",
+   "doi": "10.1109/WACV48630.2021.00374",
+   "title": "End-to-end Lane Shape Prediction with Transformers",
+   "year": 2020,
+   "citations": 379
+  },
+  {
+   "s2_id": "e1d082562981a9f51649c60663aa484ee623dbb0",
+   "arxiv_id": "2011.00931",
+   "doi": "10.1109/ACCESS.2021.3116304",
+   "title": "Point Transformer",
+   "year": 2020,
+   "citations": 3498
+  },
+  {
+   "s2_id": "09155c81f5ed73136c02d59c3f0c79c83c1d86b2",
+   "arxiv_id": "2011.00993",
+   "doi": "10.1109/ICRA48506.2021.9560977",
+   "title": "CABiNet: Efficient Context Aggregation Network for Low-Latency Semantic Segmentation",
+   "year": 2020,
+   "citations": 83
+  },
+  {
+   "s2_id": "35248e4b63c96067ccf1bc3f3fa0f2e27a0e6cee",
+   "arxiv_id": "2010.15831",
+   "doi": "10.48550/arXiv.2010.15831",
+   "title": "RelationNet++: Bridging Visual Representations for Object Detection via Transformer Decoder",
+   "year": 2020,
+   "citations": 76
+  },
+  {
+   "s2_id": "6a3839aba1285f31b9178739470b0dab86b438fe",
+   "arxiv_id": "2010.14819",
+   "doi": "10.48550/arXiv.2010.14819",
+   "title": "Model Rubik's Cube: Twisting Resolution, Depth and Width for TinyNets",
+   "year": 2020,
+   "citations": 118
+  },
+  {
+   "s2_id": "268d347e8a55b5eb82fb5e7d2f800e33c75ab18a",
+   "arxiv_id": "2010.11929",
+   "doi": "10.48550/arXiv.2010.11929",
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "year": 2020,
+   "citations": 76462
+  },
+  {
+   "s2_id": "9169f9afdd42aaa60e34f57ff89c882a50e71229",
+   "arxiv_id": "2010.07109",
+   "doi": "10.1007/978-3-030-60450-9_29",
+   "title": "An Investigation on Different Underlying Quantization Schemes for Pre-trained Language Models",
+   "year": 2020,
+   "citations": 14
+  },
+  {
+   "s2_id": "8e9554c48785af61f81df2d86178a653dcd1d3fc",
+   "arxiv_id": null,
+   "doi": "10.1145/3394171.3413775",
+   "title": "HOT-Net: Non-Autoregressive Transformer for 3D Hand-Object Pose Estimation",
+   "year": 2020,
+   "citations": 70
+  },
+  {
+   "s2_id": "907a5239ea4b8d0bed424d18aa229eafdfaf1bd2",
+   "arxiv_id": "2010.05223",
+   "doi": "10.48550/arXiv.2010.05223",
+   "title": "End to End Binarized Neural Networks for Text Classification",
+   "year": 2020,
+   "citations": 33
+  },
+  {
+   "s2_id": "39ca8f8ff28cc640e3b41a6bd7814ab85c586504",
+   "arxiv_id": "2010.04159",
+   "doi": "10.48550/arXiv.2010.04159",
+   "title": "Deformable DETR: Deformable Transformers for End-to-End Object Detection",
+   "year": 2020,
+   "citations": 9193
+  },
+  {
+   "s2_id": "c5b52203898aae655954a79807d00a9cb5145bee",
+   "arxiv_id": null,
+   "doi": "10.1109/ICIP40778.2020.9191174",
+   "title": "Learning Enhanced Resolution-Wise Features For Human Pose Estimation",
+   "year": 2020,
+   "citations": 2
+  },
+  {
+   "s2_id": "b0349a32497cf2586d784b639999c38d6a167c9d",
+   "arxiv_id": "2009.08695",
+   "doi": "10.48550/arXiv.2009.08695",
+   "title": "Searching for Low-Bit Weights in Quantized Neural Networks",
+   "year": 2020,
+   "citations": 104
+  },
+  {
+   "s2_id": "5de27db489b13d9b7e3b39a5bfc9519e0a7993b2",
+   "arxiv_id": "2009.00743",
+   "doi": "10.1109/ICRA48506.2021.9560885",
+   "title": "Bidirectional Attention Network for Monocular Depth Estimation",
+   "year": 2020,
+   "citations": 93
+  },
+  {
+   "s2_id": "d6c7a5882aa3a076261b95c212fd219aace24a1f",
+   "arxiv_id": "2008.04693",
+   "doi": "10.48550/arXiv.2008.04693",
+   "title": "PROFIT: A Novel Training Method for sub-4-bit MobileNet Models",
+   "year": 2020,
+   "citations": 95
+  },
+  {
+   "s2_id": "2a218786f4615b82389f78472e7ff22e6ce57490",
+   "arxiv_id": "2008.02496",
+   "doi": "10.48550/arXiv.2008.02496",
+   "title": "ConvBERT: Improving BERT with Span-based Dynamic Convolution",
+   "year": 2020,
+   "citations": 227
+  },
+  {
+   "s2_id": "8d39bd11f54f7889eca269899e52323f2702c8fa",
+   "arxiv_id": null,
+   "doi": "10.1109/WACV48630.2021.00331",
+   "title": "Temporal Context Aggregation for Video Retrieval with Contrastive Learning",
+   "year": 2020,
+   "citations": 74
+  },
+  {
+   "s2_id": "044e13d7dd4e0655eb76f0bd00b2c1bdb44e2be3",
+   "arxiv_id": "2007.14062",
+   "doi": "10.48550/arXiv.2007.14062",
+   "title": "Big Bird: Transformers for Longer Sequences",
+   "year": 2020,
+   "citations": 3361
+  },
+  {
+   "s2_id": "6871f6c5437a747fae75a19962f418d234ce2dc1",
+   "arxiv_id": "2007.10639",
+   "doi": "10.48550/arXiv.2007.10639",
+   "title": "Multi-modal Transformer for Video Retrieval",
+   "year": 2020,
+   "citations": 777
+  },
+  {
+   "s2_id": "f7f89feee68b6856c0a980a5888b42d18231be07",
+   "arxiv_id": "2007.10247",
+   "doi": "10.48550/arXiv.2007.10247",
+   "title": "Learning Joint Spatial-Temporal Transformations for Video Inpainting",
+   "year": 2020,
+   "citations": 377
+  },
+  {
+   "s2_id": "672aef6f84f240005a09cf4f31ab6880584c1491",
+   "arxiv_id": "2007.09451",
+   "doi": "10.48550/arXiv.2007.09451",
+   "title": "Feature Pyramid Transformer",
+   "year": 2020,
+   "citations": 320
+  },
+  {
+   "s2_id": "bc022dbb37b1bbf3905a7404d19c03ccbf6b81a8",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Generative Pretraining From Pixels",
+   "year": 2020,
+   "citations": 1908
+  },
+  {
+   "s2_id": "93a23cb12c011a1f414c53f151714a47fa85b6a7",
+   "arxiv_id": null,
+   "doi": "10.1038/s41598-020-67529-x",
+   "title": "Object detection based on an adaptive attention mechanism",
+   "year": 2020,
+   "citations": 157
+  },
+  {
+   "s2_id": "6f68e1bb253925d8431588555d3010419f322e04",
+   "arxiv_id": "2006.16236",
+   "doi": "10.48550/arXiv.2006.16236",
+   "title": "Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention",
+   "year": 2020,
+   "citations": 3572
+  },
+  {
+   "s2_id": "5c126ae3421f05768d8edd97ecd44b1364e2c99a",
+   "arxiv_id": "2006.11239",
+   "doi": "10.48550/arXiv.2006.11239",
+   "title": "Denoising Diffusion Probabilistic Models",
+   "year": 2020,
+   "citations": 38909
+  },
+  {
+   "s2_id": "40ca4fcfffa7ca9aa9b7ff06ecf3cd0436712d78",
+   "arxiv_id": "2006.04862",
+   "doi": "10.48550/arXiv.2006.04862",
+   "title": "$O(n)$ Connections are Expressive Enough: Universal Approximability of Sparse Transformers",
+   "year": 2020,
+   "citations": 111
+  },
+  {
+   "s2_id": "a0185d4f32dde88aa1749f3a8000ed4721787b65",
+   "arxiv_id": "2006.03677",
+   "doi": "10.48550/arXiv.2006.03677",
+   "title": "Visual Transformers: Token-based Image Representation and Processing for Computer Vision",
+   "year": 2020,
+   "citations": 798
+  },
+  {
+   "s2_id": "c209d9c0d49b2377860acad2acbcc13523a40b7f",
+   "arxiv_id": "2006.04139",
+   "doi": "10.48550/arXiv.2006.04139",
+   "title": "Learning Texture Transformer Network for Image Super-Resolution",
+   "year": 2020,
+   "citations": 911
+  },
+  {
+   "s2_id": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+   "arxiv_id": "2005.14165",
+   "doi": "10.48550/arXiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "citations": 67799
+  },
+  {
+   "s2_id": "962dc29fdc3fbdc5930a10aba114050b82fe5a3e",
+   "arxiv_id": "2005.12872",
+   "doi": "10.48550/arXiv.2005.12872",
+   "title": "End-to-End Object Detection with Transformers",
+   "year": 2020,
+   "citations": 21570
+  },
+  {
+   "s2_id": "51a36db5ff0df3211994816ae66f20de92a2a3b3",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "A Survey of Scene Graph: Generation and Application",
+   "year": 2020,
+   "citations": 49
+  },
+  {
+   "s2_id": "eec059526769c2e50823a175425a0bc2d4538b57",
+   "arxiv_id": "2005.00561",
+   "doi": "10.48550/arXiv.2005.00561",
+   "title": "When BERT Plays the Lottery, All Tickets Are Winning",
+   "year": 2020,
+   "citations": 214
+  },
+  {
+   "s2_id": "8af925f4edf45131b5b6fed8aa655089d58692fa",
+   "arxiv_id": "2004.11886",
+   "doi": "10.48550/arXiv.2004.11886",
+   "title": "Lite Transformer with Long-Short Range Attention",
+   "year": 2020,
+   "citations": 414
+  },
+  {
+   "s2_id": "101baf17a9eeb89fc48391d6f8a6c273ecfb7fd4",
+   "arxiv_id": "2004.10924",
+   "doi": "10.1109/ICPR48806.2021.9412265",
+   "title": "PolyLaneNet: Lane Estimation via Deep Polynomial Regression",
+   "year": 2020,
+   "citations": 407
+  },
+  {
+   "s2_id": "90d668b9ff44af25fbe84f888e3c29ec7d86d95a",
+   "arxiv_id": "2004.04581",
+   "doi": "10.48550/arXiv.2004.04581",
+   "title": "Self-Supervised Equivariant Attention Mechanism for Weakly Supervised Semantic Segmentation",
+   "year": 2020,
+   "citations": 824
+  },
+  {
+   "s2_id": "2573af4e13d9a5dddb257d22cd38a600528d9a8b",
+   "arxiv_id": "2004.02984",
+   "doi": "10.48550/arXiv.2004.02984",
+   "title": "MobileBERT: a Compact Task-Agnostic BERT for Resource-Limited Devices",
+   "year": 2020,
+   "citations": 1152
+  },
+  {
+   "s2_id": "9c5a239b75bade55c830b164e2fadc424e879137",
+   "arxiv_id": "2004.05686",
+   "doi": "10.18653/v1/2020.acl-main.202",
+   "title": "XtremeDistil: Multi-stage Distillation for Massive Multilingual Models",
+   "year": 2020,
+   "citations": 68
+  },
+  {
+   "s2_id": "e401f6b5118279afb7304ab07d18581d286155de",
+   "arxiv_id": "2004.01389",
+   "doi": "10.1109/CVPR42600.2020.01151",
+   "title": "LiDAR-Based Online 3D Video Object Detection With Graph-Based Message Passing and Spatiotemporal Transformer Attention",
+   "year": 2020,
+   "citations": 162
+  },
+  {
+   "s2_id": "1c332cfa211400fc6f56983fb01a6692046116dd",
+   "arxiv_id": "2004.04037",
+   "doi": "10.48550/arXiv.2004.04037",
+   "title": "DynaBERT: Dynamic BERT with Adaptive Width and Depth",
+   "year": 2020,
+   "citations": 426
+  },
+  {
+   "s2_id": "d177361ddf2765d509882b414a697e94d57dc59e",
+   "arxiv_id": "2003.13951",
+   "doi": "10.48550/arXiv.2003.13951",
+   "title": "Self-Supervised Monocular Trained Depth Estimation Using Self-Attention and Discrete Disparity Volume",
+   "year": 2020,
+   "citations": 289
+  },
+  {
+   "s2_id": "e1e3a36644d71bf1e8a09ad943c7a1bbb65ae73e",
+   "arxiv_id": "2003.14266",
+   "doi": "10.48550/arXiv.2003.14266",
+   "title": "SCT: Set Constrained Temporal Transformer for Set Supervised Action Segmentation",
+   "year": 2020,
+   "citations": 81
+  },
+  {
+   "s2_id": "1aac055d35a1e230415f8fb14206acf45fa6adf2",
+   "arxiv_id": "2003.12737",
+   "doi": "10.48550/arXiv.2003.12737",
+   "title": "Actor-Transformers for Group Activity Recognition",
+   "year": 2020,
+   "citations": 258
+  },
+  {
+   "s2_id": "3d5dd5c128afa0f11a7cbdf2c3f879c82fca4351",
+   "arxiv_id": "2003.12063",
+   "doi": "10.48550/arXiv.2003.12063",
+   "title": "Memory Enhanced Global-Local Aggregation for Video Object Detection",
+   "year": 2020,
+   "citations": 350
+  },
+  {
+   "s2_id": "bc1991b46e5c94c0b53eac706b8ce7f48b0ed2fd",
+   "arxiv_id": "2003.08271",
+   "doi": "10.1007/s11431-020-1647-3",
+   "title": "Pre-trained models for natural language processing: A survey",
+   "year": 2020,
+   "citations": 1798
+  },
+  {
+   "s2_id": "b9d4d87ea78099da5ba3c4351b0889dc203a9ba2",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "PowerNorm: Rethinking Batch Normalization in Transformers",
+   "year": 2020,
+   "citations": 97
+  },
+  {
+   "s2_id": "3e3ccedaec21f9cb2fa6a6b11d29938bc9ca02f6",
+   "arxiv_id": "2003.07845",
+   "doi": "10.48550/arXiv.2003.07845",
+   "title": "Rethinking Batch Normalization in Transformers",
+   "year": 2020,
+   "citations": 17
+  },
+  {
+   "s2_id": "156d11ca27740b591fb827e143cc71e9795a9745",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Riptide: Fast End-to-End Binarized Neural Networks",
+   "year": 2020,
+   "citations": 31
+  },
+  {
+   "s2_id": "e52051204cb1179584f3b008c9d38848b52c1f28",
+   "arxiv_id": "2003.04887",
+   "doi": "10.48550/arXiv.2003.04887",
+   "title": "ReZero is All You Need: Fast Convergence at Large Depth",
+   "year": 2020,
+   "citations": 493
+  },
+  {
+   "s2_id": "a1b8a8df281bbaec148a897927a49ea47ea31515",
+   "arxiv_id": "2003.04297",
+   "doi": "10.48550/arXiv.2003.04297",
+   "title": "Improved Baselines with Momentum Contrastive Learning",
+   "year": 2020,
+   "citations": 4171
+  },
+  {
+   "s2_id": "c6c734e16f66fbfcefac7625cc64599e83292c1e",
+   "arxiv_id": "2002.10957",
+   "doi": "10.48550/arXiv.2002.10957",
+   "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+   "year": 2020,
+   "citations": 3117
+  },
+  {
+   "s2_id": "43f2ad297941db230c089ba353efc3f281ab678c",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "5分で分かる!? 有名論文ナナメ読み：Jacob Devlin et al. : BERT : Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2020,
+   "citations": 14774
+  },
+  {
+   "s2_id": "87542335a9964f21a1e5631b832cb9ae67b79048",
+   "arxiv_id": "2002.05540",
+   "doi": "10.1109/CRV50864.2020.00038",
+   "title": "SpotNet: Self-Attention Multi-Task Network for Object Detection",
+   "year": 2020,
+   "citations": 56
+  },
+  {
+   "s2_id": "e89ebd73ebf4151356e37b2f1ed516fc6789f6f7",
+   "arxiv_id": "2002.02925",
+   "doi": "10.48550/arXiv.2002.02925",
+   "title": "BERT-of-Theseus: Compressing BERT by Progressive Module Replacing",
+   "year": 2020,
+   "citations": 238
+  },
+  {
+   "s2_id": "1a857da1a8ce47b2aa185b91b5cb215ddef24de7",
+   "arxiv_id": null,
+   "doi": "10.1109/TPAMI.2018.2858826",
+   "title": "Focal Loss for Dense Object Detection",
+   "year": 2020,
+   "citations": 4476
+  },
+  {
+   "s2_id": "bc51622358d8eea83248ef29402fe10640d07ba6",
+   "arxiv_id": "1912.11370",
+   "doi": "10.1007/978-3-030-58558-7_29",
+   "title": "Big Transfer (BiT): General Visual Representation Learning",
+   "year": 2019,
+   "citations": 1444
+  },
+  {
+   "s2_id": "03887d5a9829301f6e5cb2d47655db68430f4d16",
+   "arxiv_id": "1911.12529",
+   "doi": "10.48550/arXiv.1911.12529",
+   "title": "One-Shot Object Detection with Co-Attention and Co-Excitation",
+   "year": 2019,
+   "citations": 201
+  },
+  {
+   "s2_id": "a4cc0701170331a1fd0e58bad962bd7f39f5efc9",
+   "arxiv_id": "1911.11907",
+   "doi": "10.48550/arXiv.1911.11907",
+   "title": "GhostNet: More Features From Cheap Operations",
+   "year": 2019,
+   "citations": 4686
+  },
+  {
+   "s2_id": "40922d386116975853a743b1d810c1e0f03e886a",
+   "arxiv_id": "1911.07013",
+   "doi": "10.48550/arXiv.1911.07013",
+   "title": "Understanding and Improving Layer Normalization",
+   "year": 2019,
+   "citations": 592
+  },
+  {
+   "s2_id": "add2f205338d70e10ce5e686df4a690e2851bdfc",
+   "arxiv_id": "1911.05722",
+   "doi": "10.48550/arXiv.1911.05722",
+   "title": "Momentum Contrast for Unsupervised Visual Representation Learning",
+   "year": 2019,
+   "citations": 16513
+  },
+  {
+   "s2_id": "59c7f27be8b09596714384f4a35face7cb74ad11",
+   "arxiv_id": "1910.14488",
+   "doi": "10.48550/arXiv.1910.14488",
+   "title": "NAT: Neural Architecture Transformer for Accurate and Compact Architectures",
+   "year": 2019,
+   "citations": 107
+  },
+  {
+   "s2_id": "395de0bd3837fdf4b4b5e5f04835bcc69c279481",
+   "arxiv_id": "1910.13461",
+   "doi": "10.48550/arXiv.1910.13461",
+   "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+   "year": 2019,
+   "citations": 13760
+  },
+  {
+   "s2_id": "2be2f27c079663d3e3a769bcb04b0d341e76a707",
+   "arxiv_id": "1910.11559",
+   "doi": "10.48550/arXiv.1910.11559",
+   "title": "SpeechBERT: Cross-Modal Pre-trained Language Model for End-to-end Spoken Question Answering",
+   "year": 2019,
+   "citations": 43
+  },
+  {
+   "s2_id": "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+   "arxiv_id": "1910.10683",
+   "doi": "10.48550/arXiv.1910.10683",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "year": 2019,
+   "citations": 28776
+  },
+  {
+   "s2_id": "132ae47905b1a648c095da54b8533e87cf642897",
+   "arxiv_id": "1910.10485",
+   "doi": "10.18653/v1/2020.findings-emnlp.1",
+   "title": "Fully Quantized Transformer for Machine Translation",
+   "year": 2019,
+   "citations": 72
+  },
+  {
+   "s2_id": "ce106590145e89ea4b621c99665862967ccf5dac",
+   "arxiv_id": "1910.06188",
+   "doi": "10.1109/EMC2-NIPS53020.2019.00016",
+   "title": "Q8BERT: Quantized 8Bit BERT",
+   "year": 2019,
+   "citations": 614
+  },
+  {
+   "s2_id": "83b8108014e3db4f46354a28ae68193f143c4e7e",
+   "arxiv_id": "1910.04732",
+   "doi": "10.48550/arXiv.1910.04732",
+   "title": "Structured Pruning of Large Language Models",
+   "year": 2019,
+   "citations": 366
+  },
+  {
+   "s2_id": "a54b56af24bb4873ed0163b77df63b92bd018ddc",
+   "arxiv_id": "1910.01108",
+   "doi": "10.48550/arXiv.1910.01108",
+   "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+   "year": 2019,
+   "citations": 11234
+  },
+  {
+   "s2_id": "85b9e68eb27069e87181050035f40b79438dd220",
+   "arxiv_id": "1910.04867",
+   "doi": null,
+   "title": "A Large-scale Study of Representation Learning with the Visual Task Adaptation Benchmark",
+   "year": 2019,
+   "citations": 604
+  },
+  {
+   "s2_id": "0be0313db9a4fd54a2e3a4f427772498a1419db8",
+   "arxiv_id": null,
+   "doi": "10.1109/ICCVW.2019.00194",
+   "title": "Video Multitask Transformer Network",
+   "year": 2019,
+   "citations": 28
+  },
+  {
+   "s2_id": "7c4530882cfcef1d2b4aa2996f494dfac626b5d9",
+   "arxiv_id": null,
+   "doi": "10.1109/ICCV.2019.00902",
+   "title": "Entangled Transformer for Image Captioning",
+   "year": 2019,
+   "citations": 376
+  },
+  {
+   "s2_id": "7a064df1aeada7e69e5173f7d4c8606f4470365b",
+   "arxiv_id": "1909.11942",
+   "doi": "10.48550/arXiv.1909.11942",
+   "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
+   "year": 2019,
+   "citations": 8040
+  },
+  {
+   "s2_id": "f4a8480cffa491020bdbb8c4c4e7a7e923b1c2c1",
+   "arxiv_id": "1909.11556",
+   "doi": "10.48550/arXiv.1909.11556",
+   "title": "Reducing Transformer Depth on Demand with Structured Dropout",
+   "year": 2019,
+   "citations": 794
+  },
+  {
+   "s2_id": "6648b4db5f12c30941ea78c695e77aded19672bb",
+   "arxiv_id": "1909.11059",
+   "doi": "10.48550/arXiv.1909.11059",
+   "title": "Unified Vision-Language Pre-Training for Image Captioning and VQA",
+   "year": 2019,
+   "citations": 1099
+  },
+  {
+   "s2_id": "0cbf97173391b0430140117027edcaf1a37968c7",
+   "arxiv_id": "1909.10351",
+   "doi": "10.48550/arXiv.1909.10351",
+   "title": "TinyBERT: Distilling BERT for Natural Language Understanding",
+   "year": 2019,
+   "citations": 2690
+  },
+  {
+   "s2_id": "289976cbe82222a30a388b4af380244cb39360d0",
+   "arxiv_id": "1909.09408",
+   "doi": "10.1109/ICCV.2019.00690",
+   "title": "ACFNet: Attentional Class Feature Network for Semantic Segmentation",
+   "year": 2019,
+   "citations": 306
+  },
+  {
+   "s2_id": "4a93ca3250536c587c99c8ddf419b28356b13a5d",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-030-30487-4_37",
+   "title": "The Same Size Dilated Attention Network for Keypoint Detection",
+   "year": 2019,
+   "citations": 3
+  },
+  {
+   "s2_id": "b480e1ea77d52f62bd86fbf960710b3f4d8cd155",
+   "arxiv_id": "1909.07229",
+   "doi": "10.48550/arXiv.1909.07229",
+   "title": "Global Aggregation then Local Distribution in Fully Convolutional Networks",
+   "year": 2019,
+   "citations": 69
+  },
+  {
+   "s2_id": "745e4b36a1759177871288cae51fbae0b873b5e5",
+   "arxiv_id": "1909.05840",
+   "doi": "10.48550/arXiv.1909.05840",
+   "title": "Q-BERT: Hessian Based Ultra Low Precision Quantization of BERT",
+   "year": 2019,
+   "citations": 710
+  },
+  {
+   "s2_id": "bfeb827d06c1a3583b5cc6d25241203a81f6af09",
+   "arxiv_id": "1909.04164",
+   "doi": "10.18653/v1/D19-1005",
+   "title": "Knowledge Enhanced Contextual Word Representations",
+   "year": 2019,
+   "citations": 757
+  },
+  {
+   "s2_id": "570e411c174e74e0df4ae15a3b66d7911b6b6a82",
+   "arxiv_id": "1909.06121",
+   "doi": "10.48550/arXiv.1909.06121",
+   "title": "Dual Graph Convolutional Network for Semantic Segmentation",
+   "year": 2019,
+   "citations": 200
+  },
+  {
+   "s2_id": "80cf2a6af4200ecfca1c18fc89de16148f1cd4bf",
+   "arxiv_id": "1908.09355",
+   "doi": "10.18653/v1/D19-1441",
+   "title": "Patient Knowledge Distillation for BERT Model Compression",
+   "year": 2019,
+   "citations": 1052
+  },
+  {
+   "s2_id": "93ad19fbc85360043988fa9ea7932b7fdf1fa948",
+   "arxiv_id": "1908.08962",
+   "doi": "10.48550/arXiv.1908.08962",
+   "title": "Well-Read Students Learn Better: The Impact of Student Initialization on Knowledge Distillation",
+   "year": 2019,
+   "citations": 260
+  },
+  {
+   "s2_id": "4aa6298b606941a282d735fa3143da293199d2ca",
+   "arxiv_id": "1908.08530",
+   "doi": "10.48550/arXiv.1908.08530",
+   "title": "VL-BERT: Pre-training of Generic Visual-Linguistic Representations",
+   "year": 2019,
+   "citations": 1877
+  },
+  {
+   "s2_id": "ce177672b00ddf46e4906157a7e997ca9338b8b9",
+   "arxiv_id": "1908.04626",
+   "doi": "10.18653/v1/D19-1002",
+   "title": "Attention is not not Explanation",
+   "year": 2019,
+   "citations": 1494
+  },
+  {
+   "s2_id": "5aec474c31a2f4b74703c6f786c0a8ff85c450da",
+   "arxiv_id": "1908.03557",
+   "doi": "10.48550/arXiv.1908.03557",
+   "title": "VisualBERT: A Simple and Performant Baseline for Vision and Language",
+   "year": 2019,
+   "citations": 2475
+  },
+  {
+   "s2_id": "58d20519b190308d144d4b0110527231179ea100",
+   "arxiv_id": "1908.01998",
+   "doi": "10.48550/arXiv.1908.01998",
+   "title": "Few-Shot Object Detection With Attention-RPN and Multi-Relation Detector",
+   "year": 2019,
+   "citations": 665
+  },
+  {
+   "s2_id": "78b6d0b2a12de2e7c106e8b4a81a6b29cf5c47b7",
+   "arxiv_id": null,
+   "doi": "10.1109/HOTCHIPS.2019.8875654",
+   "title": "DaVinci: A Scalable Architecture for Neural Network Computing",
+   "year": 2019,
+   "citations": 157
+  },
+  {
+   "s2_id": "918ee34e404ba5872d1ceae4d42dedb7f674c9f1",
+   "arxiv_id": "1907.13426",
+   "doi": "10.1109/ICCV.2019.00926",
+   "title": "Expectation-Maximization Attention Networks for Semantic Segmentation",
+   "year": 2019,
+   "citations": 669
+  },
+  {
+   "s2_id": "bae9c127f631f6fd321950c4612ca5c7d0eaea49",
+   "arxiv_id": "1907.12273",
+   "doi": "10.48550/arXiv.1907.12273",
+   "title": "Interlaced Sparse Self-Attention for Semantic Segmentation",
+   "year": 2019,
+   "citations": 195
+  },
+  {
+   "s2_id": "077f8329a7b6fa3b7c877a57b81eb6c18b5f87de",
+   "arxiv_id": "1907.11692",
+   "doi": "10.48550/arXiv.1907.11692",
+   "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "year": 2019,
+   "citations": 33056
+  },
+  {
+   "s2_id": "81f5810fbbab9b7203b9556f4ce3c741875407bc",
+   "arxiv_id": "1907.10529",
+   "doi": "10.1162/tacl_a_00300",
+   "title": "SpanBERT: Improving Pre-training by Representing and Predicting Spans",
+   "year": 2019,
+   "citations": 2272
+  },
+  {
+   "s2_id": "e0c6abdbdecf04ffac65c440da77fb9d66bb474c",
+   "arxiv_id": "1906.08237",
+   "doi": "10.48550/arXiv.1906.08237",
+   "title": "XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+   "year": 2019,
+   "citations": 9744
+  },
+  {
+   "s2_id": "d6dccb5d71fbb6f5765f89633ba3a8e6809a720d",
+   "arxiv_id": "1906.05909",
+   "doi": "10.48550/arXiv.1906.05909",
+   "title": "Stand-Alone Self-Attention in Vision Models",
+   "year": 2019,
+   "citations": 1408
+  },
+  {
+   "s2_id": "e364a32064235297e6bcf7b86aeb73679527222c",
+   "arxiv_id": "1906.02443",
+   "doi": "10.18653/v1/P19-1425",
+   "title": "Robust Neural Machine Translation with Doubly Adversarial Inputs",
+   "year": 2019,
+   "citations": 281
+  },
+  {
+   "s2_id": "b2cb203f6b09a3bf734c705c999da706b7a7c031",
+   "arxiv_id": "1906.02792",
+   "doi": "10.48550/arXiv.1906.02792",
+   "title": "Attention is all you need for Videos: Self-attention based Video Summarization using Universal Transformers",
+   "year": 2019,
+   "citations": 21
+  },
+  {
+   "s2_id": "a39398f68ae7e042f2ef5009e31b4e6a20fd5736",
+   "arxiv_id": "1906.01787",
+   "doi": "10.18653/v1/P19-1176",
+   "title": "Learning Deep Transformer Models for Machine Translation",
+   "year": 2019,
+   "citations": 800
+  },
+  {
+   "s2_id": "3366e9eb81880d172752d4397cb8e9e6de02b935",
+   "arxiv_id": "1906.00532",
+   "doi": "10.48550/arXiv.1906.00532",
+   "title": "Efficient 8-Bit Quantization of Transformer Neural Machine Language Translation Model",
+   "year": 2019,
+   "citations": 147
+  },
+  {
+   "s2_id": "135112c7ba1762d65f39b1a61777f26ae4dfd8ad",
+   "arxiv_id": "1906.03731",
+   "doi": "10.18653/v1/P19-1282",
+   "title": "Is Attention Interpretable?",
+   "year": 2019,
+   "citations": 948
+  },
+  {
+   "s2_id": "60f791a926ed64830736d3d25ae0dbd89e60671d",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPR.2019.00770",
+   "title": "Adaptive Pyramid Context Network for Semantic Segmentation",
+   "year": 2019,
+   "citations": 391
+  },
+  {
+   "s2_id": "70d6451f420cb33cbe0dfed5414b4fbfc312a3d0",
+   "arxiv_id": "1906.05947",
+   "doi": "10.1109/CVPR.2019.01271",
+   "title": "Temporal Transformer Networks: Joint Learning of Invariant and Discriminative Time Warping",
+   "year": 2019,
+   "citations": 68
+  },
+  {
+   "s2_id": "6ab21bdffa91fa2460e7f8f8bb8f756abb29484e",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPR.2019.00064",
+   "title": "Co-Occurrent Features in Semantic Segmentation",
+   "year": 2019,
+   "citations": 268
+  },
+  {
+   "s2_id": "4f2eda8077dc7a69bb2b4e0a1a086cf054adb3f9",
+   "arxiv_id": "1905.11946",
+   "doi": "10.48550/arXiv.1905.11946",
+   "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+   "year": 2019,
+   "citations": 28281
+  },
+  {
+   "s2_id": "5f994dc8cae24ca9d1ed629e517fcc652660ddde",
+   "arxiv_id": "1905.07129",
+   "doi": "10.18653/v1/P19-1139",
+   "title": "ERNIE: Enhanced Language Representation with Informative Entities",
+   "year": 2019,
+   "citations": 1652
+  },
+  {
+   "s2_id": "1c71771c701aadfd72c5866170a9f5d71464bb88",
+   "arxiv_id": "1905.03197",
+   "doi": "10.48550/arXiv.1905.03197",
+   "title": "Unified Language Model Pre-training for Natural Language Understanding and Generation",
+   "year": 2019,
+   "citations": 1705
+  },
+  {
+   "s2_id": "b03c7ff961822183bab66b2e594415e585d3fd09",
+   "arxiv_id": "1905.10650",
+   "doi": "10.48550/arXiv.1905.10650",
+   "title": "Are Sixteen Heads Really Better than One?",
+   "year": 2019,
+   "citations": 1642
+  },
+  {
+   "s2_id": "66143960c0325c70329a3869cc8052f0416b87aa",
+   "arxiv_id": "1904.11492",
+   "doi": "10.1109/ICCVW.2019.00246",
+   "title": "GCNet: Non-Local Networks Meet Squeeze-Excitation Networks and Beyond",
+   "year": 2019,
+   "citations": 2039
+  },
+  {
+   "s2_id": "b3c2c9f53ab130f3eb76eaaab3afa481c5a405eb",
+   "arxiv_id": "1904.05342",
+   "doi": "10.48550/arXiv.1904.05342",
+   "title": "ClinicalBERT: Modeling Clinical Notes and Predicting Hospital Readmission",
+   "year": 2019,
+   "citations": 1491
+  },
+  {
+   "s2_id": "c41a11c0e9b8b92b4faaf97749841170b760760a",
+   "arxiv_id": "1904.01766",
+   "doi": "10.1109/ICCV.2019.00756",
+   "title": "VideoBERT: A Joint Model for Video and Language Representation Learning",
+   "year": 2019,
+   "citations": 1469
+  },
+  {
+   "s2_id": "e2751a898867ce6687e08a5cc7bdb562e999b841",
+   "arxiv_id": "1904.01355",
+   "doi": "10.1109/ICCV.2019.00972",
+   "title": "FCOS: Fully Convolutional One-Stage Object Detection",
+   "year": 2019,
+   "citations": 6711
+  },
+  {
+   "s2_id": "156d217b0a911af97fa1b5a71dc909ccef7a8028",
+   "arxiv_id": "1903.10676",
+   "doi": "10.18653/v1/D19-1371",
+   "title": "SciBERT: A Pretrained Language Model for Scientific Text",
+   "year": 2019,
+   "citations": 4350
+  },
+  {
+   "s2_id": "bc6dfc6bda2d929fec91042dce1831fd07999b39",
+   "arxiv_id": "1902.03393",
+   "doi": "10.1609/AAAI.V34I04.5963",
+   "title": "Improved Knowledge Distillation via Teacher Assistant",
+   "year": 2019,
+   "citations": 1597
+  },
+  {
+   "s2_id": "16c844fd4d97f3c6eb38b0d6527c87d184efedc3",
+   "arxiv_id": "1901.11117",
+   "doi": "10.48550/arXiv.1901.11117",
+   "title": "The Evolved Transformer",
+   "year": 2019,
+   "citations": 513
+  },
+  {
+   "s2_id": "8d07fc18aa55c775760f721be4ace03de2693289",
+   "arxiv_id": "1901.10137",
+   "doi": "10.1007/s13042-020-01251-y",
+   "title": "Attention-based context aggregation network for monocular depth estimation",
+   "year": 2019,
+   "citations": 111
+  },
+  {
+   "s2_id": "1e43c7084bdcb6b3102afaf301cce10faead2702",
+   "arxiv_id": "1901.08746",
+   "doi": "10.1093/bioinformatics/btz682",
+   "title": "BioBERT: a pre-trained biomedical language representation model for biomedical text mining",
+   "year": 2019,
+   "citations": 8504
+  },
+  {
+   "s2_id": "652107ea8161f607e3bdabc89199e9ff2fdfd015",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Adversarial Attacks on Deep Learning Models in Natural Language Processing: A Survey",
+   "year": 2019,
+   "citations": 652
+  },
+  {
+   "s2_id": "9bd25f99bfc73af7e6d76f83d92f8270eab7be1d",
+   "arxiv_id": "1812.02707",
+   "doi": "10.1109/CVPR.2019.00033",
+   "title": "Video Action Transformer Network",
+   "year": 2018,
+   "citations": 828
+  },
+  {
+   "s2_id": "1eaee16f6395c9602ad1dc17e69a6e235ec9ddd6",
+   "arxiv_id": "1811.12814",
+   "doi": "10.1109/CVPR.2019.00052",
+   "title": "Graph-Based Global Reasoning Networks",
+   "year": 2018,
+   "citations": 524
+  },
+  {
+   "s2_id": "5132500b23d2da47129b3f4f68dd30947a29e502",
+   "arxiv_id": "1811.11721",
+   "doi": "10.1109/ICCV.2019.00069",
+   "title": "CCNet: Criss-Cross Attention for Semantic Segmentation",
+   "year": 2018,
+   "citations": 3193
+  },
+  {
+   "s2_id": "d9dc41d3bc92e194c5a881ee9d741f898310ce9e",
+   "arxiv_id": null,
+   "doi": "10.1109/TPAMI.2017.2734779",
+   "title": "Two-Stream Transformer Networks for Video-Based Face Alignment",
+   "year": 2018,
+   "citations": 91
+  },
+  {
+   "s2_id": "157bc9990bfe3df1d1100ea39e405121017fd6b5",
+   "arxiv_id": "1810.13125",
+   "doi": "10.48550/arXiv.1810.13125",
+   "title": "Compact Generalized Non-local Network",
+   "year": 2018,
+   "citations": 176
+  },
+  {
+   "s2_id": "b7339c1deeb617c894cc08c92ed8c2d4ab14b4b5",
+   "arxiv_id": "1810.11579",
+   "doi": "10.48550/arXiv.1810.11579",
+   "title": "A2-Nets: Double Attention Networks",
+   "year": 2018,
+   "citations": 629
+  },
+  {
+   "s2_id": "acf1ab10bb9b20534e5b5cb994ae7546728ae971",
+   "arxiv_id": "1901.00392",
+   "doi": "10.1145/3240508.3240550",
+   "title": "Attribute-Aware Attention Model for Fine-grained Representation Learning",
+   "year": 2018,
+   "citations": 134
+  },
+  {
+   "s2_id": "47d79963ac69111d8dc82a228d26e6a746a4d087",
+   "arxiv_id": null,
+   "doi": "10.1201/9781351190435-21",
+   "title": "Transformers",
+   "year": 2018,
+   "citations": 539
+  },
+  {
+   "s2_id": "7c42d7ff616efc45a42b264b0da6c74e8141a9ed",
+   "arxiv_id": "1810.00861",
+   "doi": "10.48550/arXiv.1810.00861",
+   "title": "ProxQuant: Quantized Neural Networks via Proximal Operators",
+   "year": 2018,
+   "citations": 143
+  },
+  {
+   "s2_id": "d170bd486e4c0fe82601e322b0e9e0dde63ab299",
+   "arxiv_id": "1809.10853",
+   "doi": "10.48550/arXiv.1809.10853",
+   "title": "Adaptive Input Representations for Neural Language Modeling",
+   "year": 2018,
+   "citations": 455
+  },
+  {
+   "s2_id": "ad655c25e052fa4eeed53421344aca6f239c4c9d",
+   "arxiv_id": "1809.02983",
+   "doi": "10.1109/CVPR.2019.00326",
+   "title": "Dual Attention Network for Scene Segmentation",
+   "year": 2018,
+   "citations": 6377
+  },
+  {
+   "s2_id": "4eee87d960754f755fdec073a160af3e2e31672f",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-030-01240-3_17",
+   "title": "PSANet: Point-wise Spatial Attention Network for Scene Parsing",
+   "year": 2018,
+   "citations": 1146
+  },
+  {
+   "s2_id": "796a6e78d4c4b63926ee956f202d874a8c4542b0",
+   "arxiv_id": "1809.00916",
+   "doi": "10.48550/arXiv.1809.00916",
+   "title": "OCNet: Object Context Network for Scene Parsing",
+   "year": 2018,
+   "citations": 656
+  },
+  {
+   "s2_id": "1fad7fe0a7a90a8470a0688ad26bab6ceb8a85b7",
+   "arxiv_id": "1808.00191",
+   "doi": "10.48550/arXiv.1808.00191",
+   "title": "Graph R-CNN for Scene Graph Generation",
+   "year": 2018,
+   "citations": 985
+  },
+  {
+   "s2_id": "51063caeb691f9a20e34feb721f14660a0df968e",
+   "arxiv_id": "1805.12076",
+   "doi": "10.48550/arXiv.1805.12076",
+   "title": "Towards Understanding the Role of Over-Parametrization in Generalization of Neural Networks",
+   "year": 2018,
+   "citations": 400
+  },
+  {
+   "s2_id": "ae1c89817a3a239e5344293138bdd80293983460",
+   "arxiv_id": "1804.03999",
+   "doi": "10.48550/arXiv.1804.03999",
+   "title": "Attention U-Net: Learning Where to Look for the Pancreas",
+   "year": 2018,
+   "citations": 8641
+  },
+  {
+   "s2_id": "35ed258aede3df17ee20a6635364cb5fd2461049",
+   "arxiv_id": "1804.00819",
+   "doi": "10.48550/arXiv.1804.00819",
+   "title": "End-to-End Dense Video Captioning with Masked Transformer",
+   "year": 2018,
+   "citations": 630
+  },
+  {
+   "s2_id": "21937ecd9d66567184b83eca3d3e09eb4e6fbd60",
+   "arxiv_id": "1803.03635",
+   "doi": null,
+   "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+   "year": 2018,
+   "citations": 4684
+  },
+  {
+   "s2_id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
+   "arxiv_id": "1803.02155",
+   "doi": "10.18653/v1/N18-2074",
+   "title": "Self-Attention with Relative Position Representations",
+   "year": 2018,
+   "citations": 3067
+  },
+  {
+   "s2_id": "1db9bd18681b96473f3c82b21edc9240b44dc329",
+   "arxiv_id": "1802.05751",
+   "doi": "10.48550/arXiv.1802.05751",
+   "title": "Image Transformer",
+   "year": 2018,
+   "citations": 2063
+  },
+  {
+   "s2_id": "c70218603f0af1be5d063056cbe629e042141a86",
+   "arxiv_id": "1804.02391",
+   "doi": "10.48550/arXiv.1804.02391",
+   "title": "Learn To Pay Attention",
+   "year": 2018,
+   "citations": 483
+  },
+  {
+   "s2_id": "9f501c7188349c1c18be7a55224f407f18c8b0a4",
+   "arxiv_id": "1801.09927",
+   "doi": "10.48550/arXiv.1801.09927",
+   "title": "Diagnose like a Radiologist: Attention Guided Convolutional Neural Network for Thorax Disease Classification",
+   "year": 2018,
+   "citations": 293
+  },
+  {
+   "s2_id": "04957e40d47ca89d38653e97f728883c0ad26e5d",
+   "arxiv_id": "1712.00726",
+   "doi": "10.48550/arXiv.1712.00726",
+   "title": "Cascade R-CNN: Delving Into High Quality Object Detection",
+   "year": 2017,
+   "citations": 6794
+  },
+  {
+   "s2_id": "6a0aaefce8a27a8727d896fa444ba27558b2d381",
+   "arxiv_id": "1711.11575",
+   "doi": "10.48550/arXiv.1711.11575",
+   "title": "Relation Networks for Object Detection",
+   "year": 2017,
+   "citations": 1397
+  },
+  {
+   "s2_id": "8899094797e82c5c185a0893896320ef77f60e64",
+   "arxiv_id": "1711.07971",
+   "doi": "10.48550/arXiv.1711.07971",
+   "title": "Non-local Neural Networks",
+   "year": 2017,
+   "citations": 10804
+  },
+  {
+   "s2_id": "f466157848d1a7772fb6d02cdac9a7a5e7ef982e",
+   "arxiv_id": "1711.00937",
+   "doi": "10.48550/arXiv.1711.00937",
+   "title": "Neural Discrete Representation Learning",
+   "year": 2017,
+   "citations": 8647
+  },
+  {
+   "s2_id": "fb37561499573109fc2cebb6a7b08f44917267dd",
+   "arxiv_id": "1709.01507",
+   "doi": "10.48550/arXiv.1709.01507",
+   "title": "Squeeze-and-Excitation Networks",
+   "year": 2017,
+   "citations": 38916
+  },
+  {
+   "s2_id": "90a16f34d109b63d95ab4da2d491cbe3a1c8b656",
+   "arxiv_id": "1708.06519",
+   "doi": "10.48550/arXiv.1708.06519",
+   "title": "Learning Efficient Convolutional Networks through Network Slimming",
+   "year": 2017,
+   "citations": 2989
+  },
+  {
+   "s2_id": "79cfb51a51fc093f66aac8e858afe2e14d4a1f20",
+   "arxiv_id": "1708.02002",
+   "doi": "10.1109/ICCV.2017.324",
+   "title": "Focal Loss for Dense Object Detection",
+   "year": 2017,
+   "citations": 37062
+  },
+  {
+   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "arxiv_id": "1706.03762",
+   "doi": "10.48550/arXiv.1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "citations": 207258
+  },
+  {
+   "s2_id": "8674494bd7a076286b905912d26d47f7501c4046",
+   "arxiv_id": "1706.02413",
+   "doi": "10.48550/arXiv.1706.02413",
+   "title": "PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space",
+   "year": 2017,
+   "citations": 15840
+  },
+  {
+   "s2_id": "b61a3f8b80bbd44f24544dc915f52fd30bbdf485",
+   "arxiv_id": "1705.07750",
+   "doi": "10.48550/arXiv.1705.07750",
+   "title": "Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset",
+   "year": 2017,
+   "citations": 10666
+  },
+  {
+   "s2_id": "43428880d75b3a14257c3ee9bda054e61eb869c0",
+   "arxiv_id": "1705.03122",
+   "doi": "10.48550/arXiv.1705.03122",
+   "title": "Convolutional Sequence to Sequence Learning",
+   "year": 2017,
+   "citations": 3609
+  },
+  {
+   "s2_id": "77d30cf9a34fb6b50979c6a68863099da9a060ad",
+   "arxiv_id": "1704.06904",
+   "doi": "10.1109/CVPR.2017.683",
+   "title": "Residual Attention Network for Image Classification",
+   "year": 2017,
+   "citations": 3787
+  },
+  {
+   "s2_id": "2a94c84383ee3de5e6211d43d16e7de387f68878",
+   "arxiv_id": "1612.03144",
+   "doi": "10.1109/CVPR.2017.106",
+   "title": "Feature Pyramid Networks for Object Detection",
+   "year": 2016,
+   "citations": 29883
+  },
+  {
+   "s2_id": "d997beefc0922d97202789d2ac307c55c2c52fba",
+   "arxiv_id": "1612.00593",
+   "doi": "10.1109/CVPR.2017.16",
+   "title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
+   "year": 2016,
+   "citations": 19385
+  },
+  {
+   "s2_id": "97fb4e3d45bb098e27e0071448b6152217bd35a5",
+   "arxiv_id": "1607.06450",
+   "doi": "10.48550/arXiv.1607.06450",
+   "title": "Layer Normalization",
+   "year": 2016,
+   "citations": 14004
+  },
+  {
+   "s2_id": "de5e7320729f5d3cbb6709eb6329ec41ace8c95d",
+   "arxiv_id": "1606.08415",
+   "doi": null,
+   "title": "Gaussian Error Linear Units (GELUs)",
+   "year": 2016,
+   "citations": 8009
+  },
+  {
+   "s2_id": "0936352b78a52bc5d2b5e3f04233efc56664af51",
+   "arxiv_id": "1606.05328",
+   "doi": "10.48550/arXiv.1606.05328",
+   "title": "Conditional Image Generation with PixelCNN Decoders",
+   "year": 2016,
+   "citations": 3095
+  },
+  {
+   "s2_id": "2cd8e8f510c89c7c18268e8ad51c061e459ad321",
+   "arxiv_id": "1606.01933",
+   "doi": "10.18653/v1/D16-1244",
+   "title": "A Decomposable Attention Model for Natural Language Inference",
+   "year": 2016,
+   "citations": 1462
+  },
+  {
+   "s2_id": "7d0effebfa4bed19b6ba41f3af5b7e5b6890de87",
+   "arxiv_id": "1604.07379",
+   "doi": "10.1109/CVPR.2016.278",
+   "title": "Context Encoders: Feature Learning by Inpainting",
+   "year": 2016,
+   "citations": 6057
+  },
+  {
+   "s2_id": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+   "arxiv_id": "1512.03385",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2015,
+   "citations": 250715
+  },
+  {
+   "s2_id": "0e6824e137847be0599bb0032e37042ed2ef5045",
+   "arxiv_id": "1506.06724",
+   "doi": "10.1109/ICCV.2015.11",
+   "title": "Aligning Books and Movies: Towards Story-Like Visual Explanations by Watching Movies and Reading Books",
+   "year": 2015,
+   "citations": 2858
+  },
+  {
+   "s2_id": "424561d8585ff8ebce7d5d07de8dbf7aae5e7270",
+   "arxiv_id": "1506.01497",
+   "doi": "10.1109/TPAMI.2016.2577031",
+   "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+   "year": 2015,
+   "citations": 78402
+  },
+  {
+   "s2_id": "0c908739fbff75f03469d13d4a1a07de3414ee19",
+   "arxiv_id": "1503.02531",
+   "doi": "10.48550/arXiv.1503.02531",
+   "title": "Distilling the Knowledge in a Neural Network",
+   "year": 2015,
+   "citations": 28409
+  },
+  {
+   "s2_id": "bddc714813a5331505eaf308a10a8a6cafe273d4",
+   "arxiv_id": "1502.03044",
+   "doi": "10.48550/arXiv.1502.03044",
+   "title": "Show, Attend and Tell: Neural Image Caption Generation with Visual Attention",
+   "year": 2015,
+   "citations": 11253
+  },
+  {
+   "s2_id": "995c5f5e62614fcb4d2796ad2faab969da51713e",
+   "arxiv_id": "1502.03167",
+   "doi": "10.48550/arXiv.1502.03167",
+   "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+   "year": 2015,
+   "citations": 49073
+  },
+  {
+   "s2_id": "7845f1d3e796b5704d4bd37a945e0cf3fb8bbf1f",
+   "arxiv_id": "1412.7755",
+   "doi": "10.48550/arXiv.1412.7755",
+   "title": "Multiple Object Recognition with Visual Attention",
+   "year": 2014,
+   "citations": 973
+  },
+  {
+   "s2_id": "ac3ee98020251797c2b401e1389461df88e52e62",
+   "arxiv_id": "1412.3555",
+   "doi": "10.48550/arXiv.1412.3555",
+   "title": "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling",
+   "year": 2014,
+   "citations": 15623
+  },
+  {
+   "s2_id": "6fc6803df5f9ae505cae5b2f178ade4062c768d0",
+   "arxiv_id": "1605.06211",
+   "doi": "10.48550/arXiv.1605.06211",
+   "title": "Fully convolutional networks for semantic segmentation",
+   "year": 2014,
+   "citations": 44042
+  },
+  {
+   "s2_id": "4c48a4c2f8bbeb6038fa2f8bc7745e8b9a835818",
+   "arxiv_id": "1410.1141",
+   "doi": "10.48550/arXiv.1410.1141",
+   "title": "On the Computational Efficiency of Training Neural Networks",
+   "year": 2014,
+   "citations": 509
+  },
+  {
+   "s2_id": "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+   "arxiv_id": "1409.0473",
+   "doi": "10.48550/arXiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "citations": 31047
+  },
+  {
+   "s2_id": "8a756d4d25511d92a45d0f4545fa819de993851d",
+   "arxiv_id": "1406.6247",
+   "doi": "10.48550/arXiv.1406.6247",
+   "title": "Recurrent Models of Visual Attention",
+   "year": 2014,
+   "citations": 4097
+  },
+  {
+   "s2_id": "71b7178df5d2b112d07e45038cb5637208659ff7",
+   "arxiv_id": "1405.0312",
+   "doi": "10.48550/arXiv.1405.0312",
+   "title": "Microsoft COCO: Common Objects in Context",
+   "year": 2014,
+   "citations": 58655
+  },
+  {
+   "s2_id": "22e477a9fdde86ab1f8f4dafdb4d88ea37e31fbd",
+   "arxiv_id": null,
+   "doi": "10.1145/2541940.2541967",
+   "title": "DianNao: a small-footprint high-throughput accelerator for ubiquitous machine-learning",
+   "year": 2014,
+   "citations": 1703
+  },
+  {
+   "s2_id": "d770060812fb646b3846a7d398a3066145b5e3c8",
+   "arxiv_id": "1312.6184",
+   "doi": "10.48550/arXiv.1312.6184",
+   "title": "Do Deep Nets Really Need to be Deep?",
+   "year": 2013,
+   "citations": 2441
+  },
+  {
+   "s2_id": "f8a38c8aa9d2f9f2db64fcc98f5b4770551d70f2",
+   "arxiv_id": null,
+   "doi": "10.1007/s11265-013-0768-9",
+   "title": "Top-Down Saliency Detection via Contextual Pooling",
+   "year": 2013,
+   "citations": 27
+  },
+  {
+   "s2_id": "abd1c342495432171beb7ca8fd9551ef13cbd0ff",
+   "arxiv_id": null,
+   "doi": "10.1145/3065386",
+   "title": "ImageNet classification with deep convolutional neural networks",
+   "year": 2012,
+   "citations": 133657
+  },
+  {
+   "s2_id": "8d5f8d63a51dbb1554bcab132dd87ac911d9f6ec",
+   "arxiv_id": null,
+   "doi": "10.1109/ICCVW.2009.5457461",
+   "title": "What are they doing? : Collective activity classification using spatio-temporal relationship among people",
+   "year": 2009,
+   "citations": 388
+  },
+  {
+   "s2_id": "53d12a37bc6ea511e9f59fe153df4bc8abf41cfc",
+   "arxiv_id": "0808.4134",
+   "doi": "10.48550/arXiv.0808.4134",
+   "title": "Spectral Sparsification of Graphs",
+   "year": 2008,
+   "citations": 614
+  },
+  {
+   "s2_id": "843959ffdccf31c6694d135fad07425924f785b1",
+   "arxiv_id": null,
+   "doi": "10.1145/1390156.1390294",
+   "title": "Extracting and composing robust features with denoising autoencoders",
+   "year": 2008,
+   "citations": 8578
+  },
+  {
+   "s2_id": "30c9bb327b7f2b9f1d1e5b69b9d0c97b410948d9",
+   "arxiv_id": null,
+   "doi": "10.1145/1150402.1150464",
+   "title": "Model compression",
+   "year": 2006,
+   "citations": 2999
+  },
+  {
+   "s2_id": "9c842b2926fd60b9e6ff80fee28c65e7c1ae5f1d",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPR.2005.38",
+   "title": "A non-local algorithm for image denoising",
+   "year": 2005,
+   "citations": 8043
+  },
+  {
+   "s2_id": "45949349948c58244017294b6db9d6d445b111ea",
+   "arxiv_id": null,
+   "doi": "10.4324/9781410608918",
+   "title": "Perceptual organization in vision : behavioral and neural perspectives",
+   "year": 2003,
+   "citations": 193
+  },
+  {
+   "s2_id": "eff3e2a802a63b15ce57498611165eccca0ddbe3",
+   "arxiv_id": null,
+   "doi": "10.1073/pnas.252631999",
+   "title": "The average distances in random graphs with given expected degrees",
+   "year": 2002,
+   "citations": 962
+  },
+  {
+   "s2_id": "2e9d221c206e9503ceb452302d68d10e293f2a10",
+   "arxiv_id": null,
+   "doi": "10.1162/neco.1997.9.8.1735",
+   "title": "Long Short-Term Memory",
+   "year": 1997,
+   "citations": 115714
+  },
+  {
+   "s2_id": "d00444435757a21a47837040e3ea16a78ea73987",
+   "arxiv_id": null,
+   "doi": "10.7551/mitpress/3496.001.0001",
+   "title": "High-Level Vision: Object Recognition and Visual Cognition",
+   "year": 1996,
+   "citations": 558
+  },
+  {
+   "s2_id": "3dc3a0efe58eaf8564ca1965c0ffd23ec495b83f",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Autoencoders, Minimum Description Length and Helmholtz Free Energy",
+   "year": 1993,
+   "citations": 1707
+  },
+  {
+   "s2_id": "319f22bd5abfd67ac15988aa5c7f705f018c3ccd",
+   "arxiv_id": null,
+   "doi": "10.1016/B978-1-4832-1446-7.50035-2",
+   "title": "Learning internal representations by error propagation",
+   "year": 1986,
+   "citations": 21622
+  },
+  {
+   "s2_id": "9b486c647916df9f8be0f8d4fc5c94c493bfaa80",
+   "arxiv_id": null,
+   "doi": "10.2307/1419730",
+   "title": "PRINCIPLES OF NEURODYNAMICS. PERCEPTRONS AND THE THEORY OF BRAIN MECHANISMS",
+   "year": 1963,
+   "citations": 2669
+  },
+  {
+   "s2_id": "c8b25fab5608c3e033d34b4483ec47e68ba109b7",
+   "arxiv_id": "2103.14030",
+   "doi": "10.1109/ICCV48922.2021.00986",
+   "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+   "year": 2021,
+   "citations": 38705
+  },
+  {
+   "s2_id": "99c13ed582611b7e19993fdcb45d37ddae72c852",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2102.04760",
+   "title": "Improving Visual Reasoning by Exploiting The Knowledge in Texts",
+   "year": 2021,
+   "citations": 1
+  },
+  {
+   "s2_id": "a0269530e9fc45974233e6149d8c6ee856665b3c",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2104.14639",
+   "title": "HandsFormer: Keypoint Transformer for Monocular 3D Pose Estimation ofHands and Object in Interaction",
+   "year": 2021,
+   "citations": 18
+  },
+  {
+   "s2_id": "083ca4bd4d5b231a1d7a0715ec55cc57a0f44b13",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2105.12723",
+   "title": "Aggregating Nested Transformers",
+   "year": 2021,
+   "citations": 83
+  },
+  {
+   "s2_id": "5366919840236059252c7f8f510dfb36df9e3206",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2102.07074",
+   "title": "TransGAN: Two Transformers Can Make One Strong GAN",
+   "year": 2021,
+   "citations": 236
+  },
+  {
+   "s2_id": "c45c7b1da19f0a6644c0f09c231aadb6d1653eb7",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2104.01111",
+   "title": "Scene Graphs: A Survey of Generations and Applications",
+   "year": 2021,
+   "citations": 30
+  },
+  {
+   "s2_id": "976a609cf540d1ded373b872d34779f7164d840a",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Rethinking the Design Principles of Robust Vision Transformer",
+   "year": 2021,
+   "citations": 23
+  },
+  {
+   "s2_id": "977424d679d4300a506d31374135413d5d9270b2",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2104.08500",
+   "title": "Visual Transformer Pruning",
+   "year": 2021,
+   "citations": 47
+  },
+  {
+   "s2_id": "2f8718cbc567e941b778cc829b35426d25ecabd4",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-030-58595-2_2",
+   "title": "Hand-Transformer: Non-Autoregressive Structured Modeling for 3D Hand Pose Estimation",
+   "year": 2020,
+   "citations": 130
+  },
+  {
+   "s2_id": "314218aa47999a8ee16599930bed226cbd1c8fd9",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-030-63007-2_38",
+   "title": "Bidirectional Non-local Networks for Object Detection",
+   "year": 2020,
+   "citations": 5
+  },
+  {
+   "s2_id": "64eba0de822754df1bc1303f96163265dea9ac4f",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-030-58583-9_25",
+   "title": "A Recurrent Transformer Network for Novel View Action Synthesis",
+   "year": 2020,
+   "citations": 11
+  },
+  {
+   "s2_id": "875880dcce5e0112e65375eeb70b202742a970a0",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2012.14214",
+   "title": "TransPose: Towards Explainable Human Pose Estimation by Transformer",
+   "year": 2020,
+   "citations": 62
+  },
+  {
+   "s2_id": "df2b0e26d0599ce3e70df8a9da02e51594e0e992",
+   "arxiv_id": "1810.04805",
+   "doi": "10.18653/v1/N19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "citations": 127358
+  },
+  {
+   "s2_id": "61b56f29e4e5123f6d4b510cb85c00b63a6ee470",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Quantized Transformer",
+   "year": 2019,
+   "citations": 5
+  },
+  {
+   "s2_id": "fe82735fe8ae2163a37aa2787eee0db8efc745b6",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "transformers . zip : Compressing Transformers with Pruning and Quantization",
+   "year": 2019,
+   "citations": 35
+  },
+  {
+   "s2_id": "9405cc0d6169988371b2755e573cc28650d14dfe",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Language Models are Unsupervised Multitask Learners",
+   "year": 2019,
+   "citations": 31859
+  },
+  {
+   "s2_id": "cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Improving Language Understanding by Generative Pre-Training",
+   "year": 2018,
+   "citations": 15902
+  },
+  {
+   "s2_id": "bbbbf43dede6962ab42fa79afaa7fc97b00bcb90",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Symbolic Graph Reasoning Meets Convolutions",
+   "year": 2018,
+   "citations": 173
+  },
+  {
+   "s2_id": "531afd8539dd14efbb32a8edddb2674de83beaed",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Beyond Grids: Learning Graph Representations for Visual Recognition",
+   "year": 2018,
+   "citations": 222
+  },
+  {
+   "s2_id": "8d62db434a5fec66c85153a8109509ff786dd29a",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Deep Learning on Point Sets for 3 D Classification and Segmentation",
+   "year": 2016,
+   "citations": 849
+  },
+  {
+   "s2_id": "fbeaa499e10e98515f7e1c4ad89165e8c0677427",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Improving the speed of neural networks on CPUs",
+   "year": 2011,
+   "citations": 872
+  },
+  {
+   "s2_id": "5d90f06bb70a0a3dced62413346235c02b1aa086",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Learning Multiple Layers of Features from Tiny Images",
+   "year": 2009,
+   "citations": 46423
+  },
+  {
+   "s2_id": "304a48f708d3afe59782efd9faa595f5a20c228c",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Spectral Sparsiﬁcation of Graphs ∗",
+   "year": 2008,
+   "citations": 138
+  },
+  {
+   "s2_id": "b37d36d2da2d9b97d535afd6fa83e277ed00d271",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "A Nonlocal Algorithm for Image Denoising",
+   "year": 2005,
+   "citations": 205
+  },
+  {
+   "s2_id": "4a082dfea7b8bcc048515071cb4e3d8099be0adf",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "CVonline : the Evolving, Distributed, Non-Proprietary, On-Line Compendium of Computer Vision",
+   "year": 2003,
+   "citations": 38
+  },
+  {
+   "s2_id": "162d958ff885f1462aeda91cd72582323fd6a1f4",
+   "arxiv_id": null,
+   "doi": "10.1109/5.726791",
+   "title": "Gradient-based learning applied to document recognition",
+   "year": 1998,
+   "citations": 64982
+  },
+  {
+   "s2_id": "d92bf274d0a28378c3638d18415be4756ffa1c52",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "A solvable connectionist model of immediate recall of ordered lists",
+   "year": 1994,
+   "citations": 749
+  },
+  {
+   "s2_id": "cccc0a4817fd5f6d8758c66b4065a23897d49f1d",
+   "arxiv_id": null,
+   "doi": "10.2307/2312103",
+   "title": "Principles of neurodynamics",
+   "year": 1962,
+   "citations": 2540
+  }
+ ],
+ "canonical": [
+  {
+   "s2_id": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+   "arxiv_id": "1512.03385",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "year": 2015,
+   "citations": 250715
+  },
+  {
+   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "arxiv_id": "1706.03762",
+   "doi": "10.48550/arXiv.1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "citations": 207258
+  },
+  {
+   "s2_id": "abd1c342495432171beb7ca8fd9551ef13cbd0ff",
+   "arxiv_id": null,
+   "doi": "10.1145/3065386",
+   "title": "ImageNet classification with deep convolutional neural networks",
+   "year": 2012,
+   "citations": 133657
+  },
+  {
+   "s2_id": "df2b0e26d0599ce3e70df8a9da02e51594e0e992",
+   "arxiv_id": "1810.04805",
+   "doi": "10.18653/v1/N19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "citations": 127358
+  },
+  {
+   "s2_id": "2e9d221c206e9503ceb452302d68d10e293f2a10",
+   "arxiv_id": null,
+   "doi": "10.1162/neco.1997.9.8.1735",
+   "title": "Long Short-Term Memory",
+   "year": 1997,
+   "citations": 115714
+  },
+  {
+   "s2_id": "424561d8585ff8ebce7d5d07de8dbf7aae5e7270",
+   "arxiv_id": "1506.01497",
+   "doi": "10.1109/TPAMI.2016.2577031",
+   "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+   "year": 2015,
+   "citations": 78402
+  },
+  {
+   "s2_id": "268d347e8a55b5eb82fb5e7d2f800e33c75ab18a",
+   "arxiv_id": "2010.11929",
+   "doi": "10.48550/arXiv.2010.11929",
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "year": 2020,
+   "citations": 76462
+  },
+  {
+   "s2_id": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+   "arxiv_id": "2005.14165",
+   "doi": "10.48550/arXiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "citations": 67799
+  },
+  {
+   "s2_id": "162d958ff885f1462aeda91cd72582323fd6a1f4",
+   "arxiv_id": null,
+   "doi": "10.1109/5.726791",
+   "title": "Gradient-based learning applied to document recognition",
+   "year": 1998,
+   "citations": 64982
+  },
+  {
+   "s2_id": "6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4",
+   "arxiv_id": "2103.00020",
+   "doi": "10.48550/arXiv.2103.00020",
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "year": 2021,
+   "citations": 62177
+  },
+  {
+   "s2_id": "71b7178df5d2b112d07e45038cb5637208659ff7",
+   "arxiv_id": "1405.0312",
+   "doi": "10.48550/arXiv.1405.0312",
+   "title": "Microsoft COCO: Common Objects in Context",
+   "year": 2014,
+   "citations": 58655
+  },
+  {
+   "s2_id": "995c5f5e62614fcb4d2796ad2faab969da51713e",
+   "arxiv_id": "1502.03167",
+   "doi": "10.48550/arXiv.1502.03167",
+   "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+   "year": 2015,
+   "citations": 49073
+  },
+  {
+   "s2_id": "5d90f06bb70a0a3dced62413346235c02b1aa086",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Learning Multiple Layers of Features from Tiny Images",
+   "year": 2009,
+   "citations": 46423
+  },
+  {
+   "s2_id": "6fc6803df5f9ae505cae5b2f178ade4062c768d0",
+   "arxiv_id": "1605.06211",
+   "doi": "10.48550/arXiv.1605.06211",
+   "title": "Fully convolutional networks for semantic segmentation",
+   "year": 2014,
+   "citations": 44042
+  },
+  {
+   "s2_id": "fb37561499573109fc2cebb6a7b08f44917267dd",
+   "arxiv_id": "1709.01507",
+   "doi": "10.48550/arXiv.1709.01507",
+   "title": "Squeeze-and-Excitation Networks",
+   "year": 2017,
+   "citations": 38916
+  },
+  {
+   "s2_id": "5c126ae3421f05768d8edd97ecd44b1364e2c99a",
+   "arxiv_id": "2006.11239",
+   "doi": "10.48550/arXiv.2006.11239",
+   "title": "Denoising Diffusion Probabilistic Models",
+   "year": 2020,
+   "citations": 38909
+  },
+  {
+   "s2_id": "c8b25fab5608c3e033d34b4483ec47e68ba109b7",
+   "arxiv_id": "2103.14030",
+   "doi": "10.1109/ICCV48922.2021.00986",
+   "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+   "year": 2021,
+   "citations": 38705
+  },
+  {
+   "s2_id": "79cfb51a51fc093f66aac8e858afe2e14d4a1f20",
+   "arxiv_id": "1708.02002",
+   "doi": "10.1109/ICCV.2017.324",
+   "title": "Focal Loss for Dense Object Detection",
+   "year": 2017,
+   "citations": 37062
+  },
+  {
+   "s2_id": "077f8329a7b6fa3b7c877a57b81eb6c18b5f87de",
+   "arxiv_id": "1907.11692",
+   "doi": "10.48550/arXiv.1907.11692",
+   "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "year": 2019,
+   "citations": 33056
+  },
+  {
+   "s2_id": "9405cc0d6169988371b2755e573cc28650d14dfe",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Language Models are Unsupervised Multitask Learners",
+   "year": 2019,
+   "citations": 31859
+  },
+  {
+   "s2_id": "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+   "arxiv_id": "1409.0473",
+   "doi": "10.48550/arXiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "citations": 31047
+  },
+  {
+   "s2_id": "2a94c84383ee3de5e6211d43d16e7de387f68878",
+   "arxiv_id": "1612.03144",
+   "doi": "10.1109/CVPR.2017.106",
+   "title": "Feature Pyramid Networks for Object Detection",
+   "year": 2016,
+   "citations": 29883
+  },
+  {
+   "s2_id": "f58acfeb022ba15282ec5fc047c98010311fa9da",
+   "arxiv_id": "2112.10752",
+   "doi": "10.1109/CVPR52688.2022.01042",
+   "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "year": 2021,
+   "citations": 29874
+  },
+  {
+   "s2_id": "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+   "arxiv_id": "1910.10683",
+   "doi": "10.48550/arXiv.1910.10683",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "year": 2019,
+   "citations": 28776
+  },
+  {
+   "s2_id": "0c908739fbff75f03469d13d4a1a07de3414ee19",
+   "arxiv_id": "1503.02531",
+   "doi": "10.48550/arXiv.1503.02531",
+   "title": "Distilling the Knowledge in a Neural Network",
+   "year": 2015,
+   "citations": 28409
+  },
+  {
+   "s2_id": "4f2eda8077dc7a69bb2b4e0a1a086cf054adb3f9",
+   "arxiv_id": "1905.11946",
+   "doi": "10.48550/arXiv.1905.11946",
+   "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+   "year": 2019,
+   "citations": 28281
+  },
+  {
+   "s2_id": "319f22bd5abfd67ac15988aa5c7f705f018c3ccd",
+   "arxiv_id": null,
+   "doi": "10.1016/B978-1-4832-1446-7.50035-2",
+   "title": "Learning internal representations by error propagation",
+   "year": 1986,
+   "citations": 21622
+  },
+  {
+   "s2_id": "962dc29fdc3fbdc5930a10aba114050b82fe5a3e",
+   "arxiv_id": "2005.12872",
+   "doi": "10.48550/arXiv.2005.12872",
+   "title": "End-to-End Object Detection with Transformers",
+   "year": 2020,
+   "citations": 21570
+  },
+  {
+   "s2_id": "d997beefc0922d97202789d2ac307c55c2c52fba",
+   "arxiv_id": "1612.00593",
+   "doi": "10.1109/CVPR.2017.16",
+   "title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
+   "year": 2016,
+   "citations": 19385
+  },
+  {
+   "s2_id": "add2f205338d70e10ce5e686df4a690e2851bdfc",
+   "arxiv_id": "1911.05722",
+   "doi": "10.48550/arXiv.1911.05722",
+   "title": "Momentum Contrast for Unsupervised Visual Representation Learning",
+   "year": 2019,
+   "citations": 16513
+  }
+ ],
+ "built_at": "2026-12-05T12:05:25+00:00"
+}
