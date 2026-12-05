@@ -10,6 +10,7 @@ from app.routers import (
     agent,
     attachments,
     chats,
+    eval as eval_router,
     graphs,
     reports,
     settings as settings_router,
@@ -47,6 +48,7 @@ app.include_router(agent.router)
 app.include_router(attachments.router)
 app.include_router(reports.router)
 app.include_router(settings_router.router)
+app.include_router(eval_router.router)
 
 
 @app.get("/healthz")
