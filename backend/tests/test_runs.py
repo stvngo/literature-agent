@@ -18,7 +18,8 @@ import pytest
 from app import db as db_module
 from app.agent.progress import ProgressReporter
 from app.main import app
-from app.services import graph_store, locks, runs
+from app.models.schemas import PaperReport
+from app.services import graph_store, locks, report_store, runs
 from app.services.locks import _now
 
 
@@ -232,6 +233,54 @@ async def test_disconnect_does_not_cancel_and_reattach_follows_to_the_end(monkey
         agent.gate.set()
         await graph_store.delete_chat(db, chat.id)
         await db.locks.delete_one({"_id": key})
+
+
+class GatedScanner:
+    def __init__(self) -> None:
+        self.gate = asyncio.Event()
+
+    async def ainvoke(self, state, config=None):
+        reporter: ProgressReporter = config["configurable"]["progress"]
+        db = config["configurable"]["db"]
+        await reporter.stage("ensure_pdf", "Fetching the paper…")
+        await self.gate.wait()
+        await report_store.save_report(
+            db,
+            PaperReport(
+                paper_id=state.paper_id, title=state.title, status="ready", markdown="ok"
+            ),
+        )
+        await reporter.report_ready(state.paper_id)
+        return {}
+
+
+async def test_a_scan_outlives_its_client_and_holds_the_paper(monkeypatch):
+    scanner = GatedScanner()
+    monkeypatch.setattr("app.routers.reports.get_scanner", lambda: scanner)
+    db = db_module.get_db()
+    paper_id = "test:scan-disconnect"
+    path = f"/api/papers/{paper_id}/scan"
+
+    try:
+        first = await call(
+            "POST", path, body={"title": "T"}, disconnect_when="event: progress"
+        )
+        assert first.status == 200
+        run = runs.get(f"scan:{paper_id}")
+        assert run is not None and run.state == "running"
+        assert (await report_store.get_report(db, paper_id)).status == "running"
+
+        assert (await call("POST", path, body={"title": "T"})).status == 409
+
+        scanner.gate.set()
+        await asyncio.wait_for(run.task, 5)
+        assert run.state == "done"
+        assert (await report_store.get_report(db, paper_id)).status == "ready"
+        assert await db.locks.find_one({"_id": f"scan:{paper_id}"}) is None
+    finally:
+        scanner.gate.set()
+        await report_store.delete_report(db, paper_id)
+        await db.locks.delete_one({"_id": f"scan:{paper_id}"})
 
 
 # ---------- the event log ----------
