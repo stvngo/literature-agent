@@ -57,8 +57,11 @@ new graph version.
 **Model split matters for cost.** The planner (`claude-opus-5`) makes ~3 small
 calls per run — intent, root choice, reply. Everything high-volume runs on the
 worker (`claude-haiku-4-5`) and is batched: ranking is 15 papers per call,
-similarity 20 pairs per call. `rank_filter` cuts to the node cap *before*
-enrichment, so downstream stages only ever see survivors. Preserve that ordering.
+enrichment 10 papers per call (a paper a batch omits, or a failed batch, is
+retried one paper per call), then one call that maps the graph's keywords to a
+shared vocabulary, and similarity 20 pairs per call. `rank_filter` cuts to the
+node cap *before* enrichment, so downstream stages only ever see survivors.
+Preserve that ordering.
 Metadata resolution and snowballing run on the *whole* candidate pool before the
 cut — they are batch API calls (or cache hits), not per-paper LLM calls — so
 ranking can see citation counts, co-citation and embeddings.
@@ -125,9 +128,20 @@ things *slower* — they trigger 429s and backoff.
   title) and keeps the existing id, because reports are keyed on it. `PaperNode`
   carries optional `s2_id` / `arxiv_id` / `doi`; graphs saved before they
   existed recover them from the id prefix on load.
-- `build_edges` spends LLM judgement only where the cheap heuristic is unsure:
-  3+ shared keywords becomes a topic edge outright, exactly 2 becomes a
-  similarity candidate.
+- `build_edges` builds similarity edges from **SPECTER2 cosine** and spends LLM
+  judgement only where cosine is unsure: ≥ `SIM_OUTRIGHT` (0.945) is an edge
+  outright, `[SIM_JUDGE_FLOOR, SIM_OUTRIGHT)` (0.92–0.945) goes to the judge
+  highest-cosine first (cap 80), below that nothing. SPECTER2 cosines are
+  compressed — even cross-topic pairs have a median of 0.84 — so do not "round"
+  these thresholds without re-measuring; the calibration data is in `edges.py`.
+- Each node gets at most `MAX_SOFT_EDGES_PER_NODE` (4) similarity + topic edges,
+  taken strongest first, and no soft edge duplicates a citation pair. Topic
+  edges (3+ shared keywords) are only built for pairs where a paper has no
+  embedding. Below 50% embedding coverage the old keyword logic runs instead
+  (3+ shared → topic edge, exactly 2 → judge candidate).
+- Keywords are canonicalised across the whole graph in `enrich_papers` (one
+  worker call) so "llm" and "large language models" match; keep them short and
+  lowercase — the UI, filters and `temporal_edges` all use them.
 - `break_cycles` guarantees a DAG; the renderers' hierarchical mode requires it.
 - `assemble_graph` computes `depth` as the longest path from the root. This is
   what puts foundational papers at the top — do not leave it to the force
