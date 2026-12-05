@@ -24,8 +24,9 @@ from pydantic import BaseModel
 from app.agent.llm import worker_llm
 from app.agent.progress import get_reporter, get_settings_override
 from app.agent.state import AgentState
-from app.clients import semantic_scholar as s2
+from app.db import get_db
 from app.models.schemas import GraphEdge, PaperNode
+from app.services import paper_cache
 
 logger = logging.getLogger(__name__)
 
@@ -59,19 +60,23 @@ def _year(node: PaperNode) -> int:
 
 
 def citation_edges(nodes: list[PaperNode], references: dict[str, list[str]]) -> list[GraphEdge]:
-    """B -> A when A cites B and both are in the graph."""
+    """B -> A when A cites B and both are in the graph.
+
+    `references` maps S2 paperId -> cited S2 paperIds. Nodes are matched on
+    `node.s2_id`, not the id prefix: a node keeps its original id (say
+    arxiv:...) after resolution has learned its S2 id.
+    """
     by_s2: dict[str, str] = {}
     for node in nodes:
-        if node.id.startswith("s2:"):
-            by_s2[node.id[3:]] = node.id
+        if node.s2_id:
+            by_s2[node.s2_id] = node.id
 
     edges: list[GraphEdge] = []
     seen: set[tuple[str, str]] = set()
     for node in nodes:
-        if not node.id.startswith("s2:"):
+        if not node.s2_id:
             continue
-        citing_id = node.id[3:]
-        for referenced in references.get(citing_id, []):
+        for referenced in references.get(node.s2_id, []):
             target_node = by_s2.get(referenced)
             if not target_node or target_node == node.id:
                 continue
@@ -228,8 +233,12 @@ async def build_edges(state: AgentState, config: RunnableConfig) -> dict:
 
     await reporter.stage("building_edges", "Building the graph…")
 
-    s2_ids = [n.id[3:] for n in nodes if n.id.startswith("s2:")]
-    references = await s2.fetch_references(s2_ids) if s2_ids else {}
+    # References were fetched with the metadata in resolve_metadata; anything
+    # missing from state is looked up in the paper cache (no network call).
+    references = dict(state.references)
+    missing = [n.s2_id for n in nodes if n.s2_id and n.s2_id not in references]
+    if missing:
+        references.update(await paper_cache.references_for(get_db(), missing))
 
     edges = citation_edges(nodes, references)
     existing = {(e.source, e.target) for e in edges}

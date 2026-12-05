@@ -1,14 +1,17 @@
 """Multi-source paper discovery.
 
 arXiv is the primary discovery source: it is reliable unauthenticated and
-returns full abstracts plus PDF links. Semantic Scholar's /paper/search endpoint
-is only usable with an API key (the shared unauthenticated pool returns 429), so
-it is used for discovery only when S2_API_KEY is configured — S2's real job here
-is metadata and citation edges later in the pipeline.
+returns full abstracts plus PDF links. OpenAlex runs a subset of the same
+queries and reaches the journal and conference literature arXiv never sees,
+with DOIs and venues attached. Semantic Scholar's /paper/search endpoint is
+only usable with an API key (the shared unauthenticated pool returns 429), so
+it is used for discovery only when S2_API_KEY is configured — S2's real job is
+metadata, references and embeddings, resolved in one batch by resolve_metadata.
 
 Web search runs through Anthropic's server-side web_search tool and contributes
-paper *titles only*, which are then resolved to canonical metadata via S2, so
-S2/arXiv remain the source of truth for paper data.
+paper *titles only*. They leave this node as title-only candidates and are
+resolved (with title verification) alongside everything else in
+resolve_metadata, so S2 remains the source of truth for their metadata.
 """
 
 import asyncio
@@ -21,7 +24,7 @@ from langchain_core.runnables import RunnableConfig
 from app.agent.llm import worker_llm
 from app.agent.progress import get_reporter, get_settings_override
 from app.agent.state import AgentState
-from app.clients import arxiv_client, semantic_scholar as s2
+from app.clients import arxiv_client, openalex, semantic_scholar as s2
 from app.config import get_settings
 from app.models.schemas import RawPaper
 from pydantic import BaseModel, Field
@@ -86,17 +89,14 @@ async def _web_search_titles(topic: str, queries: list[str], model: str) -> list
     return [t for t in titles if len(t) > 12][:12]
 
 
-async def _resolve_titles(titles: list[str]) -> list[RawPaper]:
-    if not titles:
-        return []
-    resolved = await asyncio.gather(
-        *(s2.match_title(t) for t in titles), return_exceptions=True
-    )
+def _title_candidates(titles: list[str]) -> list[RawPaper]:
+    """Web titles become title-only candidates; resolve_metadata looks them up."""
+    seen: set[str] = set()
     papers: list[RawPaper] = []
-    for item in resolved:
-        if isinstance(item, RawPaper):
-            item.source = "web"
-            papers.append(item)
+    for title in titles:
+        if title.lower() not in seen:
+            seen.add(title.lower())
+            papers.append(RawPaper(source="web", title=title))
     return papers
 
 
@@ -166,11 +166,19 @@ async def search_papers(state: AgentState, config: RunnableConfig) -> dict:
     if not arxiv_queries:
         arxiv_queries = [state.topic or state.user_message]
 
-    await reporter.stage("searching_arxiv", "Fetching articles from arXiv…")
+    await reporter.stage("searching_arxiv", "Fetching articles from arXiv and OpenAlex…")
 
     tasks: list[asyncio.Future] = [
         asyncio.ensure_future(arxiv_client.search_many(arxiv_queries, max_results=15))
     ]
+    # A subset only: keyless OpenAlex has a small shared daily budget.
+    openalex_count = int(overrides.get("openalex_queries", settings.openalex_queries))
+    if openalex_count > 0:
+        tasks.append(
+            asyncio.ensure_future(
+                openalex.search_many(arxiv_queries[:openalex_count], per_page=15)
+            )
+        )
     if settings.s2_api_key:
         tasks.append(
             asyncio.ensure_future(s2.search_many(arxiv_queries[:4], limit=15))
@@ -199,10 +207,10 @@ async def search_papers(state: AgentState, config: RunnableConfig) -> dict:
     if web_titles:
         await reporter.stage(
             "searching_web",
-            f"Resolving {len(web_titles)} papers found on the web…",
+            f"Found {len(web_titles)} more papers on the web",
             count=len(web_titles),
         )
-        papers.extend(await _resolve_titles(web_titles))
+        papers.extend(_title_candidates(web_titles))
 
     if seeds:
         await reporter.stage(

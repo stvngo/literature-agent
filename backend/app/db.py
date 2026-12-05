@@ -24,6 +24,11 @@ async def init_indexes() -> None:
     await db.graph_versions.create_index(
         [("chat_id", 1), ("version", -1)], unique=True
     )
+    # paper_cache is keyed by S2 paperId (_id); these find a paper by the
+    # identifier a search source handed us instead.
+    await db.paper_cache.create_index("arxiv_id", sparse=True)
+    await db.paper_cache.create_index("doi", sparse=True)
+    await db.paper_cache.create_index("title_norm")
     # Reports are fetched by _id; this index is for listing what a user has
     # already scanned, newest first.
     await db.paper_reports.create_index([("created_at", -1)])

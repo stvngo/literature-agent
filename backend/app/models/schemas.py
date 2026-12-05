@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 from typing import Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 Characterization = Literal[
     "foundational",
@@ -29,10 +29,23 @@ class Relevance(BaseModel):
     explanation: str = ""
 
 
+PaperSource = Literal["semantic_scholar", "arxiv", "web", "openalex", "citation"]
+
+
 class PaperNode(BaseModel):
-    """A paper in the knowledge graph. `id` is prefixed: s2:<id> | arxiv:<id> | doi:<doi>."""
+    """A paper in the knowledge graph. `id` is prefixed: s2:<id> | arxiv:<id> | doi:<doi>.
+
+    `id` is stable for the life of a chat: once a paper is in a graph it keeps
+    that id across expands and rebuilds, because reports are keyed on it. The
+    identity fields below are what match a paper across sources instead. Graphs
+    saved before they existed lack them, so they are recovered from the id
+    prefix on load.
+    """
 
     id: str
+    s2_id: str | None = None
+    arxiv_id: str | None = None
+    doi: str | None = None
     title: str
     abstract: str | None = None
     summary: str = ""
@@ -49,6 +62,21 @@ class PaperNode(BaseModel):
     relevance: Relevance = Field(default_factory=Relevance)
     depth: int = 0
 
+    @model_validator(mode="after")
+    def _identity_from_id(self) -> "PaperNode":
+        prefix, _, rest = self.id.partition(":")
+        if rest:
+            if prefix == "s2" and not self.s2_id:
+                self.s2_id = rest
+            elif prefix == "arxiv" and not self.arxiv_id:
+                self.arxiv_id = rest
+            elif prefix == "doi" and not self.doi:
+                self.doi = rest
+        return self
+
+    def identity_keys(self) -> list[str]:
+        return identity_keys(self.s2_id, self.arxiv_id, self.doi, self.title)
+
 
 class RawPaper(BaseModel):
     """A normalized search hit, before ranking and enrichment.
@@ -57,7 +85,9 @@ class RawPaper(BaseModel):
     importing agent internals.
     """
 
-    source: Literal["semantic_scholar", "arxiv", "web"] = "semantic_scholar"
+    # "citation" marks a paper added by citation snowballing: it was cited by
+    # several candidates rather than returned by any search.
+    source: PaperSource = "semantic_scholar"
     s2_id: str | None = None
     arxiv_id: str | None = None
     doi: str | None = None
@@ -82,11 +112,34 @@ class RawPaper(BaseModel):
             return f"doi:{self.doi}"
         return f"title:{normalize_title(self.title)[:80]}"
 
+    def identity_keys(self) -> list[str]:
+        return identity_keys(self.s2_id, self.arxiv_id, self.doi, self.title)
+
 
 def normalize_title(title: str) -> str:
     """Lowercase, strip punctuation and collapse whitespace — the dedup fallback key."""
     lowered = "".join(ch if ch.isalnum() or ch.isspace() else " " for ch in title.lower())
     return " ".join(lowered.split())
+
+
+def identity_keys(
+    s2_id: str | None, arxiv_id: str | None, doi: str | None, title: str | None
+) -> list[str]:
+    """Every key a paper can be recognised by, strongest first.
+
+    Two records are the same paper if they share any one of these.
+    """
+    keys = []
+    if doi:
+        keys.append(f"doi:{doi.lower()}")
+    if arxiv_id:
+        keys.append(f"arxiv:{arxiv_id.lower()}")
+    if s2_id:
+        keys.append(f"s2:{s2_id}")
+    normalized = normalize_title(title or "")
+    if normalized:
+        keys.append(f"title:{normalized}")
+    return keys
 
 
 class GraphEdge(BaseModel):

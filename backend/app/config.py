@@ -25,6 +25,24 @@ class Settings(BaseSettings):
     # Concurrent enrichment calls to the worker model.
     enrich_concurrency: int = 8
 
+    # --- discovery, metadata resolution and ranking ---
+    # Cached S2 records older than this are refetched: citation counts drift.
+    paper_cache_max_age_days: int = 14
+    # Citation snowballing: add up to this many papers that the candidates
+    # themselves cite most often...
+    snowball_top_k: int = 15
+    # ...provided at least max(snowball_min_citing, snowball_min_fraction x
+    # resolved candidates) of them cite it.
+    snowball_min_citing: int = 3
+    snowball_min_fraction: float = 0.10
+    # OpenAlex works without a key on a small shared daily budget; a free key
+    # gets its own. How many of the generated queries are also sent there.
+    openalex_api_key: str = ""
+    openalex_queries: int = 3
+    # Upper bound on an expanded graph. Each expand gets the smaller of the
+    # mode's cap and what is left under this.
+    max_nodes_total: int = 100
+
     frontend_origin: str = "http://localhost:5173"
 
     # --- deep-scan reports ---

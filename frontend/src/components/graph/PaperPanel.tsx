@@ -1,6 +1,14 @@
 import { EDGE_LABELS, NODE_COLORS, NODE_LABELS } from '../../palette'
 import { useAppStore } from '../../store/useAppStore'
-import type { GraphEdge, PaperNode } from '../../types/graph'
+import type { GraphEdge, PaperNode, PaperSource } from '../../types/graph'
+
+const SOURCE_LABELS: Record<string, string> = {
+  semantic_scholar: 'Semantic Scholar',
+  arxiv: 'arXiv',
+  web: 'web search',
+  openalex: 'OpenAlex',
+  citation: 'citation snowballing',
+} satisfies Record<PaperSource, string>
 
 interface Props {
   node: PaperNode | null
@@ -40,7 +48,7 @@ export function PaperPanel({ node, isRoot, rootReason, neighbours, allNodes, onC
         {node.citation_count != null && (
           <span>{node.citation_count.toLocaleString()} citations</span>
         )}
-        <span>via {node.source.replace('_', ' ')}</span>
+        <span>via {SOURCE_LABELS[node.source] ?? node.source.replace('_', ' ')}</span>
       </div>
 
       {node.authors.length > 0 && <div className="meta">{node.authors.join(', ')}</div>}

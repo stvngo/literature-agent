@@ -2,6 +2,7 @@
 
     analyze_intent ─┬─(chat_only / error)──────────────────────► respond
                     └─► generate_queries ► search_papers ► dedup_merge
+                        ► resolve_metadata ► snowball_citations
                         ► rank_filter ► enrich_papers ► build_edges
                         ► select_root ► assemble_graph ► respond
 """
@@ -17,9 +18,11 @@ from app.agent.nodes.enrich import enrich_papers
 from app.agent.nodes.intent import analyze_intent, route_after_intent
 from app.agent.nodes.queries import generate_queries
 from app.agent.nodes.rank import rank_filter
+from app.agent.nodes.resolve import resolve_metadata
 from app.agent.nodes.respond import respond
 from app.agent.nodes.root import select_root
 from app.agent.nodes.search import search_papers
+from app.agent.nodes.snowball import snowball_citations
 from app.agent.state import AgentState
 
 
@@ -30,6 +33,8 @@ def _build() -> StateGraph:
     graph.add_node("generate_queries", generate_queries)
     graph.add_node("search_papers", search_papers)
     graph.add_node("dedup_merge", dedup_merge)
+    graph.add_node("resolve_metadata", resolve_metadata)
+    graph.add_node("snowball_citations", snowball_citations)
     graph.add_node("rank_filter", rank_filter)
     graph.add_node("enrich_papers", enrich_papers)
     graph.add_node("build_edges", build_edges)
@@ -45,7 +50,9 @@ def _build() -> StateGraph:
     )
     graph.add_edge("generate_queries", "search_papers")
     graph.add_edge("search_papers", "dedup_merge")
-    graph.add_edge("dedup_merge", "rank_filter")
+    graph.add_edge("dedup_merge", "resolve_metadata")
+    graph.add_edge("resolve_metadata", "snowball_citations")
+    graph.add_edge("snowball_citations", "rank_filter")
     graph.add_edge("rank_filter", "enrich_papers")
     graph.add_edge("enrich_papers", "build_edges")
     graph.add_edge("build_edges", "select_root")

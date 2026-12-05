@@ -16,8 +16,16 @@ export interface Relevance {
   explanation: string
 }
 
+// Where a paper was found. 'citation' = added by citation snowballing (cited by
+// several of the other candidates) rather than returned by a search.
+export type PaperSource = 'semantic_scholar' | 'arxiv' | 'web' | 'openalex' | 'citation'
+
 export interface PaperNode {
   id: string
+  // Stable identifiers; absent on graphs saved before they existed.
+  s2_id?: string | null
+  arxiv_id?: string | null
+  doi?: string | null
   title: string
   abstract: string | null
   summary: string

@@ -44,6 +44,7 @@ single `.env` at the repo root serves the backend, the scripts, and the tests.
 ```
 analyze_intent ─┬─ chat_only ─────────────────────────────► respond
                 └─► generate_queries ► search_papers ► dedup_merge
+                    ► resolve_metadata ► snowball_citations
                     ► rank_filter ► enrich_papers ► build_edges
                     ► select_root ► assemble_graph ► respond
 ```
@@ -58,6 +59,24 @@ calls per run — intent, root choice, reply. Everything high-volume runs on the
 worker (`claude-haiku-4-5`) and is batched: ranking is 15 papers per call,
 similarity 20 pairs per call. `rank_filter` cuts to the node cap *before*
 enrichment, so downstream stages only ever see survivors. Preserve that ordering.
+Metadata resolution and snowballing run on the *whole* candidate pool before the
+cut — they are batch API calls (or cache hits), not per-paper LLM calls — so
+ranking can see citation counts, co-citation and embeddings.
+
+`rank_filter` orders by `0.70·relevance + 0.15·log-citations + 0.15·co-citation`
+(constants in `rank.py`); `relevance_floor` applies to the LLM relevance alone,
+and attached papers stay pinned. Batches are dealt round-robin rather than
+sliced, and the prompt scores against fixed anchors, so scores compare across
+batches. Broad surveys apply MMR over SPECTER2 embeddings to the cut.
+
+On expand / partial update, `resolve_metadata` drops candidates already in the
+graph (by S2 id, arXiv id, DOI or normalised title) so the budget goes to new
+papers, and that budget is `min(mode cap, max_nodes_total − kept nodes)`.
+
+`AgentState.embeddings` (node id → SPECTER2 vector) and `AgentState.references`
+(S2 paperId → cited S2 paperIds) are pruned by `enrich_papers` to exactly the
+final node set, existing nodes included. Embeddings live in state, never on
+`PaperNode`, so stored graph versions stay small.
 
 ### Paper sources — the important constraint
 
@@ -66,11 +85,30 @@ unauthenticated pool. It is only used when `S2_API_KEY` is set. `/paper/search/m
 and `/paper/batch` *do* work without a key, so:
 
 - **arXiv is the primary discovery source** (reliable, full abstracts, PDF links).
-- **Semantic Scholar supplies metadata and the citation graph** — `match_title`
-  backfills citation counts and the S2 id, `fetch_references` (one batch call)
-  provides the reference lists that citation edges are built from.
+- **OpenAlex** (`clients/openalex.py`) runs the first `openalex_queries` (3)
+  generated queries and reaches journal/conference work arXiv misses. No key is
+  required, but keyless use shares a ~US$0.10/day budget per IP and is sometimes
+  refused under load with a 30-40s `Retry-After`; set `OPENALEX_API_KEY` for a
+  budget of your own. Never send a `mailto`. Every failure returns no results.
+- **Semantic Scholar supplies metadata, the citation graph and embeddings**,
+  all from `/paper/batch` (works keyless, mixes `ARXIV:`/`DOI:`/paperId ids,
+  max 500 ids, 10MB response cap — about 20KB per paper with references and the
+  768-d `embedding.specter_v2`, so we send 100 per call). `resolve_metadata` goes
+  `paper_cache` → one batch → `match_title` only for papers with no id. Do not
+  reintroduce per-paper S2 calls: 50 `match_title` calls measured 116s; one
+  batch for the same 50 papers took 1.5s.
+- `match_title` **verifies the title** (`titles_match`) and returns None for a
+  different paper — S2's top hit is often a near-miss that would attach someone
+  else's citation count, DOI and references.
 - Web search (Anthropic's server-side tool) contributes **titles only**, resolved
-  through S2 so it never becomes a metadata source.
+  in `resolve_metadata` so it never becomes a metadata source; unverifiable
+  titles are dropped.
+- `snowball_citations` adds up to `snowball_top_k` papers the candidates cite
+  most (at least `max(3, 10%)` of them), with source `"citation"`.
+
+`paper_cache` (Mongo, `_id` = S2 paperId, indexed on `arxiv_id`, `doi`,
+`title_norm`) holds metadata, references and embedding; entries older than
+`paper_cache_max_age_days` (14) are refetched because citation counts drift.
 
 S2 calls go through a shared 1.1s token bucket. Tighter intervals measurably make
 things *slower* — they trigger 429s and backoff.
@@ -79,6 +117,14 @@ things *slower* — they trigger 429s and backoff.
 
 - Citation edges run **`B → A` when A cites B**, so edges point from older
   foundational work toward newer papers. Direction is load-bearing for layout.
+  They are matched on `PaperNode.s2_id`, not the `s2:` id prefix, and use the
+  reference lists `resolve_metadata` already fetched (paper cache as fallback) —
+  `build_edges` makes no S2 call of its own.
+- **A node's `id` never changes once it is in a graph.** `_merge_with_existing`
+  matches old and new papers on any identity (S2 id, arXiv id, DOI, normalised
+  title) and keeps the existing id, because reports are keyed on it. `PaperNode`
+  carries optional `s2_id` / `arxiv_id` / `doi`; graphs saved before they
+  existed recover them from the id prefix on load.
 - `build_edges` spends LLM judgement only where the cheap heuristic is unsure:
   3+ shared keywords becomes a topic edge outright, exactly 2 becomes a
   similarity candidate.
