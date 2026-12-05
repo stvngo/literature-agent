@@ -13,13 +13,14 @@ from app.agent.state import AgentState, SearchQuery
 
 logger = logging.getLogger(__name__)
 
-SYSTEM = """You generate literature search queries for academic paper APIs (arXiv and Semantic Scholar).
+SYSTEM = """You generate literature search queries for academic paper APIs (arXiv, OpenAlex and Semantic Scholar).
 
 Rules:
 - Queries are keyword phrases, not questions. No boolean operators, no quotes.
 - For a broad survey: cover the foundational/origin work, survey papers, the main sub-directions, and recent advances.
 - For a deep dive: target the specific method and its closest neighbours, plus the foundational work it builds on.
-- Include 4-6 arxiv queries and 2-3 web queries.
+- Include 4-6 arxiv queries and 2-3 web queries. List the arxiv queries most
+  central to the topic first: the first few are also sent to OpenAlex.
 - web queries are for finding influential/seminal paper titles that keyword search might miss.
 - Keep each query between 2 and 8 words."""
 
