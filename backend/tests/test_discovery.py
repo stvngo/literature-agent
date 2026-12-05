@@ -70,6 +70,33 @@ async def test_openalex_degrades_on_spent_budget(monkeypatch):
     assert await openalex.search("anything") == []
 
 
+async def test_openalex_retries_only_short_429s(monkeypatch):
+    from tenacity import wait_none
+
+    monkeypatch.setattr(openalex._limiter, "min_interval", 0.0)
+    get = openalex._get.retry_with(wait=wait_none())
+
+    calls = []
+
+    def handler(retry_after):
+        def respond(request):
+            calls.append(request.url)
+            if len(calls) == 1:
+                return httpx.Response(429, headers={"Retry-After": retry_after})
+            return httpx.Response(200, json={"results": []})
+        return respond
+
+    async with httpx.AsyncClient(transport=httpx.MockTransport(handler("0.01"))) as client:
+        response = await get(client, "/works", {})
+    assert response.status_code == 200 and len(calls) == 2
+
+    calls.clear()
+    async with httpx.AsyncClient(transport=httpx.MockTransport(handler("40"))) as client:
+        with pytest.raises(httpx.HTTPStatusError):
+            await get(client, "/works", {})
+    assert len(calls) == 1  # a long Retry-After is not waited out
+
+
 async def test_openalex_sends_key_only_when_configured(monkeypatch):
     seen = {}
 

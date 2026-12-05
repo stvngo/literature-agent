@@ -5,9 +5,10 @@ sees, and returns DOIs, arXiv ids, venues and citation counts with each hit.
 
 Access (checked live, December 2026): no key is required, but keyless requests
 share one small daily budget per IP address (US$0.10, at US$0.001 per search
-— about a hundred searches a day). A free key from openalex.org/settings/api
-gets its own budget and is sent as the `api_key` query parameter when
-`OPENALEX_API_KEY` is set. We send no `mailto` or other contact details.
+— about a hundred searches a day) and are throttled per second as well. A
+free key from openalex.org/settings/api gets its own budget ($1/day) and is
+sent as the `api_key` query parameter when `OPENALEX_API_KEY` is set. We send
+no `mailto` or other contact details.
 
 Everything here degrades to an empty result: a spent budget (429), an outage
 or a malformed response must never fail a build.
@@ -38,8 +39,17 @@ SELECT = (
     "abstract_inverted_index"
 )
 
-# OpenAlex documents 10 requests/second; we stay well under it.
-_limiter = RateLimiter(min_interval=0.5)
+# Documented per-second limits are 10 requests/s keyless (per IP) and 30 with
+# a free key; we stay far under both. Separately, keyless searches are
+# intermittently refused "while search is under heavy load" with a Retry-After
+# of 30-40s (seen live, Dec 2026) — no spacing avoids that, so such a 429 is
+# not waited out (see _get).
+KEYLESS_INTERVAL = 1.0
+KEYED_INTERVAL = 0.2
+# A per-second 429 says "retry after ~1s"; anything longer is the load or
+# budget kind, and waiting it out would stall the whole build.
+MAX_RETRY_AFTER = 2.0
+_limiter = RateLimiter(min_interval=KEYLESS_INTERVAL)
 
 _ARXIV_ABS = re.compile(r"arxiv\.org/(?:abs|pdf)/([^\s?#]+?)(?:v\d+)?(?:\.pdf)?$", re.I)
 _ARXIV_DOI = re.compile(r"^10\.48550/arxiv\.(.+)$", re.I)
@@ -127,8 +137,17 @@ def to_raw_paper(work: dict) -> RawPaper | None:
 async def _get(client: httpx.AsyncClient, path: str, params: dict) -> httpx.Response:
     await _limiter.acquire()
     response = await client.get(f"{BASE_URL}{path}", params=params)
-    # 429 is not retried: keyless, it usually means the shared daily budget is
-    # spent, and retrying would only delay the build.
+    if response.status_code == 429:
+        # Only the short per-second kind is worth retrying. A spent daily
+        # budget or the long "heavy load" refusal falls through to
+        # raise_for_status, and discovery continues without OpenAlex.
+        try:
+            retry_after = float(response.headers.get("retry-after", "inf"))
+        except ValueError:
+            retry_after = float("inf")
+        if retry_after <= MAX_RETRY_AFTER:
+            await asyncio.sleep(retry_after)
+            raise RetryableStatus("429 (per-second) from OpenAlex")
     if response.status_code >= 500:
         raise RetryableStatus(f"{response.status_code} from OpenAlex")
     response.raise_for_status()
@@ -141,6 +160,7 @@ async def search(query: str, per_page: int = 15) -> list[RawPaper]:
     key = get_settings().openalex_api_key
     if key:
         params["api_key"] = key
+        _limiter.relax(KEYED_INTERVAL)
     try:
         async with httpx.AsyncClient(timeout=30.0) as client:
             response = await _get(client, "/works", params)
