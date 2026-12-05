@@ -186,8 +186,8 @@ def _vocabulary(messages):
     VOCAB_CALLS.append(text)
     mappings = []
     for line in text.split("\n"):
-        if line.startswith("[") and "] llms (" in line:
-            mappings.append(enrich_node.KeywordMapping(index=int(line.split("]")[0][1:]), canonical="LLM"))
+        if line.startswith("- llms ("):
+            mappings.append(enrich_node.KeywordMapping(keyword="llms", canonical="LLM"))
     return enrich_node.KeywordVocabulary(mappings=mappings)
 
 

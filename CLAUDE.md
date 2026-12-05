@@ -141,7 +141,11 @@ things *slower* — they trigger 429s and backoff.
   (3+ shared → topic edge, exactly 2 → judge candidate).
 - Keywords are canonicalised across the whole graph in `enrich_papers` (one
   worker call) so "llm" and "large language models" match; keep them short and
-  lowercase — the UI, filters and `temporal_edges` all use them.
+  lowercase — the UI, filters and `temporal_edges` all use them. A proposed
+  merge is only applied if `enrich.compatible` accepts it as a lexical variant
+  (plural, hyphenation, generic word, acronym): left alone, the worker also
+  "normalises" specific methods into their family ("contrastive predictive
+  coding" → "contrastive learning"), which manufactures false overlap.
 - `break_cycles` guarantees a DAG; the renderers' hierarchical mode requires it.
 - `assemble_graph` computes `depth` as the longest path from the root. This is
   what puts foundational papers at the top — do not leave it to the force

@@ -71,13 +71,15 @@ meaning the same thing become identical:
 
 Within a group, prefer the form used most often (counts are shown). Do NOT
 merge keywords that are merely related ("transformer" and "attention" stay
-separate), and do not make a keyword broader than it was.
+separate), and never make a keyword broader than it was: a specific method
+keeps its own name ("contrastive predictive coding" is NOT "contrastive
+learning", "simclrv2" is NOT "simclr").
 
 Canonical forms must be lowercase and short (at most 4 words).
 
 Return mappings only for keywords whose canonical form differs from the
 keyword itself, each as:
-- index: the number shown before the keyword
+- keyword: the keyword exactly as listed (without the count)
 - canonical: its canonical form"""
 
 ENRICH_BATCH = 10
@@ -101,7 +103,7 @@ class EnrichmentBatch(BaseModel):
 
 
 class KeywordMapping(BaseModel):
-    index: int
+    keyword: str
     canonical: str
 
 
@@ -206,6 +208,52 @@ def _usable(keyword: str) -> bool:
     )
 
 
+# Words a canonical form may add or drop without changing what a keyword means
+# ("self-supervised" -> "self-supervised learning", "infonce loss" -> "infonce").
+GENERIC_WORDS = {"learning", "loss", "model", "method", "network", "approach", "technique"}
+
+
+def _stems(phrase: str) -> list[str]:
+    words = phrase.replace("-", " ").replace("/", " ").split()
+    return [w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in words]
+
+
+def _is_acronym(short: str, long_words: list[str]) -> bool:
+    """True if `short` is a prefix of each word in turn: llm, gnn, moco, byol."""
+    if len(long_words) < 2:
+        return False
+
+    def match(rest: str, words: list[str]) -> bool:
+        if not words:
+            return not rest
+        return any(
+            words[0].startswith(rest[:n]) and match(rest[n:], words[1:])
+            for n in range(1, len(rest) - len(words) + 2)
+        )
+
+    return match(short, long_words)
+
+
+def compatible(keyword: str, canonical: str) -> bool:
+    """Whether `canonical` is a lexical variant of `keyword`, not a different idea.
+
+    The model proposes merges and this check disposes, because a worker model
+    asked to normalise a vocabulary also "normalises" specific methods into
+    their broader family (measured: "contrastive predictive coding" ->
+    "contrastive learning", "simclrv2" -> "simclr"), which would then create
+    false keyword overlap. Accepted: the same content words up to plurals,
+    hyphenation, spacing and generic words; or an acronym of the other form.
+    Rejected: everything else, including true synonyms with no lexical link —
+    a missed merge leaves the keyword as it was, a wrong one corrupts it.
+    """
+    k, c = _stems(keyword), _stems(canonical)
+    if "".join(k) == "".join(c):
+        return True
+    if set(k) - GENERIC_WORDS == set(c) - GENERIC_WORDS:
+        return True
+    return (len(k) == 1 and _is_acronym(k[0], c)) or (len(c) == 1 and _is_acronym(c[0], k))
+
+
 async def canonical_keywords(nodes: list[PaperNode], overrides: dict) -> dict[str, str]:
     """keyword -> canonical form, for keywords that change. {} on any failure."""
     counts: dict[str, int] = {}
@@ -215,7 +263,9 @@ async def canonical_keywords(nodes: list[PaperNode], overrides: dict) -> dict[st
     vocabulary = sorted(counts)
     if len(vocabulary) < 2:
         return {}
-    rendered = "\n".join(f"[{i}] {k} (x{counts[k]})" for i, k in enumerate(vocabulary))
+    # Mappings name the keyword itself rather than a list index: over a list
+    # of 100+ keywords an off-by-one index would silently rename the wrong one.
+    rendered = "\n".join(f"- {k} (x{counts[k]})" for k in vocabulary)
     llm = worker_llm(overrides, max_tokens=4096).with_structured_output(KeywordVocabulary)
     try:
         result: KeywordVocabulary = await llm.ainvoke(
@@ -226,12 +276,16 @@ async def canonical_keywords(nodes: list[PaperNode], overrides: dict) -> dict[st
         return {}
 
     mapping: dict[str, str] = {}
+    known = set(vocabulary)
     for entry in result.mappings:
-        if not 0 <= entry.index < len(vocabulary):
-            continue
+        keyword = entry.keyword if entry.keyword in known else _clean_keyword(entry.keyword)
         canonical = _clean_keyword(entry.canonical)
-        keyword = vocabulary[entry.index]
-        if canonical != keyword and _usable(canonical):
+        if (
+            keyword in known
+            and canonical != keyword
+            and _usable(canonical)
+            and compatible(keyword, canonical)
+        ):
             mapping[keyword] = canonical
     return mapping
 

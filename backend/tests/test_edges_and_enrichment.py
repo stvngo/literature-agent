@@ -342,13 +342,15 @@ def _vocab_handler(pairs: dict[str, str]):
     def handler(messages):
         mappings = []
         for line in messages[-1].content.split("\n"):
-            if not line.startswith("["):
+            if not line.startswith("- "):
                 continue
-            index = int(line.split("]")[0][1:])
-            keyword = line.split("] ", 1)[1].rsplit(" (x", 1)[0]
+            keyword = line[2:].rsplit(" (x", 1)[0]
             if keyword in pairs:
-                mappings.append(enrich_node.KeywordMapping(index=index, canonical=pairs[keyword]))
-        mappings.append(enrich_node.KeywordMapping(index=999, canonical="out of range"))
+                # Echoed with different case/spacing: still matched.
+                echoed = f" {keyword.upper()} " if keyword == "llms" else keyword
+                mappings.append(enrich_node.KeywordMapping(keyword=echoed, canonical=pairs[keyword]))
+        # A keyword that is not in the vocabulary is ignored.
+        mappings.append(enrich_node.KeywordMapping(keyword="not listed", canonical="whatever"))
         return enrich_node.KeywordVocabulary(mappings=mappings)
 
     return handler
@@ -404,3 +406,41 @@ async def test_vocabulary_skipped_for_a_single_keyword(monkeypatch):
     monkeypatch.setattr(enrich_node, "worker_llm", lambda *a, **k: fake)
     assert await enrich_node.canonical_keywords([node("a", 2020, ["x"])], {}) == {}
     assert fake.calls == []
+
+
+@pytest.mark.parametrize(
+    "keyword, canonical, ok",
+    [
+        ("vision transformers", "vision transformer", True),
+        ("pre-training", "pretraining", True),
+        ("self-supervised", "self-supervised learning", True),
+        ("infonce loss", "infonce", True),
+        ("large language models", "llm", True),
+        ("momentum contrast", "moco", True),
+        ("rag", "retrieval-augmented generation", True),
+        # Broadening a specific method into its family — proposed by a real
+        # canonicalisation call — must be refused.
+        ("contrastive predictive coding", "contrastive learning", False),
+        ("simclrv2", "simclr", False),
+        ("unsupervised representation learning", "representation learning", False),
+        ("transformer", "attention", False),
+    ],
+)
+def test_canonical_form_must_be_a_lexical_variant(keyword, canonical, ok):
+    assert enrich_node.compatible(keyword, canonical) is ok
+
+
+async def test_vocabulary_refuses_broadening_merges(monkeypatch):
+    fake = FakeWorker(
+        {
+            "KeywordVocabulary": _vocab_handler(
+                {"contrastive predictive coding": "contrastive learning", "moco": "momentum contrast"}
+            )
+        }
+    )
+    monkeypatch.setattr(enrich_node, "worker_llm", lambda *a, **k: fake)
+    nodes = [
+        node("a", 2018, ["contrastive predictive coding", "moco"]),
+        node("b", 2020, ["contrastive learning", "momentum contrast"]),
+    ]
+    assert await enrich_node.canonical_keywords(nodes, {}) == {"moco": "momentum contrast"}
