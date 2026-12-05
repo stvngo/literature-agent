@@ -1,0 +1,4184 @@
+{
+ "id": "llm",
+ "prompt": "Map the literature on large language models",
+ "mode": "broad_survey",
+ "survey": {
+  "s2_id": "36709000a9272e941338244ef80ff5ab1dd2bba1",
+  "arxiv_id": "2303.18223",
+  "doi": "10.1007/s11704-026-60308-3",
+  "title": "A Survey of Large Language Models",
+  "year": 2023
+ },
+ "cutoff_year": 2025,
+ "reference_ids": [
+  "8c583208f3dd4e50f3d56f036eacf4bc58dec5b8",
+  "4cbf0b9fd18a1850ce588244b073927c372a0d4f",
+  "23c2e21b6a5789724715f2986fdc586a517ffe57",
+  "2eed1fad9bbf887d4395de40f20144c4fafefd7f",
+  "cf7f15e93bc4151f39a01b95f58d03179ab10696",
+  "5630d71a0ca608985a7beb00ce6a302c2142762d",
+  "dedcfd974eb7a8ab3d02b42561e4448883f0215a",
+  "59f5ae64b4533ef62a883ad5b6b667a4157a1005",
+  "cc0c6f4dbbfc163cfae15724da1d7e3042fa099c",
+  "82f041ed71f8ef1cf462fa03a7e732e440259bd7",
+  "ccd3abed18ffc17f7c7cd5c52319056b364defb1",
+  "cefc2ba177feb6f0d193b6026e5a29220fe7dbf5",
+  "44d16a076c00ecada3d425203377e4ec951c4ed0",
+  "5a20bdcfb5ef9c7e2b60f1c9ebc6618e7a82db08",
+  "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05",
+  "bcfa73aedf1b2d1ee4f168e21298a37ac55a37f7",
+  "28c6ac721f54544162865f41c5692e70d61bccab",
+  "c48fc69b62c749e78928d6a3bae98ffe278f761a",
+  "d62c4d00b277e948956b6610ce2644e88fe1577b",
+  "1733eb7792f7a43dd21f51f4d1017a1bffd217b5",
+  "db9507cdd3e2d7d9c90ed185bd831e55c62dcec9",
+  "38d64919ba526868a850a0e5f6239d4c474b7e7e",
+  "ce913026f693101e54d3ab9152e107034d81fce1",
+  "a122863d239643453195424c04067e89406246e1",
+  "026b3396a63ed5772329708b7580d633bb86bec9",
+  "5ae6fb6b5a3c7df515ff4a82ac9673bae6a8e200",
+  "e0384ba36555232c587d4a80d527895a095a9001",
+  "7fa85f9c0fe44f1bf9e58a55f0f009296578c2f0",
+  "88884b8806262a4095036041e3567d450dba39f7",
+  "62176de125738e3b95850d1227bac81fd646b78e",
+  "aad167be3c902388ea625da4117fcae4325b8b7d",
+  "114cc72d93c73b97ba03ed8c4e4a8d937b344607",
+  "7e4f5589327b6b574cc950a03fd1d6236e9e6128",
+  "be55e8ec4213868db08f2c3168ae666001bea4b8",
+  "4d7571441f507f39133209e8afa7ad088da2199c",
+  "a9e155fda1d97baa2b8712f580cc61887cc64e9b",
+  "060ab95c38eebe71c28d9bab81de32b934a54f70",
+  "763d953e671e2b6c6d0df2f5bc5472fb6ce074de",
+  "8dbd57469bb32e6d57f23f5e765bf1c9ac8e080c",
+  "7d40189f3fa56728b8d210628e98fc204961778f",
+  "6d3f29545fa059f7d24e27aaa9351750636d12ce",
+  "348a1efa54376fa39053e5e25d52bd0eb6a0ba68",
+  "362cbfd0d05e139cd6cf049754098a6e1520b910",
+  "fc3fe217de5d8de1a5814daf94de52e0d941cf21",
+  "98b40eb3ce79c24d9726556947e2e2094737fe46",
+  "9fe9af7cf3d54b707a7be3c53ce94b77dcc3bae5",
+  "163b4d6a79a5b19af88b8585456363340d9efd04",
+  "0100785773b8217c44606ab260e3212f93b0a4fd",
+  "f93d5d62a227d0c4ae85c08d7de07d7c2ce28a28",
+  "407b9e9478ba6bff43ce4b20e8b6cb2b303477d2",
+  "af997821231898a5f8d0fd78dad4eec526acabe5",
+  "b92b8a32f89f45cd771359e3351f6ddcad61450c",
+  "bdf7bf9e81a6c12e22323d0402885b2ba62f623e",
+  "a7b3a868a80dbe97689135c99b1a6b6e10dcdfe5",
+  "16c64f74ce0e6a59b0709c0d8e66596a5bc08ed6",
+  "38fe8f324d2162e63a967a9ac6648974fc4c66f3",
+  "b626560f19f815808a289ef5c24a17c57320da70",
+  "da872dfc0934f554311d5f91fa7e5ada44fb8155",
+  "72f0acc688f3d7968c5783a39bc3469c6c6282fc",
+  "1f040c3a8d49f8e54169a0e07013692c7d58de4b",
+  "72d0ad6fca3a679bf9c5011ebe15239fed7672d8",
+  "57e849d0de13ed5f91d086936296721d4ff75a75",
+  "dc385646887a3669ae0ee506a263d592f4f7c7a6",
+  "fbfef4723d8c8467d7bd523e1d0b703cce0e0f9c",
+  "272afc28d03890160b1f2808cc551c962ea9138c",
+  "e5c72b92c48d68594b290c84a8904da7c8335554",
+  "5848737f78397f72ceae2ba6f3419a6a8502b8ba",
+  "6839816cd3ab194dfa3ffe3066cc35d099820e00",
+  "3599a236f285af48782fc30b1341d13ec7320735",
+  "5f5253fb15ac382e96ade0335baf1cfaa240fb1d",
+  "027ec9a2aaa81b01d190e8607b2250779e5834dd",
+  "53d128ea815bcc0526856eb5a9c42cc977cb36a7",
+  "bf8491bef353df126e2306ad2fe4b898697b906a",
+  "873a581320d928249609d3c07229d5af182a379c",
+  "cd0988714ea326642d2b1bb18753e187fec71e42",
+  "0b58f4ec8cbf6f63fb65b7e3c368cf511eadecd3",
+  "780a7f5e8ba9b4b451e3dfee1bcfb0f68aba5050",
+  "69619a2a47faee7a29ec596db13172e2a42ff921",
+  "b115c1e1e9e51f8ad7d47b745bc04e29a654b84d",
+  "f2b0017ddd77fa38760a18145e63553105a1a236",
+  "fbd49b25bdab98c171af49962a41139c73dacbde",
+  "1bfe1e6626067e9075570c575153e2b366f9d6cf",
+  "fdbe8d1896b754125c6255f07bd9fecc2ea59127",
+  "cb29cf52f0f7d2e4324c68690a55b22890f2212d",
+  "23cae400cfd1a7c455c721256b838e98a307d5e6",
+  "e965e93e76a9e6c4e4863d145b5c007b540d575d",
+  "79f47aaef765d3452327588c37ad37826da760c7",
+  "e65b346d442e9962a4276dc1c1af2956d9d5f1eb",
+  "db4ab91d5675c37795e719e997a2827d3d83cd45",
+  "2dbec38fe353ab0e495ad09263389dbc9260824d",
+  "a9e3e5dd7b30890553b7ae1c41f932e99192bb44",
+  "1bed34f2c23b97fd18de359cf62cd92b3ba612c3",
+  "961b82ee828ca70dc391caa2b2053a70e5653b15",
+  "f208ea909fa7f54fea82def9a92fd81dfc758c39",
+  "3d5922d71a370f32b7f232a596def914f67eebd1",
+  "5735e49e501c8e51e9be4079592e46e047747b03",
+  "8822357efe500caded16e603d21239be3a39547c",
+  "6845bea94b2fb17d4377b3bb2bd10f73a959f9cc",
+  "6f4cc536f9ed83d0dbf7e919dc609be12aa0848a",
+  "34bc28087e1d6f047e2736791f79d769293f447c",
+  "126a4776ff8315fd506766cb8f3c722cf746ad9e",
+  "525d93a382f6e7873b5d8a2e0713eb3dff7fb250",
+  "34ff1da13770908ef0bf389365cdde743d3c9db1",
+  "3eed4de25636ac90f39f6e1ef70e3507ed61a2a6",
+  "ec27f85979899a4193a8ec3b932ddb677c59be62",
+  "cc43306e22dbfd5bc35251ab8c8ba37e4fc2a1b3",
+  "7aa801b907b59b8ee4cfb1296d9dac22c5164c5d",
+  "3a07a87090a061ca41dd30ac8398a9a5d9d39826",
+  "097dc73d5d422b3c09286e72d16b2561ae5fb395",
+  "6c1e1cc1e0e1f8fd026fe517607b2d4535565fa7",
+  "8a4fc5f00cd4aca61e148e46a2125c3a406719f1",
+  "7d645a3fd276918374fd9483fd675c28e46506d1",
+  "964bd39b546f0f6625ff3b9ef1083f797807ef2e",
+  "b8bd29a6104d26a16687400049a4e7e026ae6258",
+  "37f0f1f55f44bff84aac27a346dd47d0c6c136e3",
+  "bb15f3727f827a3cb88b5d3ca48415c09b40a88f",
+  "7de36d6b14aadc8cdb6ad1340b9ca64b15375bca",
+  "cdbd4f9b6ab2e2fd1ddf5400d5ed2c18960635d1",
+  "1bb6d5761903c7ac978188ae36e2648905e95dc5",
+  "3fa70115248377c3d1517c9f978791a296fbc1dd",
+  "663a41c866d49ce052801fbc88947d39764cad29",
+  "82cd40e926300b6b18c34ced2edeb07e84d9d6c7",
+  "39e40821b7207125e54e6ed7112e55cd38c6f0c3",
+  "cdecefa737544971b72c5b5ef60f9eb9772fa051",
+  "90350aa626bed47b02d0c162462e5b0ca82be6b2",
+  "e070ff286709db28312e08b52b05539debe88146",
+  "62f0db3a5ad5c795ec18fc7a6e7b01836809df57",
+  "1d26c947406173145a4665dd7ab255e03494ea28",
+  "e7028cd7ea838ab8294ecf26d5a2c0dbb8cfa81a",
+  "c88cafa3e980765a64febe369ceb7c2aa7261d2a",
+  "74eae12620bd1c1393e268bddcb6f129a5025166",
+  "c90a99eeb57019732a6cc996bb9eaf13faedf00f",
+  "e86009d9f9b1cdf083a48d087552bc4153784451",
+  "c03fa01fbb9c77fe3d10609ba5f1dee33a723867",
+  "d219d971b16c708b8debc731e0c541ae218c7caf",
+  "91deaf9d324c8feafc189da0da03e60a60287bca",
+  "4988b3d378b79eb8669112620baf1ff4e3e536fd",
+  "557a5147d88ad361b807d4c93decac6d57d2d5e9",
+  "86d0d3855f94105e25d81cab9f3d269c6062a9c4",
+  "17bcb1edbe068e8fe6a97da552c70a77a15bbce7",
+  "4be7d1524edb0137599a5cc95f72844b85a52fe1",
+  "2a7ae3e98357569c41424dacd60c62d3df78a0db",
+  "916be31cbf847faa65cad0549e153f0c25b9f424",
+  "914254fac74a2da051cccf6ca16afcaad416a079",
+  "de32da8f5c6a50a6c311e9357ba16aa7d05a1bc9",
+  "20b919412b474fdaafc9cc57a4b759798fda21cc",
+  "d697b440dd0e65a05fe027e4c0ea85f62dcba033",
+  "f843233f76a5dff07bfa93a71a1cf13d8aa6a94a",
+  "e19b54ad4c1c8af045069e9cac350ffc2ce60e1a",
+  "b17cc18e4130505b939f7d527082eb6be2a7fd5b",
+  "ab0e3d3e4d42369de5933a3b4c237780b41c0d77",
+  "dcbf62f17dad0f4554f91c822d141fb92f78429a",
+  "dac3a172b504f4e33c029655e9befb3386e5f63a",
+  "cd31ce657fba5dcdd74c557170bbd9ef0636cb13",
+  "bd1331b233e84bab7eba503abc60b31ac08e7881",
+  "e826ac71dad8c4ce36d82fb7add43e3d306bb7e1",
+  "87c5b281fa43e6f27191b20a8dd694eda1126336",
+  "c28e95a06dfcf13fc65a1cac83722f53e34f12a5",
+  "07759a84f27e43cfa5bc8d579f8227c96e6ae1dc",
+  "e7ad08848d5d7c5c47673ffe0da06af443643bda",
+  "354bf043179e3e9f05df73e3f04517e53c326d1f",
+  "c2d574f7c6a9e3bafe396ecb4ab639179d6fd92c",
+  "5437e8adab596d7294124c0e798708e050e25321",
+  "aa4d9972af3264d032dbee58501ed4ac49477103",
+  "b21670e8061a06ab97e7d6052c9345a326e84ff8",
+  "bc8b82e8eb0b0714892e4ec7a54ebdf47c4fde96",
+  "13a0d8bb38f739990c8cd65a44061c6534f17221",
+  "1fafaccebc4a74898a74c606f846318c4c2c7536",
+  "146e9e1238ff6caf18f0bd936ffcfbe1e65d2afd",
+  "06d7cb8c8816360feb33c3367073e0ef66d7d0b0",
+  "e37018d3cfab9cfc29a7b78404e6c86ea18a907e",
+  "5288b9f3a9f575543f44c39e1d3b78b3ca4c99da",
+  "995afe47244913ac8d1b4f09bbfacd407f1b4a7b",
+  "0286b2736a114198b25fb5553c671c33aed5d477",
+  "094ff971d6a8b8ff870946c9b3ce5aa173617bfb",
+  "cb5e3f085caefd1f3d5e08637ab55d39e61234fc",
+  "8342b592fe238f3d230e4959b06fd10153c45db1",
+  "38115e80d805fb0fb8f090dc88ced4b24be07878",
+  "5f19ae1135a9500940978104ec15a5b8751bc7d2",
+  "8666f9f379389a5dff31e72fb0f992a37763ba41",
+  "e4f82c0a13cae6739239ae0c25a554b6daff35af",
+  "3f4d11971f2c64be9125a7fe99c019588bbebf16",
+  "c70eb74e09c41e8fcc71dd59e3b4d631f657f7cd",
+  "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+  "e0995bad59c8638ea8c319bb7220c0f0b1ed5dca",
+  "b32a6f6ef7dd775e0f876b4713ceccebc56e651e",
+  "f4df78183261538e718066331898ee5cad7cad05",
+  "28c7e583d90ccfc5c3078dfc1d6b80a9ad90248d",
+  "55c36748f2a7c060c3313349c730b053ed03fbf7",
+  "996445d847f06e99b0bd259345408a0cf1bce87e",
+  "5cbe278b65a81602a864184bbca37de91448a5f5",
+  "5d49c7401c5f2337c4cc88d243ae39ed659afe64",
+  "916a06a6d51aa93de27aac2f3e14faed08dd6706",
+  "c719e9a9894a9938a85ffcb97240ac5d1b8759da",
+  "c2536182c010c41941e8a031071a1880c34cec60",
+  "1415479215dcfec5e2ee0d33f1e1565ae2c65bb9",
+  "b794057c143cf9bb8300e2f9cc29150bac331a02",
+  "1b6e810ce0afd0dd093f789d2b2742d047e316d5",
+  "03488f1a193066b5ea8b9b800e119f07df5c1d9e",
+  "b3848d32f7294ec708627897833c4097eb4d8778",
+  "92a8f7f09f3705cb5a6009a42220a6f01ea084e8",
+  "79950179d60ba39a74d5fe2aedc47a57c0bf4c03",
+  "a3184d40d390793232c99c89b57b8f65c16320b2",
+  "2f3efe44083af91cef562c1a3451eee2f8601d22",
+  "f9838a3be5c94bb2674a0e224de349b50e18f3c4",
+  "80d0116d77beeded0c23cf48946d9d10d4faee14",
+  "002c256d30d6be4b23d365a8de8ae0e67e4c9641",
+  "68f141724814839d556a989646194be88641b143",
+  "3dc7dc1bea9a4f70c02b6759a0bda7aca0005a9e",
+  "92173d081b15824d22a9ef070e118744ceee8052",
+  "cbf98ebe967e0f3f3236e7932f37013b98244e94",
+  "10bd4160b44803ada6a3d2e366c44b7e2a4ffe90",
+  "47df3fd32d00220c85c2c51a571254fd99b2ecc7",
+  "ee8984a6712791d4e0f2c776dad8119a3b893dd9",
+  "3186b9dd1331b647cf3304d185c248ea7ec9ad1b",
+  "d6045d2ccc9c09ca1671348de86d07da6bc28eea",
+  "17dd3555fd1ccf1141cf984347fa1b3fd6b009ca",
+  "0ab41d455d676542b37ca1499bb19ea6a5d1cf79",
+  "a6fdb277d0a4b09899f802bda3359f5c2021a156",
+  "a6d8d04962f84ae6225e72723869a002b9fc8036",
+  "77d956cdab4508d569ae5741549b78e715fd0749",
+  "ff0b2681d7b05e16c46dfb71d980cc2f605907cd",
+  "7ba98b00a224094c09676090f5d6d69498f5b299",
+  "9ca329408813d209b1dcb36936f7f9cba82506bd",
+  "a38e0f993e4805ba8a9beae4c275c91ffcec01df",
+  "7088e2b21e88b698ae5ed38008c46fa170c6e987",
+  "c0c9f77cb097f2ce53feb91802bcfbae57fcc42f",
+  "73fb2fc83e2909cc2bac4afc815fbf16d50530ce",
+  "28692beece311a90f5fa1ca2ec9d0c2ce293d069",
+  "4566c0d22ebf3c31180066ab23b6c445aeec78d5",
+  "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+  "319b84be7a843250bc81d7086f79a4126d550277",
+  "00a95c2e2af1c6ef7ba41fe502a8cc729cdd284d",
+  "789b8487da7188442085983caba3ffaae05531e9",
+  "659b95b28a9f3b6cfa3bd06fa7bd004165db5663",
+  "d8df456f790381f4ddb388be24a546625bd75ee2",
+  "16e623059ffccab60f4c35be028a2d4f10933515",
+  "1197ae4a62f0e0e4e3f3fb70396b5ff06ef371aa",
+  "1ccd031f28dccfb226f6c0c588c93a97a50bf95f",
+  "78bd4518950e3f0bcd6aa9f7f8e09cbbf13eb11f",
+  "66c10bf1f11bc1b2d92204d8f8391d087f6de1c4",
+  "2c871df72c52b58f05447fcb3afc838168d94505",
+  "0adec918885dff698acf359988ed79a543157f80",
+  "cbdb45fc16b0885905b91d84281c310e6cb49e9c",
+  "7fa273f450251523e6b7fcc2eb3fdbdfd4a30493",
+  "4a56f72b9c529810ba4ecfe9eac522d87f6db81d",
+  "bb8d6327497eff7cfc0d2e911698eff2a729a387",
+  "774591fdd988eaaff3917e7c5171d044b0843e63",
+  "49f905eb03958c7cfae52ac759ea8978b8b2a6ea",
+  "4cc1fb128fa3abf6f90d567744767e8fd6315e1d",
+  "238eb420c472bfdb1b4d34f9f53abec51f307a6b",
+  "7e5008713c404445dd8786753526f1a45b93de12",
+  "13c4e5a6122f3fa2663f63e49537091da6532f35",
+  "9ed25f101f19ea735ca300848948ed64064b97ca",
+  "79b4ec1aaf67a04a9afa0d8138f84b7be66c00cb",
+  "d7ac65d335b5d847f4f5826313a8732bc7abc7a8",
+  "f577654d9dd29d88c6db9ee39a4fd831573b8770",
+  "789b5441743c2e38cf4c38749ed820c0671d81b1",
+  "59641c10ed7431a3cf841f308367dc2dc0281b74",
+  "fdacf2a732f55befdc410ea927091cad3b791f13",
+  "346081161bdc8f18e2a4c4af7f51d35452b5cb01",
+  "db1afe3b3cd4cd90e41fbba65d3075dd5aebb61e",
+  "cabe2ff7737bfb84edc494451ad4756296542ee8",
+  "df7d26339adf4eb0c07160947b9d2973c24911ba",
+  "d21c5a9e34a6290212c68f6ec64f65ad5c5e46f4",
+  "74276a37bfa50f90dfae37f767b2b67784bd402a",
+  "f00f2d4b8ddd55aa2cc202f44053e5f97a254175",
+  "645bd6eadc247989abc5e0b0aa0be79ec8b11ea6",
+  "399e7d8129c60818ee208f236c8dda17e876d21f",
+  "7e5709d81558d3ef4265de29ea75931afeb1f2dd",
+  "814a4f680b9ba6baba23b93499f4b48af1a27678",
+  "5fe0a4af3bd1479d5e39fbda2215c86bce54722b",
+  "053b1d7b97eb2c91fc3921d589c160b0923c70b1",
+  "750274c61a0936c9c9db32da659cddbcb227cf32",
+  "044e13d7dd4e0655eb76f0bd00b2c1bdb44e2be3",
+  "2aa1d4350e80613feed88d5a6337e79693f7aa57",
+  "725264948d7b6946259af5b8d966e996b9570f99",
+  "f13e41d24e5d0a68ca662c1b49de398a6fb68251",
+  "1882f194cb43828852cc052887671e55a80f945a",
+  "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+  "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31",
+  "dbeeca8466e0c177ec67c60d529899232415ca87",
+  "9b539d413393047b28bb7be9b195f142aaf7a80e",
+  "18318b10e7c2dd4ad292208f4399eb1d4dca5768",
+  "bc1991b46e5c94c0b53eac706b8ce7f48b0ed2fd",
+  "83a820fe19944a7621238b8cfcc0b8a0cbc0f4b6",
+  "0fe2636446cd686830da3d971b31a004d6094b3c",
+  "bdbf780dfd6b3eb0c9e980887feae5f23af15bc4",
+  "b45d656ac8cc2e940609580cf291ee76ffcac20a",
+  "80376bdec5f534be78ba82821f540590ebce5559",
+  "832fff14d2ed50eb7969c4c4b976c35776548f56",
+  "e6c561d02500b2596a230b341a8eb8b921ca5bf2",
+  "1a6f4495474f75ae1e8bbf407f70d9a874e5b4d6",
+  "ea415809bf87ef4b99966c6c50de6cb996a02a97",
+  "f4cf4246f3882aa6337e9c05d5675a3b8463a32e",
+  "3c8a456509e6c0805354bd40a35e3f2dbf8069b1",
+  "04f4e55e14150b7c48b0287ba77c7443df76ed45",
+  "395de0bd3837fdf4b4b5e5f04835bcc69c279481",
+  "8c7bf2ed2e4d8e43dce662c67518b8a9a2cdef84",
+  "c9b051b29feda7b62a4b683b1dfc37408724d8f5",
+  "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+  "10eda4521c032adabaa8e70d6569e17370b29dcd",
+  "0accb5cb9d06b4cdc4ceda316bc51c8ba95e6838",
+  "00c957711b12468cb38424caccdf5291bb354033",
+  "7a15950dc71079285a4eaf195de5aadd87c41b40",
+  "8323c591e119eb09b28b29fd6c7bc76bd889df7a",
+  "d0086b86103a620a86bc918746df0aa642e2a8a3",
+  "ea3e18c7b10a137d495054682c055a80b5be768c",
+  "17dbd7b72029181327732e4d11b52a08ed4630d0",
+  "077f8329a7b6fa3b7c877a57b81eb6c18b5f87de",
+  "0d3c68c207fc83fb402b7217811af22066300fc9",
+  "661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f",
+  "d483e97eb56230b1803a8825ebd4c3e0159ef512",
+  "8d89f85b5f8a1d65b4e93a7ebb793618641c3ece",
+  "eef7cfe8267954adbb4675576072a1d80ca7a3a8",
+  "ad7129af0644dbcafa9aa2f111cb76526ea444a1",
+  "1c71771c701aadfd72c5866170a9f5d71464bb88",
+  "d9f6ada77448664b71128bb19df15765336974a6",
+  "9770fff7379a7ab9006b48939462354dda9a2053",
+  "8b0f27bb594b1eaaf493eaf1e2ee723a2b0a19ad",
+  "21da617a0f79aabf94272107184606cefe90ab75",
+  "cf4aa38ae31b43fd07abe13b4ffdb265babb7be1",
+  "dda6fb309f62e2557a071522354d8c2c897a2805",
+  "658721bc13b0fa97366d38c05a96bf0a9f4bb0ac",
+  "d79a26226393f687ddbc375e32055b40b8ad8d38",
+  "305b2cf37e5dece81e95c92883d5a6e28ac93b22",
+  "b5246fa284f86b544a7c31f050b3bd0defd053fd",
+  "1536e8958697c5364f68b2e2448905dbbeb3a0ca",
+  "c314d97d75b4a988b106ddcec8a40a4d3bcdb8bd",
+  "d7b6753a2d4a2b286c396854063bde3a91b75535",
+  "7139a5f730652abbeabf9e140009907d2c7da3e5",
+  "5e9c9d0164ae041786f8fdc5726da12403e91a6c",
+  "d92ee995a2ba3de900ff6ffeb1949220be45c480",
+  "9967cb4fd949039c6f04dd9f2f4c3331dbebe6f7",
+  "451d4a16e425ecbf38c4b1cca0dcf5d9bec8255c",
+  "54a13bcc9613dcaa76fb25fbe96572f376cfcca9",
+  "88bb0a28bb58d847183ec505dda89b63771bb495",
+  "3febb2bed8865945e7fddc99efd791887bb7e14f",
+  "45dfef0cc1ed96558c1c650432ce39d6a1050b6a",
+  "e7fd6848cb29ca221a7e17d823e06fb566f1f135",
+  "4f03dcc7cc3aadae16655c87c6c882407617c725",
+  "dce6f9d4017b1785979e7520fd0834ef8cf02f4b",
+  "f0a79cb16c3e53e9c536b65ec7b2157db1d352f1",
+  "9697d32ed0a16da167f2bdba05ef96d0da066eb5",
+  "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+  "5bbb6f9a8204eb13070b6f033e61c84ef8ee68dd",
+  "b123a0d46ad917b79c43c5ae981e03ed2458ed11",
+  "f010affab57b5fcf1cd6be23df79d8ec98c7289c",
+  "104715e1097b7ebee436058bfd9f45540f269845",
+  "88caa4a0253a8b0076176745ebc072864eab66e1",
+  "dd95f96e3322dcaee9b1e3f7871ecc3ebcd51bfe",
+  "efbd381493bb9636f489b965a2034d529cd56bcd",
+  "1a327709cc53ff9e52454e50a643abf4a0ac92af",
+  "4c6fe6179c408e1fbb3871af13d1a8e64f766e54",
+  "97fb4e3d45bb098e27e0071448b6152217bd35a5",
+  "de5e7320729f5d3cbb6709eb6329ec41ace8c95d",
+  "5ed791f810da580c78df6a052c6b9f2e258f6b0a",
+  "05dd7254b632376973f3a1b4d39485da17814df5",
+  "2bdbb07bc12b8d8c332b7a84aa05e76218c07cd9",
+  "bba5f2852b1db8a18004eb7328efa5e1d57cc62a",
+  "942deb7d865b7782c03176d95e3a0d56cb71009e",
+  "f37076f426023241f19cdc2fb0a0fd733a6fa7fa",
+  "846aedd869a00c09b40f1f1f35673cb22bc87490",
+  "62df84d6a4d26f95e4714796c2337c9848cc13b5",
+  "1ac30af5522c7a50ec4d1ee43fd2bd8652a9bd52",
+  "1518039b5001f1836565215eb047526b3ac7f462",
+  "b5c29457a90ee9af7c3b2985e9f665ce4b5b97d6",
+  "0e6824e137847be0599bb0032e37042ed2ef5045",
+  "cf5cf758f1b00214d70e34f8a57813557dc03e17",
+  "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+  "5ec85a0d88adcc4344bb5cc81b0d1aef9bcd8dcc",
+  "87f40e6f3022adbc1f1905e3e506abad05a9964f",
+  "b29447ba499507a259ae9d8f685d60cc1597d7d3",
+  "f6b51c8753a871dc94ff32152c00c01e94f90f09",
+  "5cfbbf3cdff0f905874589bcd21b2646340a5447",
+  "bc1022b031dc6c7019696492e8116598097a8c12",
+  "1976c9eeccc7115d18a04f1e7fb5145db6b96002",
+  "6bc5142acd2798eca4b0f8bd96d245f846609bba",
+  "ba786c46373892554b98df42df7af6f5da343c9d",
+  "57444ae44a52df1745d54214168e8d31e6002350",
+  "60b05f32c32519a809f21642ef1eb3eaf3848008",
+  "9dc1748099dd4321d42fb84bc7ee1f71e7814459",
+  "6c2b28f9354f667cd5bd07afc0471d8334430da7",
+  "beaca3493aed271bdfc42490fd22dd11cb40ce0e",
+  "399da68d3b97218b6c80262df7963baa89dcc71b",
+  "d7da009f457917aa381619facfa5ffae9329a6e9",
+  "c6586e7c73cc1c9e9a251947425c54c5051be626",
+  "f0b5342b00268bd5125afc9670622e19b015d21b",
+  "25c731735a77a0a26589f5ae35d2c09a56edb0f6",
+  "0b44fcbeea9415d400c5f5789d6b892b6f98daff",
+  "af386a4e0f2615ed929fdc64a86df8e383bd6121",
+  "0c4ef6b97566c1ee8ecb00462c547fe071407ab3",
+  "b0130277677e5b915d5cd86b3afafd77fd08eb2e",
+  "94d9cbfc474cb6ce961de45a06233b2853ca6724",
+  "eb8d64c0f34610597cc02d31ec10d5d6bcd6d39c",
+  "2d5673caa9e6af3a7b82a43f19ee920992db07ad",
+  "dfc3ae8c9f7ef2418500b27a7c0011a4d648c2d7",
+  "c772554f4d3a7dbcb1c28ed7fc90e305822fb138",
+  "4972b88f8f324a4fa18e921f62a9857af2b5fc7b",
+  "a131c44951b7ace0892dd830dd0a040b99ed0803",
+  "372fe9428dff788274081b00634d484db0c2fda4",
+  "c9dff8253b2e776abf363d0a4836abcaf64ee327",
+  "b4829f2e7968be42bead06b1710abee6f5a0afc2",
+  "d86ca0894cb4d165eb5ef45b73526ca8b4cdd725",
+  "464c3a3512d5bde8078185114f38777843d88256",
+  "3dd9b9c85431534ef74a8a677b991ccc405c85cb",
+  "460e48454b209e957b4942303507bf756c4a6a31",
+  "fe2ed83b6a7c00cd2779dc1a7a4e38ded64fbe0d",
+  "448e1493034dafe35699ae054ff4480b31dcf64a",
+  "f3e54291e235df8ca91d3c83697c392155ed584d",
+  "760561c57f68044e2f1d089088df1da6c627b09a",
+  "f02e8f1c9b5ab12ddfb1977570f9f5445a99a973",
+  "9ec3166f4a9f00c37ce080c4dc1fff04b719dccf",
+  "8d188daf721fde8de4877718e96f89ae9d7a1925",
+  "72123a86eae2cb5c4eae8650f43524039d48875d",
+  "ec4490055de38e9fba38f6ac9ef50d9205df5067",
+  "053c168f94acd75880acdacb846bc3f416e5c07c",
+  "e8f297e161f57e461ede2d4e0c26573981cad077",
+  "9405cc0d6169988371b2755e573cc28650d14dfe",
+  "df2b0e26d0599ce3e70df8a9da02e51594e0e992",
+  "c21a4d70d83e0f6eb2a9e1c41d034842dd561e47",
+  "92e121c6e114fe3cfb89370df03847c66a9b4e28",
+  "cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+  "0c0a778e6fdf7e36b1750c533dcc916f86608607",
+  "990c7e5b74d8a26227f2a135e2a61ec906571691",
+  "6c5b5adc3830ac45bf1d764603b1b71e5f729616",
+  "b4fc91e543ec868658cde6170f1e59c33292e595",
+  "9819b600a828a57e1cde047bbe710d3446b30da5",
+  "231f6de83cfa4d641da1681e97a11b689a48e3aa",
+  "cddeb5149f4de157d4daeb609a8b1432a8126e7b",
+  "7e281d7fae91876172fbdc97e55d8ed2d57efd7b",
+  "63458be2006a89c4b1469e49f1bed09e45929a94",
+  "c213af6582c0d518a6e8e14217611c733eeb1ef1",
+  "1d27a56a8133f947a5a0217b00241d26f585f834",
+  "697357d0c554840685247b320377ecfe943016d3",
+  "4954fa180728932959997a4768411ff9136aac81"
+ ],
+ "references": [
+  {
+   "s2_id": "8c583208f3dd4e50f3d56f036eacf4bc58dec5b8",
+   "arxiv_id": null,
+   "doi": "10.1016/j.neunet.2025.107856",
+   "title": "A survey of low-bit large language models: Basics, systems, and algorithms",
+   "year": 2025,
+   "citations": 21
+  },
+  {
+   "s2_id": "4cbf0b9fd18a1850ce588244b073927c372a0d4f",
+   "arxiv_id": "2502.14837",
+   "doi": "10.48550/arXiv.2502.14837",
+   "title": "Towards Economical Inference: Enabling DeepSeek's Multi-Head Latent Attention in Any Transformer-based LLMs",
+   "year": 2025,
+   "citations": 47
+  },
+  {
+   "s2_id": "23c2e21b6a5789724715f2986fdc586a517ffe57",
+   "arxiv_id": "2502.11089",
+   "doi": "10.48550/arXiv.2502.11089",
+   "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+   "year": 2025,
+   "citations": 669
+  },
+  {
+   "s2_id": "2eed1fad9bbf887d4395de40f20144c4fafefd7f",
+   "arxiv_id": "2501.12948",
+   "doi": "10.1038/s41586-025-09422-z",
+   "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+   "year": 2025,
+   "citations": 6292
+  },
+  {
+   "s2_id": "cf7f15e93bc4151f39a01b95f58d03179ab10696",
+   "arxiv_id": "2501.11873",
+   "doi": "10.48550/arXiv.2501.11873",
+   "title": "Demons in the Detail: On Implementing Load Balancing Loss for Training Specialized Mixture-of-Expert Models",
+   "year": 2025,
+   "citations": 81
+  },
+  {
+   "s2_id": "5630d71a0ca608985a7beb00ce6a302c2142762d",
+   "arxiv_id": "2410.02660",
+   "doi": "10.48550/arXiv.2410.02660",
+   "title": "How to Train Long-Context Language Models (Effectively)",
+   "year": 2024,
+   "citations": 192
+  },
+  {
+   "s2_id": "dedcfd974eb7a8ab3d02b42561e4448883f0215a",
+   "arxiv_id": null,
+   "doi": "10.1109/IPDPSW63119.2024.00208",
+   "title": "System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models",
+   "year": 2024,
+   "citations": 104
+  },
+  {
+   "s2_id": "59f5ae64b4533ef62a883ad5b6b667a4157a1005",
+   "arxiv_id": "2405.10637",
+   "doi": "10.48550/arXiv.2405.10637",
+   "title": "Layer-Condensed KV Cache for Efficient Inference of Large Language Models",
+   "year": 2024,
+   "citations": 88
+  },
+  {
+   "s2_id": "cc0c6f4dbbfc163cfae15724da1d7e3042fa099c",
+   "arxiv_id": "2406.15627",
+   "doi": "10.1162/tacl_a_00737",
+   "title": "Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph",
+   "year": 2024,
+   "citations": 160
+  },
+  {
+   "s2_id": "82f041ed71f8ef1cf462fa03a7e732e440259bd7",
+   "arxiv_id": "2402.13583",
+   "doi": "10.48550/arXiv.2402.13583",
+   "title": "LongWanjuan: Towards Systematic Measurement for Long Text Quality",
+   "year": 2024,
+   "citations": 14
+  },
+  {
+   "s2_id": "ccd3abed18ffc17f7c7cd5c52319056b364defb1",
+   "arxiv_id": "2401.03729",
+   "doi": "10.48550/arXiv.2401.03729",
+   "title": "The Butterfly Effect of Altering Prompts: How Small Changes and Jailbreaks Affect Large Language Model Performance",
+   "year": 2024,
+   "citations": 169
+  },
+  {
+   "s2_id": "cefc2ba177feb6f0d193b6026e5a29220fe7dbf5",
+   "arxiv_id": "2312.06648",
+   "doi": "10.48550/arXiv.2312.06648",
+   "title": "Dense X Retrieval: What Retrieval Granularity Should We Use?",
+   "year": 2023,
+   "citations": 182
+  },
+  {
+   "s2_id": "44d16a076c00ecada3d425203377e4ec951c4ed0",
+   "arxiv_id": "2311.10537",
+   "doi": "10.48550/arXiv.2311.10537",
+   "title": "MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning",
+   "year": 2023,
+   "citations": 621
+  },
+  {
+   "s2_id": "5a20bdcfb5ef9c7e2b60f1c9ebc6618e7a82db08",
+   "arxiv_id": null,
+   "doi": "10.1145/3628602",
+   "title": "Measuring and Mitigating Gender Bias in Legal Contextualized Language Models",
+   "year": 2023,
+   "citations": 20
+  },
+  {
+   "s2_id": "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05",
+   "arxiv_id": "2309.06180",
+   "doi": "10.1145/3600006.3613165",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "year": 2023,
+   "citations": 10894
+  },
+  {
+   "s2_id": "bcfa73aedf1b2d1ee4f168e21298a37ac55a37f7",
+   "arxiv_id": "2309.00770",
+   "doi": "10.1162/coli_a_00524",
+   "title": "Bias and Fairness in Large Language Models: A Survey",
+   "year": 2023,
+   "citations": 1446
+  },
+  {
+   "s2_id": "28c6ac721f54544162865f41c5692e70d61bccab",
+   "arxiv_id": "2308.11432",
+   "doi": "10.1007/s11704-024-40231-1",
+   "title": "A survey on large language model based autonomous agents",
+   "year": 2023,
+   "citations": 4714
+  },
+  {
+   "s2_id": "c48fc69b62c749e78928d6a3bae98ffe278f761a",
+   "arxiv_id": "2307.08072",
+   "doi": "10.48550/arXiv.2307.08072",
+   "title": "Do Emergent Abilities Exist in Quantized Large Language Models: An Empirical Study",
+   "year": 2023,
+   "citations": 58
+  },
+  {
+   "s2_id": "d62c4d00b277e948956b6610ce2644e88fe1577b",
+   "arxiv_id": "2307.05782",
+   "doi": "10.1007/978-981-96-6259-3",
+   "title": "Large Language Models",
+   "year": 2023,
+   "citations": 1463
+  },
+  {
+   "s2_id": "1733eb7792f7a43dd21f51f4d1017a1bffd217b5",
+   "arxiv_id": "2307.03172",
+   "doi": "10.1162/tacl_a_00638",
+   "title": "Lost in the Middle: How Language Models Use Long Contexts",
+   "year": 2023,
+   "citations": 6377
+  },
+  {
+   "s2_id": "db9507cdd3e2d7d9c90ed185bd831e55c62dcec9",
+   "arxiv_id": "2306.00978",
+   "doi": "10.1145/3714983.3714987",
+   "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration",
+   "year": 2023,
+   "citations": 2303
+  },
+  {
+   "s2_id": "38d64919ba526868a850a0e5f6239d4c474b7e7e",
+   "arxiv_id": "2305.17926",
+   "doi": "10.48550/arXiv.2305.17926",
+   "title": "Large Language Models are not Fair Evaluators",
+   "year": 2023,
+   "citations": 1631
+  },
+  {
+   "s2_id": "ce913026f693101e54d3ab9152e107034d81fce1",
+   "arxiv_id": null,
+   "doi": "10.1111/nyas.15007",
+   "title": "Holistic Evaluation of Language Models",
+   "year": 2023,
+   "citations": 2355
+  },
+  {
+   "s2_id": "a122863d239643453195424c04067e89406246e1",
+   "arxiv_id": "2305.14233",
+   "doi": "10.48550/arXiv.2305.14233",
+   "title": "Enhancing Chat Language Models by Scaling High-quality Instructional Conversations",
+   "year": 2023,
+   "citations": 1118
+  },
+  {
+   "s2_id": "026b3396a63ed5772329708b7580d633bb86bec9",
+   "arxiv_id": "2305.13048",
+   "doi": "10.18653/v1/2023.findings-emnlp.936",
+   "title": "RWKV: Reinventing RNNs for the Transformer Era",
+   "year": 2023,
+   "citations": 1344
+  },
+  {
+   "s2_id": "5ae6fb6b5a3c7df515ff4a82ac9673bae6a8e200",
+   "arxiv_id": "2305.13245",
+   "doi": "10.48550/arXiv.2305.13245",
+   "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+   "year": 2023,
+   "citations": 2162
+  },
+  {
+   "s2_id": "e0384ba36555232c587d4a80d527895a095a9001",
+   "arxiv_id": "2305.11747",
+   "doi": "10.48550/arXiv.2305.11747",
+   "title": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+   "year": 2023,
+   "citations": 662
+  },
+  {
+   "s2_id": "7fa85f9c0fe44f1bf9e58a55f0f009296578c2f0",
+   "arxiv_id": "2305.09731",
+   "doi": "10.48550/arXiv.2305.09731",
+   "title": "What In-Context Learning \"Learns\" In-Context: Disentangling Task Recognition and Task Learning",
+   "year": 2023,
+   "citations": 209
+  },
+  {
+   "s2_id": "88884b8806262a4095036041e3567d450dba39f7",
+   "arxiv_id": "2305.06983",
+   "doi": "10.48550/arXiv.2305.06983",
+   "title": "Active Retrieval Augmented Generation",
+   "year": 2023,
+   "citations": 1053
+  },
+  {
+   "s2_id": "62176de125738e3b95850d1227bac81fd646b78e",
+   "arxiv_id": "2305.04091",
+   "doi": "10.48550/arXiv.2305.04091",
+   "title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+   "year": 2023,
+   "citations": 975
+  },
+  {
+   "s2_id": "aad167be3c902388ea625da4117fcae4325b8b7d",
+   "arxiv_id": "2305.02301",
+   "doi": "10.48550/arXiv.2305.02301",
+   "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+   "year": 2023,
+   "citations": 1330
+  },
+  {
+   "s2_id": "114cc72d93c73b97ba03ed8c4e4a8d937b344607",
+   "arxiv_id": null,
+   "doi": "10.1109/IPDPS54959.2023.00031",
+   "title": "An Efficient 2D Method for Training Super-Large Deep Learning Models",
+   "year": 2023,
+   "citations": 64
+  },
+  {
+   "s2_id": "7e4f5589327b6b574cc950a03fd1d6236e9e6128",
+   "arxiv_id": "2304.13007",
+   "doi": "10.48550/arXiv.2304.13007",
+   "title": "Answering Questions by Meta-Reasoning over Multiple Chains of Thought",
+   "year": 2023,
+   "citations": 147
+  },
+  {
+   "s2_id": "be55e8ec4213868db08f2c3168ae666001bea4b8",
+   "arxiv_id": "2304.01373",
+   "doi": "10.48550/arXiv.2304.01373",
+   "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+   "year": 2023,
+   "citations": 2441
+  },
+  {
+   "s2_id": "4d7571441f507f39133209e8afa7ad088da2199c",
+   "arxiv_id": "2303.16421",
+   "doi": "10.63317/32y85i5g9gso",
+   "title": "ChatGPT Is a Knowledgeable but Inexperienced Solver: An Investigation of Commonsense Problem in Large Language Models",
+   "year": 2023,
+   "citations": 108
+  },
+  {
+   "s2_id": "a9e155fda1d97baa2b8712f580cc61887cc64e9b",
+   "arxiv_id": "2303.15056",
+   "doi": "10.1073/pnas.2305016120",
+   "title": "ChatGPT outperforms crowd workers for text-annotation tasks",
+   "year": 2023,
+   "citations": 2164
+  },
+  {
+   "s2_id": "060ab95c38eebe71c28d9bab81de32b934a54f70",
+   "arxiv_id": "2303.14957",
+   "doi": "10.1109/JCDL57899.2023.00020",
+   "title": "unarXive 2022: All arXiv Publications Pre-Processed for NLP, Including Structured Full-Text and Citation Network",
+   "year": 2023,
+   "citations": 40
+  },
+  {
+   "s2_id": "763d953e671e2b6c6d0df2f5bc5472fb6ce074de",
+   "arxiv_id": null,
+   "doi": "10.1101/2023.03.16.23287316",
+   "title": "The utility of ChatGPT for cancer treatment information",
+   "year": 2023,
+   "citations": 37
+  },
+  {
+   "s2_id": "8dbd57469bb32e6d57f23f5e765bf1c9ac8e080c",
+   "arxiv_id": "2303.12712",
+   "doi": null,
+   "title": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+   "year": 2023,
+   "citations": 4693
+  },
+  {
+   "s2_id": "7d40189f3fa56728b8d210628e98fc204961778f",
+   "arxiv_id": "2303.12767",
+   "doi": "10.18653/v1/2023.trustnlp-1.5",
+   "title": "Can we trust the evaluation on ChatGPT?",
+   "year": 2023,
+   "citations": 111
+  },
+  {
+   "s2_id": "6d3f29545fa059f7d24e27aaa9351750636d12ce",
+   "arxiv_id": "2303.11146",
+   "doi": "10.1145/3587102.3588827",
+   "title": "On the Educational Impact of ChatGPT: Is Artificial Intelligence Ready to Obtain a University Degree?",
+   "year": 2023,
+   "citations": 302
+  },
+  {
+   "s2_id": "348a1efa54376fa39053e5e25d52bd0eb6a0ba68",
+   "arxiv_id": "2303.13375",
+   "doi": "10.48550/arXiv.2303.13375",
+   "title": "Capabilities of GPT-4 on Medical Challenge Problems",
+   "year": 2023,
+   "citations": 1575
+  },
+  {
+   "s2_id": "362cbfd0d05e139cd6cf049754098a6e1520b910",
+   "arxiv_id": "2303.10845",
+   "doi": null,
+   "title": "PanGu-Σ: Towards Trillion Parameter Language Model with Sparse Heterogeneous Computing",
+   "year": 2023,
+   "citations": 95
+  },
+  {
+   "s2_id": "fc3fe217de5d8de1a5814daf94de52e0d941cf21",
+   "arxiv_id": "2303.11436",
+   "doi": "10.48550/arXiv.2303.11436",
+   "title": "Mind meets machine: Unravelling GPT-4's cognitive psychology",
+   "year": 2023,
+   "citations": 63
+  },
+  {
+   "s2_id": "98b40eb3ce79c24d9726556947e2e2094737fe46",
+   "arxiv_id": "2303.10420",
+   "doi": "10.48550/arXiv.2303.10420",
+   "title": "A Comprehensive Capability Analysis of GPT-3 and GPT-3.5 Series Models",
+   "year": 2023,
+   "citations": 522
+  },
+  {
+   "s2_id": "9fe9af7cf3d54b707a7be3c53ce94b77dcc3bae5",
+   "arxiv_id": "2303.09136",
+   "doi": "10.48550/arXiv.2303.09136",
+   "title": "A Short Survey of Viewing Large Language Models in Legal Aspect",
+   "year": 2023,
+   "citations": 110
+  },
+  {
+   "s2_id": "163b4d6a79a5b19af88b8585456363340d9efd04",
+   "arxiv_id": "2303.08774",
+   "doi": null,
+   "title": "GPT-4 Technical Report",
+   "year": 2023,
+   "citations": 28973
+  },
+  {
+   "s2_id": "0100785773b8217c44606ab260e3212f93b0a4fd",
+   "arxiv_id": "2303.08559",
+   "doi": "10.18653/v1/2023.findings-emnlp.710",
+   "title": "Large Language Model Is Not a Good Few-shot Information Extractor, but a Good Reranker for Hard Samples!",
+   "year": 2023,
+   "citations": 254
+  },
+  {
+   "s2_id": "f93d5d62a227d0c4ae85c08d7de07d7c2ce28a28",
+   "arxiv_id": "2303.06273",
+   "doi": "10.48550/arXiv.2303.06273",
+   "title": "Consistency Analysis of ChatGPT",
+   "year": 2023,
+   "citations": 89
+  },
+  {
+   "s2_id": "407b9e9478ba6bff43ce4b20e8b6cb2b303477d2",
+   "arxiv_id": "2303.05510",
+   "doi": "10.48550/arXiv.2303.05510",
+   "title": "Planning with Large Language Models for Code Generation",
+   "year": 2023,
+   "citations": 281
+  },
+  {
+   "s2_id": "af997821231898a5f8d0fd78dad4eec526acabe5",
+   "arxiv_id": "2303.04671",
+   "doi": "10.48550/arXiv.2303.04671",
+   "title": "Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models",
+   "year": 2023,
+   "citations": 939
+  },
+  {
+   "s2_id": "b92b8a32f89f45cd771359e3351f6ddcad61450c",
+   "arxiv_id": "2303.09461",
+   "doi": "10.48550/arXiv.2303.09461",
+   "title": "ChatGPT Participates in a Computer Science Exam",
+   "year": 2023,
+   "citations": 54
+  },
+  {
+   "s2_id": "bdf7bf9e81a6c12e22323d0402885b2ba62f623e",
+   "arxiv_id": "2303.04360",
+   "doi": "10.48550/arXiv.2303.04360",
+   "title": "Does Synthetic Data Generation of LLMs Help Clinical Text Mining?",
+   "year": 2023,
+   "citations": 278
+  },
+  {
+   "s2_id": "a7b3a868a80dbe97689135c99b1a6b6e10dcdfe5",
+   "arxiv_id": "2303.04226",
+   "doi": "10.48550/arXiv.2303.04226",
+   "title": "A Comprehensive Survey of AI-Generated Content (AIGC): A History of Generative AI from GAN to ChatGPT",
+   "year": 2023,
+   "citations": 914
+  },
+  {
+   "s2_id": "16c64f74ce0e6a59b0709c0d8e66596a5bc08ed6",
+   "arxiv_id": "2303.03915",
+   "doi": "10.48550/arXiv.2303.03915",
+   "title": "The BigScience ROOTS Corpus: A 1.6TB Composite Multilingual Dataset",
+   "year": 2023,
+   "citations": 236
+  },
+  {
+   "s2_id": "38fe8f324d2162e63a967a9ac6648974fc4c66f3",
+   "arxiv_id": "2303.03378",
+   "doi": "10.48550/arXiv.2303.03378",
+   "title": "PaLM-E: An Embodied Multimodal Language Model",
+   "year": 2023,
+   "citations": 3628
+  },
+  {
+   "s2_id": "b626560f19f815808a289ef5c24a17c57320da70",
+   "arxiv_id": "2303.05398",
+   "doi": "10.48550/arXiv.2303.05398",
+   "title": "MathPrompter: Mathematical Reasoning using Large Language Models",
+   "year": 2023,
+   "citations": 314
+  },
+  {
+   "s2_id": "da872dfc0934f554311d5f91fa7e5ada44fb8155",
+   "arxiv_id": "2303.03186",
+   "doi": "10.48550/arXiv.2303.03186",
+   "title": "Will Affective Computing Emerge from Foundation Models and General AI? A First Evaluation on ChatGPT",
+   "year": 2023,
+   "citations": 87
+  },
+  {
+   "s2_id": "72f0acc688f3d7968c5783a39bc3469c6c6282fc",
+   "arxiv_id": null,
+   "doi": "10.1038/d41586-023-00641-w",
+   "title": "In AI, is bigger always better?",
+   "year": 2023,
+   "citations": 35
+  },
+  {
+   "s2_id": "1f040c3a8d49f8e54169a0e07013692c7d58de4b",
+   "arxiv_id": "2303.00293",
+   "doi": "10.48550/arXiv.2303.00293",
+   "title": "How Robust is GPT-3.5 to Predecessors? A Comprehensive Study on Language Understanding Tasks",
+   "year": 2023,
+   "citations": 117
+  },
+  {
+   "s2_id": "72d0ad6fca3a679bf9c5011ebe15239fed7672d8",
+   "arxiv_id": null,
+   "doi": "10.1631/FITEE.2300089",
+   "title": "ChatGPT: potential, prospects, and limitations",
+   "year": 2023,
+   "citations": 102
+  },
+  {
+   "s2_id": "57e849d0de13ed5f91d086936296721d4ff75a75",
+   "arxiv_id": "2302.13971",
+   "doi": null,
+   "title": "LLaMA: Open and Efficient Foundation Language Models",
+   "year": 2023,
+   "citations": 22987
+  },
+  {
+   "s2_id": "dc385646887a3669ae0ee506a263d592f4f7c7a6",
+   "arxiv_id": "2302.13539",
+   "doi": "10.18653/v1/2023.findings-emnlp.411",
+   "title": "Finding Support Examples for In-Context Learning",
+   "year": 2023,
+   "citations": 148
+  },
+  {
+   "s2_id": "fbfef4723d8c8467d7bd523e1d0b703cce0e0f9c",
+   "arxiv_id": "2302.14045",
+   "doi": "10.48550/arXiv.2302.14045",
+   "title": "Language Is Not All You Need: Aligning Perception with Language Models",
+   "year": 2023,
+   "citations": 846
+  },
+  {
+   "s2_id": "272afc28d03890160b1f2808cc551c962ea9138c",
+   "arxiv_id": "2302.12433",
+   "doi": "10.48550/arXiv.2302.12433",
+   "title": "ProofNet: Autoformalizing and Formally Proving Undergraduate-Level Mathematics",
+   "year": 2023,
+   "citations": 246
+  },
+  {
+   "s2_id": "e5c72b92c48d68594b290c84a8904da7c8335554",
+   "arxiv_id": "2302.12813",
+   "doi": "10.48550/arXiv.2302.12813",
+   "title": "Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback",
+   "year": 2023,
+   "citations": 572
+  },
+  {
+   "s2_id": "5848737f78397f72ceae2ba6f3419a6a8502b8ba",
+   "arxiv_id": "2302.10724",
+   "doi": "10.1016/j.inffus.2023.101861",
+   "title": "ChatGPT: Jack of all trades, master of none",
+   "year": 2023,
+   "citations": 821
+  },
+  {
+   "s2_id": "6839816cd3ab194dfa3ffe3066cc35d099820e00",
+   "arxiv_id": "2302.10198",
+   "doi": "10.48550/arXiv.2302.10198",
+   "title": "Can ChatGPT Understand Too? A Comparative Study on ChatGPT and Fine-tuned BERT",
+   "year": 2023,
+   "citations": 335
+  },
+  {
+   "s2_id": "3599a236f285af48782fc30b1341d13ec7320735",
+   "arxiv_id": "2302.09419",
+   "doi": "10.48550/arXiv.2302.09419",
+   "title": "A Comprehensive Survey on Pretrained Foundation Models: A History from BERT to ChatGPT",
+   "year": 2023,
+   "citations": 808
+  },
+  {
+   "s2_id": "5f5253fb15ac382e96ade0335baf1cfaa240fb1d",
+   "arxiv_id": "2302.06100",
+   "doi": "10.1145/3594536.3595163",
+   "title": "Can GPT-3 Perform Statutory Reasoning?",
+   "year": 2023,
+   "citations": 164
+  },
+  {
+   "s2_id": "027ec9a2aaa81b01d190e8607b2250779e5834dd",
+   "arxiv_id": "2302.05096",
+   "doi": "10.48550/arXiv.2302.05096",
+   "title": "Selective In-Context Data Augmentation for Intent Detection using Pointwise V-Information",
+   "year": 2023,
+   "citations": 47
+  },
+  {
+   "s2_id": "53d128ea815bcc0526856eb5a9c42cc977cb36a7",
+   "arxiv_id": "2302.04761",
+   "doi": "10.48550/arXiv.2302.04761",
+   "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+   "year": 2023,
+   "citations": 7064
+  },
+  {
+   "s2_id": "bf8491bef353df126e2306ad2fe4b898697b906a",
+   "arxiv_id": "2302.04023",
+   "doi": "10.18653/v1/2023.ijcnlp-main.45",
+   "title": "A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity",
+   "year": 2023,
+   "citations": 1888
+  },
+  {
+   "s2_id": "873a581320d928249609d3c07229d5af182a379c",
+   "arxiv_id": "2302.06476",
+   "doi": "10.18653/v1/2023.emnlp-main.85",
+   "title": "Is ChatGPT a General-Purpose Natural Language Processing Task Solver?",
+   "year": 2023,
+   "citations": 919
+  },
+  {
+   "s2_id": "cd0988714ea326642d2b1bb18753e187fec71e42",
+   "arxiv_id": "2302.03494",
+   "doi": null,
+   "title": "A Categorical Archive of ChatGPT Failures",
+   "year": 2023,
+   "citations": 533
+  },
+  {
+   "s2_id": "0b58f4ec8cbf6f63fb65b7e3c368cf511eadecd3",
+   "arxiv_id": "2302.02662",
+   "doi": "10.48550/arXiv.2302.02662",
+   "title": "Grounding Large Language Models in Interactive Environments with Online Reinforcement Learning",
+   "year": 2023,
+   "citations": 313
+  },
+  {
+   "s2_id": "780a7f5e8ba9b4b451e3dfee1bcfb0f68aba5050",
+   "arxiv_id": "2302.00923",
+   "doi": "10.48550/arXiv.2302.00923",
+   "title": "Multimodal Chain-of-Thought Reasoning in Language Models",
+   "year": 2023,
+   "citations": 1031
+  },
+  {
+   "s2_id": "69619a2a47faee7a29ec596db13172e2a42ff921",
+   "arxiv_id": "2302.00618",
+   "doi": "10.48550/arXiv.2302.00618",
+   "title": "Synthetic Prompting: Generating Chain-of-Thought Demonstrations for Large Language Models",
+   "year": 2023,
+   "citations": 107
+  },
+  {
+   "s2_id": "b115c1e1e9e51f8ad7d47b745bc04e29a654b84d",
+   "arxiv_id": "2301.13379",
+   "doi": "10.48550/arXiv.2301.13379",
+   "title": "Faithful Chain-of-Thought Reasoning",
+   "year": 2023,
+   "citations": 517
+  },
+  {
+   "s2_id": "f2b0017ddd77fa38760a18145e63553105a1a236",
+   "arxiv_id": "2301.13688",
+   "doi": "10.48550/arXiv.2301.13688",
+   "title": "The Flan Collection: Designing Data and Methods for Effective Instruction Tuning",
+   "year": 2023,
+   "citations": 1049
+  },
+  {
+   "s2_id": "fbd49b25bdab98c171af49962a41139c73dacbde",
+   "arxiv_id": "2301.12726",
+   "doi": "10.48550/arXiv.2301.12726",
+   "title": "Specializing Smaller Language Models towards Multi-Step Reasoning",
+   "year": 2023,
+   "citations": 392
+  },
+  {
+   "s2_id": "1bfe1e6626067e9075570c575153e2b366f9d6cf",
+   "arxiv_id": "2301.12127",
+   "doi": "10.1103/PhysRevPhysEducRes.19.010132",
+   "title": "Could an artificial-intelligence agent pass an introductory physics course?",
+   "year": 2023,
+   "citations": 187
+  },
+  {
+   "s2_id": "fdbe8d1896b754125c6255f07bd9fecc2ea59127",
+   "arxiv_id": "2301.10035",
+   "doi": "10.48550/arXiv.2301.10035",
+   "title": "Putting ChatGPT's Medical Advice to the (Turing) Test",
+   "year": 2023,
+   "citations": 84
+  },
+  {
+   "s2_id": "cb29cf52f0f7d2e4324c68690a55b22890f2212d",
+   "arxiv_id": "2301.07597",
+   "doi": null,
+   "title": "How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection",
+   "year": 2023,
+   "citations": 999
+  },
+  {
+   "s2_id": "23cae400cfd1a7c455c721256b838e98a307d5e6",
+   "arxiv_id": "2212.14882",
+   "doi": "10.1007/s00330-023-10213-1",
+   "title": "ChatGPT makes medicine easy to swallow: an exploratory case study on simplified radiology reports",
+   "year": 2022,
+   "citations": 610
+  },
+  {
+   "s2_id": "e965e93e76a9e6c4e4863d145b5c007b540d575d",
+   "arxiv_id": "2212.12017",
+   "doi": null,
+   "title": "OPT-IML: Scaling Language Model Instruction Meta Learning through the Lens of Generalization",
+   "year": 2022,
+   "citations": 313
+  },
+  {
+   "s2_id": "79f47aaef765d3452327588c37ad37826da760c7",
+   "arxiv_id": "2212.10873",
+   "doi": "10.48550/arXiv.2212.10873",
+   "title": "Prompt-Augmented Linear Probing: Scaling Beyond The Limit of Few-shot In-Context Learners",
+   "year": 2022,
+   "citations": 31
+  },
+  {
+   "s2_id": "e65b346d442e9962a4276dc1c1af2956d9d5f1eb",
+   "arxiv_id": "2212.10560",
+   "doi": "10.48550/arXiv.2212.10560",
+   "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+   "year": 2022,
+   "citations": 3989
+  },
+  {
+   "s2_id": "db4ab91d5675c37795e719e997a2827d3d83cd45",
+   "arxiv_id": "2212.10403",
+   "doi": "10.48550/arXiv.2212.10403",
+   "title": "Towards Reasoning in Large Language Models: A Survey",
+   "year": 2022,
+   "citations": 1008
+  },
+  {
+   "s2_id": "2dbec38fe353ab0e495ad09263389dbc9260824d",
+   "arxiv_id": "2212.10535",
+   "doi": "10.48550/arXiv.2212.10535",
+   "title": "A Survey of Deep Learning for Mathematical Reasoning",
+   "year": 2022,
+   "citations": 214
+  },
+  {
+   "s2_id": "a9e3e5dd7b30890553b7ae1c41f932e99192bb44",
+   "arxiv_id": "2212.10071",
+   "doi": "10.48550/arXiv.2212.10071",
+   "title": "Large Language Models Are Reasoning Teachers",
+   "year": 2022,
+   "citations": 636
+  },
+  {
+   "s2_id": "1bed34f2c23b97fd18de359cf62cd92b3ba612c3",
+   "arxiv_id": "2212.10481",
+   "doi": "10.48550/arXiv.2212.10481",
+   "title": "Execution-Based Evaluation for Open-Domain Code Generation",
+   "year": 2022,
+   "citations": 130
+  },
+  {
+   "s2_id": "961b82ee828ca70dc391caa2b2053a70e5653b15",
+   "arxiv_id": null,
+   "doi": "10.1145/3570220",
+   "title": "The End of Programming",
+   "year": 2022,
+   "citations": 104
+  },
+  {
+   "s2_id": "f208ea909fa7f54fea82def9a92fd81dfc758c39",
+   "arxiv_id": "2212.10509",
+   "doi": "10.48550/arXiv.2212.10509",
+   "title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
+   "year": 2022,
+   "citations": 1605
+  },
+  {
+   "s2_id": "3d5922d71a370f32b7f232a596def914f67eebd1",
+   "arxiv_id": "2212.10375",
+   "doi": "10.48550/arXiv.2212.10375",
+   "title": "Self-Adaptive In-Context Learning: An Information Compression Perspective for In-Context Example Selection and Ordering",
+   "year": 2022,
+   "citations": 239
+  },
+  {
+   "s2_id": "5735e49e501c8e51e9be4079592e46e047747b03",
+   "arxiv_id": "2212.10356",
+   "doi": "10.18653/v1/2023.acl-long.756",
+   "title": "Dissecting Transformer Length Extrapolation via the Lens of Receptive Field Analysis",
+   "year": 2022,
+   "citations": 59
+  },
+  {
+   "s2_id": "8822357efe500caded16e603d21239be3a39547c",
+   "arxiv_id": "2212.09292",
+   "doi": "10.3390/educsci14060656",
+   "title": "ChatGPT: The End of Online Exam Integrity?",
+   "year": 2022,
+   "citations": 653
+  },
+  {
+   "s2_id": "6845bea94b2fb17d4377b3bb2bd10f73a959f9cc",
+   "arxiv_id": "2212.09597",
+   "doi": "10.48550/arXiv.2212.09597",
+   "title": "Reasoning with Language Model Prompting: A Survey",
+   "year": 2022,
+   "citations": 463
+  },
+  {
+   "s2_id": "6f4cc536f9ed83d0dbf7e919dc609be12aa0848a",
+   "arxiv_id": "2212.09689",
+   "doi": "10.48550/arXiv.2212.09689",
+   "title": "Unnatural Instructions: Tuning Language Models with (Almost) No Human Labor",
+   "year": 2022,
+   "citations": 525
+  },
+  {
+   "s2_id": "34bc28087e1d6f047e2736791f79d769293f447c",
+   "arxiv_id": "2212.09095",
+   "doi": "10.48550/arXiv.2212.09095",
+   "title": "Rethinking the Role of Scale for In-Context Learning: An Interpretability-based Case Study at 66 Billion Scale",
+   "year": 2022,
+   "citations": 79
+  },
+  {
+   "s2_id": "126a4776ff8315fd506766cb8f3c722cf746ad9e",
+   "arxiv_id": "2212.08410",
+   "doi": "10.48550/arXiv.2212.08410",
+   "title": "Teaching Small Language Models to Reason",
+   "year": 2022,
+   "citations": 514
+  },
+  {
+   "s2_id": "525d93a382f6e7873b5d8a2e0713eb3dff7fb250",
+   "arxiv_id": "2212.07677",
+   "doi": "10.48550/arXiv.2212.07677",
+   "title": "Transformers learn in-context by gradient descent",
+   "year": 2022,
+   "citations": 957
+  },
+  {
+   "s2_id": "34ff1da13770908ef0bf389365cdde743d3c9db1",
+   "arxiv_id": "2212.06800",
+   "doi": "10.48550/arXiv.2212.06800",
+   "title": "Diverse Demonstrations Improve In-context Compositional Generalization",
+   "year": 2022,
+   "citations": 215
+  },
+  {
+   "s2_id": "3eed4de25636ac90f39f6e1ef70e3507ed61a2a6",
+   "arxiv_id": "2212.03551",
+   "doi": "10.1145/3624724",
+   "title": "Talking about Large Language Models",
+   "year": 2022,
+   "citations": 601
+  },
+  {
+   "s2_id": "ec27f85979899a4193a8ec3b932ddb677c59be62",
+   "arxiv_id": "2212.02199",
+   "doi": "10.48550/arXiv.2212.02199",
+   "title": "Legal Prompt Engineering for Multilingual Legal Judgement Prediction",
+   "year": 2022,
+   "citations": 107
+  },
+  {
+   "s2_id": "cc43306e22dbfd5bc35251ab8c8ba37e4fc2a1b3",
+   "arxiv_id": "2212.01326",
+   "doi": "10.48550/arXiv.2212.01326",
+   "title": "Legal Prompting: Teaching a Language Model to Think Like a Lawyer",
+   "year": 2022,
+   "citations": 115
+  },
+  {
+   "s2_id": "7aa801b907b59b8ee4cfb1296d9dac22c5164c5d",
+   "arxiv_id": "2211.15661",
+   "doi": "10.48550/arXiv.2211.15661",
+   "title": "What learning algorithm is in-context learning? Investigations with linear models",
+   "year": 2022,
+   "citations": 853
+  },
+  {
+   "s2_id": "3a07a87090a061ca41dd30ac8398a9a5d9d39826",
+   "arxiv_id": "2211.14876",
+   "doi": "10.1145/3637870",
+   "title": "Dense Text Retrieval Based on Pretrained Language Models: A Survey",
+   "year": 2022,
+   "citations": 391
+  },
+  {
+   "s2_id": "097dc73d5d422b3c09286e72d16b2561ae5fb395",
+   "arxiv_id": "2211.13892",
+   "doi": "10.48550/arXiv.2211.13892",
+   "title": "Complementary Explanations for Effective In-Context Learning",
+   "year": 2022,
+   "citations": 128
+  },
+  {
+   "s2_id": "6c1e1cc1e0e1f8fd026fe517607b2d4535565fa7",
+   "arxiv_id": "2211.10435",
+   "doi": "10.48550/arXiv.2211.10435",
+   "title": "PAL: Program-aided Language Models",
+   "year": 2022,
+   "citations": 951
+  },
+  {
+   "s2_id": "8a4fc5f00cd4aca61e148e46a2125c3a406719f1",
+   "arxiv_id": "2211.11501",
+   "doi": "10.48550/arXiv.2211.11501",
+   "title": "DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation",
+   "year": 2022,
+   "citations": 694
+  },
+  {
+   "s2_id": "7d645a3fd276918374fd9483fd675c28e46506d1",
+   "arxiv_id": "2211.09085",
+   "doi": null,
+   "title": "Galactica: A Large Language Model for Science",
+   "year": 2022,
+   "citations": 1163
+  },
+  {
+   "s2_id": "964bd39b546f0f6625ff3b9ef1083f797807ef2e",
+   "arxiv_id": "2211.05100",
+   "doi": null,
+   "title": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+   "year": 2022,
+   "citations": 3198
+  },
+  {
+   "s2_id": "b8bd29a6104d26a16687400049a4e7e026ae6258",
+   "arxiv_id": "2211.04486",
+   "doi": "10.48550/arXiv.2211.04486",
+   "title": "Active Example Selection for In-Context Learning",
+   "year": 2022,
+   "citations": 312
+  },
+  {
+   "s2_id": "37f0f1f55f44bff84aac27a346dd47d0c6c136e3",
+   "arxiv_id": "2210.17041",
+   "doi": "10.48550/arXiv.2210.17041",
+   "title": "GPS: Genetic Prompt Search for Efficient Few-Shot Learning",
+   "year": 2022,
+   "citations": 58
+  },
+  {
+   "s2_id": "bb15f3727f827a3cb88b5d3ca48415c09b40a88f",
+   "arxiv_id": "2210.15424",
+   "doi": "10.48550/arXiv.2210.15424",
+   "title": "What Language Model to Train if You Have One Million GPU Hours?",
+   "year": 2022,
+   "citations": 129
+  },
+  {
+   "s2_id": "7de36d6b14aadc8cdb6ad1340b9ca64b15375bca",
+   "arxiv_id": "2210.12283",
+   "doi": "10.48550/arXiv.2210.12283",
+   "title": "Draft, Sketch, and Prove: Guiding Formal Theorem Provers with Informal Proofs",
+   "year": 2022,
+   "citations": 418
+  },
+  {
+   "s2_id": "cdbd4f9b6ab2e2fd1ddf5400d5ed2c18960635d1",
+   "arxiv_id": "2210.11416",
+   "doi": "10.48550/arXiv.2210.11416",
+   "title": "Scaling Instruction-Finetuned Language Models",
+   "year": 2022,
+   "citations": 4660
+  },
+  {
+   "s2_id": "1bb6d5761903c7ac978188ae36e2648905e95dc5",
+   "arxiv_id": "2210.11399",
+   "doi": "10.48550/arXiv.2210.11399",
+   "title": "Transcending Scaling Laws with 0.1% Extra Compute",
+   "year": 2022,
+   "citations": 81
+  },
+  {
+   "s2_id": "3fa70115248377c3d1517c9f978791a296fbc1dd",
+   "arxiv_id": "2210.11610",
+   "doi": "10.48550/arXiv.2210.11610",
+   "title": "Large Language Models Can Self-Improve",
+   "year": 2022,
+   "citations": 979
+  },
+  {
+   "s2_id": "663a41c866d49ce052801fbc88947d39764cad29",
+   "arxiv_id": "2210.09261",
+   "doi": "10.48550/arXiv.2210.09261",
+   "title": "Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them",
+   "year": 2022,
+   "citations": 2506
+  },
+  {
+   "s2_id": "82cd40e926300b6b18c34ced2edeb07e84d9d6c7",
+   "arxiv_id": "2210.09175",
+   "doi": "10.48550/arXiv.2210.09175",
+   "title": "Learning Instructions with Unlabeled Data for Zero-Shot Cross-Task Generalization",
+   "year": 2022,
+   "citations": 20
+  },
+  {
+   "s2_id": "39e40821b7207125e54e6ed7112e55cd38c6f0c3",
+   "arxiv_id": "2210.07128",
+   "doi": "10.48550/arXiv.2210.07128",
+   "title": "Language Models of Code are Few-Shot Commonsense Learners",
+   "year": 2022,
+   "citations": 286
+  },
+  {
+   "s2_id": "cdecefa737544971b72c5b5ef60f9eb9772fa051",
+   "arxiv_id": "2210.06774",
+   "doi": "10.48550/arXiv.2210.06774",
+   "title": "Re3: Generating Longer Stories With Recursive Reprompting and Revision",
+   "year": 2022,
+   "citations": 307
+  },
+  {
+   "s2_id": "90350aa626bed47b02d0c162462e5b0ca82be6b2",
+   "arxiv_id": "2210.03493",
+   "doi": null,
+   "title": "Automatic Chain of Thought Prompting in Large Language Models",
+   "year": 2022,
+   "citations": 1093
+  },
+  {
+   "s2_id": "e070ff286709db28312e08b52b05539debe88146",
+   "arxiv_id": "2210.03350",
+   "doi": "10.48550/arXiv.2210.03350",
+   "title": "Measuring and Narrowing the Compositionality Gap in Language Models",
+   "year": 2022,
+   "citations": 1682
+  },
+  {
+   "s2_id": "62f0db3a5ad5c795ec18fc7a6e7b01836809df57",
+   "arxiv_id": "2210.03057",
+   "doi": "10.48550/arXiv.2210.03057",
+   "title": "Language Models are Multilingual Chain-of-Thought Reasoners",
+   "year": 2022,
+   "citations": 755
+  },
+  {
+   "s2_id": "1d26c947406173145a4665dd7ab255e03494ea28",
+   "arxiv_id": "2210.02414",
+   "doi": "10.48550/arXiv.2210.02414",
+   "title": "GLM-130B: An Open Bilingual Pre-trained Model",
+   "year": 2022,
+   "citations": 1341
+  },
+  {
+   "s2_id": "e7028cd7ea838ab8294ecf26d5a2c0dbb8cfa81a",
+   "arxiv_id": "2210.01240",
+   "doi": "10.48550/arXiv.2210.01240",
+   "title": "Language Models Are Greedy Reasoners: A Systematic Formal Analysis of Chain-of-Thought",
+   "year": 2022,
+   "citations": 599
+  },
+  {
+   "s2_id": "c88cafa3e980765a64febe369ceb7c2aa7261d2a",
+   "arxiv_id": "2210.00720",
+   "doi": "10.48550/arXiv.2210.00720",
+   "title": "Complexity-Based Prompting for Multi-Step Reasoning",
+   "year": 2022,
+   "citations": 680
+  },
+  {
+   "s2_id": "74eae12620bd1c1393e268bddcb6f129a5025166",
+   "arxiv_id": "2209.14375",
+   "doi": "10.48550/arXiv.2209.14375",
+   "title": "Improving alignment of dialogue agents via targeted human judgements",
+   "year": 2022,
+   "citations": 706
+  },
+  {
+   "s2_id": "c90a99eeb57019732a6cc996bb9eaf13faedf00f",
+   "arxiv_id": "2209.11895",
+   "doi": "10.48550/arXiv.2209.11895",
+   "title": "In-context Learning and Induction Heads",
+   "year": 2022,
+   "citations": 1170
+  },
+  {
+   "s2_id": "e86009d9f9b1cdf083a48d087552bc4153784451",
+   "arxiv_id": "2209.11755",
+   "doi": "10.48550/arXiv.2209.11755",
+   "title": "Promptagator: Few-shot Dense Retrieval From 8 Examples",
+   "year": 2022,
+   "citations": 404
+  },
+  {
+   "s2_id": "c03fa01fbb9c77fe3d10609ba5f1dee33a723867",
+   "arxiv_id": "2209.11302",
+   "doi": "10.1109/ICRA48891.2023.10161317",
+   "title": "ProgPrompt: Generating Situated Robot Task Plans using Large Language Models",
+   "year": 2022,
+   "citations": 1295
+  },
+  {
+   "s2_id": "d219d971b16c708b8debc731e0c541ae218c7caf",
+   "arxiv_id": "2209.10372",
+   "doi": "10.48550/arXiv.2209.10372",
+   "title": "WeLM: A Well-Read Pre-trained Language Model for Chinese",
+   "year": 2022,
+   "citations": 28
+  },
+  {
+   "s2_id": "91deaf9d324c8feafc189da0da03e60a60287bca",
+   "arxiv_id": "2209.07753",
+   "doi": "10.1109/ICRA48891.2023.10160591",
+   "title": "Code as Policies: Language Model Programs for Embodied Control",
+   "year": 2022,
+   "citations": 2538
+  },
+  {
+   "s2_id": "4988b3d378b79eb8669112620baf1ff4e3e536fd",
+   "arxiv_id": "2209.07686",
+   "doi": "10.48550/arXiv.2209.07686",
+   "title": "Text and Patterns: For Effective Chain of Thought, It Takes Two to Tango",
+   "year": 2022,
+   "citations": 157
+  },
+  {
+   "s2_id": "557a5147d88ad361b807d4c93decac6d57d2d5e9",
+   "arxiv_id": "2209.13020",
+   "doi": "10.2139/ssrn.4218031",
+   "title": "Law Informs Code: A Legal Informatics Approach to Aligning Artificial Intelligence with Humans",
+   "year": 2022,
+   "citations": 45
+  },
+  {
+   "s2_id": "86d0d3855f94105e25d81cab9f3d269c6062a9c4",
+   "arxiv_id": "2209.01975",
+   "doi": "10.48550/arXiv.2209.01975",
+   "title": "Selective Annotation Makes Language Models Better Few-Shot Learners",
+   "year": 2022,
+   "citations": 354
+  },
+  {
+   "s2_id": "17bcb1edbe068e8fe6a97da552c70a77a15bbce7",
+   "arxiv_id": "2209.07858",
+   "doi": "10.48550/arXiv.2209.07858",
+   "title": "Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned",
+   "year": 2022,
+   "citations": 948
+  },
+  {
+   "s2_id": "4be7d1524edb0137599a5cc95f72844b85a52fe1",
+   "arxiv_id": "2208.07339",
+   "doi": "10.48550/arXiv.2208.07339",
+   "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+   "year": 2022,
+   "citations": 1507
+  },
+  {
+   "s2_id": "2a7ae3e98357569c41424dacd60c62d3df78a0db",
+   "arxiv_id": "2208.05051",
+   "doi": "10.48550/arXiv.2208.05051",
+   "title": "Limitations of Language Models in Arithmetic and Symbolic Induction",
+   "year": 2022,
+   "citations": 101
+  },
+  {
+   "s2_id": "916be31cbf847faa65cad0549e153f0c25b9f424",
+   "arxiv_id": "2208.03299",
+   "doi": null,
+   "title": "Few-shot Learning with Retrieval Augmented Language Models",
+   "year": 2022,
+   "citations": 1531
+  },
+  {
+   "s2_id": "914254fac74a2da051cccf6ca16afcaad416a079",
+   "arxiv_id": "2208.01448",
+   "doi": "10.48550/arXiv.2208.01448",
+   "title": "AlexaTM 20B: Few-Shot Learning Using a Large-Scale Multilingual Seq2Seq Model",
+   "year": 2022,
+   "citations": 93
+  },
+  {
+   "s2_id": "de32da8f5c6a50a6c311e9357ba16aa7d05a1bc9",
+   "arxiv_id": "2208.01066",
+   "doi": "10.48550/arXiv.2208.01066",
+   "title": "What Can Transformers Learn In-Context? A Case Study of Simple Function Classes",
+   "year": 2022,
+   "citations": 961
+  },
+  {
+   "s2_id": "20b919412b474fdaafc9cc57a4b759798fda21cc",
+   "arxiv_id": null,
+   "doi": "10.1007/s00799-022-00329-y",
+   "title": "ScienceQA: a novel resource for question answering on scholarly articles",
+   "year": 2022,
+   "citations": 225
+  },
+  {
+   "s2_id": "d697b440dd0e65a05fe027e4c0ea85f62dcba033",
+   "arxiv_id": "2207.08143",
+   "doi": "10.1016/j.patter.2024.100943",
+   "title": "Can large language models reason about medical questions?",
+   "year": 2022,
+   "citations": 541
+  },
+  {
+   "s2_id": "f843233f76a5dff07bfa93a71a1cf13d8aa6a94a",
+   "arxiv_id": "2207.04901",
+   "doi": "10.48550/arXiv.2207.04901",
+   "title": "Exploring Length Generalization in Large Language Models",
+   "year": 2022,
+   "citations": 288
+  },
+  {
+   "s2_id": "e19b54ad4c1c8af045069e9cac350ffc2ce60e1a",
+   "arxiv_id": "2207.04672",
+   "doi": "10.48550/arXiv.2207.04672",
+   "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+   "year": 2022,
+   "citations": 2257
+  },
+  {
+   "s2_id": "b17cc18e4130505b939f7d527082eb6be2a7fd5b",
+   "arxiv_id": "2207.00747",
+   "doi": "10.48550/arXiv.2207.00747",
+   "title": "Rationale-Augmented Ensembles in Language Models",
+   "year": 2022,
+   "citations": 151
+  },
+  {
+   "s2_id": "ab0e3d3e4d42369de5933a3b4c237780b41c0d77",
+   "arxiv_id": "2206.14858",
+   "doi": "10.48550/arXiv.2206.14858",
+   "title": "Solving Quantitative Reasoning Problems with Language Models",
+   "year": 2022,
+   "citations": 2225
+  },
+  {
+   "s2_id": "dcbf62f17dad0f4554f91c822d141fb92f78429a",
+   "arxiv_id": "2206.08082",
+   "doi": "10.48550/arXiv.2206.08082",
+   "title": "Self-Generated In-Context Learning: Leveraging Auto-regressive Language Models as a Demonstration Generator",
+   "year": 2022,
+   "citations": 95
+  },
+  {
+   "s2_id": "dac3a172b504f4e33c029655e9befb3386e5f63a",
+   "arxiv_id": "2206.07682",
+   "doi": "10.48550/arXiv.2206.07682",
+   "title": "Emergent Abilities of Large Language Models",
+   "year": 2022,
+   "citations": 4071
+  },
+  {
+   "s2_id": "cd31ce657fba5dcdd74c557170bbd9ef0636cb13",
+   "arxiv_id": "2206.06315",
+   "doi": "10.1145/3534678.3539131",
+   "title": "JiuZhang: A Chinese Pre-trained Language Model for Mathematical Problem Understanding",
+   "year": 2022,
+   "citations": 23
+  },
+  {
+   "s2_id": "bd1331b233e84bab7eba503abc60b31ac08e7881",
+   "arxiv_id": "2206.04615",
+   "doi": null,
+   "title": "Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",
+   "year": 2022,
+   "citations": 2775
+  },
+  {
+   "s2_id": "e826ac71dad8c4ce36d82fb7add43e3d306bb7e1",
+   "arxiv_id": "2206.02336",
+   "doi": "10.18653/v1/2023.acl-long.291",
+   "title": "Making Language Models Better Reasoners with Step-Aware Verifier",
+   "year": 2022,
+   "citations": 366
+  },
+  {
+   "s2_id": "87c5b281fa43e6f27191b20a8dd694eda1126336",
+   "arxiv_id": "2205.14135",
+   "doi": "10.52202/068431-1189",
+   "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+   "year": 2022,
+   "citations": 6142
+  },
+  {
+   "s2_id": "c28e95a06dfcf13fc65a1cac83722f53e34f12a5",
+   "arxiv_id": "2205.12615",
+   "doi": "10.48550/arXiv.2205.12615",
+   "title": "Autoformalization with Large Language Models",
+   "year": 2022,
+   "citations": 406
+  },
+  {
+   "s2_id": "07759a84f27e43cfa5bc8d579f8227c96e6ae1dc",
+   "arxiv_id": "2205.12548",
+   "doi": "10.48550/arXiv.2205.12548",
+   "title": "RLPrompt: Optimizing Discrete Text Prompts with Reinforcement Learning",
+   "year": 2022,
+   "citations": 589
+  },
+  {
+   "s2_id": "e7ad08848d5d7c5c47673ffe0da06af443643bda",
+   "arxiv_id": "2205.11916",
+   "doi": "10.52202/068431-1613",
+   "title": "Large Language Models are Zero-Shot Reasoners",
+   "year": 2022,
+   "citations": 8692
+  },
+  {
+   "s2_id": "354bf043179e3e9f05df73e3f04517e53c326d1f",
+   "arxiv_id": "2205.12255",
+   "doi": "10.48550/arXiv.2205.12255",
+   "title": "TALM: Tool Augmented Language Models",
+   "year": 2022,
+   "citations": 226
+  },
+  {
+   "s2_id": "c2d574f7c6a9e3bafe396ecb4ab639179d6fd92c",
+   "arxiv_id": "2205.10893",
+   "doi": "10.48550/arXiv.2205.10893",
+   "title": "Thor: Wielding Hammers to Integrate Language Models and Automated Theorem Provers",
+   "year": 2022,
+   "citations": 169
+  },
+  {
+   "s2_id": "5437e8adab596d7294124c0e798708e050e25321",
+   "arxiv_id": "2205.10625",
+   "doi": "10.48550/arXiv.2205.10625",
+   "title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
+   "year": 2022,
+   "citations": 2073
+  },
+  {
+   "s2_id": "aa4d9972af3264d032dbee58501ed4ac49477103",
+   "arxiv_id": "2205.10487",
+   "doi": "10.48550/arXiv.2205.10487",
+   "title": "Scaling Laws and Interpretability of Learning from Repeated Data",
+   "year": 2022,
+   "citations": 185
+  },
+  {
+   "s2_id": "b21670e8061a06ab97e7d6052c9345a326e84ff8",
+   "arxiv_id": "2205.05131",
+   "doi": null,
+   "title": "UL2: Unifying Language Learning Paradigms",
+   "year": 2022,
+   "citations": 424
+  },
+  {
+   "s2_id": "bc8b82e8eb0b0714892e4ec7a54ebdf47c4fde96",
+   "arxiv_id": "2205.05198",
+   "doi": "10.48550/arXiv.2205.05198",
+   "title": "Reducing Activation Recomputation in Large Transformer Models",
+   "year": 2022,
+   "citations": 590
+  },
+  {
+   "s2_id": "13a0d8bb38f739990c8cd65a44061c6534f17221",
+   "arxiv_id": "2205.01068",
+   "doi": null,
+   "title": "OPT: Open Pre-trained Transformer Language Models",
+   "year": 2022,
+   "citations": 5236
+  },
+  {
+   "s2_id": "1fafaccebc4a74898a74c606f846318c4c2c7536",
+   "arxiv_id": "2204.13509",
+   "doi": "10.48550/arXiv.2204.13509",
+   "title": "On the Effect of Pretraining Corpora on In-context Learning by a Large-scale Language Model",
+   "year": 2022,
+   "citations": 114
+  },
+  {
+   "s2_id": "146e9e1238ff6caf18f0bd936ffcfbe1e65d2afd",
+   "arxiv_id": "2205.05055",
+   "doi": "10.48550/arXiv.2205.05055",
+   "title": "Data Distributional Properties Drive Emergent In-Context Learning in Transformers",
+   "year": 2022,
+   "citations": 430
+  },
+  {
+   "s2_id": "06d7cb8c8816360feb33c3367073e0ef66d7d0b0",
+   "arxiv_id": "2204.07705",
+   "doi": "10.18653/v1/2022.emnlp-main.340",
+   "title": "Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks",
+   "year": 2022,
+   "citations": 1195
+  },
+  {
+   "s2_id": "e37018d3cfab9cfc29a7b78404e6c86ea18a907e",
+   "arxiv_id": "2204.06745",
+   "doi": "10.48550/arXiv.2204.06745",
+   "title": "GPT-NeoX-20B: An Open-Source Autoregressive Language Model",
+   "year": 2022,
+   "citations": 1097
+  },
+  {
+   "s2_id": "5288b9f3a9f575543f44c39e1d3b78b3ca4c99da",
+   "arxiv_id": "2204.05999",
+   "doi": "10.48550/arXiv.2204.05999",
+   "title": "InCoder: A Generative Model for Code Infilling and Synthesis",
+   "year": 2022,
+   "citations": 986
+  },
+  {
+   "s2_id": "995afe47244913ac8d1b4f09bbfacd407f1b4a7b",
+   "arxiv_id": "2204.05832",
+   "doi": "10.48550/arXiv.2204.05832",
+   "title": "What Language Model Architecture and Pretraining Objective Work Best for Zero-Shot Generalization?",
+   "year": 2022,
+   "citations": 244
+  },
+  {
+   "s2_id": "0286b2736a114198b25fb5553c671c33aed5d477",
+   "arxiv_id": "2204.05862",
+   "doi": "10.48550/arXiv.2204.05862",
+   "title": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+   "year": 2022,
+   "citations": 4552
+  },
+  {
+   "s2_id": "094ff971d6a8b8ff870946c9b3ce5aa173617bfb",
+   "arxiv_id": "2204.02311",
+   "doi": null,
+   "title": "PaLM: Scaling Language Modeling with Pathways",
+   "year": 2022,
+   "citations": 8727
+  },
+  {
+   "s2_id": "cb5e3f085caefd1f3d5e08637ab55d39e61234fc",
+   "arxiv_id": "2204.01691",
+   "doi": null,
+   "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+   "year": 2022,
+   "citations": 4433
+  },
+  {
+   "s2_id": "8342b592fe238f3d230e4959b06fd10153c45db1",
+   "arxiv_id": "2203.15556",
+   "doi": "10.52202/068431-2176",
+   "title": "Training Compute-Optimal Large Language Models",
+   "year": 2022,
+   "citations": 4207
+  },
+  {
+   "s2_id": "38115e80d805fb0fb8f090dc88ced4b24be07878",
+   "arxiv_id": "2203.13474",
+   "doi": null,
+   "title": "CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis",
+   "year": 2022,
+   "citations": 1690
+  },
+  {
+   "s2_id": "5f19ae1135a9500940978104ec15a5b8751bc7d2",
+   "arxiv_id": "2203.11171",
+   "doi": null,
+   "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+   "year": 2022,
+   "citations": 8545
+  },
+  {
+   "s2_id": "8666f9f379389a5dff31e72fb0f992a37763ba41",
+   "arxiv_id": "2203.11147",
+   "doi": "10.48550/arXiv.2203.11147",
+   "title": "Teaching language models to support answers with verified quotes",
+   "year": 2022,
+   "citations": 403
+  },
+  {
+   "s2_id": "e4f82c0a13cae6739239ae0c25a554b6daff35af",
+   "arxiv_id": "2203.10705",
+   "doi": "10.48550/arXiv.2203.10705",
+   "title": "Compression of Generative Pre-trained Language Models via Quantization",
+   "year": 2022,
+   "citations": 122
+  },
+  {
+   "s2_id": "3f4d11971f2c64be9125a7fe99c019588bbebf16",
+   "arxiv_id": "2203.08383",
+   "doi": "10.18653/v1/2022.emnlp-main.174",
+   "title": "Iteratively Prompt Pre-trained Language Models for Chain of Thought",
+   "year": 2022,
+   "citations": 137
+  },
+  {
+   "s2_id": "c70eb74e09c41e8fcc71dd59e3b4d631f657f7cd",
+   "arxiv_id": "2203.05115",
+   "doi": "10.48550/arXiv.2203.05115",
+   "title": "Internet-augmented language models through few-shot prompting for open-domain question answering",
+   "year": 2022,
+   "citations": 193
+  },
+  {
+   "s2_id": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+   "arxiv_id": "2203.02155",
+   "doi": "10.52202/068431-2011",
+   "title": "Training language models to follow instructions with human feedback",
+   "year": 2022,
+   "citations": 26553
+  },
+  {
+   "s2_id": "e0995bad59c8638ea8c319bb7220c0f0b1ed5dca",
+   "arxiv_id": "2203.00555",
+   "doi": "10.1109/TPAMI.2024.3386927",
+   "title": "DeepNet: Scaling Transformers to 1,000 Layers",
+   "year": 2022,
+   "citations": 298
+  },
+  {
+   "s2_id": "b32a6f6ef7dd775e0f876b4713ceccebc56e651e",
+   "arxiv_id": "2202.13169",
+   "doi": "10.48550/arXiv.2202.13169",
+   "title": "A systematic evaluation of large language models of code",
+   "year": 2022,
+   "citations": 937
+  },
+  {
+   "s2_id": "f4df78183261538e718066331898ee5cad7cad05",
+   "arxiv_id": "2202.12837",
+   "doi": "10.48550/arXiv.2202.12837",
+   "title": "Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?",
+   "year": 2022,
+   "citations": 2387
+  },
+  {
+   "s2_id": "28c7e583d90ccfc5c3078dfc1d6b80a9ad90248d",
+   "arxiv_id": "2202.07646",
+   "doi": "10.48550/arXiv.2202.07646",
+   "title": "Quantifying Memorization Across Neural Language Models",
+   "year": 2022,
+   "citations": 1083
+  },
+  {
+   "s2_id": "55c36748f2a7c060c3313349c730b053ed03fbf7",
+   "arxiv_id": "2202.06539",
+   "doi": "10.48550/arXiv.2202.06539",
+   "title": "Deduplicating Training Data Mitigates Privacy Risks in Language Models",
+   "year": 2022,
+   "citations": 467
+  },
+  {
+   "s2_id": "996445d847f06e99b0bd259345408a0cf1bce87e",
+   "arxiv_id": "2202.05262",
+   "doi": "10.52202/068431-1262",
+   "title": "Locating and Editing Factual Associations in GPT",
+   "year": 2022,
+   "citations": 3955
+  },
+  {
+   "s2_id": "5cbe278b65a81602a864184bbca37de91448a5f5",
+   "arxiv_id": "2203.07814",
+   "doi": "10.1126/science.abq1158",
+   "title": "Competition-level code generation with AlphaCode",
+   "year": 2022,
+   "citations": 2776
+  },
+  {
+   "s2_id": "5d49c7401c5f2337c4cc88d243ae39ed659afe64",
+   "arxiv_id": "2202.03286",
+   "doi": "10.48550/arXiv.2202.03286",
+   "title": "Red Teaming Language Models with Language Models",
+   "year": 2022,
+   "citations": 1495
+  },
+  {
+   "s2_id": "916a06a6d51aa93de27aac2f3e14faed08dd6706",
+   "arxiv_id": "2202.01344",
+   "doi": "10.48550/arXiv.2202.01344",
+   "title": "Formal Mathematics Statement Curriculum Learning",
+   "year": 2022,
+   "citations": 194
+  },
+  {
+   "s2_id": "c719e9a9894a9938a85ffcb97240ac5d1b8759da",
+   "arxiv_id": "2202.01279",
+   "doi": "10.48550/arXiv.2202.01279",
+   "title": "PromptSource: An Integrated Development Environment and Repository for Natural Language Prompts",
+   "year": 2022,
+   "citations": 440
+  },
+  {
+   "s2_id": "c2536182c010c41941e8a031071a1880c34cec60",
+   "arxiv_id": "2202.01169",
+   "doi": "10.48550/arXiv.2202.01169",
+   "title": "Unified Scaling Laws for Routed Language Models",
+   "year": 2022,
+   "citations": 338
+  },
+  {
+   "s2_id": "1415479215dcfec5e2ee0d33f1e1565ae2c65bb9",
+   "arxiv_id": "2202.00528",
+   "doi": "10.48550/arXiv.2202.00528",
+   "title": "Examining Scaling and Transfer of Language Model Architectures for Machine Translation",
+   "year": 2022,
+   "citations": 31
+  },
+  {
+   "s2_id": "b794057c143cf9bb8300e2f9cc29150bac331a02",
+   "arxiv_id": "2201.11990",
+   "doi": "10.48550/arXiv.2201.11990",
+   "title": "Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model",
+   "year": 2022,
+   "citations": 887
+  },
+  {
+   "s2_id": "1b6e810ce0afd0dd093f789d2b2742d047e316d5",
+   "arxiv_id": "2201.11903",
+   "doi": "10.48550/arXiv.2201.11903",
+   "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+   "year": 2022,
+   "citations": 24714
+  },
+  {
+   "s2_id": "03488f1a193066b5ea8b9b800e119f07df5c1d9e",
+   "arxiv_id": "2201.11473",
+   "doi": "10.48550/arXiv.2201.11473",
+   "title": "Reasoning Like Program Executors",
+   "year": 2022,
+   "citations": 61
+  },
+  {
+   "s2_id": "b3848d32f7294ec708627897833c4097eb4d8778",
+   "arxiv_id": "2201.08239",
+   "doi": "10.48550/arXiv.2201.08239",
+   "title": "LaMDA: Language Models for Dialog Applications",
+   "year": 2022,
+   "citations": 1972
+  },
+  {
+   "s2_id": "92a8f7f09f3705cb5a6009a42220a6f01ea084e8",
+   "arxiv_id": "2201.07207",
+   "doi": "10.48550/arXiv.2201.07207",
+   "title": "Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents",
+   "year": 2022,
+   "citations": 1846
+  },
+  {
+   "s2_id": "79950179d60ba39a74d5fe2aedc47a57c0bf4c03",
+   "arxiv_id": "2201.05966",
+   "doi": "10.48550/arXiv.2201.05966",
+   "title": "UnifiedSKG: Unifying and Multi-Tasking Structured Knowledge Grounding with Text-to-Text Language Models",
+   "year": 2022,
+   "citations": 390
+  },
+  {
+   "s2_id": "a3184d40d390793232c99c89b57b8f65c16320b2",
+   "arxiv_id": "2112.12731",
+   "doi": "10.48550/arXiv.2112.12731",
+   "title": "ERNIE 3.0 Titan: Exploring Larger-scale Knowledge Enhanced Pre-training for Language Understanding and Generation",
+   "year": 2021,
+   "citations": 89
+  },
+  {
+   "s2_id": "2f3efe44083af91cef562c1a3451eee2f8601d22",
+   "arxiv_id": "2112.09332",
+   "doi": "10.48550/arXiv.2112.09332",
+   "title": "WebGPT: Browser-assisted question-answering with human feedback",
+   "year": 2021,
+   "citations": 2255
+  },
+  {
+   "s2_id": "f9838a3be5c94bb2674a0e224de349b50e18f3c4",
+   "arxiv_id": "2112.08633",
+   "doi": "10.48550/arXiv.2112.08633",
+   "title": "Learning To Retrieve Prompts for In-Context Learning",
+   "year": 2021,
+   "citations": 1067
+  },
+  {
+   "s2_id": "80d0116d77beeded0c23cf48946d9d10d4faee14",
+   "arxiv_id": "2112.06905",
+   "doi": "10.48550/arXiv.2112.06905",
+   "title": "GLaM: Efficient Scaling of Language Models with Mixture-of-Experts",
+   "year": 2021,
+   "citations": 1410
+  },
+  {
+   "s2_id": "002c256d30d6be4b23d365a8de8ae0e67e4c9641",
+   "arxiv_id": "2112.04426",
+   "doi": "10.48550/arXiv.2112.04426",
+   "title": "Improving language models by retrieving from trillions of tokens",
+   "year": 2021,
+   "citations": 2090
+  },
+  {
+   "s2_id": "68f141724814839d556a989646194be88641b143",
+   "arxiv_id": "2112.11446",
+   "doi": "10.48550/arXiv.2112.11446",
+   "title": "Scaling Language Models: Methods, Analysis & Insights from Training Gopher",
+   "year": 2021,
+   "citations": 1716
+  },
+  {
+   "s2_id": "3dc7dc1bea9a4f70c02b6759a0bda7aca0005a9e",
+   "arxiv_id": "2112.00861",
+   "doi": "10.48550/arXiv.2112.00861",
+   "title": "A General Language Assistant as a Laboratory for Alignment",
+   "year": 2021,
+   "citations": 1357
+  },
+  {
+   "s2_id": "92173d081b15824d22a9ef070e118744ceee8052",
+   "arxiv_id": "2112.00114",
+   "doi": "10.48550/arXiv.2112.00114",
+   "title": "Show Your Work: Scratchpads for Intermediate Computation with Language Models",
+   "year": 2021,
+   "citations": 1190
+  },
+  {
+   "s2_id": "cbf98ebe967e0f3f3236e7932f37013b98244e94",
+   "arxiv_id": "2111.10952",
+   "doi": "10.48550/arXiv.2111.10952",
+   "title": "ExT5: Towards Extreme Multi-Task Scaling for Transfer Learning",
+   "year": 2021,
+   "citations": 242
+  },
+  {
+   "s2_id": "10bd4160b44803ada6a3d2e366c44b7e2a4ffe90",
+   "arxiv_id": "2111.02080",
+   "doi": "10.48550/arXiv.2111.02080",
+   "title": "An Explanation of In-context Learning as Implicit Bayesian Inference",
+   "year": 2021,
+   "citations": 1275
+  },
+  {
+   "s2_id": "47df3fd32d00220c85c2c51a571254fd99b2ecc7",
+   "arxiv_id": "2110.15943",
+   "doi": "10.48550/arXiv.2110.15943",
+   "title": "MetaICL: Learning to Learn In Context",
+   "year": 2021,
+   "citations": 676
+  },
+  {
+   "s2_id": "ee8984a6712791d4e0f2c776dad8119a3b893dd9",
+   "arxiv_id": "2110.14883",
+   "doi": "10.1145/3605573.3605613",
+   "title": "Colossal-AI: A Unified Deep Learning System For Large-Scale Parallel Training",
+   "year": 2021,
+   "citations": 242
+  },
+  {
+   "s2_id": "3186b9dd1331b647cf3304d185c248ea7ec9ad1b",
+   "arxiv_id": "2110.15032",
+   "doi": "10.48550/arXiv.2110.15032",
+   "title": "OneFlow: Redesign the Distributed Deep Learning Framework from Scratch",
+   "year": 2021,
+   "citations": 60
+  },
+  {
+   "s2_id": "d6045d2ccc9c09ca1671348de86d07da6bc28eea",
+   "arxiv_id": "2110.14168",
+   "doi": "10.48550/arXiv.2110.14168",
+   "title": "Training Verifiers to Solve Math Word Problems",
+   "year": 2021,
+   "citations": 12615
+  },
+  {
+   "s2_id": "17dd3555fd1ccf1141cf984347fa1b3fd6b009ca",
+   "arxiv_id": "2110.08207",
+   "doi": "10.48550/arXiv.2110.08207",
+   "title": "Multitask Prompted Training Enables Zero-Shot Task Generalization",
+   "year": 2021,
+   "citations": 2139
+  },
+  {
+   "s2_id": "0ab41d455d676542b37ca1499bb19ea6a5d1cf79",
+   "arxiv_id": "2110.04725",
+   "doi": "10.48550/arXiv.2110.04725",
+   "title": "Yuan 1.0: Large-Scale Pre-trained Language Model in Zero-Shot and Few-Shot Learning",
+   "year": 2021,
+   "citations": 69
+  },
+  {
+   "s2_id": "a6fdb277d0a4b09899f802bda3359f5c2021a156",
+   "arxiv_id": "2109.10862",
+   "doi": "10.48550/arXiv.2109.10862",
+   "title": "Recursively Summarizing Books with Human Feedback",
+   "year": 2021,
+   "citations": 396
+  },
+  {
+   "s2_id": "a6d8d04962f84ae6225e72723869a002b9fc8036",
+   "arxiv_id": "2109.04650",
+   "doi": "10.18653/v1/2021.emnlp-main.274",
+   "title": "What Changes Can Large-scale Language Models Bring? Intensive Study on HyperCLOVA: Billions-scale Korean Generative Pretrained Transformers",
+   "year": 2021,
+   "citations": 139
+  },
+  {
+   "s2_id": "77d956cdab4508d569ae5741549b78e715fd0749",
+   "arxiv_id": "2109.07958",
+   "doi": "10.48550/arXiv.2109.07958",
+   "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+   "year": 2021,
+   "citations": 4468
+  },
+  {
+   "s2_id": "ff0b2681d7b05e16c46dfb71d980cc2f605907cd",
+   "arxiv_id": "2109.01652",
+   "doi": "10.48550/arXiv.2109.01652",
+   "title": "Finetuned Language Models Are Zero-Shot Learners",
+   "year": 2021,
+   "citations": 5684
+  },
+  {
+   "s2_id": "7ba98b00a224094c09676090f5d6d69498f5b299",
+   "arxiv_id": "2109.00110",
+   "doi": "10.48550/arXiv.2109.00110",
+   "title": "MiniF2F: a cross-system benchmark for formal Olympiad-level mathematics",
+   "year": 2021,
+   "citations": 525
+  },
+  {
+   "s2_id": "9ca329408813d209b1dcb36936f7f9cba82506bd",
+   "arxiv_id": "2108.12409",
+   "doi": "10.48550/arXiv.2108.12409",
+   "title": "Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation",
+   "year": 2021,
+   "citations": 1549
+  },
+  {
+   "s2_id": "a38e0f993e4805ba8a9beae4c275c91ffcec01df",
+   "arxiv_id": "2108.07732",
+   "doi": "10.48550/arXiv.2108.07732",
+   "title": "Program Synthesis with Large Language Models",
+   "year": 2021,
+   "citations": 5264
+  },
+  {
+   "s2_id": "7088e2b21e88b698ae5ed38008c46fa170c6e987",
+   "arxiv_id": "2108.06688",
+   "doi": "10.1109/TKDE.2022.3223858",
+   "title": "Complex Knowledge Base Question Answering: A Survey",
+   "year": 2021,
+   "citations": 173
+  },
+  {
+   "s2_id": "c0c9f77cb097f2ce53feb91802bcfbae57fcc42f",
+   "arxiv_id": "2108.03332",
+   "doi": "10.48550/arXiv.2108.03332",
+   "title": "BEHAVIOR: Benchmark for Everyday Household Activities in Virtual, Interactive, and Ecological Environments",
+   "year": 2021,
+   "citations": 312
+  },
+  {
+   "s2_id": "73fb2fc83e2909cc2bac4afc815fbf16d50530ce",
+   "arxiv_id": null,
+   "doi": "10.24963/ijcai.2021/612",
+   "title": "Pretrained Language Model for Text Generation: A Survey",
+   "year": 2021,
+   "citations": 87
+  },
+  {
+   "s2_id": "28692beece311a90f5fa1ca2ec9d0c2ce293d069",
+   "arxiv_id": "2107.13586",
+   "doi": "10.1145/3560815",
+   "title": "Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing",
+   "year": 2021,
+   "citations": 6161
+  },
+  {
+   "s2_id": "4566c0d22ebf3c31180066ab23b6c445aeec78d5",
+   "arxiv_id": "2107.06499",
+   "doi": "10.48550/arXiv.2107.06499",
+   "title": "Deduplicating Training Data Makes Language Models Better",
+   "year": 2021,
+   "citations": 1105
+  },
+  {
+   "s2_id": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+   "arxiv_id": "2107.03374",
+   "doi": "10.48550/arXiv.2107.03374",
+   "title": "Evaluating Large Language Models Trained on Code",
+   "year": 2021,
+   "citations": 13233
+  },
+  {
+   "s2_id": "319b84be7a843250bc81d7086f79a4126d550277",
+   "arxiv_id": "2107.02137",
+   "doi": "10.48550/arXiv.2107.02137",
+   "title": "ERNIE 3.0: Large-scale Knowledge Enhanced Pre-training for Language Understanding and Generation",
+   "year": 2021,
+   "citations": 650
+  },
+  {
+   "s2_id": "00a95c2e2af1c6ef7ba41fe502a8cc729cdd284d",
+   "arxiv_id": "2106.10715",
+   "doi": "10.48550/arXiv.2106.10715",
+   "title": "CPM-2: Large-scale Cost-effective Pre-trained Language Models",
+   "year": 2021,
+   "citations": 105
+  },
+  {
+   "s2_id": "789b8487da7188442085983caba3ffaae05531e9",
+   "arxiv_id": "2106.03193",
+   "doi": "10.1162/tacl_a_00474",
+   "title": "The Flores-101 Evaluation Benchmark for Low-Resource and Multilingual Machine Translation",
+   "year": 2021,
+   "citations": 984
+  },
+  {
+   "s2_id": "659b95b28a9f3b6cfa3bd06fa7bd004165db5663",
+   "arxiv_id": "2105.14500",
+   "doi": "10.1145/3545008.3545087",
+   "title": "Tesseract: Parallelize the Tensor Parallelism Efficiently",
+   "year": 2021,
+   "citations": 64
+  },
+  {
+   "s2_id": "d8df456f790381f4ddb388be24a546625bd75ee2",
+   "arxiv_id": "2105.14450",
+   "doi": "10.48550/arXiv.2105.14450",
+   "title": "Maximizing Parallelism in Distributed Training for Huge Neural Networks",
+   "year": 2021,
+   "citations": 63
+  },
+  {
+   "s2_id": "16e623059ffccab60f4c35be028a2d4f10933515",
+   "arxiv_id": "2105.13120",
+   "doi": "10.18653/v1/2023.acl-long.134",
+   "title": "Sequence Parallelism: Long Sequence Training from System Perspective",
+   "year": 2021,
+   "citations": 224
+  },
+  {
+   "s2_id": "1197ae4a62f0e0e4e3f3fb70396b5ff06ef371aa",
+   "arxiv_id": "2105.13290",
+   "doi": "10.48550/arXiv.2105.13290",
+   "title": "CogView: Mastering Text-to-Image Generation via Transformers",
+   "year": 2021,
+   "citations": 1058
+  },
+  {
+   "s2_id": "1ccd031f28dccfb226f6c0c588c93a97a50bf95f",
+   "arxiv_id": "2105.09938",
+   "doi": "10.48550/arXiv.2105.09938",
+   "title": "Measuring Coding Challenge Competence With APPS",
+   "year": 2021,
+   "citations": 1419
+  },
+  {
+   "s2_id": "78bd4518950e3f0bcd6aa9f7f8e09cbbf13eb11f",
+   "arxiv_id": "2104.12369",
+   "doi": "10.48550/arXiv.2104.12369",
+   "title": "PanGu-α: Large-scale Autoregressive Pretrained Chinese Language Models with Auto-parallel Computation",
+   "year": 2021,
+   "citations": 255
+  },
+  {
+   "s2_id": "66c10bf1f11bc1b2d92204d8f8391d087f6de1c4",
+   "arxiv_id": "2104.09864",
+   "doi": "10.48550/arXiv.2104.09864",
+   "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+   "year": 2021,
+   "citations": 7636
+  },
+  {
+   "s2_id": "2c871df72c52b58f05447fcb3afc838168d94505",
+   "arxiv_id": "2104.08696",
+   "doi": "10.48550/arXiv.2104.08696",
+   "title": "Knowledge Neurons in Pretrained Transformers",
+   "year": 2021,
+   "citations": 830
+  },
+  {
+   "s2_id": "0adec918885dff698acf359988ed79a543157f80",
+   "arxiv_id": "2104.08786",
+   "doi": "10.48550/arXiv.2104.08786",
+   "title": "Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity",
+   "year": 2021,
+   "citations": 1845
+  },
+  {
+   "s2_id": "cbdb45fc16b0885905b91d84281c310e6cb49e9c",
+   "arxiv_id": "2104.08773",
+   "doi": "10.18653/v1/2022.acl-long.244",
+   "title": "Cross-Task Generalization via Natural Language Crowdsourcing Instructions",
+   "year": 2021,
+   "citations": 943
+  },
+  {
+   "s2_id": "7fa273f450251523e6b7fcc2eb3fdbdfd4a30493",
+   "arxiv_id": "2104.08835",
+   "doi": "10.18653/v1/2021.emnlp-main.572",
+   "title": "CrossFit: A Few-shot Learning Challenge for Cross-task Generalization in NLP",
+   "year": 2021,
+   "citations": 208
+  },
+  {
+   "s2_id": "4a56f72b9c529810ba4ecfe9eac522d87f6db81d",
+   "arxiv_id": "2104.08661",
+   "doi": "10.18653/v1/2021.emnlp-main.585",
+   "title": "Explaining Answers with Entailment Trees",
+   "year": 2021,
+   "citations": 257
+  },
+  {
+   "s2_id": "bb8d6327497eff7cfc0d2e911698eff2a729a387",
+   "arxiv_id": "2104.07644",
+   "doi": "10.18653/v1/2021.emnlp-main.609",
+   "title": "ExplaGraphs: An Explanation Graph Generation Task for Structured Commonsense Reasoning",
+   "year": 2021,
+   "citations": 90
+  },
+  {
+   "s2_id": "774591fdd988eaaff3917e7c5171d044b0843e63",
+   "arxiv_id": "2104.04473",
+   "doi": "10.1145/3458817.3476209",
+   "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
+   "year": 2021,
+   "citations": 1550
+  },
+  {
+   "s2_id": "49f905eb03958c7cfae52ac759ea8978b8b2a6ea",
+   "arxiv_id": "2103.14659",
+   "doi": "10.48550/arXiv.2103.14659",
+   "title": "Alignment of Language Agents",
+   "year": 2021,
+   "citations": 236
+  },
+  {
+   "s2_id": "4cc1fb128fa3abf6f90d567744767e8fd6315e1d",
+   "arxiv_id": "2104.01112",
+   "doi": "10.48550/arXiv.2104.01112",
+   "title": "NaturalProofs: Mathematical Theorem Proving in Natural Language",
+   "year": 2021,
+   "citations": 124
+  },
+  {
+   "s2_id": "238eb420c472bfdb1b4d34f9f53abec51f307a6b",
+   "arxiv_id": "2103.13262",
+   "doi": "10.48550/arXiv.2103.13262",
+   "title": "FastMoE: A Fast Mixture-of-Expert Training System",
+   "year": 2021,
+   "citations": 175
+  },
+  {
+   "s2_id": "7e5008713c404445dd8786753526f1a45b93de12",
+   "arxiv_id": null,
+   "doi": "10.5281/ZENODO.5297715",
+   "title": "GPT-Neo: Large Scale Autoregressive Language Modeling with Mesh-Tensorflow",
+   "year": 2021,
+   "citations": 1021
+  },
+  {
+   "s2_id": "13c4e5a6122f3fa2663f63e49537091da6532f35",
+   "arxiv_id": "2103.07191",
+   "doi": "10.48550/arXiv.2103.07191",
+   "title": "Are NLP Models really able to Solve Simple Math Word Problems?",
+   "year": 2021,
+   "citations": 1466
+  },
+  {
+   "s2_id": "9ed25f101f19ea735ca300848948ed64064b97ca",
+   "arxiv_id": "2103.02143",
+   "doi": "10.48550/arXiv.2103.02143",
+   "title": "Random Feature Attention",
+   "year": 2021,
+   "citations": 496
+  },
+  {
+   "s2_id": "79b4ec1aaf67a04a9afa0d8138f84b7be66c00cb",
+   "arxiv_id": "2102.11972",
+   "doi": "10.18653/v1/2021.emnlp-main.465",
+   "title": "Do Transformer Modifications Transfer Across Implementations and Applications?",
+   "year": 2021,
+   "citations": 145
+  },
+  {
+   "s2_id": "d7ac65d335b5d847f4f5826313a8732bc7abc7a8",
+   "arxiv_id": "2102.09690",
+   "doi": "10.48550/arXiv.2102.09690",
+   "title": "Calibrate Before Use: Improving Few-Shot Performance of Language Models",
+   "year": 2021,
+   "citations": 2296
+  },
+  {
+   "s2_id": "f577654d9dd29d88c6db9ee39a4fd831573b8770",
+   "arxiv_id": "2102.02503",
+   "doi": "10.48550/arXiv.2102.02503",
+   "title": "Understanding the Capabilities, Limitations, and Societal Impact of Large Language Models",
+   "year": 2021,
+   "citations": 354
+  },
+  {
+   "s2_id": "789b5441743c2e38cf4c38749ed820c0671d81b1",
+   "arxiv_id": "2101.11038",
+   "doi": "10.18653/v1/2021.emnlp-main.468",
+   "title": "Muppet: Massive Multi-task Representations with Pre-Finetuning",
+   "year": 2021,
+   "citations": 304
+  },
+  {
+   "s2_id": "59641c10ed7431a3cf841f308367dc2dc0281b74",
+   "arxiv_id": "2101.06804",
+   "doi": "10.48550/arXiv.2101.06804",
+   "title": "What Makes Good In-Context Examples for GPT-3?",
+   "year": 2021,
+   "citations": 2017
+  },
+  {
+   "s2_id": "fdacf2a732f55befdc410ea927091cad3b791f13",
+   "arxiv_id": "2101.03961",
+   "doi": "10.48550/arXiv.2101.03961",
+   "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+   "year": 2021,
+   "citations": 5615
+  },
+  {
+   "s2_id": "346081161bdc8f18e2a4c4af7f51d35452b5cb01",
+   "arxiv_id": "2101.02235",
+   "doi": "10.1162/tacl_a_00370",
+   "title": "Did Aristotle Use a Laptop? A Question Answering Benchmark with Implicit Reasoning Strategies",
+   "year": 2021,
+   "citations": 1281
+  },
+  {
+   "s2_id": "db1afe3b3cd4cd90e41fbba65d3075dd5aebb61e",
+   "arxiv_id": "2101.00027",
+   "doi": "10.48550/arXiv.2101.00027",
+   "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+   "year": 2020,
+   "citations": 3243
+  },
+  {
+   "s2_id": "cabe2ff7737bfb84edc494451ad4756296542ee8",
+   "arxiv_id": "2012.13048",
+   "doi": "10.48550/arXiv.2012.13048",
+   "title": "ProofWriter: Generating Implications, Proofs, and Abductive Statements over Natural Language",
+   "year": 2020,
+   "citations": 594
+  },
+  {
+   "s2_id": "df7d26339adf4eb0c07160947b9d2973c24911ba",
+   "arxiv_id": "2012.07805",
+   "doi": "10.48550/arXiv.2012.07805",
+   "title": "Extracting Training Data from Large Language Models",
+   "year": 2020,
+   "citations": 3704
+  },
+  {
+   "s2_id": "d21c5a9e34a6290212c68f6ec64f65ad5c5e46f4",
+   "arxiv_id": "2011.07743",
+   "doi": "10.1145/3442381.3449992",
+   "title": "Beyond I.I.D.: Three Levels of Generalization for Question Answering on Knowledge Bases",
+   "year": 2020,
+   "citations": 378
+  },
+  {
+   "s2_id": "74276a37bfa50f90dfae37f767b2b67784bd402a",
+   "arxiv_id": "2010.11934",
+   "doi": "10.48550/arXiv.2010.11934",
+   "title": "mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer",
+   "year": 2020,
+   "citations": 3612
+  },
+  {
+   "s2_id": "f00f2d4b8ddd55aa2cc202f44053e5f97a254175",
+   "arxiv_id": "2010.03093",
+   "doi": "10.48550/arXiv.2010.03093",
+   "title": "WikiLingua: A New Benchmark Dataset for Multilingual Abstractive Summarization",
+   "year": 2020,
+   "citations": 246
+  },
+  {
+   "s2_id": "645bd6eadc247989abc5e0b0aa0be79ec8b11ea6",
+   "arxiv_id": "2010.00133",
+   "doi": "10.48550/arXiv.2010.00133",
+   "title": "CrowS-Pairs: A Challenge Dataset for Measuring Social Biases in Masked Language Models",
+   "year": 2020,
+   "citations": 1159
+  },
+  {
+   "s2_id": "399e7d8129c60818ee208f236c8dda17e876d21f",
+   "arxiv_id": "2009.11462",
+   "doi": "10.48550/arXiv.2009.11462",
+   "title": "RealToxicityPrompts: Evaluating Neural Toxic Degeneration in Language Models",
+   "year": 2020,
+   "citations": 1991
+  },
+  {
+   "s2_id": "7e5709d81558d3ef4265de29ea75931afeb1f2dd",
+   "arxiv_id": "2009.06732",
+   "doi": "10.1145/3530811",
+   "title": "Efficient Transformers: A Survey",
+   "year": 2020,
+   "citations": 1797
+  },
+  {
+   "s2_id": "814a4f680b9ba6baba23b93499f4b48af1a27678",
+   "arxiv_id": "2009.03300",
+   "doi": "10.48550/arXiv.2009.03300",
+   "title": "Measuring Massive Multitask Language Understanding",
+   "year": 2020,
+   "citations": 10847
+  },
+  {
+   "s2_id": "5fe0a4af3bd1479d5e39fbda2215c86bce54722b",
+   "arxiv_id": "2009.03393",
+   "doi": "10.48550/arXiv.2009.03393",
+   "title": "Generative Language Modeling for Automated Theorem Proving",
+   "year": 2020,
+   "citations": 546
+  },
+  {
+   "s2_id": "053b1d7b97eb2c91fc3921d589c160b0923c70b1",
+   "arxiv_id": "2009.01325",
+   "doi": "10.48550/arXiv.2009.01325",
+   "title": "Learning to summarize from human feedback",
+   "year": 2020,
+   "citations": 3714
+  },
+  {
+   "s2_id": "750274c61a0936c9c9db32da659cddbcb227cf32",
+   "arxiv_id": "2007.15207",
+   "doi": "10.1162/tacl_a_00433",
+   "title": "MKQA: A Linguistically Diverse Benchmark for Multilingual Open Domain Question Answering",
+   "year": 2020,
+   "citations": 250
+  },
+  {
+   "s2_id": "044e13d7dd4e0655eb76f0bd00b2c1bdb44e2be3",
+   "arxiv_id": "2007.14062",
+   "doi": "10.48550/arXiv.2007.14062",
+   "title": "Big Bird: Transformers for Longer Sequences",
+   "year": 2020,
+   "citations": 3361
+  },
+  {
+   "s2_id": "2aa1d4350e80613feed88d5a6337e79693f7aa57",
+   "arxiv_id": "2007.03875",
+   "doi": "10.18653/v1/2022.acl-long.422",
+   "title": "KQA Pro: A Dataset with Explicit Compositional Programs for Complex Question Answering over Knowledge Base",
+   "year": 2020,
+   "citations": 167
+  },
+  {
+   "s2_id": "725264948d7b6946259af5b8d966e996b9570f99",
+   "arxiv_id": null,
+   "doi": "10.1145/3394486.3406703",
+   "title": "DeepSpeed: System Optimizations Enable Training Deep Learning Models with Over 100 Billion Parameters",
+   "year": 2020,
+   "citations": 2399
+  },
+  {
+   "s2_id": "f13e41d24e5d0a68ca662c1b49de398a6fb68251",
+   "arxiv_id": "2106.15772",
+   "doi": "10.18653/v1/2020.acl-main.92",
+   "title": "A Diverse Corpus for Evaluating and Developing English Math Word Problem Solvers",
+   "year": 2020,
+   "citations": 542
+  },
+  {
+   "s2_id": "1882f194cb43828852cc052887671e55a80f945a",
+   "arxiv_id": "2006.16668",
+   "doi": "10.48550/arXiv.2006.16668",
+   "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
+   "year": 2020,
+   "citations": 2674
+  },
+  {
+   "s2_id": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+   "arxiv_id": "2005.14165",
+   "doi": "10.48550/arXiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "citations": 67799
+  },
+  {
+   "s2_id": "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31",
+   "arxiv_id": "2005.11401",
+   "doi": "10.48550/arXiv.2005.11401",
+   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "year": 2020,
+   "citations": 22330
+  },
+  {
+   "s2_id": "dbeeca8466e0c177ec67c60d529899232415ca87",
+   "arxiv_id": "2005.00661",
+   "doi": "10.48550/arXiv.2005.00661",
+   "title": "On Faithfulness and Factuality in Abstractive Summarization",
+   "year": 2020,
+   "citations": 1918
+  },
+  {
+   "s2_id": "9b539d413393047b28bb7be9b195f142aaf7a80e",
+   "arxiv_id": "2004.13637",
+   "doi": "10.48550/arXiv.2004.13637",
+   "title": "Recipes for Building an Open-Domain Chatbot",
+   "year": 2020,
+   "citations": 1196
+  },
+  {
+   "s2_id": "18318b10e7c2dd4ad292208f4399eb1d4dca5768",
+   "arxiv_id": "2004.05986",
+   "doi": "10.48550/arXiv.2004.05986",
+   "title": "CLUE: A Chinese Language Understanding Evaluation Benchmark",
+   "year": 2020,
+   "citations": 490
+  },
+  {
+   "s2_id": "bc1991b46e5c94c0b53eac706b8ce7f48b0ed2fd",
+   "arxiv_id": "2003.08271",
+   "doi": "10.1007/s11431-020-1647-3",
+   "title": "Pre-trained models for natural language processing: A survey",
+   "year": 2020,
+   "citations": 1798
+  },
+  {
+   "s2_id": "83a820fe19944a7621238b8cfcc0b8a0cbc0f4b6",
+   "arxiv_id": "2003.05002",
+   "doi": "10.1162/tacl_a_00317",
+   "title": "TyDi QA: A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages",
+   "year": 2020,
+   "citations": 834
+  },
+  {
+   "s2_id": "0fe2636446cd686830da3d971b31a004d6094b3c",
+   "arxiv_id": "2002.08155",
+   "doi": "10.48550/arXiv.2002.08155",
+   "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+   "year": 2020,
+   "citations": 4689
+  },
+  {
+   "s2_id": "bdbf780dfd6b3eb0c9e980887feae5f23af15bc4",
+   "arxiv_id": "2002.05202",
+   "doi": "10.48550/arXiv.2002.05202",
+   "title": "GLU Variants Improve Transformer",
+   "year": 2020,
+   "citations": 2626
+  },
+  {
+   "s2_id": "b45d656ac8cc2e940609580cf291ee76ffcac20a",
+   "arxiv_id": "2002.04745",
+   "doi": "10.48550/arXiv.2002.04745",
+   "title": "On Layer Normalization in the Transformer Architecture",
+   "year": 2020,
+   "citations": 1772
+  },
+  {
+   "s2_id": "80376bdec5f534be78ba82821f540590ebce5559",
+   "arxiv_id": "2002.08910",
+   "doi": "10.48550/arXiv.2002.08910",
+   "title": "How Much Knowledge Can You Pack into the Parameters of a Language Model?",
+   "year": 2020,
+   "citations": 1177
+  },
+  {
+   "s2_id": "832fff14d2ed50eb7969c4c4b976c35776548f56",
+   "arxiv_id": "2002.08909",
+   "doi": "10.48550/arXiv.2002.08909",
+   "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+   "year": 2020,
+   "citations": 3752
+  },
+  {
+   "s2_id": "e6c561d02500b2596a230b341a8eb8b921ca5bf2",
+   "arxiv_id": "2001.08361",
+   "doi": "10.48550/arXiv.2001.08361",
+   "title": "Scaling Laws for Neural Language Models",
+   "year": 2020,
+   "citations": 9890
+  },
+  {
+   "s2_id": "1a6f4495474f75ae1e8bbf407f70d9a874e5b4d6",
+   "arxiv_id": "2001.08435",
+   "doi": "10.48550/arXiv.2001.08435",
+   "title": "The Pushshift Reddit Dataset",
+   "year": 2020,
+   "citations": 1209
+  },
+  {
+   "s2_id": "ea415809bf87ef4b99966c6c50de6cb996a02a97",
+   "arxiv_id": "1912.02292",
+   "doi": "10.1088/1742-5468/ac3a74",
+   "title": "Deep double descent: where bigger models and more data hurt",
+   "year": 2019,
+   "citations": 1250
+  },
+  {
+   "s2_id": "f4cf4246f3882aa6337e9c05d5675a3b8463a32e",
+   "arxiv_id": "1912.01734",
+   "doi": "10.48550/arXiv.1912.01734",
+   "title": "ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks",
+   "year": 2019,
+   "citations": 1341
+  },
+  {
+   "s2_id": "3c8a456509e6c0805354bd40a35e3f2dbf8069b1",
+   "arxiv_id": "1912.01703",
+   "doi": "10.48550/arXiv.1912.01703",
+   "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+   "year": 2019,
+   "citations": 59130
+  },
+  {
+   "s2_id": "04f4e55e14150b7c48b0287ba77c7443df76ed45",
+   "arxiv_id": "1911.11641",
+   "doi": "10.48550/arXiv.1911.11641",
+   "title": "PIQA: Reasoning about Physical Commonsense in Natural Language",
+   "year": 2019,
+   "citations": 3998
+  },
+  {
+   "s2_id": "395de0bd3837fdf4b4b5e5f04835bcc69c279481",
+   "arxiv_id": "1910.13461",
+   "doi": "10.48550/arXiv.1910.13461",
+   "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+   "year": 2019,
+   "citations": 13760
+  },
+  {
+   "s2_id": "8c7bf2ed2e4d8e43dce662c67518b8a9a2cdef84",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-030-30796-7_5",
+   "title": "LC-QuAD 2.0: A Large Dataset for Complex Question Answering over Wikidata and DBpedia",
+   "year": 2019,
+   "citations": 281
+  },
+  {
+   "s2_id": "c9b051b29feda7b62a4b683b1dfc37408724d8f5",
+   "arxiv_id": "1910.11473",
+   "doi": "10.48550/arXiv.1910.11473",
+   "title": "QASC: A Dataset for Question Answering via Sentence Composition",
+   "year": 2019,
+   "citations": 445
+  },
+  {
+   "s2_id": "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+   "arxiv_id": "1910.10683",
+   "doi": "10.48550/arXiv.1910.10683",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "year": 2019,
+   "citations": 28776
+  },
+  {
+   "s2_id": "10eda4521c032adabaa8e70d6569e17370b29dcd",
+   "arxiv_id": "1910.07467",
+   "doi": "10.5167/UZH-177483",
+   "title": "Root Mean Square Layer Normalization",
+   "year": 2019,
+   "citations": 2368
+  },
+  {
+   "s2_id": "0accb5cb9d06b4cdc4ceda316bc51c8ba95e6838",
+   "arxiv_id": null,
+   "doi": "10.11871/JFDC.ISSN.2096.742X.2019.01.011",
+   "title": "PaddlePaddle: An Open-Source Deep Learning Platform from Industrial Practice",
+   "year": 2019,
+   "citations": 374
+  },
+  {
+   "s2_id": "00c957711b12468cb38424caccdf5291bb354033",
+   "arxiv_id": "1910.02054",
+   "doi": "10.1109/SC41405.2020.00024",
+   "title": "ZeRO: Memory optimizations Toward Training Trillion Parameter Models",
+   "year": 2019,
+   "citations": 2340
+  },
+  {
+   "s2_id": "7a15950dc71079285a4eaf195de5aadd87c41b40",
+   "arxiv_id": "1909.08593",
+   "doi": "10.48550/arXiv.1909.08593",
+   "title": "Fine-Tuning Language Models from Human Preferences",
+   "year": 2019,
+   "citations": 2881
+  },
+  {
+   "s2_id": "8323c591e119eb09b28b29fd6c7bc76bd889df7a",
+   "arxiv_id": "1909.08053",
+   "doi": "10.48550/arXiv.1909.08053",
+   "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+   "year": 2019,
+   "citations": 3506
+  },
+  {
+   "s2_id": "d0086b86103a620a86bc918746df0aa642e2a8a3",
+   "arxiv_id": "1909.01066",
+   "doi": "10.18653/v1/D19-1250",
+   "title": "Language Models as Knowledge Bases?",
+   "year": 2019,
+   "citations": 3472
+  },
+  {
+   "s2_id": "ea3e18c7b10a137d495054682c055a80b5be768c",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/W19-5301",
+   "title": "Findings of the 2019 Conference on Machine Translation (WMT19)",
+   "year": 2019,
+   "citations": 656
+  },
+  {
+   "s2_id": "17dbd7b72029181327732e4d11b52a08ed4630d0",
+   "arxiv_id": null,
+   "doi": "10.1162/tacl_a_00276",
+   "title": "Natural Questions: A Benchmark for Question Answering Research",
+   "year": 2019,
+   "citations": 5666
+  },
+  {
+   "s2_id": "077f8329a7b6fa3b7c877a57b81eb6c18b5f87de",
+   "arxiv_id": "1907.11692",
+   "doi": "10.48550/arXiv.1907.11692",
+   "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "year": 2019,
+   "citations": 33056
+  },
+  {
+   "s2_id": "0d3c68c207fc83fb402b7217811af22066300fc9",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/P19-1081",
+   "title": "OpenDialKG: Explainable Conversational Reasoning with Attention-based Walks over Knowledge Graphs",
+   "year": 2019,
+   "citations": 364
+  },
+  {
+   "s2_id": "661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f",
+   "arxiv_id": null,
+   "doi": "10.1145/3315508.3329973",
+   "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+   "year": 2019,
+   "citations": 1204
+  },
+  {
+   "s2_id": "d483e97eb56230b1803a8825ebd4c3e0159ef512",
+   "arxiv_id": "1905.13354",
+   "doi": "10.1007/s10579-020-09514-4",
+   "title": "DiaBLa: a corpus of bilingual spontaneous written dialogues for machine translation",
+   "year": 2019,
+   "citations": 19
+  },
+  {
+   "s2_id": "8d89f85b5f8a1d65b4e93a7ebb793618641c3ece",
+   "arxiv_id": "1905.13322",
+   "doi": "10.1145/3292500.3330955",
+   "title": "Assessing The Factual Accuracy of Generated Text",
+   "year": 2019,
+   "citations": 226
+  },
+  {
+   "s2_id": "eef7cfe8267954adbb4675576072a1d80ca7a3a8",
+   "arxiv_id": "1905.13319",
+   "doi": "10.18653/v1/N19-1245",
+   "title": "MathQA: Towards Interpretable Math Word Problem Solving with Operation-Based Formalisms",
+   "year": 2019,
+   "citations": 975
+  },
+  {
+   "s2_id": "ad7129af0644dbcafa9aa2f111cb76526ea444a1",
+   "arxiv_id": "1905.12616",
+   "doi": "10.48550/arXiv.1905.12616",
+   "title": "Defending Against Neural Fake News",
+   "year": 2019,
+   "citations": 1369
+  },
+  {
+   "s2_id": "1c71771c701aadfd72c5866170a9f5d71464bb88",
+   "arxiv_id": "1905.03197",
+   "doi": "10.48550/arXiv.1905.03197",
+   "title": "Unified Language Model Pre-training for Natural Language Understanding and Generation",
+   "year": 2019,
+   "citations": 1705
+  },
+  {
+   "s2_id": "d9f6ada77448664b71128bb19df15765336974a6",
+   "arxiv_id": "1905.00537",
+   "doi": "10.48550/arXiv.1905.00537",
+   "title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems",
+   "year": 2019,
+   "citations": 3087
+  },
+  {
+   "s2_id": "9770fff7379a7ab9006b48939462354dda9a2053",
+   "arxiv_id": "1905.10044",
+   "doi": "10.18653/v1/N19-1300",
+   "title": "BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions",
+   "year": 2019,
+   "citations": 3037
+  },
+  {
+   "s2_id": "8b0f27bb594b1eaaf493eaf1e2ee723a2b0a19ad",
+   "arxiv_id": "1905.07830",
+   "doi": "10.18653/v1/P19-1472",
+   "title": "HellaSwag: Can a Machine Really Finish Your Sentence?",
+   "year": 2019,
+   "citations": 5562
+  },
+  {
+   "s2_id": "21da617a0f79aabf94272107184606cefe90ab75",
+   "arxiv_id": "1904.10509",
+   "doi": "10.48550/arXiv.1904.10509",
+   "title": "Generating Long Sequences with Sparse Transformers",
+   "year": 2019,
+   "citations": 2841
+  },
+  {
+   "s2_id": "cf4aa38ae31b43fd07abe13b4ffdb265babb7be1",
+   "arxiv_id": "1904.09751",
+   "doi": "10.48550/arXiv.1904.09751",
+   "title": "The Curious Case of Neural Text Degeneration",
+   "year": 2019,
+   "citations": 4874
+  },
+  {
+   "s2_id": "dda6fb309f62e2557a071522354d8c2c897a2805",
+   "arxiv_id": "1903.00161",
+   "doi": "10.18653/v1/N19-1246",
+   "title": "DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs",
+   "year": 2019,
+   "citations": 1490
+  },
+  {
+   "s2_id": "658721bc13b0fa97366d38c05a96bf0a9f4bb0ac",
+   "arxiv_id": "1901.11504",
+   "doi": "10.18653/v1/P19-1441",
+   "title": "Multi-Task Deep Neural Networks for Natural Language Understanding",
+   "year": 2019,
+   "citations": 1388
+  },
+  {
+   "s2_id": "d79a26226393f687ddbc375e32055b40b8ad8d38",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism",
+   "year": 2018,
+   "citations": 2436
+  },
+  {
+   "s2_id": "305b2cf37e5dece81e95c92883d5a6e28ac93b22",
+   "arxiv_id": "1808.08745",
+   "doi": "10.18653/v1/D18-1206",
+   "title": "Don’t Give Me the Details, Just the Summary! Topic-Aware Convolutional Neural Networks for Extreme Summarization",
+   "year": 2018,
+   "citations": 2246
+  },
+  {
+   "s2_id": "b5246fa284f86b544a7c31f050b3bd0defd053fd",
+   "arxiv_id": "1808.06226",
+   "doi": "10.18653/v1/D18-2012",
+   "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
+   "year": 2018,
+   "citations": 4541
+  },
+  {
+   "s2_id": "1536e8958697c5364f68b2e2448905dbbeb3a0ca",
+   "arxiv_id": "1809.02789",
+   "doi": "10.18653/v1/D18-1260",
+   "title": "Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering",
+   "year": 2018,
+   "citations": 3083
+  },
+  {
+   "s2_id": "c314d97d75b4a988b106ddcec8a40a4d3bcdb8bd",
+   "arxiv_id": "1806.03377",
+   "doi": "10.48550/arXiv.1806.03377",
+   "title": "PipeDream: Fast and Efficient Pipeline Parallel DNN Training",
+   "year": 2018,
+   "citations": 342
+  },
+  {
+   "s2_id": "d7b6753a2d4a2b286c396854063bde3a91b75535",
+   "arxiv_id": "1806.02847",
+   "doi": "10.48550/arXiv.1806.02847",
+   "title": "A Simple Method for Commonsense Reasoning",
+   "year": 2018,
+   "citations": 546
+  },
+  {
+   "s2_id": "7139a5f730652abbeabf9e140009907d2c7da3e5",
+   "arxiv_id": "1806.07011",
+   "doi": "10.48550/arXiv.1806.07011",
+   "title": "VirtualHome: Simulating Household Activities Via Programs",
+   "year": 2018,
+   "citations": 772
+  },
+  {
+   "s2_id": "5e9c9d0164ae041786f8fdc5726da12403e91a6c",
+   "arxiv_id": "1805.06975",
+   "doi": "10.18653/v1/N18-1144",
+   "title": "Tracking State Changes in Procedural Text: a Challenge Dataset and Models for Process Paragraph Comprehension",
+   "year": 2018,
+   "citations": 155
+  },
+  {
+   "s2_id": "d92ee995a2ba3de900ff6ffeb1949220be45c480",
+   "arxiv_id": "1805.06502",
+   "doi": "10.48550/arXiv.1805.06502",
+   "title": "First Experiments with Neural Translation of Informal to Formal Mathematics",
+   "year": 2018,
+   "citations": 86
+  },
+  {
+   "s2_id": "9967cb4fd949039c6f04dd9f2f4c3331dbebe6f7",
+   "arxiv_id": "1804.09301",
+   "doi": "10.18653/v1/N18-2002",
+   "title": "Gender Bias in Coreference Resolution",
+   "year": 2018,
+   "citations": 837
+  },
+  {
+   "s2_id": "451d4a16e425ecbf38c4b1cca0dcf5d9bec8255c",
+   "arxiv_id": "1804.07461",
+   "doi": "10.18653/v1/W18-5446",
+   "title": "GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding",
+   "year": 2018,
+   "citations": 9402
+  },
+  {
+   "s2_id": "54a13bcc9613dcaa76fb25fbe96572f376cfcca9",
+   "arxiv_id": "1804.04235",
+   "doi": "10.48550/arXiv.1804.04235",
+   "title": "Adafactor: Adaptive Learning Rates with Sublinear Memory Cost",
+   "year": 2018,
+   "citations": 1437
+  },
+  {
+   "s2_id": "88bb0a28bb58d847183ec505dda89b63771bb495",
+   "arxiv_id": "1803.05457",
+   "doi": "10.48550/arXiv.1803.05457",
+   "title": "Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge",
+   "year": 2018,
+   "citations": 6419
+  },
+  {
+   "s2_id": "3febb2bed8865945e7fddc99efd791887bb7e14f",
+   "arxiv_id": "1802.05365",
+   "doi": "10.18653/v1/N18-1202",
+   "title": "Deep Contextualized Word Representations",
+   "year": 2018,
+   "citations": 12556
+  },
+  {
+   "s2_id": "45dfef0cc1ed96558c1c650432ce39d6a1050b6a",
+   "arxiv_id": "1711.05101",
+   "doi": "10.48550/arXiv.1711.05101",
+   "title": "Fixing Weight Decay Regularization in Adam",
+   "year": 2017,
+   "citations": 2876
+  },
+  {
+   "s2_id": "e7fd6848cb29ca221a7e17d823e06fb566f1f135",
+   "arxiv_id": "1710.03740",
+   "doi": "10.48550/arXiv.1710.03740",
+   "title": "Mixed Precision Training",
+   "year": 2017,
+   "citations": 2803
+  },
+  {
+   "s2_id": "4f03dcc7cc3aadae16655c87c6c882407617c725",
+   "arxiv_id": "1708.02072",
+   "doi": "10.48550/arXiv.1708.02072",
+   "title": "Measuring Catastrophic Forgetting in Neural Networks",
+   "year": 2017,
+   "citations": 951
+  },
+  {
+   "s2_id": "dce6f9d4017b1785979e7520fd0834ef8cf02f4b",
+   "arxiv_id": "1707.06347",
+   "doi": "10.48550/arXiv.1707.06347",
+   "title": "Proximal Policy Optimization Algorithms",
+   "year": 2017,
+   "citations": 34574
+  },
+  {
+   "s2_id": "f0a79cb16c3e53e9c536b65ec7b2157db1d352f1",
+   "arxiv_id": null,
+   "doi": "10.3233/978-1-61499-385-8-43",
+   "title": "Program Synthesis",
+   "year": 2017,
+   "citations": 766
+  },
+  {
+   "s2_id": "9697d32ed0a16da167f2bdba05ef96d0da066eb5",
+   "arxiv_id": "1707.01476",
+   "doi": "10.48550/arXiv.1707.01476",
+   "title": "Convolutional 2D Knowledge Graph Embeddings",
+   "year": 2017,
+   "citations": 3337
+  },
+  {
+   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "arxiv_id": "1706.03762",
+   "doi": "10.48550/arXiv.1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "citations": 207258
+  },
+  {
+   "s2_id": "5bbb6f9a8204eb13070b6f033e61c84ef8ee68dd",
+   "arxiv_id": "1706.03741",
+   "doi": "10.48550/arXiv.1706.03741",
+   "title": "Deep Reinforcement Learning from Human Preferences",
+   "year": 2017,
+   "citations": 6508
+  },
+  {
+   "s2_id": "b123a0d46ad917b79c43c5ae981e03ed2458ed11",
+   "arxiv_id": "1705.04146",
+   "doi": "10.18653/v1/P17-1015",
+   "title": "Program Induction by Rationale Generation: Learning to Solve and Explain Algebraic Word Problems",
+   "year": 2017,
+   "citations": 1116
+  },
+  {
+   "s2_id": "f010affab57b5fcf1cd6be23df79d8ec98c7289c",
+   "arxiv_id": "1705.03551",
+   "doi": "10.18653/v1/P17-1147",
+   "title": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension",
+   "year": 2017,
+   "citations": 4810
+  },
+  {
+   "s2_id": "104715e1097b7ebee436058bfd9f45540f269845",
+   "arxiv_id": "1704.00051",
+   "doi": "10.18653/v1/P17-1171",
+   "title": "Reading Wikipedia to Answer Open-Domain Questions",
+   "year": 2017,
+   "citations": 2345
+  },
+  {
+   "s2_id": "88caa4a0253a8b0076176745ebc072864eab66e1",
+   "arxiv_id": "1612.08083",
+   "doi": "10.48550/arXiv.1612.08083",
+   "title": "Language Modeling with Gated Convolutional Networks",
+   "year": 2016,
+   "citations": 3177
+  },
+  {
+   "s2_id": "dd95f96e3322dcaee9b1e3f7871ecc3ebcd51bfe",
+   "arxiv_id": "1611.09268",
+   "doi": "10.48550/arXiv.1611.09268",
+   "title": "MS MARCO: A Human Generated MAchine Reading COmprehension Dataset",
+   "year": 2016,
+   "citations": 4103
+  },
+  {
+   "s2_id": "efbd381493bb9636f489b965a2034d529cd56bcd",
+   "arxiv_id": "1609.07843",
+   "doi": "10.48550/arXiv.1609.07843",
+   "title": "Pointer Sentinel Mixture Models",
+   "year": 2016,
+   "citations": 5288
+  },
+  {
+   "s2_id": "1a327709cc53ff9e52454e50a643abf4a0ac92af",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/W16-2301",
+   "title": "Findings of the 2016 Conference on Machine Translation",
+   "year": 2016,
+   "citations": 922
+  },
+  {
+   "s2_id": "4c6fe6179c408e1fbb3871af13d1a8e64f766e54",
+   "arxiv_id": "1608.01413",
+   "doi": "10.18653/v1/D15-1202",
+   "title": "Solving General Arithmetic Word Problems",
+   "year": 2016,
+   "citations": 710
+  },
+  {
+   "s2_id": "97fb4e3d45bb098e27e0071448b6152217bd35a5",
+   "arxiv_id": "1607.06450",
+   "doi": "10.48550/arXiv.1607.06450",
+   "title": "Layer Normalization",
+   "year": 2016,
+   "citations": 14004
+  },
+  {
+   "s2_id": "de5e7320729f5d3cbb6709eb6329ec41ace8c95d",
+   "arxiv_id": "1606.08415",
+   "doi": null,
+   "title": "Gaussian Error Linear Units (GELUs)",
+   "year": 2016,
+   "citations": 8009
+  },
+  {
+   "s2_id": "5ed791f810da580c78df6a052c6b9f2e258f6b0a",
+   "arxiv_id": "1606.06031",
+   "doi": "10.18653/v1/P16-1144",
+   "title": "The LAMBADA dataset: Word prediction requiring a broad discourse context",
+   "year": 2016,
+   "citations": 1418
+  },
+  {
+   "s2_id": "05dd7254b632376973f3a1b4d39485da17814df5",
+   "arxiv_id": "1606.05250",
+   "doi": "10.18653/v1/D16-1264",
+   "title": "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
+   "year": 2016,
+   "citations": 10391
+  },
+  {
+   "s2_id": "2bdbb07bc12b8d8c332b7a84aa05e76218c07cd9",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/N16-1136",
+   "title": "MAWPS: A Math Word Problem Repository",
+   "year": 2016,
+   "citations": 559
+  },
+  {
+   "s2_id": "bba5f2852b1db8a18004eb7328efa5e1d57cc62a",
+   "arxiv_id": "1606.03126",
+   "doi": "10.18653/v1/D16-1147",
+   "title": "Key-Value Memory Networks for Directly Reading Documents",
+   "year": 2016,
+   "citations": 1135
+  },
+  {
+   "s2_id": "942deb7d865b7782c03176d95e3a0d56cb71009e",
+   "arxiv_id": "1604.06174",
+   "doi": "10.48550/arXiv.1604.06174",
+   "title": "Training Deep Nets with Sublinear Memory Cost",
+   "year": 2016,
+   "citations": 1727
+  },
+  {
+   "s2_id": "f37076f426023241f19cdc2fb0a0fd733a6fa7fa",
+   "arxiv_id": "1602.06023",
+   "doi": "10.18653/v1/K16-1028",
+   "title": "Abstractive Text Summarization using Sequence-to-sequence RNNs and Beyond",
+   "year": 2016,
+   "citations": 3014
+  },
+  {
+   "s2_id": "846aedd869a00c09b40f1f1f35673cb22bc87490",
+   "arxiv_id": null,
+   "doi": "10.1038/nature16961",
+   "title": "Mastering the game of Go with deep neural networks and tree search",
+   "year": 2016,
+   "citations": 19818
+  },
+  {
+   "s2_id": "62df84d6a4d26f95e4714796c2337c9848cc13b5",
+   "arxiv_id": "1512.01274",
+   "doi": "10.48550/arXiv.1512.01274",
+   "title": "MXNet: A Flexible and Efficient Machine Learning Library for Heterogeneous Distributed Systems",
+   "year": 2015,
+   "citations": 2355
+  },
+  {
+   "s2_id": "1ac30af5522c7a50ec4d1ee43fd2bd8652a9bd52",
+   "arxiv_id": "1509.00685",
+   "doi": "10.18653/v1/D15-1044",
+   "title": "A Neural Attention Model for Abstractive Sentence Summarization",
+   "year": 2015,
+   "citations": 2892
+  },
+  {
+   "s2_id": "1518039b5001f1836565215eb047526b3ac7f462",
+   "arxiv_id": "1508.07909",
+   "doi": "10.18653/v1/P16-1162",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": 2015,
+   "citations": 9408
+  },
+  {
+   "s2_id": "b5c29457a90ee9af7c3b2985e9f665ce4b5b97d6",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/W15-4007",
+   "title": "Observed versus latent features for knowledge base and text inference",
+   "year": 2015,
+   "citations": 1273
+  },
+  {
+   "s2_id": "0e6824e137847be0599bb0032e37042ed2ef5045",
+   "arxiv_id": "1506.06724",
+   "doi": "10.1109/ICCV.2015.11",
+   "title": "Aligning Books and Movies: Towards Story-Like Visual Explanations by Watching Movies and Reading Books",
+   "year": 2015,
+   "citations": 2858
+  },
+  {
+   "s2_id": "cf5cf758f1b00214d70e34f8a57813557dc03e17",
+   "arxiv_id": "1412.6980",
+   "doi": "10.48550/arXiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2014,
+   "citations": 176751
+  },
+  {
+   "s2_id": "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+   "arxiv_id": "1409.0473",
+   "doi": "10.48550/arXiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "citations": 31047
+  },
+  {
+   "s2_id": "5ec85a0d88adcc4344bb5cc81b0d1aef9bcd8dcc",
+   "arxiv_id": null,
+   "doi": "10.3115/v1/W14-3302",
+   "title": "Findings of the 2014 Workshop on Statistical Machine Translation",
+   "year": 2014,
+   "citations": 891
+  },
+  {
+   "s2_id": "87f40e6f3022adbc1f1905e3e506abad05a9964f",
+   "arxiv_id": "1310.4546",
+   "doi": "10.48550/arXiv.1310.4546",
+   "title": "Distributed Representations of Words and Phrases and their Compositionality",
+   "year": 2013,
+   "citations": 36928
+  },
+  {
+   "s2_id": "b29447ba499507a259ae9d8f685d60cc1597d7d3",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/d13-1160",
+   "title": "Semantic Parsing on Freebase from Question-Answer Pairs",
+   "year": 2013,
+   "citations": 2348
+  },
+  {
+   "s2_id": "f6b51c8753a871dc94ff32152c00c01e94f90f09",
+   "arxiv_id": "1301.3781",
+   "doi": "10.48550/arXiv.1301.3781",
+   "title": "Efficient Estimation of Word Representations in Vector Space",
+   "year": 2013,
+   "citations": 36435
+  },
+  {
+   "s2_id": "5cfbbf3cdff0f905874589bcd21b2646340a5447",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Choice of Plausible Alternatives: An Evaluation of Commonsense Causal Reasoning",
+   "year": 2011,
+   "citations": 1084
+  },
+  {
+   "s2_id": "bc1022b031dc6c7019696492e8116598097a8c12",
+   "arxiv_id": "1103.0398",
+   "doi": "10.5555/1953048.2078186",
+   "title": "Natural Language Processing (Almost) from Scratch",
+   "year": 2011,
+   "citations": 8199
+  },
+  {
+   "s2_id": "1976c9eeccc7115d18a04f1e7fb5145db6b96002",
+   "arxiv_id": null,
+   "doi": "10.1145/1376616.1376746",
+   "title": "Freebase: a collaboratively created graph database for structuring human knowledge",
+   "year": 2008,
+   "citations": 6113
+  },
+  {
+   "s2_id": "6bc5142acd2798eca4b0f8bd96d245f846609bba",
+   "arxiv_id": null,
+   "doi": "10.1561/1500000008",
+   "title": "Statistical Language Models for Information Retrieval: A Critical Review",
+   "year": 2008,
+   "citations": 503
+  },
+  {
+   "s2_id": "ba786c46373892554b98df42df7af6f5da343c9d",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Large Language Models in Machine Translation",
+   "year": 2007,
+   "citations": 741
+  },
+  {
+   "s2_id": "57444ae44a52df1745d54214168e8d31e6002350",
+   "arxiv_id": null,
+   "doi": "10.1002/ARIS.1440390108",
+   "title": "Statistical language modeling for information retrieval",
+   "year": 2006,
+   "citations": 94
+  },
+  {
+   "s2_id": "60b05f32c32519a809f21642ef1eb3eaf3848008",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+   "year": 2004,
+   "citations": 23330
+  },
+  {
+   "s2_id": "9dc1748099dd4321d42fb84bc7ee1f71e7814459",
+   "arxiv_id": null,
+   "doi": "10.1145/1034780.1034781",
+   "title": "Introduction to the special issue on statistical language modeling",
+   "year": 2004,
+   "citations": 43
+  },
+  {
+   "s2_id": "6c2b28f9354f667cd5bd07afc0471d8334430da7",
+   "arxiv_id": null,
+   "doi": "10.1162/153244303322533223",
+   "title": "A Neural Probabilistic Language Model",
+   "year": 2003,
+   "citations": 8310
+  },
+  {
+   "s2_id": "beaca3493aed271bdfc42490fd22dd11cb40ce0e",
+   "arxiv_id": null,
+   "doi": "10.1017/CBO9780511817755.002",
+   "title": "The faculty of language: what is it, who has it, and how did it evolve?",
+   "year": 2002,
+   "citations": 4488
+  },
+  {
+   "s2_id": "399da68d3b97218b6c80262df7963baa89dcc71b",
+   "arxiv_id": null,
+   "doi": "10.21437/ICSLP.2002-303",
+   "title": "SRILM - an extensible language modeling toolkit",
+   "year": 2002,
+   "citations": 5276
+  },
+  {
+   "s2_id": "d7da009f457917aa381619facfa5ffae9329a6e9",
+   "arxiv_id": null,
+   "doi": "10.3115/1073083.1073135",
+   "title": "Bleu: a Method for Automatic Evaluation of Machine Translation",
+   "year": 2002,
+   "citations": 36530
+  },
+  {
+   "s2_id": "c6586e7c73cc1c9e9a251947425c54c5051be626",
+   "arxiv_id": null,
+   "doi": "10.1109/5.880083",
+   "title": "Two decades of statistical language modeling: where do we go from here?",
+   "year": 2000,
+   "citations": 871
+  },
+  {
+   "s2_id": "f0b5342b00268bd5125afc9670622e19b015d21b",
+   "arxiv_id": null,
+   "doi": "10.3115/1034678.1034712",
+   "title": "A Second-Order Hidden Markov Model for Part-of-Speech Tagging",
+   "year": 1999,
+   "citations": 189
+  },
+  {
+   "s2_id": "25c731735a77a0a26589f5ae35d2c09a56edb0f6",
+   "arxiv_id": null,
+   "doi": "10.1145/219717.219748",
+   "title": "WordNet: A Lexical Database for English",
+   "year": 1995,
+   "citations": 18207
+  },
+  {
+   "s2_id": "0b44fcbeea9415d400c5f5789d6b892b6f98daff",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Building a Large Annotated Corpus of English: The Penn Treebank",
+   "year": 1993,
+   "citations": 9406
+  },
+  {
+   "s2_id": "af386a4e0f2615ed929fdc64a86df8e383bd6121",
+   "arxiv_id": null,
+   "doi": "10.1109/29.32278",
+   "title": "A tree-based statistical language model for natural language speech recognition",
+   "year": 1989,
+   "citations": 317
+  },
+  {
+   "s2_id": "0c4ef6b97566c1ee8ecb00462c547fe071407ab3",
+   "arxiv_id": null,
+   "doi": "10.1016/0004-3702(87)90033-6",
+   "title": "Phase Transitions in Artificial Intelligence Systems",
+   "year": 1987,
+   "citations": 157
+  },
+  {
+   "s2_id": "b0130277677e5b915d5cd86b3afafd77fd08eb2e",
+   "arxiv_id": null,
+   "doi": "10.1109/TASSP.1987.1165125",
+   "title": "Estimation of probabilities from sparse data for the language model component of a speech recognizer",
+   "year": 1987,
+   "citations": 2057
+  },
+  {
+   "s2_id": "94d9cbfc474cb6ce961de45a06233b2853ca6724",
+   "arxiv_id": null,
+   "doi": "10.1145/362566.362568",
+   "title": "Toward automatic program synthesis",
+   "year": 1971,
+   "citations": 382
+  },
+  {
+   "s2_id": "eb8d64c0f34610597cc02d31ec10d5d6bcd6d39c",
+   "arxiv_id": null,
+   "doi": "10.1145/321186.321192",
+   "title": "Experiments with a Heuristic Compiler",
+   "year": 1963,
+   "citations": 71
+  },
+  {
+   "s2_id": "2d5673caa9e6af3a7b82a43f19ee920992db07ad",
+   "arxiv_id": null,
+   "doi": "10.1093/MIND/LIX.236.433",
+   "title": "Computing Machinery and Intelligence",
+   "year": 1950,
+   "citations": 12614
+  },
+  {
+   "s2_id": "dfc3ae8c9f7ef2418500b27a7c0011a4d648c2d7",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/2025.findings-acl.1288",
+   "title": "Multi-matrix Factorization Attention",
+   "year": 2025,
+   "citations": 3
+  },
+  {
+   "s2_id": "c772554f4d3a7dbcb1c28ed7fc90e305822fb138",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/2024.acl-long.696",
+   "title": "Harder Task Needs More Experts: Dynamic Routing in MoE Models",
+   "year": 2024,
+   "citations": 80
+  },
+  {
+   "s2_id": "4972b88f8f324a4fa18e921f62a9857af2b5fc7b",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/2023.acl-long.891",
+   "title": "Crosslingual Generalization through Multitask Finetuning",
+   "year": 2023,
+   "citations": 655
+  },
+  {
+   "s2_id": "a131c44951b7ace0892dd830dd0a040b99ed0803",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2301.07067",
+   "title": "Transformers as Algorithms: Generalization and Implicit Model Selection in In-context Learning",
+   "year": 2023,
+   "citations": 31
+  },
+  {
+   "s2_id": "372fe9428dff788274081b00634d484db0c2fda4",
+   "arxiv_id": null,
+   "doi": "10.2139/ssrn.4335905",
+   "title": "ChatGPT Goes to Law School",
+   "year": 2023,
+   "citations": 555
+  },
+  {
+   "s2_id": "c9dff8253b2e776abf363d0a4836abcaf64ee327",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2303.14070",
+   "title": "ChatDoctor: A Medical Chat Model Fine-tuned on LLaMA Model using Medical Domain Knowledge",
+   "year": 2023,
+   "citations": 253
+  },
+  {
+   "s2_id": "b4829f2e7968be42bead06b1710abee6f5a0afc2",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2303.08302",
+   "title": "A Comprehensive Study on Post-Training Quantization for Large Language Models",
+   "year": 2023,
+   "citations": 46
+  },
+  {
+   "s2_id": "d86ca0894cb4d165eb5ef45b73526ca8b4cdd725",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2212.10559",
+   "title": "Why Can GPT Learn In-Context? Language Models Secretly Perform Gradient Descent as Meta-Optimizers",
+   "year": 2023,
+   "citations": 437
+  },
+  {
+   "s2_id": "464c3a3512d5bde8078185114f38777843d88256",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2302.02083",
+   "title": "Theory of Mind May Have Spontaneously Emerged in Large Language Models",
+   "year": 2023,
+   "citations": 283
+  },
+  {
+   "s2_id": "3dd9b9c85431534ef74a8a677b991ccc405c85cb",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/2023.emnlp-main.322",
+   "title": "Query Rewriting in Retrieval-Augmented Large Language Models",
+   "year": 2023,
+   "citations": 206
+  },
+  {
+   "s2_id": "460e48454b209e957b4942303507bf756c4a6a31",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "On the Feasibility of Specialized Ability Stealing for Large Language Code Models",
+   "year": 2023,
+   "citations": 24
+  },
+  {
+   "s2_id": "fe2ed83b6a7c00cd2779dc1a7a4e38ded64fbe0d",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2303.10475",
+   "title": "Is Prompt All You Need? No. A Comprehensive and Broader View of Instruction Learning",
+   "year": 2023,
+   "citations": 42
+  },
+  {
+   "s2_id": "448e1493034dafe35699ae054ff4480b31dcf64a",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2201.06009",
+   "title": "Memory-assisted prompt editing to improve GPT-3 after deployment",
+   "year": 2022,
+   "citations": 220
+  },
+  {
+   "s2_id": "f3e54291e235df8ca91d3c83697c392155ed584d",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Does GPT-3 Generate Empathetic Dialogues? A Novel In-Context Example Selection Method and Automatic Evaluation Metric for Empathetic Dialogue Generation",
+   "year": 2022,
+   "citations": 89
+  },
+  {
+   "s2_id": "760561c57f68044e2f1d089088df1da6c627b09a",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2206.02336",
+   "title": "On the Advance of Making Language Models Better Reasoners",
+   "year": 2022,
+   "citations": 165
+  },
+  {
+   "s2_id": "f02e8f1c9b5ab12ddfb1977570f9f5445a99a973",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2212.09561",
+   "title": "Large Language Models are reasoners with Self-Verification",
+   "year": 2022,
+   "citations": 68
+  },
+  {
+   "s2_id": "9ec3166f4a9f00c37ce080c4dc1fff04b719dccf",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Logical Form Generation via Multi-task Learning for Complex Question Answering over Knowledge Bases",
+   "year": 2022,
+   "citations": 50
+  },
+  {
+   "s2_id": "8d188daf721fde8de4877718e96f89ae9d7a1925",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/2022.wmt-1.1",
+   "title": "Findings of the 2022 Conference on Machine Translation (WMT22)",
+   "year": 2022,
+   "citations": 307
+  },
+  {
+   "s2_id": "72123a86eae2cb5c4eae8650f43524039d48875d",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2212.00193",
+   "title": "Distilling Multi-Step Reasoning Capabilities of Large Language Models into Smaller Models via Semantic Decompositions",
+   "year": 2022,
+   "citations": 50
+  },
+  {
+   "s2_id": "ec4490055de38e9fba38f6ac9ef50d9205df5067",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Findings of the 2021 Conference on Machine Translation (WMT21)",
+   "year": 2021,
+   "citations": 256
+  },
+  {
+   "s2_id": "053c168f94acd75880acdacb846bc3f416e5c07c",
+   "arxiv_id": null,
+   "doi": "10.48550/arXiv.2108.05818",
+   "title": "PatrickStar: Parallel Training of Pre-trained Models via a Chunk-based Memory Management",
+   "year": 2021,
+   "citations": 9
+  },
+  {
+   "s2_id": "e8f297e161f57e461ede2d4e0c26573981cad077",
+   "arxiv_id": null,
+   "doi": "10.18653/v1/2020.wmt-1.1",
+   "title": "Findings of the 2020 Conference on Machine Translation (WMT20)",
+   "year": 2020,
+   "citations": 324
+  },
+  {
+   "s2_id": "9405cc0d6169988371b2755e573cc28650d14dfe",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Language Models are Unsupervised Multitask Learners",
+   "year": 2019,
+   "citations": 31859
+  },
+  {
+   "s2_id": "df2b0e26d0599ce3e70df8a9da02e51594e0e992",
+   "arxiv_id": "1810.04805",
+   "doi": "10.18653/v1/N19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "citations": 127358
+  },
+  {
+   "s2_id": "c21a4d70d83e0f6eb2a9e1c41d034842dd561e47",
+   "arxiv_id": "1811.00937",
+   "doi": "10.18653/v1/N19-1421",
+   "title": "CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge",
+   "year": 2019,
+   "citations": 2854
+  },
+  {
+   "s2_id": "92e121c6e114fe3cfb89370df03847c66a9b4e28",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "An Adversarial Winograd Schema Challenge at Scale",
+   "year": 2019,
+   "citations": 4151
+  },
+  {
+   "s2_id": "cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Improving Language Understanding by Generative Pre-Training",
+   "year": 2018,
+   "citations": 15902
+  },
+  {
+   "s2_id": "0c0a778e6fdf7e36b1750c533dcc916f86608607",
+   "arxiv_id": null,
+   "doi": "10.1109/TKDE.2016.2614508",
+   "title": "A Survey on Context Learning",
+   "year": 2017,
+   "citations": 1844
+  },
+  {
+   "s2_id": "990c7e5b74d8a26227f2a135e2a61ec906571691",
+   "arxiv_id": null,
+   "doi": "10.2200/S00716ED1V04Y201604HLT033",
+   "title": "Synthesis Lectures on Human Language Technologies",
+   "year": 2016,
+   "citations": 818
+  },
+  {
+   "s2_id": "6c5b5adc3830ac45bf1d764603b1b71e5f729616",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "YAGO3: A Knowledge Base from Multilingual Wikipedias",
+   "year": 2015,
+   "citations": 1074
+  },
+  {
+   "s2_id": "b4fc91e543ec868658cde6170f1e59c33292e595",
+   "arxiv_id": null,
+   "doi": "10.21437/Interspeech.2011-720",
+   "title": "Recurrent Neural Network Based Language Modeling in Meeting Recognition",
+   "year": 2011,
+   "citations": 215
+  },
+  {
+   "s2_id": "9819b600a828a57e1cde047bbe710d3446b30da5",
+   "arxiv_id": null,
+   "doi": "10.21437/Interspeech.2010-343",
+   "title": "Recurrent neural network based language model",
+   "year": 2010,
+   "citations": 6214
+  },
+  {
+   "s2_id": "231f6de83cfa4d641da1681e97a11b689a48e3aa",
+   "arxiv_id": null,
+   "doi": "10.2307/2670189",
+   "title": "Statistical methods for speech recognition",
+   "year": 1997,
+   "citations": 2407
+  },
+  {
+   "s2_id": "cddeb5149f4de157d4daeb609a8b1432a8126e7b",
+   "arxiv_id": null,
+   "doi": "10.1080/09296179508590051",
+   "title": "Good-Turing Frequency Estimation Without Tears",
+   "year": 1995,
+   "citations": 385
+  },
+  {
+   "s2_id": "7e281d7fae91876172fbdc97e55d8ed2d57efd7b",
+   "arxiv_id": null,
+   "doi": "10.66774/etc_5201_105",
+   "title": "The Language Instinct: How the Mind Creates Language",
+   "year": 1995,
+   "citations": 1535
+  },
+  {
+   "s2_id": "63458be2006a89c4b1469e49f1bed09e45929a94",
+   "arxiv_id": null,
+   "doi": "10.2307/4613021",
+   "title": "The Language Instinct: How the Mind Creates Language",
+   "year": 1994,
+   "citations": 1219
+  },
+  {
+   "s2_id": "c213af6582c0d518a6e8e14217611c733eeb1ef1",
+   "arxiv_id": null,
+   "doi": "10.1016/S0079-7421(08)60536-8",
+   "title": "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem",
+   "year": 1989,
+   "citations": 5672
+  },
+  {
+   "s2_id": "1d27a56a8133f947a5a0217b00241d26f585f834",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "This paper is included in the Proceedings of the 16th USENIX Symposium on Operating Systems Design and Implementation.",
+   "year": null,
+   "citations": 282
+  },
+  {
+   "s2_id": "697357d0c554840685247b320377ecfe943016d3",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "WWW 2007 / Track: Semantic Web Session: Ontologies ABSTRACT YAGO: A Core of Semantic Knowledge",
+   "year": null,
+   "citations": 4795
+  },
+  {
+   "s2_id": "4954fa180728932959997a4768411ff9136aac81",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "This Paper Is Included in the Proceedings of the 12th Usenix Symposium on Operating Systems Design and Implementation (osdi '16). Tensorflow: a System for Large-scale Machine Learning Tensorflow: a System for Large-scale Machine Learning",
+   "year": null,
+   "citations": 19702
+  }
+ ],
+ "canonical": [
+  {
+   "s2_id": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "arxiv_id": "1706.03762",
+   "doi": "10.48550/arXiv.1706.03762",
+   "title": "Attention is All you Need",
+   "year": 2017,
+   "citations": 207258
+  },
+  {
+   "s2_id": "cf5cf758f1b00214d70e34f8a57813557dc03e17",
+   "arxiv_id": "1412.6980",
+   "doi": "10.48550/arXiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": 2014,
+   "citations": 176751
+  },
+  {
+   "s2_id": "df2b0e26d0599ce3e70df8a9da02e51594e0e992",
+   "arxiv_id": "1810.04805",
+   "doi": "10.18653/v1/N19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "year": 2019,
+   "citations": 127358
+  },
+  {
+   "s2_id": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+   "arxiv_id": "2005.14165",
+   "doi": "10.48550/arXiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "year": 2020,
+   "citations": 67799
+  },
+  {
+   "s2_id": "3c8a456509e6c0805354bd40a35e3f2dbf8069b1",
+   "arxiv_id": "1912.01703",
+   "doi": "10.48550/arXiv.1912.01703",
+   "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+   "year": 2019,
+   "citations": 59130
+  },
+  {
+   "s2_id": "87f40e6f3022adbc1f1905e3e506abad05a9964f",
+   "arxiv_id": "1310.4546",
+   "doi": "10.48550/arXiv.1310.4546",
+   "title": "Distributed Representations of Words and Phrases and their Compositionality",
+   "year": 2013,
+   "citations": 36928
+  },
+  {
+   "s2_id": "d7da009f457917aa381619facfa5ffae9329a6e9",
+   "arxiv_id": null,
+   "doi": "10.3115/1073083.1073135",
+   "title": "Bleu: a Method for Automatic Evaluation of Machine Translation",
+   "year": 2002,
+   "citations": 36530
+  },
+  {
+   "s2_id": "f6b51c8753a871dc94ff32152c00c01e94f90f09",
+   "arxiv_id": "1301.3781",
+   "doi": "10.48550/arXiv.1301.3781",
+   "title": "Efficient Estimation of Word Representations in Vector Space",
+   "year": 2013,
+   "citations": 36435
+  },
+  {
+   "s2_id": "dce6f9d4017b1785979e7520fd0834ef8cf02f4b",
+   "arxiv_id": "1707.06347",
+   "doi": "10.48550/arXiv.1707.06347",
+   "title": "Proximal Policy Optimization Algorithms",
+   "year": 2017,
+   "citations": 34574
+  },
+  {
+   "s2_id": "077f8329a7b6fa3b7c877a57b81eb6c18b5f87de",
+   "arxiv_id": "1907.11692",
+   "doi": "10.48550/arXiv.1907.11692",
+   "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "year": 2019,
+   "citations": 33056
+  },
+  {
+   "s2_id": "9405cc0d6169988371b2755e573cc28650d14dfe",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Language Models are Unsupervised Multitask Learners",
+   "year": 2019,
+   "citations": 31859
+  },
+  {
+   "s2_id": "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+   "arxiv_id": "1409.0473",
+   "doi": "10.48550/arXiv.1409.0473",
+   "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "year": 2014,
+   "citations": 31047
+  },
+  {
+   "s2_id": "163b4d6a79a5b19af88b8585456363340d9efd04",
+   "arxiv_id": "2303.08774",
+   "doi": null,
+   "title": "GPT-4 Technical Report",
+   "year": 2023,
+   "citations": 28973
+  },
+  {
+   "s2_id": "6c4b76232bb72897685d19b3d264c6ee3005bc2b",
+   "arxiv_id": "1910.10683",
+   "doi": "10.48550/arXiv.1910.10683",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "year": 2019,
+   "citations": 28776
+  },
+  {
+   "s2_id": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+   "arxiv_id": "2203.02155",
+   "doi": "10.52202/068431-2011",
+   "title": "Training language models to follow instructions with human feedback",
+   "year": 2022,
+   "citations": 26553
+  },
+  {
+   "s2_id": "1b6e810ce0afd0dd093f789d2b2742d047e316d5",
+   "arxiv_id": "2201.11903",
+   "doi": "10.48550/arXiv.2201.11903",
+   "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+   "year": 2022,
+   "citations": 24714
+  },
+  {
+   "s2_id": "60b05f32c32519a809f21642ef1eb3eaf3848008",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+   "year": 2004,
+   "citations": 23330
+  },
+  {
+   "s2_id": "57e849d0de13ed5f91d086936296721d4ff75a75",
+   "arxiv_id": "2302.13971",
+   "doi": null,
+   "title": "LLaMA: Open and Efficient Foundation Language Models",
+   "year": 2023,
+   "citations": 22987
+  },
+  {
+   "s2_id": "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31",
+   "arxiv_id": "2005.11401",
+   "doi": "10.48550/arXiv.2005.11401",
+   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "year": 2020,
+   "citations": 22330
+  },
+  {
+   "s2_id": "846aedd869a00c09b40f1f1f35673cb22bc87490",
+   "arxiv_id": null,
+   "doi": "10.1038/nature16961",
+   "title": "Mastering the game of Go with deep neural networks and tree search",
+   "year": 2016,
+   "citations": 19818
+  },
+  {
+   "s2_id": "25c731735a77a0a26589f5ae35d2c09a56edb0f6",
+   "arxiv_id": null,
+   "doi": "10.1145/219717.219748",
+   "title": "WordNet: A Lexical Database for English",
+   "year": 1995,
+   "citations": 18207
+  },
+  {
+   "s2_id": "cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+   "arxiv_id": null,
+   "doi": null,
+   "title": "Improving Language Understanding by Generative Pre-Training",
+   "year": 2018,
+   "citations": 15902
+  },
+  {
+   "s2_id": "97fb4e3d45bb098e27e0071448b6152217bd35a5",
+   "arxiv_id": "1607.06450",
+   "doi": "10.48550/arXiv.1607.06450",
+   "title": "Layer Normalization",
+   "year": 2016,
+   "citations": 14004
+  },
+  {
+   "s2_id": "395de0bd3837fdf4b4b5e5f04835bcc69c279481",
+   "arxiv_id": "1910.13461",
+   "doi": "10.48550/arXiv.1910.13461",
+   "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+   "year": 2019,
+   "citations": 13760
+  },
+  {
+   "s2_id": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+   "arxiv_id": "2107.03374",
+   "doi": "10.48550/arXiv.2107.03374",
+   "title": "Evaluating Large Language Models Trained on Code",
+   "year": 2021,
+   "citations": 13233
+  },
+  {
+   "s2_id": "d6045d2ccc9c09ca1671348de86d07da6bc28eea",
+   "arxiv_id": "2110.14168",
+   "doi": "10.48550/arXiv.2110.14168",
+   "title": "Training Verifiers to Solve Math Word Problems",
+   "year": 2021,
+   "citations": 12615
+  },
+  {
+   "s2_id": "2d5673caa9e6af3a7b82a43f19ee920992db07ad",
+   "arxiv_id": null,
+   "doi": "10.1093/MIND/LIX.236.433",
+   "title": "Computing Machinery and Intelligence",
+   "year": 1950,
+   "citations": 12614
+  },
+  {
+   "s2_id": "3febb2bed8865945e7fddc99efd791887bb7e14f",
+   "arxiv_id": "1802.05365",
+   "doi": "10.18653/v1/N18-1202",
+   "title": "Deep Contextualized Word Representations",
+   "year": 2018,
+   "citations": 12556
+  },
+  {
+   "s2_id": "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05",
+   "arxiv_id": "2309.06180",
+   "doi": "10.1145/3600006.3613165",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "year": 2023,
+   "citations": 10894
+  },
+  {
+   "s2_id": "814a4f680b9ba6baba23b93499f4b48af1a27678",
+   "arxiv_id": "2009.03300",
+   "doi": "10.48550/arXiv.2009.03300",
+   "title": "Measuring Massive Multitask Language Understanding",
+   "year": 2020,
+   "citations": 10847
+  }
+ ],
+ "built_at": "2026-12-05T12:05:04+00:00"
+}

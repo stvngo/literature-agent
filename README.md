@@ -196,6 +196,35 @@ python scripts/scan_preview.py paper.pdf              # full scan, no HTTP (~$0.
 python scripts/scan_preview.py paper.pdf --no-model   # figures + text only, free
 ```
 
+## Evaluation
+
+How good is a graph, and did a pipeline change make it better? `backend/app/eval/`
+measures it two ways:
+
+- **Intrinsic** (any graph, no ground truth): layout consistency (every edge
+  should point down the layout), connectivity and isolated papers, citation-edge
+  share, **inferred-edge support** (are topic/similarity/temporal edges backed by
+  a citation or a shared reference in Semantic Scholar?), metadata coverage, year
+  span and root stats. The **Quality** button in the graph toolbar shows these
+  for the version you are viewing, with the problem papers and edges listed.
+- **Benchmark** (graph vs. one well-known survey's reference list): recall of the
+  survey's 30 most-cited references, citation-weighted recall, a precision proxy,
+  and whether the root is canonical. Nine topics are committed in
+  `backend/app/eval/benchmarks/`; read its README for why this is a proxy.
+
+```bash
+python scripts/run_eval.py --list                     # benchmark topics
+python scripts/run_eval.py --topics gnn,rag           # real agent runs (costs money)
+python scripts/run_eval.py --from-chat <chat_id> --topics gnn   # score an existing graph, free
+python scripts/build_benchmarks.py --only <id>        # (re)build a benchmark from S2
+```
+
+Each run uses the current code, records per-stage time, tokens and an estimated
+cost per model, and is stored in Mongo `eval_runs`. The **Evaluation** page
+(sidebar) charts runs over time, compares a run with the previous one, drills
+into found and missed papers per topic, and explains every metric. Eval chats
+belong to the username `eval`, so they never show up in your own chat list.
+
 ## Testing
 
 ```bash
@@ -239,6 +268,9 @@ format the frontend parses.
 | `GET`       | `/api/chats/{id}/attachments`        | List attachments                     |
 | `DELETE`    | `/api/chats/{id}/attachments/{aid}`  | Remove an attachment                 |
 | `GET`/`PUT` | `/api/settings`                      | Model and limit configuration        |
+| `GET`       | `/api/eval/metrics`                  | Metric definitions (how each is measured) |
+| `GET`       | `/api/eval/runs`, `/api/eval/runs/{id}` | Stored evaluation runs            |
+| `GET`       | `/api/chats/{id}/graph/versions/{v}/quality` | Intrinsic quality of one version (cached) |
 
 
 SSE events: `progress`, `token`, `graph_ready`, `report_ready`, `done`, `error`.

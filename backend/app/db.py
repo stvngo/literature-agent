@@ -27,6 +27,9 @@ async def init_indexes() -> None:
     # Reports are fetched by _id; this index is for listing what a user has
     # already scanned, newest first.
     await db.paper_reports.create_index([("created_at", -1)])
+    # Evaluation: runs listed newest first; quality cached per graph version.
+    await db.eval_runs.create_index([("created_at", -1)])
+    await db.graph_quality.create_index([("chat_id", 1), ("version", 1)], unique=True)
 
 
 async def close_client() -> None:
