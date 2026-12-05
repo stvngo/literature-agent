@@ -8,7 +8,8 @@ Edge types:
   similarity - LLM-judged, only for pairs sharing exactly 2 keywords, so the
                expensive judgement is spent where the cheap heuristic is unsure.
   temporal   - a fallback link that attaches otherwise-isolated papers to the
-               nearest older related work, keeping the graph connected.
+               nearest older work sharing at least one keyword; a paper with
+               no such neighbour stays isolated rather than get a made-up link.
 
 The result must be a DAG for the hierarchical layout, so cycles are broken.
 """
@@ -159,7 +160,12 @@ async def similarity_edges(
 
 
 def temporal_edges(nodes: list[PaperNode], edges: list[GraphEdge]) -> list[GraphEdge]:
-    """Attach isolated papers to the nearest older paper that shares a keyword."""
+    """Attach isolated papers to the nearest older paper that shares a keyword.
+
+    A paper that shares no keyword with any older paper stays isolated: an
+    edge with nothing behind it would assert a relationship that does not
+    exist, and the renderers anchor disconnected components on their own.
+    """
     connected = {e.source for e in edges} | {e.target for e in edges}
     isolated = [n for n in nodes if n.id not in connected]
     if not isolated or len(nodes) < 2:
@@ -168,15 +174,17 @@ def temporal_edges(nodes: list[PaperNode], edges: list[GraphEdge]) -> list[Graph
     ordered = sorted(nodes, key=_year)
     extra: list[GraphEdge] = []
     for node in isolated:
-        older = [n for n in ordered if _year(n) <= _year(node) and n.id != node.id]
-        if not older:
+        mine = set(node.keywords)
+        older = [
+            (len(set(n.keywords) & mine), n)
+            for n in ordered
+            if _year(n) <= _year(node) and n.id != node.id
+        ]
+        related = [(shared, n) for shared, n in older if shared > 0]
+        if not related:
             continue
-        best = max(
-            older,
-            key=lambda other: (
-                len(set(other.keywords) & set(node.keywords)),
-                other.citation_count or 0,
-            ),
+        _, best = max(
+            related, key=lambda item: (item[0], item[1].citation_count or 0)
         )
         extra.append(
             GraphEdge(source=best.id, target=node.id, type="temporal", weight=0.3)
@@ -185,39 +193,62 @@ def temporal_edges(nodes: list[PaperNode], edges: list[GraphEdge]) -> list[Graph
 
 
 def break_cycles(nodes: list[PaperNode], edges: list[GraphEdge]) -> list[GraphEdge]:
-    """Drop back-edges so the layout has a valid DAG to lay out."""
-    years = {n.id: _year(n) for n in nodes}
-    # Data errors show up as an edge pointing from a newer paper to an older one.
-    forward = [
-        e for e in edges if years.get(e.source, 0) <= years.get(e.target, 0)
+    """Return a DAG subset of `edges`, preserving their order.
+
+    Citation edges are facts from Semantic Scholar, so they are never dropped
+    for pointing from a later year to an earlier one: an arXiv preprint citing
+    a paper that S2 dates by its later venue year is common, and an unknown year
+    says nothing either way. Non-citation edges are inferred, so one that runs
+    newer -> older is dropped — but only when both years are known.
+
+    Cycles are then broken greedily: edges are admitted in priority order
+    (citation first, then year-consistent before inverted, then by weight) and
+    any edge that would close a cycle among those already admitted is skipped.
+    Graphs are capped at ~150 nodes, so a reachability check per edge is cheap.
+    """
+    years = {n.id: n.year for n in nodes}
+
+    def inverted(edge: GraphEdge) -> bool:
+        source, target = years.get(edge.source), years.get(edge.target)
+        return source is not None and target is not None and source > target
+
+    candidates = [
+        (index, edge)
+        for index, edge in enumerate(edges)
+        if edge.source != edge.target
+        and (edge.type == "citation" or not inverted(edge))
     ]
+    candidates.sort(
+        key=lambda item: (
+            item[1].type != "citation",
+            inverted(item[1]),
+            -item[1].weight,
+            item[0],
+        )
+    )
 
-    adjacency: dict[str, list[int]] = {}
-    for index, edge in enumerate(forward):
-        adjacency.setdefault(edge.source, []).append(index)
+    adjacency: dict[str, set[str]] = {}
 
-    WHITE, GREY, BLACK = 0, 1, 2
-    color: dict[str, int] = {n.id: WHITE for n in nodes}
-    removed: set[int] = set()
+    def reaches(start: str, goal: str) -> bool:
+        stack, seen = [start], {start}
+        while stack:
+            current = stack.pop()
+            if current == goal:
+                return True
+            for nxt in adjacency.get(current, ()):
+                if nxt not in seen:
+                    seen.add(nxt)
+                    stack.append(nxt)
+        return False
 
-    def visit(node_id: str) -> None:
-        color[node_id] = GREY
-        for index in adjacency.get(node_id, []):
-            if index in removed:
-                continue
-            target = forward[index].target
-            state = color.get(target, WHITE)
-            if state == GREY:
-                removed.add(index)  # back edge closes a cycle
-            elif state == WHITE:
-                visit(target)
-        color[node_id] = BLACK
+    kept: set[int] = set()
+    for index, edge in candidates:
+        if reaches(edge.target, edge.source):
+            continue  # would close a cycle
+        adjacency.setdefault(edge.source, set()).add(edge.target)
+        kept.add(index)
 
-    for node in nodes:
-        if color.get(node.id, WHITE) == WHITE:
-            visit(node.id)
-
-    return [e for i, e in enumerate(forward) if i not in removed]
+    return [edge for index, edge in enumerate(edges) if index in kept]
 
 
 async def build_edges(state: AgentState, config: RunnableConfig) -> dict:

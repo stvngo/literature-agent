@@ -83,6 +83,11 @@ things *slower* — they trigger 429s and backoff.
   3+ shared keywords becomes a topic edge outright, exactly 2 becomes a
   similarity candidate.
 - `break_cycles` guarantees a DAG; the renderers' hierarchical mode requires it.
+  It never drops a citation edge for pointing from a later year to an earlier
+  one (preprint vs. venue dates make that common); cycles are broken by
+  admitting edges citation-first, then by weight, skipping any that would
+  close a cycle. Temporal fallback edges need at least one shared keyword —
+  a paper with none stays isolated.
 - `assemble_graph` computes `depth` as the longest path to each paper from the
   *sources* (papers with no in-graph predecessor), so every edge points strictly
   downwards. This is what puts foundational papers at the top — do not leave it
