@@ -9,21 +9,11 @@ from langchain_core.runnables import RunnableConfig
 
 from app.agent.progress import get_reporter
 from app.agent.state import AgentState
-from app.models.schemas import RawPaper, normalize_title
+from app.models.schemas import RawPaper
 
 
 def _keys(paper: RawPaper) -> list[str]:
-    keys = []
-    if paper.doi:
-        keys.append(f"doi:{paper.doi.lower()}")
-    if paper.arxiv_id:
-        keys.append(f"arxiv:{paper.arxiv_id.lower()}")
-    if paper.s2_id:
-        keys.append(f"s2:{paper.s2_id}")
-    title = normalize_title(paper.title)
-    if title:
-        keys.append(f"title:{title}")
-    return keys
+    return paper.identity_keys()
 
 
 def _merge(base: RawPaper, other: RawPaper) -> RawPaper:
@@ -39,6 +29,7 @@ def _merge(base: RawPaper, other: RawPaper) -> RawPaper:
         "url",
         "pdf_url",
         "citation_count",
+        "reference_ids",
     ):
         if getattr(base, field) in (None, "", []) and getattr(other, field) not in (
             None,
