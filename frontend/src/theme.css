@@ -1018,6 +1018,7 @@ textarea:focus {
 /* The paper drawer is 400px wide on the right; sit beside it, not under it. */
 .quality-panel.beside-paper {
   right: 414px;
+  max-width: calc(100% - 428px);
 }
 
 .quality-head {

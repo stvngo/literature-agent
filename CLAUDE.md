@@ -231,6 +231,31 @@ pane would otherwise go blank. `Graph3DBoundary` catches that (and a missing Web
 context) and offers a reload. A hard refresh is the fix; it does not affect builds,
 which serve content-hashed chunks.
 
+### Evaluation
+
+`backend/app/eval/` scores graphs; nothing in it is called by the pipeline.
+**Metric explanations live only in `eval/definitions.py`** and are served by
+`GET /api/eval/metrics` to the Quality panel and the Evaluation page — change a
+metric's computation and its `how` text in the same commit, and bump
+`METRICS_VERSION` so cached `graph_quality` results are recomputed.
+
+- Metrics are pure functions over a `GraphVersion` (`intrinsic.py`,
+  `benchmark.py`). Paper identity (`ids.py`) reads `s2_id`/`arxiv_id`/`doi` via
+  `getattr` when a node has them, else parses the id prefix; matching goes S2 id,
+  arXiv id, DOI, then normalised title (titles under 15 chars never match).
+- `eval/s2_refs.py` is a deliberately separate S2 client with its own 1.1s
+  limiter, so evaluation keeps measuring the same thing while
+  `clients/semantic_scholar.py` changes.
+- Token accounting: `UsageTracker` is passed in `config["callbacks"]`; LangGraph
+  propagates it into nodes through a context variable, so it sees plain,
+  `with_structured_output` and streaming calls without nodes forwarding
+  `config` (pinned by `tests/test_eval_usage.py`). The web-search call uses the
+  raw SDK, so `track_raw_sdk()` wraps `AsyncMessages.create` during a run and
+  records only requests carrying a web-search tool.
+- Benchmarks are committed JSON; rebuilding one changes citation counts and so
+  the canonical set, which breaks comparability with older runs.
+- Percentages are stored 0-100. Booleans aggregate to "% of topics".
+
 ### `claude-opus-5` constraints
 
 Sending `temperature` / `top_p` / `top_k` returns a 400. Thinking is on by
