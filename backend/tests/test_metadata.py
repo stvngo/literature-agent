@@ -302,3 +302,19 @@ def test_apply_record_merges_without_losing_the_arxiv_abstract():
     web = RawPaper(source="web", title="t lowercase")
     paper_resolver.apply_record(web, found)
     assert web.title == "T (S2)"  # a title-only hit takes the canonical title
+
+
+def test_api_key_is_sent_but_never_speeds_up_the_limiter(monkeypatch):
+    """S2 keys are limited to 1 request/second across all endpoints, so a key
+    must add the header without shortening the 1.1s interval."""
+    from types import SimpleNamespace
+
+    from app.clients import semantic_scholar as s2_module
+
+    before = s2_module._limiter.min_interval
+    monkeypatch.setattr(s2_module, "get_settings", lambda: SimpleNamespace(s2_api_key="s2k-test"))
+    assert s2_module._headers() == {"x-api-key": "s2k-test"}
+    assert s2_module._limiter.min_interval == before >= 1.0
+
+    monkeypatch.setattr(s2_module, "get_settings", lambda: SimpleNamespace(s2_api_key=""))
+    assert s2_module._headers() == {}

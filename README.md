@@ -127,7 +127,9 @@ unauthenticated pool, so **arXiv is the primary discovery source**. Semantic
 Scholar is still essential — its `/paper/search/match` and `/paper/batch`
 endpoints *do* work without a key, and supply citation counts, venues, and the
 reference lists that citation edges are built from. Adding a free `S2_API_KEY`
-enables S2 search as an extra discovery source and speeds everything up.
+enables S2 search as an extra discovery source and gives the app its own quota,
+so it is no longer throttled with everyone on the shared pool. A key is still
+limited to 1 request/second, so the client's 1.1s spacing does not change.
 
 ## How the agent works
 

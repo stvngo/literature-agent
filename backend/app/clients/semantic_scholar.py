@@ -1,8 +1,9 @@
 """Semantic Scholar Graph API client.
 
 Rate limits are the main operational risk: the unauthenticated pool is shared
-and allows ~1 request/second. Every call goes through a global token bucket and
-retries with exponential backoff on 429/5xx.
+and allows ~1 request/second, and an API key is also limited to 1 request/second
+(but on a quota of its own). Every call goes through a global token bucket at a
+1.1s interval and retries with exponential backoff on 429/5xx.
 
 `/paper/batch` is the workhorse. It works without a key, accepts `ARXIV:<id>`,
 `DOI:<doi>` and raw paperIds in one list, and returns metadata, the reference
@@ -68,11 +69,16 @@ class PaperRecord(BaseModel):
 
 
 def _headers() -> dict[str, str]:
+    """The API key header, if one is configured.
+
+    A key does NOT raise the request rate: S2 issues keys at 1 request/second,
+    cumulative across all endpoints, and asks clients to stay below it. What a
+    key buys is a quota of our own instead of the shared unauthenticated pool
+    (which 429s under load and can block an IP for minutes), plus access to
+    `/paper/search`. So the limiter keeps its 1.1s interval either way.
+    """
     key = get_settings().s2_api_key
-    if key:
-        _limiter.relax(0.15)
-        return {"x-api-key": key}
-    return {}
+    return {"x-api-key": key} if key else {}
 
 
 def _similar(a: str, b: str) -> float:

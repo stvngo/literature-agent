@@ -84,6 +84,11 @@ Semantic Scholar's `/paper/search` returns **429 persistently** on the shared
 unauthenticated pool. It is only used when `S2_API_KEY` is set. `/paper/search/match`
 and `/paper/batch` *do* work without a key, so:
 
+A key is **1 request/second, cumulative across all endpoints** — the same rate as
+the shared pool, but a quota of its own, so it stops pool-wide 429s and IP blocks.
+It does not license a faster limiter: keep the S2 bucket at 1.1s with or without
+a key (`_headers()` must never relax it).
+
 - **arXiv is the primary discovery source** (reliable, full abstracts, PDF links).
 - **OpenAlex** (`clients/openalex.py`) runs the first `openalex_queries` (3)
   generated queries and reaches journal/conference work arXiv misses. No key is
